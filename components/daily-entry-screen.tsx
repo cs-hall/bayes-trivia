@@ -3,8 +3,10 @@ import React from "react";
 import { GameBits } from "../lib/bits-score";
 import { DAILY_DIFFICULTY, formatTimeUntilNextDaily } from "../lib/daily";
 import { buildShareText } from "../lib/share";
+import { useDailyRating } from "../lib/use-daily-rating";
 import DailyCompletedSummary from "./daily-completed-summary";
 import { DAILY_DATE_LOCALE, formatDailyDate } from "./daily-meta-chips";
+import DailyRatingLine from "./daily-rating-line";
 import PageShell from "./page-shell";
 import * as buttonStyles from "../styles/button.css";
 import * as styles from "../styles/daily-entry-screen.css";
@@ -33,6 +35,7 @@ export default function DailyEntryScreen(props: Props) {
   const [nextDailyText, setNextDailyText] = React.useState(() =>
     formatTimeUntilNextDaily(new Date()),
   );
+  const rating = useDailyRating(dailyDateKey);
   const [shareText, setShareText] = React.useState(defaultShareText);
   const formattedDailyDate = React.useMemo(() => {
     return formatDailyDate(dailyDateKey, DAILY_DATE_LOCALE);
@@ -59,6 +62,7 @@ export default function DailyEntryScreen(props: Props) {
     await navigator?.clipboard?.writeText(
       buildShareText({
         bits: completedBits ?? undefined,
+        rating: rating ?? undefined,
         dateKey: dailyDateKey,
         difficulty: DAILY_DIFFICULTY,
         mode: "daily",
@@ -71,7 +75,7 @@ export default function DailyEntryScreen(props: Props) {
     window.setTimeout(() => {
       setShareText(defaultShareText);
     }, 2000);
-  }, [completedBits, completedResults, completedScore, dailyDateKey]);
+  }, [completedBits, completedResults, completedScore, dailyDateKey, rating]);
 
   const content = (
     <div className={styles.screen}>
@@ -81,6 +85,7 @@ export default function DailyEntryScreen(props: Props) {
             <div
               className={styles.dailyLabel}
             >{`Daily / ${formattedDailyDate}`}</div>
+            <DailyRatingLine rating={rating} />
             <button
               className={classNames(
                 buttonStyles.button,
@@ -95,6 +100,7 @@ export default function DailyEntryScreen(props: Props) {
         ) : (
           <DailyCompletedSummary
             bits={completedBits ?? undefined}
+            rating={rating}
             dailyLabel={`Daily / ${formattedDailyDate}`}
             nextDailyText={nextDailyText}
             onShare={share}

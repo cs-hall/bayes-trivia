@@ -4,6 +4,7 @@ import { GameBits } from "../lib/bits-score";
 import { CalibrationRecord } from "../lib/calibration";
 import { formatTimeUntilNextDaily } from "../lib/daily";
 import { buildShareText, getShareResults } from "../lib/share";
+import { useDailyRating } from "../lib/use-daily-rating";
 import { PlayedCard } from "../types/cards";
 import { GameDifficulty } from "../types/game";
 import { GameMode, SelectionRoute } from "../types/routes";
@@ -57,6 +58,9 @@ export default function GameOver(props: Props) {
   } = props;
 
   const [shareText, setShareText] = React.useState(defaultShareText);
+  const dailyRating = useDailyRating(
+    gameMode === "daily" ? dailyDateKey : undefined,
+  );
   const [nextDailyText, setNextDailyText] = React.useState(() =>
     formatTimeUntilNextDaily(new Date(), "Next in"),
   );
@@ -91,6 +95,7 @@ export default function GameOver(props: Props) {
         bestBits: gameMode === "free-play" ? bestBits : undefined,
         bits,
         dateKey: dailyDateKey,
+        rating: gameMode === "daily" ? (dailyRating ?? undefined) : undefined,
         difficulty,
         highscore: gameMode === "free-play" ? highscore : undefined,
         mode: gameMode,
@@ -108,6 +113,7 @@ export default function GameOver(props: Props) {
     bestBits,
     bits,
     dailyDateKey,
+    dailyRating,
     difficulty,
     gameMode,
     highscore,
@@ -132,6 +138,7 @@ export default function GameOver(props: Props) {
           transition={{ delay: 0.14, duration: 0.28, ease: "easeOut" }}
         >
           <DailyCompletedSummary
+            rating={dailyRating}
             dailyLabel={`Daily / ${formattedDailyDate}`}
             nextDailyText={nextDailyText}
             onShare={share}
