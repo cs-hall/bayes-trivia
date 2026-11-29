@@ -1,5 +1,6 @@
 import { motion } from "motion/react";
 import React from "react";
+import { GameBits } from "../lib/bits-score";
 import { CalibrationRecord } from "../lib/calibration";
 import { formatTimeUntilNextDaily } from "../lib/daily";
 import { buildShareText, getShareResults } from "../lib/share";
@@ -16,7 +17,9 @@ import * as styles from "../styles/game-over.css";
 
 interface Props {
   /** Prior and posterior bits over a blind guess, summed over the cards. */
-  bits?: { posterior: number; prior: number };
+  bits?: GameBits;
+  /** Best Prior bits for this route and difficulty (free play). */
+  bestBits?: null | number;
   /** Every card scored on this device (this game included). */
   calibrationHistory?: CalibrationRecord[];
   /** This game's cards with a prior. */
@@ -37,6 +40,7 @@ const defaultShareText = "Share";
 
 export default function GameOver(props: Props) {
   const {
+    bestBits = null,
     bits,
     calibrationHistory = [],
     calibrationRecords = [],
@@ -84,6 +88,8 @@ export default function GameOver(props: Props) {
   const share = React.useCallback(async () => {
     await navigator?.clipboard?.writeText(
       buildShareText({
+        bestBits: gameMode === "free-play" ? bestBits : undefined,
+        bits,
         dateKey: dailyDateKey,
         difficulty,
         highscore: gameMode === "free-play" ? highscore : undefined,
@@ -99,6 +105,8 @@ export default function GameOver(props: Props) {
       setShareText(defaultShareText);
     }, 2000);
   }, [
+    bestBits,
+    bits,
     dailyDateKey,
     difficulty,
     gameMode,
@@ -164,6 +172,7 @@ export default function GameOver(props: Props) {
           ) : null}
           {calibrationRecords.length > 0 ? (
             <CalibrationReview
+              bestBits={bestBits}
               bits={bits}
               history={calibrationHistory}
               highscore={highscore}

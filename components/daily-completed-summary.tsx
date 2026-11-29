@@ -1,10 +1,13 @@
 import classNames from "classnames";
 import React from "react";
-import Score from "./score";
+import { GameBits } from "../lib/bits-score";
+import ScoreHeadline from "./score-headline";
 import * as buttonStyles from "../styles/button.css";
 import * as styles from "../styles/daily-completed-summary.css";
 
 interface Props {
+  /** Prior and posterior bits, when the game had priors. */
+  bits?: GameBits;
   dailyLabel: string;
   nextDailyText: string;
   onShare: () => void;
@@ -15,7 +18,7 @@ interface Props {
 }
 
 export default function DailyCompletedSummary(props: Props) {
-  const { dailyLabel, nextDailyText, onShare, review, score, shareText } =
+  const { bits, dailyLabel, nextDailyText, onShare, review, score, shareText } =
     props;
 
   return (
@@ -23,7 +26,7 @@ export default function DailyCompletedSummary(props: Props) {
       <div className={styles.dailyLabel}>{dailyLabel}</div>
       {review ?? (
         <div className={styles.score}>
-          <Score score={score} title="Score" />
+          <ScoreHeadline bits={bits} score={score} />
         </div>
       )}
       <button
