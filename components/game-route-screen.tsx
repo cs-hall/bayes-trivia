@@ -18,7 +18,12 @@ import {
   resolveSelectionDeck,
 } from "../lib/game-state";
 import { formatYear } from "../lib/gap-odds";
-import { loadHighscore, saveHighscore } from "../lib/highscore-storage";
+import {
+  loadBestBits,
+  loadHighscore,
+  saveBestBits,
+  saveHighscore,
+} from "../lib/highscore-storage";
 import { createSeededRandom } from "../lib/seeded-random";
 import { useBackConfirmation } from "../lib/use-back-confirmation";
 import { useFreePlayDifficulty } from "../lib/use-free-play-difficulty";
@@ -138,6 +143,7 @@ export default function GameRouteScreen(props: Props) {
   const [stateReady, setStateReady] = React.useState(false);
   const [runNonce, setRunNonce] = React.useState(0);
   const [highscore, setHighscore] = React.useState(0);
+  const [bestPriorBits, setBestPriorBits] = React.useState<null | number>(null);
   const [entryReady, setEntryReady] = React.useState(false);
   const [showRouteIntro, setShowRouteIntro] = React.useState(false);
   const [restoredFromSnapshot, setRestoredFromSnapshot] = React.useState(false);
@@ -294,10 +300,12 @@ export default function GameRouteScreen(props: Props) {
   React.useEffect(() => {
     if (mode !== "free-play" || !difficultyReady) {
       setHighscore(0);
+      setBestPriorBits(null);
       return;
     }
 
     setHighscore(loadHighscore(routePath, difficulty));
+    setBestPriorBits(loadBestBits(routePath, difficulty));
   }, [difficulty, difficultyReady, mode, routePath]);
 
   React.useEffect(() => {
@@ -500,6 +508,15 @@ export default function GameRouteScreen(props: Props) {
     [difficulty, mode, routePath],
   );
 
+  const updateBestPriorBits = React.useCallback(
+    (bits: number) => {
+      if (mode !== "free-play") return;
+      saveBestBits(routePath, difficulty, bits);
+      setBestPriorBits(bits);
+    },
+    [difficulty, mode, routePath],
+  );
+
   if (!difficultyReady || !entryReady) {
     return <RouteLoadingFrame hideHeader={hideHeader} />;
   }
@@ -557,6 +574,7 @@ export default function GameRouteScreen(props: Props) {
             dailyDateKey={mode === "daily" ? dateKey : undefined}
             difficulty={difficulty}
             gameMode={mode}
+            bestPriorBits={bestPriorBits}
             highscore={highscore}
             resetGame={mode === "free-play" ? resetGame : undefined}
             restoredFromSnapshot={restoredFromSnapshot}
@@ -564,6 +582,7 @@ export default function GameRouteScreen(props: Props) {
             selectionRoute={selectionRoute}
             state={state}
             setState={setState}
+            updateBestPriorBits={updateBestPriorBits}
             updateHighscore={updateHighscore}
           />
           <QuitGameModal
@@ -585,6 +604,7 @@ export default function GameRouteScreen(props: Props) {
           dailyDateKey={mode === "daily" ? dateKey : undefined}
           difficulty={difficulty}
           gameMode={mode}
+          bestPriorBits={bestPriorBits}
           highscore={highscore}
           resetGame={mode === "free-play" ? resetGame : undefined}
           restoredFromSnapshot={restoredFromSnapshot}
@@ -592,6 +612,7 @@ export default function GameRouteScreen(props: Props) {
           selectionRoute={selectionRoute}
           state={state}
           setState={setState}
+          updateBestPriorBits={updateBestPriorBits}
           updateHighscore={updateHighscore}
         />
         <QuitGameModal

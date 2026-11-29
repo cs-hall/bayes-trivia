@@ -6,11 +6,11 @@ export default function SiteHeader() {
     <header className={styles.header}>
       <div className={styles.inner}>
         <Link
-          aria-label="Bayes-trivia home"
+          aria-label="Bayes Bits Trivia home"
           className={styles.wordmark}
           href="/"
         >
-          Bayes-trivia
+          Bayes Bits Trivia
         </Link>
       </div>
     </header>

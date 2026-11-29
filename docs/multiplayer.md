@@ -1,4 +1,4 @@
-# Bayes-trivia multiplayer: design
+# Bayes Bits Trivia multiplayer: design
 
 Status: **design agreed, not yet implemented.** This document settles the
 gameplay and the posterior maths. Rooms, turn sync and privacy are the next
