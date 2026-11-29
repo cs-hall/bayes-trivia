@@ -7,6 +7,8 @@ import {
   hiddenGapProbabilities,
   MAX_YEAR,
   PRIOR_SIGMA_MAX,
+  densityOnGrid,
+  nearestBin,
   priorMassOnGrid,
 } from "../lib/hidden-posterior";
 import { sampleCurve, TrimmedCurve } from "../lib/posterior-history";
@@ -160,23 +162,9 @@ function maxOf(...arrays: (number[] | null)[]) {
   return peak;
 }
 
-/** Sample a grid-mass array at display xs (as a density). */
-function sampleGrid(board: HiddenBoard, mass: Float64Array, xs: number[]) {
-  const { grid, step } = board;
-  // Linear between bin centres, so zoomed-in curves stay smooth.
-  return xs.map((x) => {
-    const t = (x - grid[0]) / step;
-    const i = Math.floor(t);
-    if (i < -1 || i >= grid.length) return 0;
-    const a = i >= 0 ? mass[i] : 0;
-    const b = i + 1 < grid.length ? mass[i + 1] : 0;
-    return a + (b - a) * (t - i);
-  });
-}
-
 /** Density per year at xs, comparable across boards with different grids. */
 function densityAt(board: HiddenBoard, mass: Float64Array, xs: number[]) {
-  return sampleGrid(board, mass, xs).map((v) => v / board.step);
+  return densityOnGrid(board, mass, xs);
 }
 
 export default function BayesPanel(props: Props) {
@@ -324,7 +312,7 @@ export default function BayesPanel(props: Props) {
 
   const cardCurves = React.useMemo(() => {
     if (!board) return [];
-    return board.marginals.map((m) => sampleGrid(board, m, xs));
+    return board.marginals.map((m) => densityAt(board, m, xs));
   }, [board, xs]);
 
   // After a placement, until the next prior is set: how every card's
@@ -664,8 +652,7 @@ export default function BayesPanel(props: Props) {
     for (let k = 0; k < BAND_COLUMNS; k += 1) {
       const t = k / (BAND_COLUMNS - 1);
       const x = domain[0] + t * (domain[1] - domain[0]);
-      const idx = Math.round((x - board.grid[0]) / board.step);
-      const j = Math.max(0, Math.min(board.grid.length - 1, idx));
+      const j = nearestBin(board, x);
       stops.push({ o: w[j], offset: t });
     }
     return stops;
@@ -692,8 +679,7 @@ export default function BayesPanel(props: Props) {
     if (!board || !priorYs || gap === null || gap > cardCount) return null;
     const w = board.gapGivenX[gap];
     return xs.map((x, i) => {
-      const idx = Math.round((x - board.grid[0]) / board.step);
-      const j = Math.max(0, Math.min(board.grid.length - 1, idx));
+      const j = nearestBin(board, x);
       return priorYs[i] * w[j];
     });
   };

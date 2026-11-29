@@ -6,21 +6,19 @@
 
 import { HiddenBoard } from "./hidden-posterior";
 
-/** A posterior on a stretch of the year grid: mass per bin, summing to ~1. */
+/** A posterior on a stretch of the year grid, as density per year. */
 export interface TrimmedCurve {
-  /** Centre year of the first bin. */
-  start: number;
-  /** Years per bin. */
-  step: number;
-  mass: Float32Array;
+  /** Bin centres, ascending. */
+  x: Float64Array;
+  /** Density per year at each centre. */
+  density: Float32Array;
 }
 
 /** Bins below this fraction of the peak are dropped from the ends. */
 const TRIM = 1e-7;
 
 export function trimCurve(
-  grid: Float64Array,
-  step: number,
+  board: Pick<HiddenBoard, "grid" | "widths">,
   mass: Float64Array,
 ): TrimmedCurve {
   let peak = 0;
@@ -30,28 +28,38 @@ export function trimCurve(
   while (first < mass.length - 1 && !(mass[first] > cutoff)) first += 1;
   let last = mass.length - 1;
   while (last > first && !(mass[last] > cutoff)) last -= 1;
-  return {
-    mass: Float32Array.from(mass.subarray(first, last + 1)),
-    start: grid[first],
-    step,
-  };
+  const density = new Float32Array(last - first + 1);
+  for (let j = first; j <= last; j += 1) {
+    density[j - first] = mass[j] / board.widths[j];
+  }
+  return { density, x: board.grid.slice(first, last + 1) };
 }
 
 /** Every card's posterior on a board, trimmed. */
 export function trimBoard(board: HiddenBoard): TrimmedCurve[] {
-  return board.marginals.map((mass) => trimCurve(board.grid, board.step, mass));
+  return board.marginals.map((mass) => trimCurve(board, mass));
 }
 
-/** Density per year at each x (linear between bin centres; 0 outside). */
+/** Density per year at each x (linear between centres; 0 outside). */
 export function sampleCurve(curve: TrimmedCurve, xs: number[]): number[] {
-  const { mass, start, step } = curve;
-  return xs.map((x) => {
-    const t = (x - start) / step;
-    const i = Math.floor(t);
-    if (i < -1 || i >= mass.length) return 0;
-    const a = i >= 0 ? mass[i] : 0;
-    const b = i + 1 < mass.length ? mass[i + 1] : 0;
-    return (a + (b - a) * (t - i)) / step;
+  const { density, x } = curve;
+  const n = x.length;
+  const half0 = n > 1 ? (x[1] - x[0]) / 2 : 0.5;
+  const halfN = n > 1 ? (x[n - 1] - x[n - 2]) / 2 : 0.5;
+  return xs.map((year) => {
+    if (n === 0 || year < x[0] - half0 || year > x[n - 1] + halfN) return 0;
+    if (year <= x[0]) return density[0];
+    if (year >= x[n - 1]) return density[n - 1];
+    // Binary search for the centres either side.
+    let lo = 0;
+    let hi = n - 1;
+    while (hi - lo > 1) {
+      const mid = (lo + hi) >> 1;
+      if (x[mid] <= year) lo = mid;
+      else hi = mid;
+    }
+    const t = (year - x[lo]) / (x[hi] - x[lo]);
+    return density[lo] + (density[hi] - density[lo]) * t;
   });
 }
 
@@ -59,7 +67,9 @@ export function sampleCurve(curve: TrimmedCurve, xs: number[]): number[] {
 export function historyBytes(histories: Iterable<TrimmedCurve[]>): number {
   let bytes = 0;
   for (const curves of histories) {
-    for (const curve of curves) bytes += curve.mass.byteLength + 16;
+    for (const curve of curves) {
+      bytes += curve.density.byteLength + curve.x.byteLength + 16;
+    }
   }
   return bytes;
 }

@@ -19,15 +19,10 @@
  */
 
 import { normCdf } from "./gap-odds";
+import { buildYearGrid, yearBinKey } from "./year-grid";
 
 export const PRIOR_SIGMA_MIN = 0.5;
 export const PRIOR_SIGMA_MAX = 5000;
-export const MAP_SIGMA_MIN = 1;
-export const MAP_SIGMA_MAX = 500;
-
-const MAX_GRID = 12000;
-const MAP_ROWS = 48;
-const MAP_COLS = 200;
 
 /** No card can be dated after the current year. */
 export const MAX_YEAR = new Date().getFullYear();
@@ -74,36 +69,22 @@ export interface HiddenBoard {
   bounds: YearBounds;
   /** Display domain for the timeline axis. */
   domain: [number, number];
-  /** Grid of year bin centres. */
+  /** Grid of year bin centres (single years from 1000 BCE; wider before). */
   grid: Float64Array;
+  /** size + 1 bin edges: bin j spans edges[j]..edges[j + 1]. */
+  edges: Float64Array;
+  /** Key (see year-grid) of bin 0. */
+  firstKey: number;
+  /** Bin widths in years. */
+  widths: Float64Array;
   /** Normalised marginal posterior mass per card on the grid. */
   marginals: Float64Array[];
   /** The same, as natural logs (exact even where the mass underflows). */
   logMarginals: Float64Array[];
   posteriors: CardPosterior[];
   priors: Prior[];
-  step: number;
   /** P(gap g | X = grid[j]) for g = 0..n. */
   gapGivenX: Float64Array[];
-}
-
-export interface HiddenDecisionMap {
-  /** best[r * cols + c] */
-  best: Int32Array;
-  /** P(card lands in its best gap) at each cell. */
-  bestProb: Float64Array;
-  cols: number;
-  mus: Float64Array;
-  rows: number;
-  sigmas: Float64Array;
-}
-
-export interface HiddenGapSummary {
-  density: number[];
-  maxSigma: number | null;
-  muRange: [number, number] | null;
-  pCorrect: number;
-  xs: number[];
 }
 
 const LOG_SQRT_2PI = 0.5 * Math.log(2 * Math.PI);
@@ -168,21 +149,58 @@ function logNormaliseInPlace(arr: Float64Array): number {
 
 /** A prior's log mass per grid bin; years outside the bounds are −∞. */
 function logBinMass(
-  grid: Float64Array,
-  step: number,
+  edges: Float64Array,
   prior: Prior,
   bounds: YearBounds = DEFAULT_BOUNDS,
 ) {
-  const half = step / 2;
-  const out = new Float64Array(grid.length);
-  for (let j = 0; j < grid.length; j += 1) {
-    const inside =
-      grid[j] + half > bounds.min - 0.5 && grid[j] - half < bounds.max + 0.5;
-    out[j] = inside
-      ? logNormMassBetween(prior, grid[j] - half, grid[j] + half)
-      : -Infinity;
+  const out = new Float64Array(edges.length - 1);
+  for (let j = 0; j < out.length; j += 1) {
+    const a = edges[j];
+    const b = edges[j + 1];
+    const inside = b > bounds.min - 0.5 && a < bounds.max + 0.5;
+    out[j] = inside ? logNormMassBetween(prior, a, b) : -Infinity;
   }
   return out;
+}
+
+/** Index of the board bin holding a year, or −1 off the grid. */
+export function binIndex(board: HiddenBoard, year: number): number {
+  const j = yearBinKey(year) - board.firstKey;
+  return j >= 0 && j < board.grid.length ? j : -1;
+}
+
+/** The nearest board bin to a year (clamped to the grid). */
+export function nearestBin(board: HiddenBoard, year: number): number {
+  const j = yearBinKey(year) - board.firstKey;
+  return Math.max(0, Math.min(board.grid.length - 1, j));
+}
+
+/**
+ * Density per year of grid masses at the given years, linear between bin
+ * centres (so zoomed-in curves stay smooth) and 0 off the grid. Comparable
+ * across boards with different grids.
+ */
+export function densityOnGrid(
+  board: HiddenBoard,
+  mass: Float64Array,
+  xs: number[],
+): number[] {
+  const { grid, widths } = board;
+  const size = grid.length;
+  const at = (j: number) => (j >= 0 && j < size ? mass[j] / widths[j] : 0);
+  return xs.map((x) => {
+    if (x < board.edges[0] || x > board.edges[size]) return 0;
+    let j = nearestBin(board, x);
+    // Interpolate between the two centres either side of x.
+    if (x < grid[j]) j -= 1;
+    if (j < 0) return at(0) * Math.max(0, 1 - (grid[0] - x) / widths[0]);
+    if (j >= size - 1) {
+      const last = size - 1;
+      return at(last) * Math.max(0, 1 - (x - grid[last]) / widths[last]);
+    }
+    const t = (x - grid[j]) / (grid[j + 1] - grid[j]);
+    return at(j) + (at(j + 1) - at(j)) * t;
+  });
 }
 
 /** exp of a normalised log array. */
@@ -233,13 +251,10 @@ export function buildHiddenBoard(
     lo = Number.isFinite(bounds.min) ? bounds.min - 1 : hi - 10;
     hi = Math.max(hi, lo + 10);
   }
-  const step = Math.max(1, Math.ceil((hi - lo) / MAX_GRID));
-  const start = Math.floor(lo) - step;
-  const size = Math.ceil((hi - start) / step) + 2;
-  const grid = new Float64Array(size);
-  for (let j = 0; j < size; j += 1) grid[j] = start + j * step;
+  const { centres: grid, edges, firstKey, widths } = buildYearGrid(lo, hi);
+  const size = grid.length;
 
-  const logP = priors.map((p) => logBinMass(grid, step, p, bounds));
+  const logP = priors.map((p) => logBinMass(edges, p, bounds));
 
   // Forward: F_i ∝ p_i(y) Σ_{y' < y} F_{i-1}(y'). fBelow[i][j] keeps
   // log Σ_{j' < j} F_{i-1}(j'), reused for the gap weights.
@@ -366,7 +381,7 @@ export function buildHiddenBoard(
     }
     return {
       cdf: (year: number) => {
-        const idx = Math.floor((year - grid[0]) / step + 0.5);
+        const idx = yearBinKey(year) - firstKey;
         if (idx < 0) return 0;
         if (idx >= size) return 1;
         // Mid-bin: half of the bin containing the year.
@@ -400,13 +415,15 @@ export function buildHiddenBoard(
       Math.max(dLo - pad, bounds.min - pad * 0.25),
       Math.min(dHi + pad, bounds.max + pad * 0.25),
     ],
+    edges,
+    firstKey,
     gapGivenX,
     grid,
     logMarginals,
     marginals,
     posteriors,
     priors,
-    step,
+    widths,
   };
 }
 
@@ -414,19 +431,19 @@ export function buildHiddenBoard(
 /** A prior as normalised mass on a board's grid, truncated to its bounds. */
 export function priorMassOnGrid(board: HiddenBoard, prior: Prior) {
   // A prior far outside the bounds piles up at the nearest allowed year.
-  const log = logBinMass(board.grid, board.step, prior, board.bounds);
+  const log = logBinMass(board.edges, prior, board.bounds);
   logNormaliseInPlace(log);
   return expArray(log);
 }
 
 export function hiddenGapProbabilities(board: HiddenBoard, prior: Prior) {
-  const { grid, step, gapGivenX } = board;
+  const { edges, grid, gapGivenX } = board;
   const size = grid.length;
-  const logMass = logBinMass(grid, step, prior, board.bounds);
+  const logMass = logBinMass(edges, prior, board.bounds);
   // The grid only spans the placed cards' priors. The rest of the allowed
   // years lie below every card (first slot) or above every card (last slot).
-  const gridLo = grid[0] - step / 2;
-  const gridHi = grid[size - 1] + step / 2;
+  const gridLo = edges[0];
+  const gridHi = edges[size];
   const lo = Number.isFinite(board.bounds.min)
     ? board.bounds.min - 0.5
     : -Infinity;
@@ -454,133 +471,6 @@ export function hiddenGapProbabilities(board: HiddenBoard, prior: Prior) {
   return total > 0 ? probs.map((p) => p / total) : probs;
 }
 
-export function buildHiddenDecisionMap(board: HiddenBoard): HiddenDecisionMap {
-  const { domain, grid, step, gapGivenX } = board;
-  const size = grid.length;
-  const gaps = gapGivenX.length;
-  const rows = MAP_ROWS;
-  const cols = MAP_COLS;
-  const sigmas = new Float64Array(rows);
-  const mus = new Float64Array(cols);
-  for (let r = 0; r < rows; r += 1) {
-    sigmas[r] = Math.exp(
-      Math.log(MAP_SIGMA_MIN) +
-        ((r + 0.5) / rows) *
-          (Math.log(MAP_SIGMA_MAX) - Math.log(MAP_SIGMA_MIN)),
-    );
-  }
-  for (let c = 0; c < cols; c += 1) {
-    mus[c] = domain[0] + ((c + 0.5) / cols) * (domain[1] - domain[0]);
-  }
-  const best = new Int32Array(rows * cols);
-  const bestProb = new Float64Array(rows * cols);
-
-  for (let r = 0; r < rows; r += 1) {
-    const sigma = sigmas[r];
-    // Coarsen W so the kernel spans ~30 coarse bins.
-    const block = Math.max(1, Math.floor(sigma / (3 * step)));
-    const h = block * step;
-    const coarseSize = Math.ceil(size / block);
-    const coarse: Float64Array[] = gapGivenX.map((w) => {
-      const out = new Float64Array(coarseSize);
-      for (let k = 0; k < coarseSize; k += 1) {
-        let sum = 0;
-        let count = 0;
-        for (let j = k * block; j < Math.min(size, (k + 1) * block); j += 1) {
-          sum += w[j];
-          count += 1;
-        }
-        out[k] = sum / count;
-      }
-      return out;
-    });
-    const origin = grid[0] - step / 2 + h / 2; // centre of coarse bin 0
-    const reach = Math.ceil((5 * sigma) / h) + 1;
-    const weights = new Float64Array(2 * reach + 1);
-    const values = new Float64Array(gaps);
-
-    for (let c = 0; c < cols; c += 1) {
-      const mu = mus[c];
-      const k0 = Math.round((mu - origin) / h);
-      let wsum = 0;
-      for (let t = -reach; t <= reach; t += 1) {
-        const centre = origin + (k0 + t) * h;
-        const wt =
-          centre - h / 2 >= MAX_YEAR + 0.5
-            ? 0
-            : normCdf((Math.min(centre + h / 2, MAX_YEAR + 0.5) - mu) / sigma) -
-              normCdf((centre - h / 2 - mu) / sigma);
-        weights[t + reach] = wt;
-        wsum += wt;
-      }
-      values.fill(0);
-      for (let t = -reach; t <= reach; t += 1) {
-        const wt = weights[t + reach] / (wsum || 1);
-        if (wt === 0) continue;
-        const k = Math.max(0, Math.min(coarseSize - 1, k0 + t));
-        for (let g = 0; g < gaps; g += 1) values[g] += wt * coarse[g][k];
-      }
-      let bg = 0;
-      for (let g = 1; g < gaps; g += 1) if (values[g] > values[bg]) bg = g;
-      best[r * cols + c] = bg;
-      bestProb[r * cols + c] = values[bg];
-    }
-  }
-
-  return { best, bestProb, cols, mus, rows, sigmas };
-}
-
-export function summariseHiddenGap(
-  board: HiddenBoard,
-  map: HiddenDecisionMap,
-  gap: number,
-  sampleCount = 320,
-): HiddenGapSummary {
-  const [d0, d1] = board.domain;
-  const xs: number[] = [];
-  for (let i = 0; i < sampleCount; i += 1) {
-    xs.push(d0 + ((d1 - d0) * i) / (sampleCount - 1));
-  }
-  const density = new Array(sampleCount).fill(0);
-  const colWidth = map.cols > 1 ? map.mus[1] - map.mus[0] : 1;
-  let cells = 0;
-  let pSum = 0;
-  let maxSigma: number | null = null;
-  let muLo = Infinity;
-  let muHi = -Infinity;
-  for (let r = 0; r < map.rows; r += 1) {
-    const s = map.sigmas[r];
-    for (let c = 0; c < map.cols; c += 1) {
-      if (map.best[r * map.cols + c] !== gap) continue;
-      const mu = map.mus[c];
-      cells += 1;
-      pSum += map.bestProb[r * map.cols + c];
-      maxSigma = s;
-      muLo = Math.min(muLo, mu);
-      muHi = Math.max(muHi, mu);
-      // mu uniform across the cell: closed-form average of N(x; mu, s).
-      const a = mu - colWidth / 2;
-      const b = mu + colWidth / 2;
-      for (let i = 0; i < sampleCount; i += 1) {
-        const x = xs[i];
-        if (x > MAX_YEAR) continue;
-        if (x < a - 8 * s || x > b + 8 * s) continue;
-        density[i] += normCdf((x - a) / s) - normCdf((x - b) / s);
-      }
-    }
-  }
-  const dx = (d1 - d0) / (sampleCount - 1);
-  const area = density.reduce((a, b) => a + b, 0) * dx;
-  if (area > 0) for (let i = 0; i < sampleCount; i += 1) density[i] /= area;
-  return {
-    density,
-    maxSigma,
-    muRange: cells > 0 ? [muLo, muHi] : null,
-    pCorrect: cells > 0 ? pSum / cells : 0,
-    xs,
-  };
-}
-
 /**
  * Log score of a prior at the true year: the natural log of the probability
  * the prior gave to that exact (whole) year, i.e. its N(mu, sigma) mass on
@@ -596,9 +486,9 @@ export function posteriorLogScore(
   year: number,
 ): number {
   const log = board.logMarginals[index];
-  const bin = Math.round((year - board.grid[0]) / board.step);
-  if (!log || bin < 0 || bin >= log.length) return -Infinity;
-  return log[bin] - Math.log(board.step);
+  const bin = binIndex(board, year);
+  if (!log || bin < 0) return -Infinity;
+  return log[bin] - Math.log(board.widths[bin]);
 }
 
 export function priorLogScore(

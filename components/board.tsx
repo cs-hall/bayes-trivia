@@ -894,7 +894,7 @@ export default function Board(props: Props) {
       const subset = state.played.filter((card) => placed.has(card.id));
       const board = boardForCards(subset, bounds);
       const index = subset.findIndex((card) => card.id === focusedCard.id);
-      steps.push(trimCurve(board.grid, board.step, board.marginals[index]));
+      steps.push(trimCurve(board, board.marginals[index]));
     }
     return steps;
     // eslint-disable-next-line react-hooks/exhaustive-deps

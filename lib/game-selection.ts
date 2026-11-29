@@ -11,8 +11,10 @@ import {
   DIFFICULTY_MIN_PAGE_VIEWS,
   getDifficultyPoolSize,
 } from "./free-play-difficulty-rules";
+import { MAX_YEAR } from "./hidden-posterior";
 import { createWikimediaImageCandidates } from "./image";
 import { preloadCardImageCandidates } from "./use-card-image";
+import { yearBinKey } from "./year-grid";
 
 const YEAR_BUCKET_COUNT = 5;
 const DECK_RECENCY_WINDOW = 2;
@@ -142,6 +144,12 @@ function respectsSpacing(
   played: PlayedCard[],
   strictness: number,
 ): boolean {
+  // Never two cards in one year bin of the posterior grid (single years from
+  // 1000 BCE, wider bins before): their order couldn't be told apart.
+  const key = yearBinKey(card.year);
+  if (played.some((playedCard) => yearBinKey(playedCard.year) === key)) {
+    return false;
+  }
   if (strictness <= 0) {
     return true;
   }
@@ -428,7 +436,10 @@ export function prepareDecks(
           .map((card) => ({
             ...card,
             spacingBucket: getSpacingBucket(card.year),
-          })),
+          }))
+          // Future-dated cards (planned launches) can't be placed: every
+          // card is known to be no later than this year.
+          .filter((card) => card.year <= MAX_YEAR),
         drawCursor: 0,
         id: deckId,
         minScore: deckNode.minScore,
