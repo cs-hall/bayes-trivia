@@ -859,11 +859,12 @@ export default function Board(props: Props) {
   const nextFocused =
     focusedId !== null && !revealed && focusedId === state.next?.id;
 
-  // At the end: the tapped card's posterior after each placement from its
-  // own onwards (the last is the final posterior). Saved during play; if the
-  // saved list doesn't match (e.g. a game restored from storage), rebuild it.
+  // The tapped card's posterior after each placement from its own onwards
+  // (the last is its posterior now, or its final one at the end). Saved
+  // during play; if the saved list doesn't match (e.g. a game restored from
+  // storage), rebuild it.
   const focusedHistory = React.useMemo(() => {
-    if (!revealed || !focusedCard) return null;
+    if (!focusedCard) return null;
     const order = placementOrder(state.played);
     const start = order.findIndex((card) => card.id === focusedCard.id);
     if (start < 0) return null;
