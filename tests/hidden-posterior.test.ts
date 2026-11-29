@@ -2,11 +2,10 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import {
   buildHiddenBoard,
-  buildHiddenDecisionMap,
   hiddenGapProbabilities,
   posteriorLogScore,
   priorLogScore,
-  summariseHiddenGap,
+  resolveBounds,
 } from "../lib/hidden-posterior";
 
 // Deterministic PRNG + Box-Muller for Monte Carlo checks.
@@ -83,31 +82,6 @@ test("P(gap | X = x) sums to 1 at every grid point", () => {
     for (const w of board.gapGivenX) s += w[j];
     close(s, 1, 1e-9);
   }
-});
-
-test("decision map agrees with direct gap odds", () => {
-  const board = buildHiddenBoard(priors);
-  const map = buildHiddenDecisionMap(board);
-  let mismatches = 0;
-  let checked = 0;
-  for (let r = 0; r < map.rows; r += 7) {
-    for (let c = 0; c < map.cols; c += 13) {
-      const probs = hiddenGapProbabilities(board, {
-        mu: map.mus[c],
-        sigma: map.sigmas[r],
-      });
-      const top = probs.indexOf(Math.max(...probs));
-      const sorted = [...probs].sort((a, b) => b - a);
-      checked += 1;
-      // Allow disagreement only where the top two are near-tied.
-      if (top !== map.best[r * map.cols + c] && sorted[0] - sorted[1] > 0.01) {
-        mismatches += 1;
-      }
-    }
-  }
-  assert.equal(mismatches, 0, `${mismatches}/${checked}`);
-  const s = summariseHiddenGap(board, map, 2);
-  assert.ok(s.pCorrect > 0 && s.pCorrect <= 1);
 });
 
 test("single card: two gaps split by the card's posterior", () => {
@@ -292,4 +266,28 @@ test("slot odds count the prior's mass beyond the grid", () => {
   // Half above, but years after 2026 are impossible: (Φ(1.265) − ½) / Φ(1.265)
   const split = hiddenGapProbabilities(board, { mu: 1500, sigma: 416 });
   close(split[1], (0.8971 - 0.5) / (0.8971 - 0.00016), 5e-3);
+});
+
+test("deep time: a Cretaceous card doesn't break modern posteriors", () => {
+  // Before the year grid, one card at −145 million made every bin ~15,000
+  // years wide, so the modern cards shared a bin and their true order was
+  // "impossible" (posterior score −∞).
+  const bounds = resolveBounds(null, null);
+  const years = [-145_000_000, -929, -400, 1869, 1899, 1937, 1978, 1982, 1989];
+  const priors = years.map((y, i) => ({
+    mu: y + (i % 2 ? 7 : -5),
+    sigma: Math.max(3, Math.abs(2027 - y) * 0.05),
+  }));
+  const board = buildHiddenBoard(priors, bounds, years);
+  years.forEach((y, i) => {
+    const score = posteriorLogScore(board, i, y);
+    assert.ok(Number.isFinite(score), `card ${i} (${y}): ${score}`);
+    // Close cards stay close: the modern posteriors keep single-year detail.
+    if (y > 1800) assert.ok(Math.abs(board.posteriors[i].median - y) < 15);
+  });
+  assert.ok(board.grid.length < 12000, `${board.grid.length} bins`);
+  // Ordered medians.
+  for (let i = 1; i < years.length; i += 1) {
+    assert.ok(board.posteriors[i].median > board.posteriors[i - 1].median);
+  }
 });

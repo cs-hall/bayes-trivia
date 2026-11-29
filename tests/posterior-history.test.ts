@@ -20,18 +20,24 @@ test("trimmed curves keep the shape and drop the empty ends", () => {
   });
   for (let i = 0; i < 5; i += 1) {
     const full = board.marginals[i];
-    const curve = trimCurve(board.grid, board.step, full);
-    assert.ok(curve.mass.length < full.length / 2, `${curve.mass.length}`);
+    const curve = trimCurve(board, full);
+    assert.ok(curve.x.length < full.length / 2, `${curve.x.length}`);
     let total = 0;
-    for (const m of curve.mass) total += m;
+    curve.density.forEach((d, j) => {
+      const bin = board.grid.indexOf(curve.x[j]);
+      total += d * board.widths[bin];
+    });
     assert.ok(Math.abs(total - 1) < 1e-5, `${total}`);
-    // Sampled at the grid's own years, it matches the untrimmed posterior.
+    // Sampled at the grid's own centres, it matches the untrimmed density.
     const xs = Array.from(board.grid);
     const sampled = sampleCurve(curve, xs);
     let peak = 0;
-    for (const m of full) peak = Math.max(peak, m);
+    for (let j = 0; j < full.length; j += 1) {
+      peak = Math.max(peak, full[j] / board.widths[j]);
+    }
     for (let j = 0; j < xs.length; j += 1) {
-      assert.ok(Math.abs(sampled[j] * board.step - full[j]) < peak * 1e-6);
+      const want = full[j] / board.widths[j];
+      assert.ok(Math.abs(sampled[j] - want) < peak * 1e-6, `${j}`);
     }
   }
 });
