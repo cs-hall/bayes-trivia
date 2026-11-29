@@ -1,6 +1,8 @@
 import classNames from "classnames";
 import React from "react";
 import { GameBits } from "../lib/bits-score";
+import { DailyRating } from "../lib/use-daily-rating";
+import DailyRatingLine from "./daily-rating-line";
 import ScoreHeadline from "./score-headline";
 import * as buttonStyles from "../styles/button.css";
 import * as styles from "../styles/daily-completed-summary.css";
@@ -10,6 +12,8 @@ interface Props {
   bits?: GameBits;
   dailyLabel: string;
   nextDailyText: string;
+  /** Today's difficulty (null while it's being worked out). */
+  rating?: DailyRating | null;
   onShare: () => void;
   score: number;
   shareText: string;
@@ -18,12 +22,21 @@ interface Props {
 }
 
 export default function DailyCompletedSummary(props: Props) {
-  const { bits, dailyLabel, nextDailyText, onShare, review, score, shareText } =
-    props;
+  const {
+    bits,
+    dailyLabel,
+    nextDailyText,
+    onShare,
+    rating,
+    review,
+    score,
+    shareText,
+  } = props;
 
   return (
     <div className={styles.summary}>
       <div className={styles.dailyLabel}>{dailyLabel}</div>
+      {rating !== undefined ? <DailyRatingLine rating={rating} /> : null}
       {review ?? (
         <div className={styles.score}>
           <ScoreHeadline bits={bits} score={score} />

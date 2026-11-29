@@ -207,7 +207,7 @@ test("contradicted confident priors still get exact, ordered posteriors", () => 
   // Card 0 is truly first but the player was sure it was ~2000 and the next
   // card ~1300 (and the mirror case): the normals overlap only around 1e-2000,
   // which used to round to an all-zero posterior.
-  for (const priors of [
+  for (const pair of [
     [
       { mu: 2000, sigma: 10 },
       { mu: 1300, sigma: 10 },
@@ -217,7 +217,7 @@ test("contradicted confident priors still get exact, ordered posteriors", () => 
       { mu: 100, sigma: 5 },
     ],
   ]) {
-    const board = buildHiddenBoard(priors, bounds);
+    const board = buildHiddenBoard(pair, bounds);
     for (const m of board.marginals) {
       const total = m.reduce((a, b) => a + b, 0);
       assert.ok(Math.abs(total - 1) < 1e-9, `mass ${total}`);
@@ -229,7 +229,7 @@ test("contradicted confident priors still get exact, ordered posteriors", () => 
     );
     // They meet in between, where the order squeezes both.
     assert.ok(
-      first.median > priors[1].mu - 50 && second.median < priors[0].mu + 50,
+      first.median > pair[1].mu - 50 && second.median < pair[0].mu + 50,
     );
     const odds = hiddenGapProbabilities(board, { mu: 1500, sigma: 100 });
     assert.ok(Math.abs(odds.reduce((a, b) => a + b, 0) - 1) < 1e-9);
@@ -274,11 +274,11 @@ test("deep time: a Cretaceous card doesn't break modern posteriors", () => {
   // "impossible" (posterior score −∞).
   const bounds = resolveBounds(null, null);
   const years = [-145_000_000, -929, -400, 1869, 1899, 1937, 1978, 1982, 1989];
-  const priors = years.map((y, i) => ({
+  const cardPriors = years.map((y, i) => ({
     mu: y + (i % 2 ? 7 : -5),
     sigma: Math.max(3, Math.abs(2027 - y) * 0.05),
   }));
-  const board = buildHiddenBoard(priors, bounds, years);
+  const board = buildHiddenBoard(cardPriors, bounds, years);
   years.forEach((y, i) => {
     const score = posteriorLogScore(board, i, y);
     assert.ok(Number.isFinite(score), `card ${i} (${y}): ${score}`);

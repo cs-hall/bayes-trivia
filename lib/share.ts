@@ -95,6 +95,8 @@ export function buildShareText(args: {
   bestBits?: null | number;
   bits?: GameBits;
   dateKey?: string;
+  /** Today's difficulty (daily only). */
+  rating?: { level: number; par: number };
   difficulty: GameDifficulty;
   highscore?: number;
   mode: GameMode;
@@ -107,6 +109,7 @@ export function buildShareText(args: {
     bestBits,
     bits,
     dateKey,
+    rating,
     difficulty,
     highscore,
     mode,
@@ -127,7 +130,13 @@ export function buildShareText(args: {
       lines.push("", resultRow);
     }
 
-    lines.push("", ...scoreLines(score, bits), "", url);
+    lines.push("", ...scoreLines(score, bits));
+    if (rating) {
+      lines.push(
+        `Difficulty ${rating.level}/5 · Par ${Math.round(rating.par)} bits`,
+      );
+    }
+    lines.push("", url);
     return lines.join("\n");
   }
 

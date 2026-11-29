@@ -25,3 +25,12 @@ export const score = style({
 export const shareButton = style({
   width: "100%",
 });
+
+/** "Difficulty: Medium (3/5) · Par 112 bits" under the daily label. */
+export const ratingLine = style({
+  color: vars.color.textMuted,
+  fontSize: vars.fontSize.sm,
+  textAlign: "center",
+});
+
+export const ratingPending = style({ opacity: 0.7 });
