@@ -1,6 +1,7 @@
 import classNames from "classnames";
 import { AnimatePresence, motion } from "motion/react";
 import React from "react";
+import { logScoreToBits } from "../lib/bits-score";
 import { CalibrationRecord, loadHistory, recordGame } from "../lib/calibration";
 import {
   checkCorrect,
@@ -995,6 +996,29 @@ export default function Board(props: Props) {
     };
   }, [bounds, focusedId, handleCardTap, hidden, revealed, state.played]);
 
+  // Bits at the end: prior and posterior log scores at the true years, as
+  // bits over a blind guess, summed over the cards with a prior.
+  const gameBits = React.useMemo(() => {
+    if (!revealed || !hidden) return null;
+    let prior = 0;
+    let posterior = 0;
+    let count = 0;
+    state.played.forEach((card, index) => {
+      const cardPrior = card.played.prior;
+      if (!cardPrior) return;
+      prior += logScoreToBits(
+        priorLogScore(cardPrior, card.year, bounds),
+        bounds,
+      );
+      posterior += logScoreToBits(
+        posteriorLogScore(hidden.board, index, card.year),
+        bounds,
+      );
+      count += 1;
+    });
+    return count > 0 ? { posterior, prior } : null;
+  }, [bounds, hidden, revealed, state.played]);
+
   // Calibration: this game's cards with a prior, and every card scored on
   // this device. A finished game is recorded once.
   const calibrationRecords = React.useMemo<CalibrationRecord[]>(() => {
@@ -1208,6 +1232,7 @@ export default function Board(props: Props) {
                     difficulty={difficulty}
                     gameMode={gameMode}
                     calibrationHistory={calibrationHistory}
+                    bits={gameBits ?? undefined}
                     calibrationRecords={calibrationRecords}
                     highscore={highscore}
                     played={state.played}

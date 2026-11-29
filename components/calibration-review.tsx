@@ -1,4 +1,5 @@
 import React from "react";
+import { formatBits } from "../lib/bits-score";
 import {
   CalibrationRecord,
   CalibrationSummary,
@@ -9,6 +10,8 @@ import Score from "./score";
 import * as styles from "../styles/calibration-review.css";
 
 interface Props {
+  /** Prior and posterior bits over a blind guess, summed over the cards. */
+  bits?: { posterior: number; prior: number };
   /** Every scored card on this device, this game included. */
   history: CalibrationRecord[];
   /** Omitted for the daily game, which has no best. */
@@ -118,7 +121,7 @@ const COLLAPSED_KEY = "bayes-trivia:review-collapsed";
  * below it, a calibration funnel and metrics for this game or all games.
  */
 export default function CalibrationReview(props: Props) {
-  const { history, highscore, records, score } = props;
+  const { bits, history, highscore, records, score } = props;
   const [tab, setTab] = React.useState<"game" | "all">("game");
   // Collapsed: just the score and best on one line (remembered).
   const [collapsed, setCollapsed] = React.useState(false);
@@ -148,7 +151,19 @@ export default function CalibrationReview(props: Props) {
       className={collapsed ? styles.reviewCollapsed : styles.review}
     >
       <div className={styles.headline}>
-        <Score score={score} title="Score" />
+        <span className={styles.scores}>
+          {bits ? (
+            <>
+              <span title="Bits over a blind guess, from your priors: each bit means twice the probability on the true year">
+                <Score score={formatBits(bits.prior)} title="Prior bits" />
+              </span>
+              <span title="Bits over a blind guess, from your final posteriors (priors plus the card order)">
+                <Score score={formatBits(bits.posterior)} title="Post bits" />
+              </span>
+            </>
+          ) : null}
+          <Score score={score} title={bits ? "Raw Score" : "Score"} />
+        </span>
         <span className={styles.headlineEnd}>
           {highscore !== undefined ? (
             <span className={styles.best}>
