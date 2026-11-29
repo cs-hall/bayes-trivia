@@ -21,7 +21,7 @@ export interface DailyRating extends ReferenceResult {
 }
 
 /** Bump when the reference player or the cut points change. */
-const RATING_VERSION = 1;
+const RATING_VERSION = 2;
 const storageKey = (dateKey: string) =>
   `bayes-trivia:daily-rating:v${RATING_VERSION}:${dateKey}`;
 
@@ -60,11 +60,11 @@ function rateYears(years: number[], dateKey: string): Promise<ReferenceResult> {
       };
       worker.onerror = () => {
         worker.terminate();
-        window.setTimeout(() => resolve(rateDailyYears(years, dateKey)), 0);
+        window.setTimeout(() => resolve(rateDailyYears(years)), 0);
       };
       worker.postMessage({ dateKey, years });
     } catch {
-      window.setTimeout(() => resolve(rateDailyYears(years, dateKey)), 0);
+      window.setTimeout(() => resolve(rateDailyYears(years)), 0);
     }
   });
 }

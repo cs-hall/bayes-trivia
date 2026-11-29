@@ -118,6 +118,12 @@ function logNormMassBetween(prior: Prior, a: number, b: number): number {
   const zb = (b - prior.mu) / s;
   if (za >= 0) return logDiffExp(logNormCdf(-za), logNormCdf(-zb));
   if (zb <= 0) return logDiffExp(logNormCdf(zb), logNormCdf(za));
+  // A sliver around the centre of a very wide prior: Φ(zb) − Φ(za) would
+  // lose all its digits, so use density × width.
+  if (zb - za < 1e-4) {
+    const mid = (za + zb) / 2;
+    return -0.5 * mid * mid - LOG_SQRT_2PI + Math.log(zb - za);
+  }
   return Math.log(normCdf(zb) - normCdf(za));
 }
 

@@ -5,6 +5,6 @@ import { rateDailyYears } from "./daily-rating";
 self.onmessage = (
   event: MessageEvent<{ dateKey: string; years: number[] }>,
 ) => {
-  const { dateKey, years } = event.data;
-  self.postMessage(rateDailyYears(years, dateKey));
+  const { years } = event.data;
+  self.postMessage(rateDailyYears(years));
 };
