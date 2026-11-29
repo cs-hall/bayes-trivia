@@ -1,7 +1,7 @@
 import * as styles from "../styles/score.css";
 
 interface Props {
-  score: number;
+  score: number | string;
   title: string;
 }
 

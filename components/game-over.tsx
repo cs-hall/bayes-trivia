@@ -15,6 +15,8 @@ import Score from "./score";
 import * as styles from "../styles/game-over.css";
 
 interface Props {
+  /** Prior and posterior bits over a blind guess, summed over the cards. */
+  bits?: { posterior: number; prior: number };
   /** Every card scored on this device (this game included). */
   calibrationHistory?: CalibrationRecord[];
   /** This game's cards with a prior. */
@@ -35,6 +37,7 @@ const defaultShareText = "Share";
 
 export default function GameOver(props: Props) {
   const {
+    bits,
     calibrationHistory = [],
     calibrationRecords = [],
     dailyDateKey,
@@ -127,6 +130,7 @@ export default function GameOver(props: Props) {
             review={
               calibrationRecords.length > 0 ? (
                 <CalibrationReview
+                  bits={bits}
                   history={calibrationHistory}
                   records={calibrationRecords}
                   score={score}
@@ -160,6 +164,7 @@ export default function GameOver(props: Props) {
           ) : null}
           {calibrationRecords.length > 0 ? (
             <CalibrationReview
+              bits={bits}
               history={calibrationHistory}
               highscore={highscore}
               records={calibrationRecords}
