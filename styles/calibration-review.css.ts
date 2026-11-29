@@ -56,13 +56,6 @@ export const headline = style({
   justifyContent: "space-between",
 });
 
-/** Prior bits, Post bits and Raw Score, one per line. */
-export const scores = style({
-  display: "flex",
-  flexDirection: "column",
-  gap: vars.space.xs,
-});
-
 export const tabs = style({
   background: vars.color.backdropStrong,
   border: `${vars.size.borderWidth} solid ${vars.color.border}`,

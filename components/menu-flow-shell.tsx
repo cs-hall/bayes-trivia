@@ -1,6 +1,7 @@
 import classNames from "classnames";
 import { useRouter } from "next/router";
 import React from "react";
+import { GameBits, gameBitsForCards } from "../lib/bits-score";
 import {
   getAllSelectionRoute,
   getCategoryDefinitions,
@@ -28,6 +29,7 @@ import {
   getRootFreePlayPath,
   prefixPlayPath,
 } from "../lib/free-play-navigation";
+import { resolveBounds } from "../lib/hidden-posterior";
 import { getShareResults } from "../lib/share";
 import { useFreePlayDifficulty } from "../lib/use-free-play-difficulty";
 import { FreePlayGroupDefinition, SelectionRoute } from "../types/routes";
@@ -155,11 +157,13 @@ function parsePlayRoute(path: string): PlayRouteState | null {
 }
 
 function readDailyCompletionState(dailyDateKey: string): {
+  completedBits: GameBits | null;
   completedResults: boolean[] | null;
   completedScore: number | null;
 } {
   if (typeof window === "undefined") {
     return {
+      completedBits: null,
       completedResults: null,
       completedScore: null,
     };
@@ -169,12 +173,14 @@ function readDailyCompletionState(dailyDateKey: string): {
 
   if (!snapshot || snapshot.dateKey !== dailyDateKey || snapshot.lives > 0) {
     return {
+      completedBits: null,
       completedResults: null,
       completedScore: null,
     };
   }
 
   return {
+    completedBits: gameBitsForCards(snapshot.played, resolveBounds(null, null)),
     completedResults: getShareResults(snapshot.played),
     completedScore:
       snapshot.played.filter((item) => item.played.correct).length - 1,
@@ -213,10 +219,11 @@ export default function MenuFlowShell() {
     path !== "/daily",
   );
   const [completedState, setCompletedState] = React.useState({
+    completedBits: null as GameBits | null,
     completedResults: null as boolean[] | null,
     completedScore: null as number | null,
   });
-  const { completedResults, completedScore } = completedState;
+  const { completedBits, completedResults, completedScore } = completedState;
 
   const syncDailyCompletionState = React.useCallback(() => {
     setCompletedState(readDailyCompletionState(dailyDateKey));
@@ -227,6 +234,7 @@ export default function MenuFlowShell() {
     if (path !== "/daily") {
       setDailyCompletionReady(true);
       setCompletedState({
+        completedBits: null,
         completedResults: null,
         completedScore: null,
       });
@@ -316,16 +324,16 @@ export default function MenuFlowShell() {
     path === "/"
       ? undefined
       : path === "/daily"
-        ? "Daily | Bayes-trivia"
+        ? "Daily | Bayes Bits Trivia"
         : activeSelectionRoute
-          ? `${getSelectionRouteShareLabel(activeSelectionRoute)} | Bayes-trivia`
+          ? `${getSelectionRouteShareLabel(activeSelectionRoute)} | Bayes Bits Trivia`
           : group
-            ? `${group.title} | Bayes-trivia`
+            ? `${group.title} | Bayes Bits Trivia`
             : currentPlayView === "featured"
-              ? "Featured | Bayes-trivia"
+              ? "Featured | Bayes Bits Trivia"
               : currentPlayView === "browse"
-                ? "Browse | Bayes-trivia"
-                : "Free Play | Bayes-trivia";
+                ? "Browse | Bayes Bits Trivia"
+                : "Free Play | Bayes Bits Trivia";
   const freePlayItems = React.useMemo(() => {
     const visibleCategories = getCategoryDefinitions().filter((category) => {
       if (!deckNodes) {
@@ -549,6 +557,7 @@ export default function MenuFlowShell() {
                   {dailyCompletionReady ? (
                     <DailyEntryScreen
                       embedded
+                      completedBits={completedBits}
                       completedResults={completedResults}
                       completedScore={completedScore}
                       dailyDateKey={dailyDateKey}

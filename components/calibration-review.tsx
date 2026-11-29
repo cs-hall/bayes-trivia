@@ -1,17 +1,19 @@
 import React from "react";
-import { formatBits } from "../lib/bits-score";
+import { formatBits, GameBits } from "../lib/bits-score";
 import {
   CalibrationRecord,
   CalibrationSummary,
   summariseCalibration,
 } from "../lib/calibration";
 import CalibrationFunnel from "./calibration-funnel";
-import Score from "./score";
+import ScoreHeadline from "./score-headline";
 import * as styles from "../styles/calibration-review.css";
 
 interface Props {
   /** Prior and posterior bits over a blind guess, summed over the cards. */
-  bits?: { posterior: number; prior: number };
+  bits?: GameBits;
+  /** Best Prior bits (free play); omitted for the daily game. */
+  bestBits?: null | number;
   /** Every scored card on this device, this game included. */
   history: CalibrationRecord[];
   /** Omitted for the daily game, which has no best. */
@@ -121,7 +123,7 @@ const COLLAPSED_KEY = "bayes-trivia:review-collapsed";
  * below it, a calibration funnel and metrics for this game or all games.
  */
 export default function CalibrationReview(props: Props) {
-  const { bits, history, highscore, records, score } = props;
+  const { bestBits, bits, history, highscore, records, score } = props;
   const [tab, setTab] = React.useState<"game" | "all">("game");
   // Collapsed: just the score and best on one line (remembered).
   const [collapsed, setCollapsed] = React.useState(false);
@@ -151,21 +153,18 @@ export default function CalibrationReview(props: Props) {
       className={collapsed ? styles.reviewCollapsed : styles.review}
     >
       <div className={styles.headline}>
-        <span className={styles.scores}>
-          {bits ? (
-            <>
-              <span title="Bits over a blind guess, from your priors: each bit means twice the probability on the true year">
-                <Score score={formatBits(bits.prior)} title="Prior bits" />
-              </span>
-              <span title="Bits over a blind guess, from your final posteriors (priors plus the card order)">
-                <Score score={formatBits(bits.posterior)} title="Post bits" />
-              </span>
-            </>
-          ) : null}
-          <Score score={score} title={bits ? "Raw Score" : "Score"} />
-        </span>
+        <ScoreHeadline bits={bits} score={score} />
         <span className={styles.headlineEnd}>
-          {highscore !== undefined ? (
+          {bits ? (
+            bestBits !== undefined && bestBits !== null ? (
+              <span
+                className={styles.best}
+                title="Your best Prior bits for this game type"
+              >
+                Best <b>{formatBits(bestBits)}</b>
+              </span>
+            ) : null
+          ) : highscore !== undefined ? (
             <span className={styles.best}>
               Best <b>{highscore}</b>
             </span>

@@ -6,7 +6,7 @@ interface Props {
 }
 
 export default function AppHead(props: Props) {
-  const { title = "Bayes-trivia" } = props;
+  const { title = "Bayes Bits Trivia" } = props;
 
   return (
     <Head>
@@ -54,10 +54,10 @@ export default function AppHead(props: Props) {
         sizes="180x180"
       />
       <link rel="manifest" href={withBasePath("/manifest.webmanifest")} />
-      <meta name="application-name" content="Bayes-trivia" />
+      <meta name="application-name" content="Bayes Bits Trivia" />
       <meta name="apple-mobile-web-app-capable" content="yes" />
       <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-      <meta name="apple-mobile-web-app-title" content="Bayes-trivia" />
+      <meta name="apple-mobile-web-app-title" content="Bayes Bits Trivia" />
       <meta name="mobile-web-app-capable" content="yes" />
       <meta name="theme-color" content="#f8f8f8" />
     </Head>
