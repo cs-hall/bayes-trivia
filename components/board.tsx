@@ -1,8 +1,9 @@
 import classNames from "classnames";
 import { AnimatePresence, motion } from "motion/react";
 import React from "react";
-import { logScoreToBits } from "../lib/bits-score";
+import { sumGameBits } from "../lib/bits-score";
 import { CalibrationRecord, loadHistory, recordGame } from "../lib/calibration";
+import { boardForCards } from "../lib/game-board";
 import {
   checkCorrect,
   drawNextCard,
@@ -11,8 +12,6 @@ import {
 import { parseYear } from "../lib/gap-odds";
 import { HiddenDatesContext, RevealDetail } from "../lib/hidden-dates-context";
 import {
-  buildHiddenBoard,
-  HiddenBoard,
   Prior,
   PRIOR_SIGMA_MAX,
   PRIOR_SIGMA_MIN,
@@ -55,29 +54,6 @@ const OPENING_DEAL_DELAY_MS = 500;
 const OPENING_DEAL_DURATION_MS = 820;
 const EDGE_SCROLL_THRESHOLD = 36;
 const EDGE_SCROLL_MAX_STEP = 10;
-
-const VAGUE_PRIOR_SIGMA = 1000;
-
-/** The board for these cards (in timeline order), with a vague stand-in
- * prior for any card that has none. */
-function boardForCards(
-  cards: PlayedCard[],
-  bounds: ReturnType<typeof resolveBounds>,
-  /** Years the grid must reach (the true years, once revealed). */
-  cover: number[] = [],
-): HiddenBoard {
-  const known = cards
-    .map((card) => card.played.prior)
-    .filter((prior): prior is Prior => prior !== undefined);
-  const fallbackMu =
-    known.length > 0
-      ? known.reduce((sum, prior) => sum + prior.mu, 0) / known.length
-      : 1500;
-  const priors = cards.map(
-    (card) => card.played.prior ?? { mu: fallbackMu, sigma: VAGUE_PRIOR_SIGMA },
-  );
-  return buildHiddenBoard(priors, bounds, cover);
-}
 
 /** Cards in the order they were placed. */
 function placementOrder(cards: PlayedCard[]) {
@@ -135,6 +111,9 @@ interface Props {
     scene: TutorialScene;
   };
   updateHighscore: (score: number) => void;
+  /** Best Prior bits for this route and difficulty (free play), if any. */
+  bestPriorBits?: null | number;
+  updateBestPriorBits?: (bits: number) => void;
 }
 
 interface FrozenDeckState {
@@ -157,6 +136,8 @@ export default function Board(props: Props) {
     tutorial,
     setState,
     updateHighscore,
+    bestPriorBits = null,
+    updateBestPriorBits,
   } = props;
   const restoredCompletedGame = restoredFromSnapshot && state.lives <= 0;
   const inTutorial = tutorial !== undefined;
@@ -1000,24 +981,16 @@ export default function Board(props: Props) {
   // bits over a blind guess, summed over the cards with a prior.
   const gameBits = React.useMemo(() => {
     if (!revealed || !hidden) return null;
-    let prior = 0;
-    let posterior = 0;
-    let count = 0;
-    state.played.forEach((card, index) => {
-      const cardPrior = card.played.prior;
-      if (!cardPrior) return;
-      prior += logScoreToBits(
-        priorLogScore(cardPrior, card.year, bounds),
-        bounds,
-      );
-      posterior += logScoreToBits(
-        posteriorLogScore(hidden.board, index, card.year),
-        bounds,
-      );
-      count += 1;
-    });
-    return count > 0 ? { posterior, prior } : null;
+    return sumGameBits(state.played, hidden.board, bounds);
   }, [bounds, hidden, revealed, state.played]);
+
+  // Prior bits are the main score: keep the best for free play.
+  React.useEffect(() => {
+    if (!gameBits || inTutorial || gameMode !== "free-play") return;
+    if (bestPriorBits === null || gameBits.prior > bestPriorBits) {
+      updateBestPriorBits?.(gameBits.prior);
+    }
+  }, [bestPriorBits, gameBits, gameMode, inTutorial, updateBestPriorBits]);
 
   // Calibration: this game's cards with a prior, and every card scored on
   // this device. A finished game is recorded once.
@@ -1233,6 +1206,7 @@ export default function Board(props: Props) {
                     gameMode={gameMode}
                     calibrationHistory={calibrationHistory}
                     bits={gameBits ?? undefined}
+                    bestBits={bestPriorBits}
                     calibrationRecords={calibrationRecords}
                     highscore={highscore}
                     played={state.played}

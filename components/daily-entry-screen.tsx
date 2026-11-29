@@ -1,5 +1,6 @@
 import classNames from "classnames";
 import React from "react";
+import { GameBits } from "../lib/bits-score";
 import { DAILY_DIFFICULTY, formatTimeUntilNextDaily } from "../lib/daily";
 import { buildShareText } from "../lib/share";
 import DailyCompletedSummary from "./daily-completed-summary";
@@ -9,6 +10,8 @@ import * as buttonStyles from "../styles/button.css";
 import * as styles from "../styles/daily-entry-screen.css";
 
 interface Props {
+  /** Prior and posterior bits of today's finished game, if it had priors. */
+  completedBits?: GameBits | null;
   completedResults?: boolean[] | null;
   completedScore?: number | null;
   dailyDateKey: string;
@@ -20,6 +23,7 @@ const defaultShareText = "Share";
 
 export default function DailyEntryScreen(props: Props) {
   const {
+    completedBits = null,
     completedResults = null,
     completedScore = null,
     dailyDateKey,
@@ -54,6 +58,7 @@ export default function DailyEntryScreen(props: Props) {
 
     await navigator?.clipboard?.writeText(
       buildShareText({
+        bits: completedBits ?? undefined,
         dateKey: dailyDateKey,
         difficulty: DAILY_DIFFICULTY,
         mode: "daily",
@@ -66,7 +71,7 @@ export default function DailyEntryScreen(props: Props) {
     window.setTimeout(() => {
       setShareText(defaultShareText);
     }, 2000);
-  }, [completedResults, completedScore, dailyDateKey]);
+  }, [completedBits, completedResults, completedScore, dailyDateKey]);
 
   const content = (
     <div className={styles.screen}>
@@ -89,6 +94,7 @@ export default function DailyEntryScreen(props: Props) {
           </div>
         ) : (
           <DailyCompletedSummary
+            bits={completedBits ?? undefined}
             dailyLabel={`Daily / ${formattedDailyDate}`}
             nextDailyText={nextDailyText}
             onShare={share}

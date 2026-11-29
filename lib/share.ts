@@ -2,9 +2,10 @@ import { PlayedCard } from "../types/cards";
 import { GameDifficulty } from "../types/game";
 import { GameMode, SelectionRoute } from "../types/routes";
 import { withBasePath } from "./base-path";
+import { formatBits, GameBits } from "./bits-score";
 import { getSelectionRouteShareLabel } from "./categories";
 const PRODUCTION_ORIGIN = "https://cs-hall.github.io";
-const SHARE_BRAND_LABEL = "#bayestrivia";
+const SHARE_BRAND_LABEL = "#bayesbitstrivia";
 const SHARE_RESULT_CORRECT = "🟩";
 const SHARE_RESULT_INCORRECT = "🟥";
 
@@ -80,7 +81,19 @@ function formatShareDate(dateKey?: string): string {
   return `${month} ${day} ${year}`.trim();
 }
 
+/** The score lines: Prior bits first when there are bits, else the raw score. */
+function scoreLines(score: number, bits?: GameBits): string[] {
+  if (!bits) return [`Score ${score}`];
+  return [
+    `Prior bits ${formatBits(bits.prior)}`,
+    `Post bits ${formatBits(bits.posterior)} · Raw Score ${score}`,
+  ];
+}
+
 export function buildShareText(args: {
+  /** Best Prior bits (free play), shown as "Best" when there are bits. */
+  bestBits?: null | number;
+  bits?: GameBits;
   dateKey?: string;
   difficulty: GameDifficulty;
   highscore?: number;
@@ -91,6 +104,8 @@ export function buildShareText(args: {
   selectionRoute?: SelectionRoute;
 }): string {
   const {
+    bestBits,
+    bits,
     dateKey,
     difficulty,
     highscore,
@@ -112,7 +127,7 @@ export function buildShareText(args: {
       lines.push("", resultRow);
     }
 
-    lines.push("", `Score ${score}`, "", url);
+    lines.push("", ...scoreLines(score, bits), "", url);
     return lines.join("\n");
   }
 
@@ -130,9 +145,12 @@ export function buildShareText(args: {
     lines.push("", resultRow);
   }
 
-  lines.push("", `Score ${score}`);
+  lines.push("", ...scoreLines(score, bits));
 
-  if (typeof highscore === "number") {
+  if (bits) {
+    if (typeof bestBits === "number")
+      lines.push(`Best ${formatBits(bestBits)}`);
+  } else if (typeof highscore === "number") {
     lines.push(`Best ${highscore}`);
   }
 

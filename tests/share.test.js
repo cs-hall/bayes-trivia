@@ -15,7 +15,7 @@ test("daily share text matches the new compact format", () => {
   assert.equal(
     shareText,
     [
-      "#bayestrivia / Daily for Mar 23 2026",
+      "#bayesbitstrivia / Daily for Mar 23 2026",
       "",
       "🟩🟥🟩🟩🟩🟥🟩🟩",
       "",
@@ -45,7 +45,7 @@ test("free play share text includes category, difficulty, score, and best", () =
   assert.equal(
     shareText,
     [
-      "#bayestrivia / History / Wars / Normal",
+      "#bayesbitstrivia / History / Wars / Normal",
       "",
       "🟩🟥🟩🟩🟩🟥🟩🟩",
       "",
@@ -119,4 +119,43 @@ test("share results follow played order rather than timeline order", () => {
   ]);
 
   assert.deepEqual(results, [true, true, false]);
+});
+
+test("share text leads with Prior bits when the game has them", () => {
+  const daily = buildShareText({
+    bits: { posterior: 41.23, prior: 28.4 },
+    dateKey: "2026-03-23",
+    difficulty: "easy",
+    mode: "daily",
+    path: "/daily",
+    results: [true, false, true],
+    score: 2,
+  });
+  assert.equal(
+    daily,
+    [
+      "#bayesbitstrivia / Daily for Mar 23 2026",
+      "",
+      "🟩🟥🟩",
+      "",
+      "Prior bits 28.4",
+      "Post bits 41.2 · Raw Score 2",
+      "",
+      "https://cs-hall.github.io/daily",
+    ].join("\n"),
+  );
+  const free = buildShareText({
+    bestBits: -3.25,
+    bits: { posterior: 1, prior: -28841.4 },
+    difficulty: "normal",
+    highscore: 25,
+    mode: "free-play",
+    path: "/play",
+    results: [true],
+    score: 1,
+  });
+  assert.ok(
+    free.includes("Prior bits −28,841\nPost bits 1.0 · Raw Score 1\nBest −3.3"),
+    free,
+  );
 });

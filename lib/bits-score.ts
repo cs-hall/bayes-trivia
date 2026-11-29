@@ -5,7 +5,14 @@
  * negative = worse than blind. No cap: a confident miss can cost thousands.
  */
 
-import { YearBounds } from "./hidden-posterior";
+import { PlayedCard } from "../types/cards";
+import { boardForCards } from "./game-board";
+import {
+  HiddenBoard,
+  posteriorLogScore,
+  priorLogScore,
+  YearBounds,
+} from "./hidden-posterior";
 
 /** With no lower bound set, the blind guess covers 3000 BCE to the end. */
 export const BLIND_RANGE_START = -3000;
@@ -29,4 +36,49 @@ export function formatBits(bits: number): string {
       ? Math.abs(bits).toFixed(1)
       : Math.round(Math.abs(bits)).toLocaleString("en-US");
   return bits < 0 && text !== "0.0" ? `−${text}` : text;
+}
+
+export interface GameBits {
+  posterior: number;
+  prior: number;
+}
+
+/** Prior and posterior bits summed over the cards with a prior, given the
+ * board built for them (with the true years covered). Null if none. */
+export function sumGameBits(
+  cards: PlayedCard[],
+  board: HiddenBoard,
+  bounds: YearBounds,
+): GameBits | null {
+  let prior = 0;
+  let posterior = 0;
+  let count = 0;
+  cards.forEach((card, index) => {
+    const cardPrior = card.played.prior;
+    if (!cardPrior) return;
+    prior += logScoreToBits(
+      priorLogScore(cardPrior, card.year, bounds),
+      bounds,
+    );
+    posterior += logScoreToBits(
+      posteriorLogScore(board, index, card.year),
+      bounds,
+    );
+    count += 1;
+  });
+  return count > 0 ? { posterior, prior } : null;
+}
+
+/** The same for a finished game's cards (e.g. a saved daily game). */
+export function gameBitsForCards(
+  cards: PlayedCard[],
+  bounds: YearBounds,
+): GameBits | null {
+  if (cards.length === 0) return null;
+  const board = boardForCards(
+    cards,
+    bounds,
+    cards.map((card) => card.year),
+  );
+  return sumGameBits(cards, board, bounds);
 }

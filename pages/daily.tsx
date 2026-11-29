@@ -2,8 +2,10 @@ import React from "react";
 import AppHead from "../components/app-head";
 import DailyEntryScreen from "../components/daily-entry-screen";
 import GameRouteScreen from "../components/game-route-screen";
+import { GameBits, gameBitsForCards } from "../lib/bits-score";
 import { getCurrentDailyDateKey } from "../lib/daily";
 import { loadDailyGameSnapshot } from "../lib/daily-storage";
+import { resolveBounds } from "../lib/hidden-posterior";
 import { getShareResults } from "../lib/share";
 
 export default function DailyPage() {
@@ -14,6 +16,9 @@ export default function DailyPage() {
   const [completedScore, setCompletedScore] = React.useState<null | number>(
     null,
   );
+  const [completedBits, setCompletedBits] = React.useState<GameBits | null>(
+    null,
+  );
   const dateKey = React.useMemo(() => getCurrentDailyDateKey(), []);
 
   React.useEffect(() => {
@@ -22,8 +27,13 @@ export default function DailyPage() {
     if (!snapshot || snapshot.dateKey !== dateKey || snapshot.lives > 0) {
       setCompletedResults(null);
       setCompletedScore(null);
+      setCompletedBits(null);
       return;
     }
+
+    setCompletedBits(
+      gameBitsForCards(snapshot.played, resolveBounds(null, null)),
+    );
 
     setCompletedResults(getShareResults(snapshot.played));
     setCompletedScore(
@@ -34,8 +44,9 @@ export default function DailyPage() {
   if (!started && completedScore === null) {
     return (
       <>
-        <AppHead title="Daily | Bayes-trivia" />
+        <AppHead title="Daily | Bayes Bits Trivia" />
         <DailyEntryScreen
+          completedBits={completedBits}
           completedResults={completedResults}
           completedScore={completedScore}
           dailyDateKey={dateKey}
@@ -47,7 +58,7 @@ export default function DailyPage() {
 
   return (
     <>
-      <AppHead title="Daily | Bayes-trivia" />
+      <AppHead title="Daily | Bayes Bits Trivia" />
       <GameRouteScreen mode="daily" skipRouteIntro />
     </>
   );
