@@ -348,7 +348,7 @@ export default function BayesPanel(props: Props) {
 
   // At the end, for the tapped card: its prior and every posterior since.
   const historyCurves = React.useMemo(() => {
-    if (!revealed || !focusedHistory || focusedHistory.length === 0) {
+    if (!focusedHistory || focusedHistory.length === 0) {
       return null;
     }
     const steps = focusedHistory.map((curve) => sampleCurve(curve, xs));
@@ -357,7 +357,7 @@ export default function BayesPanel(props: Props) {
         ? densityAt(board, priorMassOnGrid(board, focusedPrior), xs)
         : null;
     return { peak: maxOf(prior, ...steps), prior, steps };
-  }, [revealed, focusedHistory, focusedPrior, board, xs]);
+  }, [focusedHistory, focusedPrior, board, xs]);
 
   if (!open) {
     return (
@@ -822,13 +822,13 @@ export default function BayesPanel(props: Props) {
       {/* Legend for the line curves (the filled ones are keyed in the text above) */}
       {(!revealed && !awaitingFirstCard) || board || hasPrior ? (
         <div className={styles.legend}>
-          {!revealed ? (
+          {!revealed && !historyCurves ? (
             <span>
               <span className={styles.priorLineSwatch} />
               Prior (this card)
             </span>
           ) : null}
-          {board && !(revealed && historyCurves) ? (
+          {board && !historyCurves ? (
             <span>
               <span className={styles.posteriorLineSwatch} />
               {revealed
@@ -842,12 +842,12 @@ export default function BayesPanel(props: Props) {
               Ruled out by the last placement
             </span>
           ) : null}
-          {revealed && historyCurves ? (
+          {historyCurves ? (
             <>
               {historyCurves.prior ? (
                 <span>
                   <span className={styles.priorLineSwatch} />
-                  Prior
+                  {revealed ? "Prior" : "Its prior"}
                 </span>
               ) : null}
               {historyCurves.steps.length > 1 ? (
@@ -858,7 +858,7 @@ export default function BayesPanel(props: Props) {
               ) : null}
               <span>
                 <span className={styles.finalLineSwatch} />
-                Final posterior
+                {revealed ? "Final posterior" : "Posterior now"}
               </span>
             </>
           ) : null}
@@ -1273,6 +1273,9 @@ export default function BayesPanel(props: Props) {
               <path
                 d={priorCurve}
                 fill="none"
+                // Faded while a placed card's history is shown, so its own
+                // prior (also blue) is the one that stands out.
+                opacity={historyCurves ? 0.2 : 1}
                 stroke={styles.priorColor}
                 strokeWidth={priorFocused ? 3.5 : 2}
               />
@@ -1314,7 +1317,7 @@ export default function BayesPanel(props: Props) {
                 : null}
             </g>
             {priorControls ? (
-              <g>
+              <g opacity={historyCurves ? 0.2 : 1}>
                 {/* ±1 SD bar with draggable ends */}
                 <line
                   stroke={styles.priorColor}
