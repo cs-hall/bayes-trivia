@@ -1086,13 +1086,25 @@ export default function BayesPanel(props: Props) {
                       ? 0.12
                       : revealed
                         ? 0.55
-                        : neighbours.has(i)
-                          ? 0.75
-                          : i === latestIndex
-                            ? 0.5
-                            : 0.25
+                        : hoverGap !== null
+                          ? // Dragging over a slot: its two neighbours stand
+                            // out like a tapped card; the rest fade.
+                            neighbours.has(i)
+                            ? 1
+                            : 0.12
+                          : neighbours.has(i)
+                            ? 0.75
+                            : i === latestIndex
+                              ? 0.5
+                              : 0.25
                   }
-                  strokeWidth={neighbours.has(i) ? 1.5 : 1}
+                  strokeWidth={
+                    hoverGap !== null && neighbours.has(i)
+                      ? 2.5
+                      : neighbours.has(i)
+                        ? 1.5
+                        : 1
+                  }
                 />
               );
             })}

@@ -1126,6 +1126,13 @@ export default function Board(props: Props) {
             latestIndex={latestIndex}
             medians={hidden.board.posteriors.map((p) => p.median)}
             rootRef={boardRef}
+            slotNeighbours={
+              isDragging && previewIndex !== null && !revealed
+                ? [previewIndex - 1, previewIndex].filter(
+                    (i) => i >= 0 && i < state.played.length,
+                  )
+                : null
+            }
             trueYears={revealed ? state.played.map((card) => card.year) : null}
           />
         ) : null}

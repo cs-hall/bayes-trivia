@@ -4,6 +4,9 @@ import * as styles from "../styles/timeline-leader-lines.css";
 interface Props {
   /** Index (in ids) of the tapped card, if any. */
   focusedIndex: number | null;
+  /** While a card is dragged over a slot: the two cards either side of it
+   * (indices in ids), drawn like a tapped card while the rest fade. */
+  slotNeighbours?: number[] | null;
   /** Card ids in timeline order. */
   ids: string[];
   latestIndex: number | null;
@@ -43,6 +46,7 @@ function formatTick(year: number) {
  */
 export default function TimelineLeaderLines(props: Props) {
   const { focusedIndex, ids, latestIndex, medians, rootRef, trueYears } = props;
+  const neighbours = props.slotNeighbours ?? null;
   const svgRef = React.useRef<SVGSVGElement | null>(null);
   const axisRef = React.useRef<SVGPathElement | null>(null);
   const labelsRef = React.useRef<SVGGElement | null>(null);
@@ -260,7 +264,9 @@ export default function TimelineLeaderLines(props: Props) {
       <path className={styles.bentAxis} ref={axisRef} visibility="hidden" />
       <g ref={labelsRef} visibility="hidden" />
       {ids.map((id, i) => {
-        const focused = i === focusedIndex;
+        const focused =
+          i === focusedIndex || (neighbours?.includes(i) ?? false);
+        const fading = focusedIndex !== null || neighbours !== null;
         return (
           <React.Fragment key={id}>
             <path
@@ -269,13 +275,7 @@ export default function TimelineLeaderLines(props: Props) {
                 pathRefs.current[i] = node;
               }}
               strokeOpacity={
-                focused
-                  ? 1
-                  : focusedIndex !== null
-                    ? 0.2
-                    : i === latestIndex
-                      ? 0.7
-                      : 0.42
+                focused ? 1 : fading ? 0.2 : i === latestIndex ? 0.7 : 0.42
               }
               visibility="hidden"
             />
