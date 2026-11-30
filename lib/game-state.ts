@@ -223,3 +223,32 @@ export function createDailyGameStateFromSnapshot(
     usedYears: deriveUsedYears(snapshot),
   };
 }
+
+/**
+ * A finished daily game, straight from its snapshot. Nothing more will be
+ * drawn, so no decks are needed: showing a completed daily doesn't have to
+ * download every deck first.
+ */
+export function createFinishedDailyStateFromSnapshot(
+  snapshot: DailyGameSnapshot,
+  selectedRootDeck: DeckNode,
+): GameState {
+  return {
+    badlyPlaced: null,
+    decks: [],
+    difficulty: "easy",
+    imageCache: [],
+    lives: snapshot.lives,
+    next: snapshot.next,
+    nextButOne: snapshot.nextButOne,
+    played: normalizePlayedCardsForSnapshot(snapshot.played),
+    random: createSeededRandom(
+      snapshot.dateKey,
+      snapshot.randomState ?? undefined,
+    ),
+    recentDeckIds: [...snapshot.recentDeckIds],
+    selectedRootDeck,
+    usedQids: deriveUsedQids(snapshot),
+    usedYears: deriveUsedYears(snapshot),
+  };
+}
