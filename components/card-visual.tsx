@@ -210,22 +210,25 @@ export default function CardVisual(props: Props) {
           </div>
         </motion.div>
         {"played" in item ? (
-          <div className={styles.datePillAnchor}>
-            <motion.div
-              animate={{
-                opacity: revealDatePill ? 1 : 0,
-                y: revealDatePill ? 0 : 6,
-              }}
-              className={classNames(styles.datePill, {
-                [styles.hiddenDatePill]: datesHidden,
-                [styles.correct]: item.played.correct,
-                [styles.incorrect]: !item.played.correct,
-              })}
-              initial={false}
-              transition={{ duration: 0.2, ease: "easeOut" }}
-            >
-              <span>{yearLabel}</span>
-            </motion.div>
+          <>
+            <div className={styles.datePillAnchor}>
+              <motion.div
+                animate={{
+                  opacity: revealDatePill ? 1 : 0,
+                  y: revealDatePill ? 0 : 6,
+                }}
+                className={classNames(styles.datePill, {
+                  [styles.hiddenDatePill]: datesHidden,
+                  [styles.correct]: item.played.correct,
+                  [styles.incorrect]: !item.played.correct,
+                })}
+                initial={false}
+                transition={{ duration: 0.2, ease: "easeOut" }}
+              >
+                <span>{yearLabel}</span>
+              </motion.div>
+            </div>
+            {/* Outside the pill's 3D layer, so its small text stays sharp. */}
             {revealDetail ? (
               <div className={styles.revealDetail}>
                 <div
@@ -259,7 +262,7 @@ export default function CardVisual(props: Props) {
                 ) : null}
               </div>
             ) : null}
-          </div>
+          </>
         ) : null}
       </div>
     </div>
