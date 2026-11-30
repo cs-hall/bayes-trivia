@@ -9,16 +9,19 @@ import * as styles from "../styles/move-trace.css";
  *   lines, and a red arc over the row from the band to the card.
  * - "axis": a red strip on the year axis above the cards with short edge
  *   ticks, and an arrowed arc from the strip to the card's tick.
+ * - "axisTall" (default): as "axis", but the edge lines run from the axis
+ *   down to the bottom of the cards.
  * - "ghost": the band and edge lines, with a dashed square elbow over the
  *   row and an arrowhead at the card.
  */
-export type MoveTraceStyle = "band" | "axis" | "ghost";
-export const DEFAULT_MOVE_TRACE_STYLE: MoveTraceStyle = "band";
+export type MoveTraceStyle = "band" | "axis" | "ghost" | "axisTall";
+export const DEFAULT_MOVE_TRACE_STYLE: MoveTraceStyle = "axisTall";
 
 const STYLE_BY_LETTER: Record<string, MoveTraceStyle> = {
   a: "band",
   b: "axis",
   c: "ghost",
+  d: "axisTall",
 };
 
 function useTraceStyle(): MoveTraceStyle {
@@ -136,7 +139,7 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
       const cardTop = card.top - oy;
       const f = (n: number) => n.toFixed(1);
 
-      if (kind === "axis") {
+      if (kind === "axis" || kind === "axisTall") {
         // A strip along the bent axis, ticks at its ends.
         const axisY = top - AXIS_GAP;
         band.setAttribute("x", f(left));
@@ -144,10 +147,13 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
         band.setAttribute("y", f(axisY - 5));
         band.setAttribute("height", "10");
         band.setAttribute("rx", "5");
+        // Short ticks on the axis, or lines from the axis down past the
+        // cards.
+        const edgeEnd = kind === "axisTall" ? bottom : axisY + 8;
         edges.setAttribute(
           "d",
-          `M${f(left)},${f(axisY - 8)}V${f(axisY + 8)}` +
-            `M${f(right)},${f(axisY - 8)}V${f(axisY + 8)}`,
+          `M${f(left)},${f(axisY - 8)}V${f(edgeEnd)}` +
+            `M${f(right)},${f(axisY - 8)}V${f(edgeEnd)}`,
         );
         const lift = Math.min(56, 18 + Math.abs(cardX - mid) * 0.18);
         const endY = axisY - 3;
@@ -219,7 +225,11 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
       </defs>
       <g clipPath={`url(#${clipId})`}>
         <rect
-          className={traceStyle === "axis" ? styles.strip : styles.band}
+          className={
+            traceStyle === "axis" || traceStyle === "axisTall"
+              ? styles.strip
+              : styles.band
+          }
           ref={bandRef}
           visibility="hidden"
         />
