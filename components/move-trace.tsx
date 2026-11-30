@@ -9,8 +9,8 @@ import * as styles from "../styles/move-trace.css";
  *   lines, and a red arc over the row from the band to the card.
  * - "axis": a red strip on the year axis above the cards with short edge
  *   ticks, and an arrowed arc from the strip to the card's tick.
- * - "axisTall" (default): as "axis", but the edge lines run from the axis
- *   down to the bottom of the cards.
+ * - "axisTall" (default): as "axis", but the edge lines and the soft
+ *   highlight run from the axis down to the bottom of the cards.
  * - "ghost": the band and edge lines, with a dashed square elbow over the
  *   row and an arrowhead at the card.
  */
@@ -144,9 +144,16 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
         const axisY = top - AXIS_GAP;
         band.setAttribute("x", f(left));
         band.setAttribute("width", f(Math.max(0, right - left)));
-        band.setAttribute("y", f(axisY - 5));
-        band.setAttribute("height", "10");
-        band.setAttribute("rx", "5");
+        if (kind === "axisTall") {
+          // The highlight spans the edge lines: axis to card bottom.
+          band.setAttribute("y", f(axisY - 8));
+          band.setAttribute("height", f(bottom - (axisY - 8)));
+          band.setAttribute("rx", "0");
+        } else {
+          band.setAttribute("y", f(axisY - 5));
+          band.setAttribute("height", "10");
+          band.setAttribute("rx", "5");
+        }
         // Short ticks on the axis, or lines from the axis down past the
         // cards.
         const edgeEnd = kind === "axisTall" ? bottom : axisY + 8;
@@ -225,11 +232,7 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
       </defs>
       <g clipPath={`url(#${clipId})`}>
         <rect
-          className={
-            traceStyle === "axis" || traceStyle === "axisTall"
-              ? styles.strip
-              : styles.band
-          }
+          className={traceStyle === "axis" ? styles.strip : styles.band}
           ref={bandRef}
           visibility="hidden"
         />
