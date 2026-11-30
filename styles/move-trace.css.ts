@@ -21,11 +21,6 @@ export const band = style({
   fillOpacity: 0.12,
 });
 
-export const strip = style({
-  fill: red,
-  fillOpacity: 0.22,
-});
-
 export const edges = style({
   fill: "none",
   stroke: red,
@@ -39,8 +34,6 @@ export const line = style({
   strokeLinecap: "round",
   strokeWidth: 2.5,
 });
-
-export const dashedLine = style([line, { strokeDasharray: "5 4" }]);
 
 export const head = style({
   fill: "none",
