@@ -49,18 +49,6 @@ export const bits = style([
   },
 ]);
 
-export const unit = style({
-  fontSize: "0.5625rem",
-  fontWeight: vars.fontWeight.regular,
-  opacity: 0.7,
-});
-
-/** "bits" between the two values. */
-export const middleLabel = style({
-  fontSize: "0.5625rem",
-  opacity: 0.65,
-});
-
 /** "bits" on its own line under the row. */
 export const footLabel = style({
   fontSize: "0.5625rem",
@@ -71,10 +59,3 @@ export const footLabel = style({
 
 export const good = style({ color: vars.color.success });
 export const bad = style({ color: vars.color.danger });
-
-/** "bits" under a value. */
-export const unitBelow = style({
-  fontSize: "0.5625rem",
-  lineHeight: 1,
-  opacity: 0.65,
-});
