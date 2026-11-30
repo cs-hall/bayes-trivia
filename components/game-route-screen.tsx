@@ -2,6 +2,7 @@ import classNames from "classnames";
 import React from "react";
 import { getSelectionRoutePath } from "../lib/categories";
 import { DAILY_DIFFICULTY, getCurrentDailyDateKey } from "../lib/daily";
+import { createDailyStateFromPlan, fetchDailyPlan } from "../lib/daily-plan";
 import {
   clearDailyGameSnapshot,
   loadDailyGameSnapshot,
@@ -348,6 +349,20 @@ export default function GameRouteScreen(props: Props) {
             setState(createFinishedDailyStateFromSnapshot(finished, root));
             setStateReady(true);
           }
+          return;
+        }
+
+        // Today's plan (deployed ahead of time): deal from it, no decks.
+        const plan = await fetchDailyPlan(dateKey);
+        if (cancelled) return;
+        if (plan) {
+          const resume =
+            finished && shouldRestoreDailySnapshot(dateKey, finished)
+              ? finished
+              : undefined;
+          setRestoredFromSnapshot(resume !== undefined);
+          setState(createDailyStateFromPlan(plan, root ?? null, resume));
+          setStateReady(true);
           return;
         }
       }

@@ -1,19 +1,12 @@
 import React from "react";
 import { useDecks } from "../components/deck-provider";
-import { DAILY_DIFFICULTY } from "./daily";
+import { createDailyStartState, fetchDailyPlan } from "./daily-plan";
 import {
   dailyYearSequence,
   difficultyLevel,
   rateDailyYears,
   ReferenceResult,
 } from "./daily-rating";
-import { collectLeafDeckIds, createDeckNodeListMap } from "./deck-tree";
-import {
-  createStateWithRetry,
-  filterCardsBySelectionRoute,
-  resolveSelectionDeck,
-} from "./game-state";
-import { createSeededRandom } from "./seeded-random";
 
 export interface DailyRating extends ReferenceResult {
   /** 1 (easiest) to 5 (hardest). */
@@ -80,7 +73,7 @@ const pending = new Map<string, Promise<DailyRating>>();
 export function useDailyRating(
   dateKey: string | undefined,
 ): DailyRating | null {
-  const { deckNodes, loadDecks, preloadTree, rootDeckId } = useDecks();
+  const { loadDecks, preloadTree } = useDecks();
   const [rating, setRating] = React.useState<DailyRating | null>(null);
 
   React.useEffect(() => {
@@ -90,27 +83,25 @@ export function useDailyRating(
       setRating(cached);
       return;
     }
-    if (!deckNodes || !rootDeckId) {
-      void preloadTree();
-      return;
-    }
     let cancelled = false;
     let job = pending.get(dateKey);
     if (!job) {
       job = (async () => {
-        const root = resolveSelectionDeck(deckNodes, "daily", null, rootDeckId);
-        if (!root) throw new Error("No daily deck");
-        // The same decks the daily game loads (see game-route-screen).
-        const rootNode =
-          createDeckNodeListMap(deckNodes).get(rootDeckId) ?? root;
-        const loaded = await loadDecks(collectLeafDeckIds(rootNode));
-        const state = await createStateWithRetry(
-          root,
-          filterCardsBySelectionRoute(loaded, null),
-          DAILY_DIFFICULTY,
-          { random: createSeededRandom(dateKey) },
-        );
-        const result = await rateYears(dailyYearSequence(state), dateKey);
+        // The deployed plan has it; otherwise deal today's cards from the
+        // decks and rate them here (a few seconds).
+        const plan = await fetchDailyPlan(dateKey);
+        const result = plan
+          ? { par: plan.par, rawPar: plan.rawPar }
+          : await rateYears(
+              dailyYearSequence(
+                await createDailyStartState(
+                  await preloadTree(),
+                  loadDecks,
+                  dateKey,
+                ),
+              ),
+              dateKey,
+            );
         saveRating(dateKey, result);
         return { ...result, level: difficultyLevel(result.par) };
       })();
@@ -126,7 +117,7 @@ export function useDailyRating(
     return () => {
       cancelled = true;
     };
-  }, [dateKey, deckNodes, loadDecks, preloadTree, rootDeckId]);
+  }, [dateKey, loadDecks, preloadTree]);
 
   return rating;
 }

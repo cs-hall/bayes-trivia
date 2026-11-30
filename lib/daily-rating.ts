@@ -19,7 +19,7 @@
  * simulated players per day: within a few bits, closer than 32 simulations.
  */
 
-import { GameState } from "../types/game";
+import { GameState, PreparedCard } from "../types/game";
 import { logScoreToBits } from "./bits-score";
 import { drawNextCard } from "./game-selection";
 import {
@@ -34,7 +34,9 @@ import {
 
 /** The reference player's ±, as a share of how long ago the event was. */
 export const REFERENCE_SPREAD = 0.15;
-const MAX_CARDS = 80;
+/** Cards dealt per daily game, at most: well past where anyone gets to (the
+ * reference player is out after ~20 cards; a strong one after ~40). */
+export const MAX_CARDS = 80;
 
 /**
  * The years of the cards today's game deals, in order. Mirrors the board:
@@ -42,25 +44,29 @@ const MAX_CARDS = 80;
  * promote `nextButOne`, draw a new one. Takes the freshly created daily state
  * (it isn't changed).
  */
-export function dailyYearSequence(state: GameState, max = MAX_CARDS): number[] {
+export function dailyCardSequence(
+  state: GameState,
+  max = MAX_CARDS,
+): PreparedCard[] {
   let s: GameState = {
     ...state,
+    decks: state.decks.map((deck) => ({ ...deck })),
     played: [...state.played],
     recentDeckIds: [...state.recentDeckIds],
     usedQids: new Set(state.usedQids),
     usedYears: new Set(state.usedYears),
   };
-  const years: number[] = [];
-  while (s.next && years.length < max) {
+  const cards: PreparedCard[] = [];
+  while (s.next && cards.length < max) {
     const card = s.next;
-    years.push(card.year);
+    cards.push(card);
     const played = [
       ...s.played,
       {
         ...card,
         played: {
           correct: true,
-          placementIndex: years.length - 1,
+          placementIndex: cards.length - 1,
           showDate: false,
         },
       },
@@ -76,7 +82,12 @@ export function dailyYearSequence(state: GameState, max = MAX_CARDS): number[] {
     };
     s.nextButOne = drawNextCard(s);
   }
-  return years;
+  return cards;
+}
+
+/** The years of the cards today's game deals, in order. */
+export function dailyYearSequence(state: GameState, max = MAX_CARDS): number[] {
+  return dailyCardSequence(state, max).map((card) => card.year);
 }
 
 export interface ReferenceResult {
