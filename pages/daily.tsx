@@ -44,7 +44,7 @@ export default function DailyPage() {
   if (!started && completedScore === null) {
     return (
       <>
-        <AppHead title="Daily | Bayes Bits Trivia" />
+        <AppHead title="Daily | Bayes' History Bits" />
         <DailyEntryScreen
           completedBits={completedBits}
           completedResults={completedResults}
@@ -58,7 +58,7 @@ export default function DailyPage() {
 
   return (
     <>
-      <AppHead title="Daily | Bayes Bits Trivia" />
+      <AppHead title="Daily | Bayes' History Bits" />
       <GameRouteScreen mode="daily" skipRouteIntro />
     </>
   );

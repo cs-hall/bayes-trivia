@@ -1,6 +1,11 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { blindLogDensity, formatBits, logScoreToBits } from "../lib/bits-score";
+import {
+  blindLogDensity,
+  formatBits,
+  formatBitsCompact,
+  logScoreToBits,
+} from "../lib/bits-score";
 import { priorLogScore, resolveBounds } from "../lib/hidden-posterior";
 
 const close = (a: number, b: number, tol: number) =>
@@ -35,4 +40,12 @@ test("formatBits", () => {
   assert.equal(formatBits(-4), "−4.0");
   assert.equal(formatBits(-28841.4), "−28,841");
   assert.equal(formatBits(-0.01), "0.0");
+});
+
+test("formatBitsCompact fits large values on a card", () => {
+  assert.equal(formatBitsCompact(-12.44), "−12.4");
+  assert.equal(formatBitsCompact(-444), "−444");
+  assert.equal(formatBitsCompact(-205471), "−205k");
+  assert.equal(formatBitsCompact(-4321), "−4.3k");
+  assert.equal(formatBitsCompact(1_500_000), "1.5M");
 });

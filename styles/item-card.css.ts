@@ -324,6 +324,8 @@ export const revealDetail = style({
   color: vars.color.textMuted,
   display: "flex",
   flexDirection: "column",
+  // As wide as the card, so the prior/posterior grid has room.
+  width: vars.size.cardWidth,
   fontFamily: vars.font.body,
   fontSize: vars.fontSize.xs,
   fontVariantNumeric: "tabular-nums",
@@ -362,8 +364,10 @@ export const worstPriorTag = style([
 /** Prior / posterior years under the true year. */
 export const revealYears = style({
   alignItems: "center",
+  boxSizing: "border-box",
   display: "flex",
   flexDirection: "column",
+  width: "100%",
 });
 
 /** Best / worst learning: the years ringed and tinted green / red. */

@@ -2,8 +2,13 @@ import React from "react";
 
 /** Shown under a card's true year on the final screen. */
 export interface RevealDetail {
-  posterior: string;
-  prior: null | string;
+  /** The final posterior's median and spread: "1892", "±12". */
+  posterior: { spread: string; year: string } | null;
+  /** The player's prior: "1900", "±50"; null if the card had none. */
+  prior: { spread: string; year: string } | null;
+  /** Bits over a blind guess at the true year (see bits-score). */
+  posteriorBits: null | number;
+  priorBits: null | number;
   /** "best" / "worst" prior by log score, if this card is either. */
   rank: "best" | "worst" | null;
   /** "best" / "worst" learning: the biggest / smallest gain in log score at

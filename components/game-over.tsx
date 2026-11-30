@@ -1,3 +1,4 @@
+import classNames from "classnames";
 import { motion } from "motion/react";
 import React from "react";
 import { GameBits } from "../lib/bits-score";
@@ -14,6 +15,8 @@ import DailyCompletedSummary from "./daily-completed-summary";
 import { DAILY_DATE_LOCALE, formatDailyDate } from "./daily-meta-chips";
 import FreePlayBreadcrumbs from "./free-play-breadcrumbs";
 import Score from "./score";
+import ShareSheet from "./share-sheet";
+import * as buttonStyles from "../styles/button.css";
 import * as styles from "../styles/game-over.css";
 
 interface Props {
@@ -37,8 +40,6 @@ interface Props {
   showImmediately?: boolean;
 }
 
-const defaultShareText = "Share";
-
 export default function GameOver(props: Props) {
   const {
     bestBits = null,
@@ -57,7 +58,6 @@ export default function GameOver(props: Props) {
     showImmediately = false,
   } = props;
 
-  const [shareText, setShareText] = React.useState(defaultShareText);
   const dailyRating = useDailyRating(
     gameMode === "daily" ? dailyDateKey : undefined,
   );
@@ -89,8 +89,8 @@ export default function GameOver(props: Props) {
     };
   }, [gameMode]);
 
-  const share = React.useCallback(async () => {
-    await navigator?.clipboard?.writeText(
+  const shareMessage = React.useMemo(
+    () =>
       buildShareText({
         bestBits: gameMode === "free-play" ? bestBits : undefined,
         bits,
@@ -104,24 +104,20 @@ export default function GameOver(props: Props) {
         score,
         selectionRoute,
       }),
-    );
-    setShareText("Copied");
-    setTimeout(() => {
-      setShareText(defaultShareText);
-    }, 2000);
-  }, [
-    bestBits,
-    bits,
-    dailyDateKey,
-    dailyRating,
-    difficulty,
-    gameMode,
-    highscore,
-    played,
-    routePath,
-    score,
-    selectionRoute,
-  ]);
+    [
+      bestBits,
+      bits,
+      dailyDateKey,
+      dailyRating,
+      difficulty,
+      gameMode,
+      highscore,
+      played,
+      routePath,
+      score,
+      selectionRoute,
+    ],
+  );
 
   if (gameMode === "daily" && dailyDateKey) {
     return (
@@ -141,7 +137,6 @@ export default function GameOver(props: Props) {
             rating={dailyRating}
             dailyLabel={`Daily / ${formattedDailyDate}`}
             nextDailyText={nextDailyText}
-            onShare={share}
             review={
               calibrationRecords.length > 0 ? (
                 <CalibrationReview
@@ -153,7 +148,7 @@ export default function GameOver(props: Props) {
               ) : undefined
             }
             score={score}
-            shareText={shareText}
+            shareMessage={shareMessage}
           />
         </motion.div>
       </motion.div>
@@ -196,11 +191,11 @@ export default function GameOver(props: Props) {
             {resetGame ? (
               <Button fullWidth onClick={resetGame} text="Play again" />
             ) : null}
-            <Button
-              fullWidth
-              onClick={share}
-              text={shareText}
-              minimal={!!resetGame}
+            <ShareSheet
+              buttonClassName={classNames(buttonStyles.fullWidth, {
+                [buttonStyles.minimal]: !!resetGame,
+              })}
+              text={shareMessage}
             />
           </div>
         </div>

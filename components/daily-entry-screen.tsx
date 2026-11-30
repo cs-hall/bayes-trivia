@@ -21,8 +21,6 @@ interface Props {
   onStart: () => void;
 }
 
-const defaultShareText = "Share";
-
 export default function DailyEntryScreen(props: Props) {
   const {
     completedBits = null,
@@ -36,7 +34,6 @@ export default function DailyEntryScreen(props: Props) {
     formatTimeUntilNextDaily(new Date()),
   );
   const rating = useDailyRating(dailyDateKey);
-  const [shareText, setShareText] = React.useState(defaultShareText);
   const formattedDailyDate = React.useMemo(() => {
     return formatDailyDate(dailyDateKey, DAILY_DATE_LOCALE);
   }, [dailyDateKey]);
@@ -54,28 +51,22 @@ export default function DailyEntryScreen(props: Props) {
     };
   }, []);
 
-  const share = React.useCallback(async () => {
-    if (completedScore === null) {
-      return;
-    }
-
-    await navigator?.clipboard?.writeText(
-      buildShareText({
-        bits: completedBits ?? undefined,
-        rating: rating ?? undefined,
-        dateKey: dailyDateKey,
-        difficulty: DAILY_DIFFICULTY,
-        mode: "daily",
-        path: "/daily",
-        results: completedResults ?? undefined,
-        score: completedScore,
-      }),
-    );
-    setShareText("Copied");
-    window.setTimeout(() => {
-      setShareText(defaultShareText);
-    }, 2000);
-  }, [completedBits, completedResults, completedScore, dailyDateKey, rating]);
+  const shareMessage = React.useMemo(
+    () =>
+      completedScore === null
+        ? ""
+        : buildShareText({
+            bits: completedBits ?? undefined,
+            rating: rating ?? undefined,
+            dateKey: dailyDateKey,
+            difficulty: DAILY_DIFFICULTY,
+            mode: "daily",
+            path: "/daily",
+            results: completedResults ?? undefined,
+            score: completedScore,
+          }),
+    [completedBits, completedResults, completedScore, dailyDateKey, rating],
+  );
 
   const content = (
     <div className={styles.screen}>
@@ -103,9 +94,8 @@ export default function DailyEntryScreen(props: Props) {
             rating={rating}
             dailyLabel={`Daily / ${formattedDailyDate}`}
             nextDailyText={nextDailyText}
-            onShare={share}
             score={completedScore}
-            shareText={shareText}
+            shareMessage={shareMessage}
           />
         )}
       </div>

@@ -82,3 +82,13 @@ export function gameBitsForCards(
   );
   return sumGameBits(cards, board, bounds);
 }
+
+/** Like formatBits, but short enough for a card: "−205k", "−12.4", "1.2M". */
+export function formatBitsCompact(bits: number): string {
+  if (!Number.isFinite(bits)) return bits > 0 ? "∞" : "−∞";
+  const abs = Math.abs(bits);
+  if (abs < 1000) return formatBits(bits);
+  const [value, unit] = abs >= 1e6 ? [abs / 1e6, "M"] : [abs / 1e3, "k"];
+  const text = `${value < 10 ? value.toFixed(1) : Math.round(value)}${unit}`;
+  return bits < 0 ? `−${text}` : text;
+}
