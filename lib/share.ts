@@ -5,7 +5,7 @@ import { withBasePath } from "./base-path";
 import { formatBits, GameBits } from "./bits-score";
 import { getSelectionRouteShareLabel } from "./categories";
 const PRODUCTION_ORIGIN = "https://cs-hall.github.io";
-const SHARE_BRAND_LABEL = "#bayesbitstrivia";
+const SHARE_BRAND_LABEL = "#bayeshistorybits";
 const SHARE_RESULT_CORRECT = "🟩";
 const SHARE_RESULT_INCORRECT = "🟥";
 

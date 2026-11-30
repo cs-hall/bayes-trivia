@@ -1,7 +1,7 @@
 import classNames from "classnames";
 import { AnimatePresence, motion } from "motion/react";
 import React from "react";
-import { sumGameBits } from "../lib/bits-score";
+import { logScoreToBits, sumGameBits } from "../lib/bits-score";
 import { CalibrationRecord, loadHistory, recordGame } from "../lib/calibration";
 import { boardForCards } from "../lib/game-board";
 import {
@@ -76,17 +76,21 @@ function parsePrior(yearText: string, sigmaText: string): Prior | null {
   };
 }
 
-function formatPlainYear(year: number) {
-  const y = Math.round(year);
-  return y < 0 ? `${Math.abs(y)} BC` : String(y);
-}
-
-function formatEstimate(median: number, sd: number) {
+/** { year: "500 BC", spread: "±75" }. */
+function yearAndSpread(median: number, sd: number) {
   const year = Math.round(median);
-  const yearText = year < 0 ? `${Math.abs(year)} BC` : String(year);
   const spread =
     sd < 10 ? Math.max(1, Math.round(sd)) : Number(sd.toPrecision(2));
-  return `≈${yearText} ±${spread}`;
+  return {
+    spread: `±${spread.toLocaleString("en-US")}`,
+    year: year < 0 ? `${Math.abs(year)} BC` : String(year),
+  };
+}
+
+/** "≈1892 ±12". */
+function formatEstimate(median: number, sd: number) {
+  const { spread, year } = yearAndSpread(median, sd);
+  return `≈${year} ${spread}`;
 }
 
 function clampEdgeScrollProgress(progress: number) {
@@ -932,9 +936,21 @@ export default function Board(props: Props) {
             Number.isFinite(bounds.min) ? bounds.min : -Infinity,
             Math.min(bounds.max, y),
           );
+        const posteriorScore = posterior
+          ? posteriorLogScore(hidden.board, index, card.year)
+          : null;
         revealDetails![card.id] = {
-          posterior: posterior ? formatPlainYear(posterior.median) : "?",
-          prior: prior ? formatPlainYear(clamp(prior.mu)) : null,
+          posterior: posterior
+            ? yearAndSpread(posterior.median, posterior.sd)
+            : null,
+          posteriorBits:
+            posteriorScore === null
+              ? null
+              : logScoreToBits(posteriorScore, bounds),
+          prior: prior ? yearAndSpread(clamp(prior.mu), prior.sigma) : null,
+          priorBits: prior
+            ? logScoreToBits(priorLogScore(prior, card.year, bounds), bounds)
+            : null,
           learning: null,
           rank: null,
         };

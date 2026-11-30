@@ -7,6 +7,7 @@ import { useCardImage } from "../lib/use-card-image";
 import { useCardTheme } from "../lib/use-card-theme";
 import { PlayedCard } from "../types/cards";
 import { PreparedCard } from "../types/game";
+import RevealGrid from "./reveal-grid";
 import * as styles from "../styles/item-card.css";
 
 type TransformValues = {
@@ -236,10 +237,7 @@ export default function CardVisual(props: Props) {
                         : styles.revealYears
                   }
                 >
-                  {revealDetail.prior !== null ? (
-                    <span>Prior {revealDetail.prior}</span>
-                  ) : null}
-                  <span>Posterior {revealDetail.posterior}</span>
+                  <RevealGrid detail={revealDetail} />
                 </div>
                 {revealDetail.learning ? (
                   <span

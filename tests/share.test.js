@@ -15,7 +15,7 @@ test("daily share text matches the new compact format", () => {
   assert.equal(
     shareText,
     [
-      "#bayesbitstrivia / Daily for Mar 23 2026",
+      "#bayeshistorybits / Daily for Mar 23 2026",
       "",
       "🟩🟥🟩🟩🟩🟥🟩🟩",
       "",
@@ -45,7 +45,7 @@ test("free play share text includes category, difficulty, score, and best", () =
   assert.equal(
     shareText,
     [
-      "#bayesbitstrivia / History / Wars / Normal",
+      "#bayeshistorybits / History / Wars / Normal",
       "",
       "🟩🟥🟩🟩🟩🟥🟩🟩",
       "",
@@ -134,7 +134,7 @@ test("share text leads with Prior bits when the game has them", () => {
   assert.equal(
     daily,
     [
-      "#bayesbitstrivia / Daily for Mar 23 2026",
+      "#bayeshistorybits / Daily for Mar 23 2026",
       "",
       "🟩🟥🟩",
       "",

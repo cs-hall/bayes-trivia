@@ -7,7 +7,7 @@ import * as layoutStyles from "../styles/game-route-screen.css";
 export default function NotFoundPage() {
   return (
     <>
-      <AppHead title="Page Not Found | Bayes Bits Trivia" />
+      <AppHead title="Page Not Found | Bayes' History Bits" />
       <div className={layoutStyles.page}>
         <SiteHeader />
         <div className={layoutStyles.boardFrame}>

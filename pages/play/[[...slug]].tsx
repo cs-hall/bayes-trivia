@@ -101,10 +101,10 @@ export default function FreePlayPage(props: Props) {
     pendingSelectionRoute ??
     (props.kind === "game" ? props.selectionRoute : null);
   const pageTitle = activeSelectionRoute
-    ? `${getSelectionRouteShareLabel(activeSelectionRoute)} | Bayes Bits Trivia`
+    ? `${getSelectionRouteShareLabel(activeSelectionRoute)} | Bayes' History Bits`
     : group
-      ? `${group.title} | Bayes Bits Trivia`
-      : "Free Play | Bayes Bits Trivia";
+      ? `${group.title} | Bayes' History Bits`
+      : "Free Play | Bayes' History Bits";
   const items = React.useMemo(() => {
     const visibleCategories = getCategoryDefinitions().filter((category) => {
       if (!deckNodes) {
