@@ -39,6 +39,7 @@ import DealAnimationLayer from "./deal-animation-layer";
 import FocusedCardOverlay from "./focused-card-overlay";
 import GameOver from "./game-over";
 import Lives from "./lives";
+import MoveTrace from "./move-trace";
 import NextItemList from "./next-item-list";
 import PlacementAnimationLayer from "./placement-animation-layer";
 import PlayedItemList from "./played-item-list";
@@ -438,6 +439,14 @@ export default function Board(props: Props) {
         justPlaced: false,
         placementIndex: nextPlacementIndex,
         prior: currentPrior ?? undefined,
+        ...(correct
+          ? {}
+          : {
+              placedBetween: {
+                after: state.played[droppedIndex - 1]?.id ?? null,
+                before: state.played[droppedIndex]?.id ?? null,
+              },
+            }),
         showDate: false,
       },
     });
@@ -858,6 +867,20 @@ export default function Board(props: Props) {
   const focusedCard =
     focusedIndex !== null && focusedIndex >= 0
       ? state.played[focusedIndex]
+      : null;
+  // A misplaced card's move, from the slot it was dropped in to where it
+  // belongs: for the tapped card, or (during play, with nothing tapped) the
+  // card just placed. Hidden while dragging or while the card is landing.
+  const latestPlayed =
+    latestIndex !== null ? (state.played[latestIndex] ?? null) : null;
+  const traceCandidate =
+    focusedId !== null ? focusedCard : revealed ? null : latestPlayed;
+  const traceCard =
+    traceCandidate &&
+    !traceCandidate.played.correct &&
+    !isDragging &&
+    traceCandidate.id !== hiddenPlayedCardId
+      ? traceCandidate
       : null;
   // The card about to be placed was tapped: its prior is the curve to show.
   const nextFocused =
@@ -1283,6 +1306,15 @@ export default function Board(props: Props) {
             />
           ) : null}
         </div>
+        {traceCard?.played.placedBetween ? (
+          <MoveTrace
+            cardId={traceCard.id}
+            key={`${traceCard.id}-behind`}
+            layer="behind"
+            placedBetween={traceCard.played.placedBetween}
+            rootRef={boardRef}
+          />
+        ) : null}
         <motion.div
           id="bottom"
           ref={bottomRef}
@@ -1302,6 +1334,15 @@ export default function Board(props: Props) {
             previewIndex={previewIndex}
           />
         </motion.div>
+        {traceCard?.played.placedBetween ? (
+          <MoveTrace
+            cardId={traceCard.id}
+            key={traceCard.id}
+            layer="front"
+            placedBetween={traceCard.played.placedBetween}
+            rootRef={boardRef}
+          />
+        ) : null}
         {openingDeal?.card ? (
           <DealAnimationLayer
             card={openingDeal.card}

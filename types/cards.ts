@@ -32,6 +32,11 @@ export type PlayedCard = Card &
       placementIndex?: number;
       /** The player's prior for this card's year (hidden-date mode). */
       prior?: { mu: number; sigma: number };
+      /**
+       * A misplaced card: the cards either side of the slot it was dropped
+       * in (null at an end of the row), to show where it was moved from.
+       */
+      placedBetween?: { after: string | null; before: string | null };
       showDate: boolean;
     };
   };

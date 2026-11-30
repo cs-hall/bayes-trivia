@@ -319,18 +319,26 @@ export const focusedCard = style({
 // ---- Final screen ---------------------------------------------------------
 
 /** Prior / posterior estimates stacked under the true year. */
+/**
+ * The prior/posterior grid under the date pill. Positioned on its own, with
+ * no transform: inside the pill's translateZ layer the browser rasterises the
+ * text as a bitmap at a half-pixel offset, which blurs small text.
+ */
 export const revealDetail = style({
   alignItems: "center",
   color: vars.color.textMuted,
   display: "flex",
   flexDirection: "column",
+  left: 0,
+  position: "absolute",
+  top: `calc(100% + 0.625rem + ${vars.size.datePillHeight} + 0.125rem)`,
   // As wide as the card, so the prior/posterior grid has room.
-  width: vars.size.cardWidth,
+  width: "100%",
+  zIndex: 4,
   fontFamily: vars.font.body,
   fontSize: vars.fontSize.xs,
   fontVariantNumeric: "tabular-nums",
   lineHeight: 1.25,
-  marginTop: "0.125rem",
   whiteSpace: "nowrap",
 });
 
