@@ -39,6 +39,12 @@ interface Props {
   cardId: string;
   /** The cards either side of where it was dropped (null at an end). */
   placedBetween: { after: string | null; before: string | null };
+  /**
+   * "behind": the soft highlight, rendered before the card row so cards
+   * that later land in the slot keep their colour. "front": the edge lines
+   * and the line to the card, rendered after the row.
+   */
+  layer: "behind" | "front";
   rootRef: React.RefObject<HTMLDivElement | null>;
 }
 
@@ -55,7 +61,12 @@ const AXIS_GAP = 14;
  * Positions change every frame (scrolling, layout animations), so the SVG is
  * updated directly rather than through React state.
  */
-export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
+export default function MoveTrace({
+  cardId,
+  layer,
+  placedBetween,
+  rootRef,
+}: Props) {
   const traceStyle = useTraceStyle();
   const svgRef = React.useRef<SVGSVGElement | null>(null);
   const bandRef = React.useRef<SVGRectElement | null>(null);
@@ -69,6 +80,10 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
 
   React.useEffect(() => {
     let frameId = 0;
+    const scratch = document.createElementNS(
+      "http://www.w3.org/2000/svg",
+      "path",
+    );
     const parts = () => [
       bandRef.current,
       edgesRef.current,
@@ -81,12 +96,14 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
       frameId = window.requestAnimationFrame(update);
       const root = rootRef.current;
       const svg = svgRef.current;
-      const band = bandRef.current;
-      const edges = edgesRef.current;
-      const line = lineRef.current;
-      const head = headRef.current;
       const clip = clipRef.current;
-      if (!root || !svg || !band || !edges || !line || !head || !clip) return;
+      if (!root || !svg || !clip) return;
+      // Each layer has only some of the parts; the rest write to a scratch
+      // element, so the geometry below is written once.
+      const band = bandRef.current ?? scratch;
+      const edges = edgesRef.current ?? scratch;
+      const line = lineRef.current ?? scratch;
+      const head = headRef.current ?? scratch;
       const {
         cardId: id,
         placedBetween: between,
@@ -110,18 +127,17 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
       const view = root.getBoundingClientRect();
       const ox = view.left - root.scrollLeft;
       const oy = view.top - root.scrollTop;
-      svg.setAttribute("width", String(Math.max(view.width, root.scrollWidth)));
-      svg.setAttribute(
-        "height",
-        String(Math.max(view.height, root.scrollHeight)),
-      );
+      const width = String(Math.max(view.width, root.scrollWidth));
+      const height = String(Math.max(view.height, root.scrollHeight));
       // Clip to the card row's visible width, so nothing spills past its
       // horizontal scroll edges.
       const rowRect = row.getBoundingClientRect();
+      svg.setAttribute("width", width);
+      svg.setAttribute("height", height);
       clip.setAttribute("x", (rowRect.left - ox).toFixed(1));
       clip.setAttribute("width", rowRect.width.toFixed(1));
       clip.setAttribute("y", "0");
-      clip.setAttribute("height", svg.getAttribute("height") ?? "0");
+      clip.setAttribute("height", height);
 
       const card = cardEl.getBoundingClientRect();
       const cardW = card.width;
@@ -224,25 +240,36 @@ export default function MoveTrace({ cardId, placedBetween, rootRef }: Props) {
   }, [rootRef]);
 
   return (
-    <svg aria-hidden="true" className={styles.overlay} ref={svgRef}>
+    <svg
+      aria-hidden="true"
+      className={layer === "behind" ? styles.overlayBehind : styles.overlay}
+      ref={svgRef}
+    >
       <defs>
         <clipPath id={clipId}>
           <rect ref={clipRef} />
         </clipPath>
       </defs>
       <g clipPath={`url(#${clipId})`}>
-        <rect
-          className={traceStyle === "axis" ? styles.strip : styles.band}
-          ref={bandRef}
-          visibility="hidden"
-        />
-        <path className={styles.edges} ref={edgesRef} visibility="hidden" />
-        <path
-          className={traceStyle === "ghost" ? styles.dashedLine : styles.line}
-          ref={lineRef}
-          visibility="hidden"
-        />
-        <path className={styles.head} ref={headRef} visibility="hidden" />
+        {layer === "behind" ? (
+          <rect
+            className={traceStyle === "axis" ? styles.strip : styles.band}
+            ref={bandRef}
+            visibility="hidden"
+          />
+        ) : (
+          <>
+            <path className={styles.edges} ref={edgesRef} visibility="hidden" />
+            <path
+              className={
+                traceStyle === "ghost" ? styles.dashedLine : styles.line
+              }
+              ref={lineRef}
+              visibility="hidden"
+            />
+            <path className={styles.head} ref={headRef} visibility="hidden" />
+          </>
+        )}
       </g>
     </svg>
   );

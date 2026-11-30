@@ -1306,6 +1306,15 @@ export default function Board(props: Props) {
             />
           ) : null}
         </div>
+        {traceCard?.played.placedBetween ? (
+          <MoveTrace
+            cardId={traceCard.id}
+            key={`${traceCard.id}-behind`}
+            layer="behind"
+            placedBetween={traceCard.played.placedBetween}
+            rootRef={boardRef}
+          />
+        ) : null}
         <motion.div
           id="bottom"
           ref={bottomRef}
@@ -1329,6 +1338,7 @@ export default function Board(props: Props) {
           <MoveTrace
             cardId={traceCard.id}
             key={traceCard.id}
+            layer="front"
             placedBetween={traceCard.played.placedBetween}
             rootRef={boardRef}
           />

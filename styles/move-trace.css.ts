@@ -13,6 +13,9 @@ export const overlay = style({
   zIndex: 5,
 });
 
+/** The highlight layer: behind the cards. */
+export const overlayBehind = style([overlay, { zIndex: 0 }]);
+
 export const band = style({
   fill: red,
   fillOpacity: 0.12,
