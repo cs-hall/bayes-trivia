@@ -13,6 +13,7 @@ import { consumeFreePlayIntroShown } from "../lib/free-play-storage";
 import {
   createDailyGameSnapshot,
   createDailyGameStateFromSnapshot,
+  createFinishedDailyStateFromSnapshot,
   createStateWithRetry,
   filterCardsBySelectionRoute,
   resolveSelectionDeck,
@@ -330,6 +331,27 @@ export default function GameRouteScreen(props: Props) {
       setStateReady(false);
       setRestoredFromSnapshot(false);
       setRangeError(null);
+
+      // A daily game already finished today: show it from its snapshot,
+      // without downloading the decks (nothing more will be drawn).
+      if (mode === "daily") {
+        const finished = loadDailyGameSnapshot();
+        const root = resolveSelectionDeck(deckNodes, mode, null, rootDeckId);
+        if (
+          finished &&
+          root &&
+          finished.lives <= 0 &&
+          shouldRestoreDailySnapshot(dateKey, finished)
+        ) {
+          if (!cancelled) {
+            setRestoredFromSnapshot(true);
+            setState(createFinishedDailyStateFromSnapshot(finished, root));
+            setStateReady(true);
+          }
+          return;
+        }
+      }
+
       const loadedDeckCards = await loadDecks(selectedLeafDeckIds);
       const selectedRootDeck = resolveSelectionDeck(
         deckNodes,
