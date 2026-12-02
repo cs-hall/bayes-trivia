@@ -1,12 +1,12 @@
 import { createVar, style } from "@vanilla-extract/css";
-import { media } from "./foundation";
+import { darkMode } from "./foundation";
 import { vars } from "./theme.css";
 
 const outsideColor = createVar();
 
 export const review = style({
   vars: { [outsideColor]: "#eb6834" },
-  "@media": { [media.dark]: { vars: { [outsideColor]: "#d95926" } } },
+  ...darkMode({ vars: { [outsideColor]: "#d95926" } }),
   // Opaque (the surface tokens are slightly translucent), so the
   // card-to-chart lines pass behind the review rather than showing through.
   background: vars.color.backdropStrong,

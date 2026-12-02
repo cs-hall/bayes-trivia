@@ -7,6 +7,26 @@ export const media = {
   reduceMotion: "(prefers-reduced-motion: reduce)",
 } as const;
 
+/**
+ * The theme follows the system unless the player picked one with the toggle,
+ * which sets `data-theme` on <html> (see components/theme-toggle.tsx).
+ */
+export const THEME_ATTRIBUTE = "data-theme";
+export const THEME_STORAGE_KEY = "bayes-theme";
+const forcedDark = `:root[${THEME_ATTRIBUTE}="dark"] &`;
+const systemDark = `:root:not([${THEME_ATTRIBUTE}="light"]) &`;
+
+/**
+ * Style rules for dark mode, for a class below <html>: applied when the
+ * player picked dark, or when the system is dark and they haven't picked.
+ */
+export function darkMode<T extends object>(rule: T) {
+  return {
+    selectors: { [forcedDark]: rule },
+    "@media": { [media.dark]: { selectors: { [systemDark]: rule } } },
+  };
+}
+
 export const breakpointScale = {
   compact: "48rem",
   narrow: "36rem",
