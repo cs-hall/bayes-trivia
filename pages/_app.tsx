@@ -7,6 +7,7 @@ import MenuFlowShell, {
   shouldUseMenuFlowShell,
 } from "../components/menu-flow-shell";
 import { NavigationSourceProvider } from "../components/navigation-source-provider";
+import ThemeToggle from "../components/theme-toggle";
 import { FreePlayDifficultyProvider } from "../lib/use-free-play-difficulty";
 import { FreePlayYearRangeProvider } from "../lib/use-free-play-year-range";
 import * as uiStyles from "../styles/ui.css";
@@ -63,6 +64,7 @@ function App({ Component, pageProps }: AppProps) {
                 </AnimatePresence>
               )}
             </div>
+            <ThemeToggle />
           </DeckProvider>
         </FreePlayYearRangeProvider>
       </FreePlayDifficultyProvider>

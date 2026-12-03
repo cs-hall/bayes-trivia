@@ -17,6 +17,7 @@ import {
   media,
   radiusScale,
   spaceScale,
+  THEME_ATTRIBUTE,
 } from "./foundation";
 
 const sharedTokens = {
@@ -189,10 +190,20 @@ export const appThemeClass = style({
   vars: assignVars(vars, lightTheme),
   colorScheme: "light",
   minHeight: "100%",
-  "@media": {
-    [media.dark]: {
+  selectors: {
+    [`&[${THEME_ATTRIBUTE}="dark"]`]: {
       vars: assignVars(vars, darkTheme),
       colorScheme: "dark",
+    },
+  },
+  "@media": {
+    [media.dark]: {
+      selectors: {
+        [`&:not([${THEME_ATTRIBUTE}="light"])`]: {
+          vars: assignVars(vars, darkTheme),
+          colorScheme: "dark",
+        },
+      },
     },
   },
 });

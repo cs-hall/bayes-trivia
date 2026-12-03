@@ -1,5 +1,5 @@
 import { createVar, style } from "@vanilla-extract/css";
-import { media } from "./foundation";
+import { darkMode } from "./foundation";
 import { vars } from "./theme.css";
 
 export const mixColor = createVar();
@@ -27,15 +27,13 @@ export const panel = style({
   position: "relative",
   width: "100%",
   zIndex: 3,
-  "@media": {
-    [media.dark]: {
-      vars: {
-        [mixColor]: "#3987e5",
-        [priorColor]: "#3987e5",
-        [lostColor]: "#e8604f",
-      },
+  ...darkMode({
+    vars: {
+      [mixColor]: "#3987e5",
+      [priorColor]: "#3987e5",
+      [lostColor]: "#e8604f",
     },
-  },
+  }),
 });
 
 export const headerRow = style({

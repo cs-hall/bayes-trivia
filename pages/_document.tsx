@@ -1,4 +1,5 @@
 import { Head, Html, Main, NextScript } from "next/document";
+import { THEME_BOOT_SCRIPT } from "../components/theme-toggle";
 import { BASE_PATH } from "../lib/base-path";
 import { appThemeClass } from "../styles/theme.css";
 
@@ -16,13 +17,14 @@ const STRIP_TRAILING_SLASH = [
 
 export default function Document() {
   return (
-    <Html className={appThemeClass}>
+    <Html className={appThemeClass} suppressHydrationWarning>
       <Head>
         <meta
           name="viewport"
           content="width=device-width, initial-scale=1, viewport-fit=cover"
         />
         <script dangerouslySetInnerHTML={{ __html: STRIP_TRAILING_SLASH }} />
+        <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
       </Head>
       <body>
         <Main />
