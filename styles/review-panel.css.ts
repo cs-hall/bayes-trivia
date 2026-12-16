@@ -27,7 +27,22 @@ export const below = style({
   zIndex: 6,
 });
 
-/** During play: floating just above the card row, over the top half. */
+/**
+ * During play, a placed card's panel: hangs below the card row (the bottom
+ * of the board), outside the fixed layout, and the board scrolls to it.
+ */
+export const hanging = style({
+  boxShadow: "0 0.75rem 2.5rem rgba(0, 0, 0, 0.18)",
+  left: 0,
+  marginLeft: "auto",
+  marginRight: "auto",
+  position: "absolute",
+  right: 0,
+  top: "calc(100% + 0.5rem)",
+  zIndex: 20,
+});
+
+/** The next card's panel: floating just above the card row. */
 export const above = style({
   bottom: "0.75rem",
   boxShadow: "0 0.75rem 2.5rem rgba(0, 0, 0, 0.22)",

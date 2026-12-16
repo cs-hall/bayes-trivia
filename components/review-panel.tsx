@@ -15,10 +15,17 @@ interface Props {
   detail: RevealDetail;
   onClose: () => void;
   /**
-   * "above": during play, floating just above the card row. "below": on the
-   * final screen, in the page under the row.
+   * "above": the next card's panel, floating just above the card row.
+   * "below": a placed card's, in the page under the row (the board scrolls
+   * to it).
    */
   placement: "above" | "below";
+  /**
+   * During play the board's layout is fixed to the window, so a "below"
+   * panel hangs off the bottom of the card row instead of joining the
+   * layout; the board scrolls down to it.
+   */
+  hanging?: boolean;
 }
 
 const HIDDEN = "?";
@@ -34,10 +41,23 @@ const HIDDEN = "?";
 export default function ReviewPanel({
   card,
   detail,
+  hanging = false,
   onClose,
   placement,
 }: Props) {
   const reduceMotion = useReducedMotion();
+  const sectionRef = React.useRef<HTMLElement | null>(null);
+  // Under the row, bring it into view (the board scrolls to it).
+  React.useEffect(() => {
+    if (placement !== "below") return;
+    const frame = window.requestAnimationFrame(() => {
+      sectionRef.current?.scrollIntoView({
+        behavior: reduceMotion ? "auto" : "smooth",
+        block: "nearest",
+      });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [placement, reduceMotion]);
   const imageCandidates = React.useMemo(
     () =>
       createWikimediaImageCandidates({
@@ -116,7 +136,11 @@ export default function ReviewPanel({
       aria-label={`${card.title}: details`}
       className={classNames(
         styles.panel,
-        placement === "above" ? styles.above : styles.below,
+        placement === "above"
+          ? styles.above
+          : hanging
+            ? styles.hanging
+            : styles.below,
         detail.correct === null
           ? styles.unplaced
           : detail.correct
@@ -124,6 +148,7 @@ export default function ReviewPanel({
             : styles.incorrect,
       )}
       data-review-panel=""
+      ref={sectionRef}
       // Turns over into view, like the card flipping to its back.
       initial={reduceMotion ? { opacity: 0 } : { opacity: 0, rotateY: -80 }}
       style={{ transformPerspective: 1400 }}

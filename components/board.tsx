@@ -1122,6 +1122,16 @@ export default function Board(props: Props) {
     state.played.length,
   ]);
 
+  // The next card's panel floats above the row; a placed card's opens under
+  // it, in the page, as at the end.
+  const nextPanelOpen = panelTarget !== null && !focusedCard;
+  const rowPanelOpen = !revealed && panelTarget !== null && !!focusedCard;
+  // During play, back to the top when a placed card's panel closes.
+  React.useEffect(() => {
+    if (revealed || rowPanelOpen) return;
+    boardRef.current?.scrollTo({ behavior: "smooth", top: 0 });
+  }, [revealed, rowPanelOpen]);
+
   // Bits at the end: prior and posterior log scores at the true years, as
   // bits over a blind guess, summed over the cards with a prior.
   const gameBits = React.useMemo(() => {
@@ -1233,7 +1243,10 @@ export default function Board(props: Props) {
         ref={boardRef}
         className={classNames(styles.wrapper, {
           [styles.wrapperWithOdds]: gapOddsExpanded,
-          [styles.wrapperRevealed]: revealed && showGameOverSummary,
+          // The board scrolls at the end, and during play while a card's
+          // panel is open under the row.
+          [styles.wrapperRevealed]:
+            (revealed && showGameOverSummary) || rowPanelOpen,
         })}
         data-tutorial-focus={
           tutorialStep && !isDragging ? STEP_FOCUS[tutorialStep] : undefined
@@ -1417,7 +1430,7 @@ export default function Board(props: Props) {
             rootRef={boardRef}
           />
         ) : null}
-        {!revealed && panelTarget ? (
+        {nextPanelOpen && panelTarget ? (
           <div className={reviewPanelStyles.aboveAnchor}>
             <ReviewPanel
               card={panelTarget.card}
@@ -1447,10 +1460,11 @@ export default function Board(props: Props) {
             previewIndex={previewIndex}
           />
         </motion.div>
-        {revealed && panelTarget ? (
+        {panelTarget && !nextPanelOpen ? (
           <ReviewPanel
             card={panelTarget.card}
             detail={panelTarget.detail}
+            hanging={!revealed}
             key={panelTarget.card.id}
             onClose={() => handleCardTap(panelTarget.card.id)}
             placement="below"
