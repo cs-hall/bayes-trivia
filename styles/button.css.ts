@@ -22,6 +22,39 @@ export const minimal = style({
   },
 });
 
+/**
+ * Game-over actions in the index-card style: an ink stamp with square
+ * corners in the ledger face. The minimal form is ink on paper.
+ */
+export const stamp = style({
+  background: vars.color.ink,
+  borderColor: vars.color.ink,
+  borderRadius: "0.125rem",
+  boxShadow: "none",
+  color: vars.color.paper,
+  fontFamily: vars.font.ledger,
+  selectors: {
+    "&:hover": {
+      background: `color-mix(in srgb, ${vars.color.ink} 86%, ${vars.color.paper})`,
+      borderColor: vars.color.ink,
+      color: vars.color.paper,
+    },
+  },
+});
+
+export const stampMinimal = style({
+  background: vars.color.paper,
+  borderColor: vars.color.paperEdge,
+  color: vars.color.ink,
+  selectors: {
+    "&:hover": {
+      background: `color-mix(in srgb, ${vars.color.ink} 6%, ${vars.color.paper})`,
+      borderColor: vars.color.ink,
+      color: vars.color.ink,
+    },
+  },
+});
+
 export const withTrailingIcon = style({
   justifyContent: "space-between",
 });

@@ -39,6 +39,11 @@ export const statusArea = style({
   width: `min(100%, ${vars.size.boardStatusWidth})`,
 });
 
+/** Game over: room for the review card's score and ledger side by side. */
+export const statusAreaGameOver = style({
+  width: `min(100%, ${vars.size.contentWidthWide})`,
+});
+
 export const statusLayer = style({
   display: "flex",
   justifyContent: "center",

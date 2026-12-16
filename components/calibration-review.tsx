@@ -1,5 +1,5 @@
 import React from "react";
-import { formatBits, GameBits } from "../lib/bits-score";
+import { GameBits } from "../lib/bits-score";
 import {
   CalibrationRecord,
   CalibrationSummary,
@@ -14,10 +14,14 @@ interface Props {
   bits?: GameBits;
   /** Best Prior bits (free play); omitted for the daily game. */
   bestBits?: null | number;
+  /** The card's header line: left and right labels (e.g. date, difficulty). */
+  header?: { left: React.ReactNode; right?: React.ReactNode };
   /** Every scored card on this device, this game included. */
   history: CalibrationRecord[];
   /** Omitted for the daily game, which has no best. */
   highscore?: number;
+  /** Today's par in Prior bits (daily). */
+  par?: number;
   /** This game's cards (those with a prior). */
   records: CalibrationRecord[];
   score: number;
@@ -119,11 +123,13 @@ function KnowsLine({ s }: { s: CalibrationSummary }) {
 const COLLAPSED_KEY = "bayes-trivia:review-collapsed";
 
 /**
- * Game-over review. The score (still the main result) is the block's title;
- * below it, a calibration funnel and metrics for this game or all games.
+ * Game-over review, as an index card like the cards in the row: a header
+ * line (date and difficulty), the score with its ledger, then a calibration
+ * funnel and notes for this game or all games.
  */
 export default function CalibrationReview(props: Props) {
-  const { bestBits, bits, history, highscore, records, score } = props;
+  const { bestBits, bits, header, history, highscore, par, records, score } =
+    props;
   const [tab, setTab] = React.useState<"game" | "all">("game");
   // Collapsed: just the score and best on one line (remembered).
   const [collapsed, setCollapsed] = React.useState(false);
@@ -152,23 +158,12 @@ export default function CalibrationReview(props: Props) {
       aria-label="Game review"
       className={collapsed ? styles.reviewCollapsed : styles.review}
     >
-      <div className={styles.headline}>
-        <ScoreHeadline bits={bits} score={score} />
-        <span className={styles.headlineEnd}>
-          {bits ? (
-            bestBits !== undefined && bestBits !== null ? (
-              <span
-                className={styles.best}
-                title="Your best Prior bits for this game type"
-              >
-                Best <b>{formatBits(bestBits)}</b>
-              </span>
-            ) : null
-          ) : highscore !== undefined ? (
-            <span className={styles.best}>
-              Best <b>{highscore}</b>
-            </span>
-          ) : null}
+      <div className={styles.cardHeader}>
+        <span className={styles.cardHeaderLeft}>
+          {header?.left ?? "Game review"}
+        </span>
+        <span className={styles.cardHeaderRight}>
+          {header?.right}
           <button
             aria-expanded={!collapsed}
             aria-label={collapsed ? "Show game review" : "Hide game review"}
@@ -179,6 +174,25 @@ export default function CalibrationReview(props: Props) {
             {collapsed ? "Review ▾" : "▴"}
           </button>
         </span>
+      </div>
+      <div className={styles.headline}>
+        {bits ? (
+          <ScoreHeadline
+            bestBits={bestBits}
+            bits={bits}
+            par={par}
+            score={score}
+          />
+        ) : (
+          <>
+            <ScoreHeadline score={score} />
+            {highscore !== undefined ? (
+              <span className={styles.best}>
+                Best <b>{highscore}</b>
+              </span>
+            ) : null}
+          </>
+        )}
       </div>
       {collapsed ? null : (
         <>

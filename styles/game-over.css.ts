@@ -12,10 +12,10 @@ export const gameOver = style({
 });
 
 export const freePlaySummary = style({
-  width: `min(calc(100% - (${vars.space.xl} * 2)), ${vars.size.contentWidth})`,
+  width: `min(calc(100% - (${vars.space.xl} * 2)), ${vars.size.contentWidthWide})`,
   "@media": {
     [media.wide]: {
-      width: `min(calc(100% - (${vars.space["2xl"]} * 2)), ${vars.size.contentWidth})`,
+      width: `min(calc(100% - (${vars.space["2xl"]} * 2)), ${vars.size.contentWidthWide})`,
     },
   },
 });

@@ -1269,7 +1269,11 @@ export default function Board(props: Props) {
             [styles.topRevealed]: revealed && showGameOverSummary,
           })}
         >
-          <div className={styles.statusArea}>
+          <div
+            className={classNames(styles.statusArea, {
+              [styles.statusAreaGameOver]: showGameOverSummary,
+            })}
+          >
             <AnimatePresence mode="wait">
               {statusScene === "lives" ? (
                 <motion.div

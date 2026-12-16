@@ -135,17 +135,21 @@ export default function GameOver(props: Props) {
         >
           <DailyCompletedSummary
             rating={dailyRating}
-            dailyLabel={`Daily / ${formattedDailyDate}`}
+            dailyLabel={`Daily · ${formattedDailyDate}`}
             nextDailyText={nextDailyText}
             review={
-              calibrationRecords.length > 0 ? (
-                <CalibrationReview
-                  bits={bits}
-                  history={calibrationHistory}
-                  records={calibrationRecords}
-                  score={score}
-                />
-              ) : undefined
+              calibrationRecords.length > 0
+                ? (header) => (
+                    <CalibrationReview
+                      bits={bits}
+                      header={header}
+                      history={calibrationHistory}
+                      par={dailyRating?.par}
+                      records={calibrationRecords}
+                      score={score}
+                    />
+                  )
+                : undefined
             }
             score={score}
             shareMessage={shareMessage}
@@ -189,12 +193,19 @@ export default function GameOver(props: Props) {
           )}
           <div className={styles.buttons}>
             {resetGame ? (
-              <Button fullWidth onClick={resetGame} text="Play again" />
+              <Button
+                className={buttonStyles.stamp}
+                fullWidth
+                onClick={resetGame}
+                text="Play again"
+              />
             ) : null}
             <ShareSheet
-              buttonClassName={classNames(buttonStyles.fullWidth, {
-                [buttonStyles.minimal]: !!resetGame,
-              })}
+              buttonClassName={classNames(
+                buttonStyles.fullWidth,
+                buttonStyles.stamp,
+                { [buttonStyles.stampMinimal]: !!resetGame },
+              )}
               text={shareMessage}
             />
           </div>
