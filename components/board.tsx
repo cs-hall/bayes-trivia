@@ -1,7 +1,11 @@
 import classNames from "classnames";
 import { AnimatePresence, motion } from "motion/react";
 import React from "react";
-import { logScoreToBits, sumGameBits } from "../lib/bits-score";
+import {
+  formatBitsCompact,
+  logScoreToBits,
+  sumGameBits,
+} from "../lib/bits-score";
 import { CalibrationRecord, loadHistory, recordGame } from "../lib/calibration";
 import { boardForCards } from "../lib/game-board";
 import {
@@ -25,6 +29,7 @@ import {
   PlacementRequest,
 } from "../lib/placement-animation";
 import { TrimmedCurve, trimBoard, trimCurve } from "../lib/posterior-history";
+import { rankByValue } from "../lib/rank";
 import { EIFFEL_ID, TRAP_PRIOR, TutorialScene } from "../lib/tutorial";
 import {
   intersectYearRange,
@@ -43,6 +48,7 @@ import MoveTrace from "./move-trace";
 import NextItemList from "./next-item-list";
 import PlacementAnimationLayer from "./placement-animation-layer";
 import PlayedItemList from "./played-item-list";
+import ReviewPanel from "./review-panel";
 import TimelineLeaderLines from "./timeline-leader-lines";
 import TutorialCoach, { STEP_FOCUS, TutorialStep } from "./tutorial-coach";
 import * as styles from "../styles/board.css";
@@ -446,6 +452,7 @@ export default function Board(props: Props) {
                 after: state.played[droppedIndex - 1]?.id ?? null,
                 before: state.played[droppedIndex]?.id ?? null,
               },
+              placementOffset: Math.abs(delta),
             }),
         showDate: false,
       },
@@ -944,68 +951,106 @@ export default function Board(props: Props) {
         }
       });
     }
-    // Final screen: prior and posterior estimates under each true year, and
-    // the best and worst prior by log score.
+    // Final screen: each card's index card and panel: prior and posterior
+    // estimates, bits, and where each sits among the game's cards.
     let revealDetails: Record<string, RevealDetail> | undefined;
     if (revealed && hidden) {
       revealDetails = {};
-      const scores: Array<{ id: string; score: number }> = [];
-      const gains: Array<{ id: string; score: number }> = [];
+      const clamp = (y: number) =>
+        Math.max(
+          Number.isFinite(bounds.min) ? bounds.min : -Infinity,
+          Math.min(bounds.max, y),
+        );
+      // Deal order: the order of placement, from 1.
+      const dealOrder = new Map(
+        state.played
+          .map((card, position) => ({
+            id: card.id,
+            order: card.played.placementIndex ?? position,
+          }))
+          .sort((a, b) => a.order - b.order)
+          .map((entry, index) => [entry.id, index + 1]),
+      );
+      const bitsRows: Array<{
+        id: string;
+        learning: null | number;
+        posterior: null | number;
+        prior: null | number;
+      }> = [];
       state.played.forEach((card, index) => {
         const posterior = hidden.board.posteriors[index];
         const prior = card.played.prior;
-        const clamp = (y: number) =>
-          Math.max(
-            Number.isFinite(bounds.min) ? bounds.min : -Infinity,
-            Math.min(bounds.max, y),
-          );
-        const posteriorScore = posterior
-          ? posteriorLogScore(hidden.board, index, card.year)
+        const priorBits = prior
+          ? logScoreToBits(priorLogScore(prior, card.year, bounds), bounds)
           : null;
+        const posteriorBits = posterior
+          ? logScoreToBits(
+              posteriorLogScore(hidden.board, index, card.year),
+              bounds,
+            )
+          : null;
+        // Learning: how much the order moved belief toward the truth.
+        const learningBits =
+          priorBits !== null && posteriorBits !== null
+            ? posteriorBits - priorBits
+            : null;
+        bitsRows.push({
+          id: card.id,
+          learning: learningBits,
+          posterior: posteriorBits,
+          prior: priorBits,
+        });
         revealDetails![card.id] = {
+          chart: {
+            posterior: posterior
+              ? { median: posterior.median, sd: posterior.sd }
+              : null,
+            prior: prior ? { mu: clamp(prior.mu), sigma: prior.sigma } : null,
+            truth: card.year,
+          },
+          correct: card.played.correct,
+          learning: null,
+          learningBits,
+          learningRank: null,
+          number: dealOrder.get(card.id) ?? index + 1,
+          placementOffset: card.played.placementOffset,
           posterior: posterior
             ? yearAndSpread(posterior.median, posterior.sd)
             : null,
-          posteriorBits:
-            posteriorScore === null
-              ? null
-              : logScoreToBits(posteriorScore, bounds),
+          posteriorBits,
+          posteriorRank: null,
           prior: prior ? yearAndSpread(clamp(prior.mu), prior.sigma) : null,
-          priorBits: prior
-            ? logScoreToBits(priorLogScore(prior, card.year, bounds), bounds)
-            : null,
-          learning: null,
+          priorBits,
+          priorRank: null,
           rank: null,
         };
-        if (prior) {
-          const priorScore = priorLogScore(prior, card.year, bounds);
-          scores.push({ id: card.id, score: priorScore });
-          // Learning: how much the order moved belief toward the truth.
-          if (posterior) {
-            gains.push({
-              id: card.id,
-              score:
-                posteriorLogScore(hidden.board, index, card.year) - priorScore,
-            });
-          }
-        }
       });
-      const extremes = (list: Array<{ id: string; score: number }>) => {
-        if (list.length < 2) return null;
-        const sorted = [...list].sort((a, b) => b.score - a.score);
-        const best = sorted[0];
-        const worst = sorted[sorted.length - 1];
-        return best.score > worst.score ? { best, worst } : null;
-      };
-      const priorExtremes = extremes(scores);
-      if (priorExtremes) {
-        revealDetails[priorExtremes.best.id].rank = "best";
-        revealDetails[priorExtremes.worst.id].rank = "worst";
-      }
-      const learningExtremes = extremes(gains);
-      if (learningExtremes) {
-        revealDetails[learningExtremes.best.id].learning = "best";
-        revealDetails[learningExtremes.worst.id].learning = "worst";
+      // Ranks by the bits as shown, so values that read the same tie.
+      const rankOf = (key: "learning" | "posterior" | "prior") =>
+        rankByValue(
+          bitsRows.map((row) => ({ id: row.id, value: row[key] })),
+          formatBitsCompact,
+        );
+      const priorRanks = rankOf("prior");
+      const posteriorRanks = rankOf("posterior");
+      const learningRanks = rankOf("learning");
+      const ranked = bitsRows.filter((row) => row.prior !== null).length;
+      for (const row of bitsRows) {
+        const detail = revealDetails[row.id];
+        detail.priorRank = priorRanks.get(row.id) ?? null;
+        detail.posteriorRank = posteriorRanks.get(row.id) ?? null;
+        detail.learningRank = learningRanks.get(row.id) ?? null;
+        // Best / worst tags: an untied first or last place.
+        const extreme = (rank: null | { place: number; tied: boolean }) =>
+          !rank || rank.tied || ranked < 2
+            ? null
+            : rank.place === 1
+              ? "best"
+              : rank.place === ranked
+                ? "worst"
+                : null;
+        detail.rank = extreme(detail.priorRank);
+        detail.learning = extreme(detail.learningRank);
       }
     }
     return {
@@ -1334,6 +1379,14 @@ export default function Board(props: Props) {
             previewIndex={previewIndex}
           />
         </motion.div>
+        {focusedCard && hiddenDatesValue.revealDetails?.[focusedCard.id] ? (
+          <ReviewPanel
+            card={focusedCard}
+            detail={hiddenDatesValue.revealDetails[focusedCard.id]}
+            key={focusedCard.id}
+            onClose={() => handleCardTap(focusedCard.id)}
+          />
+        ) : null}
         {traceCard?.played.placedBetween ? (
           <MoveTrace
             cardId={traceCard.id}

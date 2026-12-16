@@ -26,6 +26,12 @@ const sharedTokens = {
   font: {
     body: '"Inter", "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif',
     display: '"Fraunces", "Iowan Old Style", Georgia, serif',
+    /** Review index cards: titles, years and dates. */
+    serif: '"Source Serif 4", "Iowan Old Style", Georgia, serif',
+    /** Bits figures under each review card. */
+    mono: '"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace',
+    /** The bits ledger in the opened review panel. */
+    ledger: '"Courier Prime", "Courier New", ui-monospace, monospace',
   },
   fontSize: fontSizeScale,
   fontWeight: fontWeightScale,
@@ -83,6 +89,17 @@ const lightTheme = {
     textMuted: "rgba(0, 0, 0, 0.56)",
     textSubtle: "rgba(0, 0, 0, 0.32)",
     timeline: "rgba(0, 0, 0, 0.08)",
+    // Review index cards.
+    paper: "#fdfcf8",
+    paperEdge: "#2a2722",
+    paperRule: "#c9c0ae",
+    ink: "#222222",
+    inkMuted: "#7a7366",
+    ledgerBand: "#e3f0da",
+    photoMount: "#ffffff",
+    prior: "#2f5d8c",
+    truth: "#3e6b48",
+    miss: "#a6262b",
   },
   shadow: {
     card: "none",
@@ -138,6 +155,16 @@ const darkTheme = {
     textMuted: "rgba(238, 243, 245, 0.68)",
     textSubtle: "rgba(238, 243, 245, 0.48)",
     timeline: "rgba(223, 233, 238, 0.18)",
+    paper: "#24211d",
+    paperEdge: "#8b8273",
+    paperRule: "#4a443b",
+    ink: "#f1ebdf",
+    inkMuted: "#a99f8d",
+    ledgerBand: "#2c3a2b",
+    photoMount: "#efe9dc",
+    prior: "#7fa9dc",
+    truth: "#8dbb90",
+    miss: "#e07a6c",
   },
   shadow: {
     card: "0 1rem 2rem rgba(0, 0, 0, 0.28)",
@@ -184,6 +211,35 @@ globalFontFace("Fraunces", {
   fontStyle: "normal",
   fontWeight: "700 800",
   src: `url("${withBasePath("/fonts/fraunces-latin.woff2")}") format("woff2")`,
+});
+
+globalFontFace("Source Serif 4", {
+  fontDisplay: "swap",
+  fontStyle: "normal",
+  fontWeight: "200 900",
+  src: `url("${withBasePath("/fonts/source-serif-4-latin.woff2")}") format("woff2")`,
+});
+
+globalFontFace("IBM Plex Mono", [
+  {
+    fontDisplay: "swap",
+    fontStyle: "normal",
+    fontWeight: "400",
+    src: `url("${withBasePath("/fonts/ibm-plex-mono-400-latin.woff2")}") format("woff2")`,
+  },
+  {
+    fontDisplay: "swap",
+    fontStyle: "normal",
+    fontWeight: "500",
+    src: `url("${withBasePath("/fonts/ibm-plex-mono-500-latin.woff2")}") format("woff2")`,
+  },
+]);
+
+globalFontFace("Courier Prime", {
+  fontDisplay: "swap",
+  fontStyle: "normal",
+  fontWeight: "400",
+  src: `url("${withBasePath("/fonts/courier-prime-400-latin.woff2")}") format("woff2")`,
 });
 
 export const appThemeClass = style({

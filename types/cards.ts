@@ -37,6 +37,8 @@ export type PlayedCard = Card &
        * in (null at an end of the row), to show where it was moved from.
        */
       placedBetween?: { after: string | null; before: string | null };
+      /** A misplaced card: how many slots off the drop was. */
+      placementOffset?: number;
       showDate: boolean;
     };
   };

@@ -1,7 +1,36 @@
 import React from "react";
 
-/** Shown under a card's true year on the final screen. */
+/**
+ * Where a card's value sits among the game's cards, best first. Ties share
+ * a place (competition ranking: 1st, T-2nd, T-2nd, 4th).
+ */
+export interface Rank {
+  place: number;
+  tied: boolean;
+}
+
+/** Shown on a card's index card and in its panel on the final screen. */
 export interface RevealDetail {
+  /** Order the card was dealt in, from 1. */
+  number: number;
+  /** Placed in the right slot. */
+  correct: boolean;
+  /**
+   * Slots between where a misplaced card was dropped and where it belongs;
+   * missing on games saved before this was recorded.
+   */
+  placementOffset?: number;
+  /** Numbers for the panel's range chart. */
+  chart: {
+    truth: number;
+    prior: { mu: number; sigma: number } | null;
+    posterior: { median: number; sd: number } | null;
+  };
+  /** Posterior bits minus prior bits: what the order taught. */
+  learningBits: null | number;
+  priorRank: Rank | null;
+  posteriorRank: Rank | null;
+  learningRank: Rank | null;
   /** The final posterior's median and spread: "1892", "±12". */
   posterior: { spread: string; year: string } | null;
   /** The player's prior: "1900", "±50"; null if the card had none. */

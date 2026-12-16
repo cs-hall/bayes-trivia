@@ -24,10 +24,13 @@ export default function ItemCard(props: Props) {
     surface = "timeline",
   } = props;
 
-  const { focusedId, onCardTap, revealed } = useHiddenDates();
+  const { focusedId, onCardTap, revealDetails, revealed } = useHiddenDates();
   const focused = focusedId === item.id;
+  // Final screen of a hidden-date game: an index card, which doesn't flip;
+  // its blurb and links are in the panel that opens below the row.
+  const indexCard = Boolean(revealDetails?.[item.id]);
   // Card backs carry the Wikipedia blurb, which often gives the year away.
-  const flipped = revealed && item.id === flippedId;
+  const flipped = revealed && !indexCard && item.id === flippedId;
   const isJustPlacedCard = "played" in item && item.played.justPlaced === true;
 
   return (
@@ -48,7 +51,7 @@ export default function ItemCard(props: Props) {
           if (!("played" in item)) return;
           // Tap: enlarge the card and highlight its posterior (toggle).
           onCardTap?.(item.id);
-          if (revealed && setFlippedId) {
+          if (revealed && !indexCard && setFlippedId) {
             setFlippedId(flipped ? null : item.id);
           }
         }}
