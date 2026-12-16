@@ -149,29 +149,39 @@ globalStyle(`${card}${focusedCard}`, {
   boxShadow: `0 0 0 3px ${vars.color.ink}`,
 });
 
-/** Best / worst prior (top edge) and learning (bottom edge). */
-export const badge = style({
-  borderRadius: vars.radius.pill,
-  // Paper-coloured text: light on the deep green/red in light mode, dark on
-  // the paler green/red in dark mode.
-  color: vars.color.paper,
-  fontFamily: vars.font.body,
-  fontSize: vars.fontSize.xs,
-  fontWeight: vars.fontWeight.semibold,
-  left: "50%",
-  lineHeight: 1,
-  padding: `${vars.space.xxs} ${vars.space.sm}`,
+/**
+ * Best / worst prior (bottom left) and learning (bottom right): sticky notes
+ * stuck over the card's bottom edge, a little askew.
+ */
+export const note = style({
+  bottom: 0,
+  boxShadow: "0 0.125rem 0.25rem rgba(0, 0, 0, 0.18)",
+  color: vars.color.ink,
+  fontFamily: vars.font.ledger,
+  fontSize: "0.75rem",
+  lineHeight: 1.15,
+  padding: "0.375rem 0.5rem 0.3125rem",
   pointerEvents: "none",
   position: "absolute",
-  whiteSpace: "nowrap",
+  textAlign: "center",
+  // Two notes side by side on one card: each takes under half its width.
+  maxWidth: "46%",
   zIndex: 2,
+  // A darker strip along the top, where a sticky note's glue is.
+  backgroundImage:
+    "linear-gradient(180deg, rgba(0, 0, 0, 0.07) 0, rgba(0, 0, 0, 0.07) 0.25rem, transparent 0.25rem)",
 });
 
-export const topBadge = style({ top: 0, transform: "translate(-50%, -60%)" });
-export const bottomBadge = style({
-  bottom: 0,
-  // Mostly below the card, clear of the bits figures.
-  transform: "translate(-50%, 80%)",
+export const priorNote = style({
+  left: "0.375rem",
+  // Stuck on below the bits strip, clear of its figures.
+  transform: "translateY(90%) rotate(-3deg)",
 });
-export const bestBadge = style({ background: vars.color.truth });
-export const worstBadge = style({ background: vars.color.miss });
+
+export const learningNote = style({
+  right: "0.375rem",
+  transform: "translateY(90%) rotate(2.5deg)",
+});
+
+export const bestNote = style({ background: vars.color.noteBest });
+export const worstNote = style({ background: vars.color.noteWorst });

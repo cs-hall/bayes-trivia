@@ -1,28 +1,63 @@
 import classNames from "classnames";
+import { motion, useReducedMotion } from "motion/react";
 import React from "react";
 import { formatBitsCompact } from "../lib/bits-score";
 import { Rank, RevealDetail } from "../lib/hidden-dates-context";
 import { createWikimediaImageCandidates } from "../lib/image";
 import { formatRank } from "../lib/rank";
 import { useCardImage } from "../lib/use-card-image";
-import { PlayedCard } from "../types/cards";
+import { Card } from "../types/cards";
 import { formatYear } from "./index-card";
 import * as styles from "../styles/review-panel.css";
 
 interface Props {
-  card: PlayedCard;
+  card: Card;
   detail: RevealDetail;
   onClose: () => void;
+  /**
+   * "above": the next card's panel, floating just above the card row.
+   * "below": a placed card's, in the page under the row (the board scrolls
+   * to it).
+   */
+  placement: "above" | "below";
+  /**
+   * During play the board's layout is fixed to the window, so a "below"
+   * panel hangs off the bottom of the card row instead of joining the
+   * layout; the board scrolls down to it.
+   */
+  hanging?: boolean;
 }
 
+const HIDDEN = "?";
+
 /**
- * Opens under the card row on the final screen when a card is tapped: the
- * true year beside the prior and posterior, a range chart of the three, the
- * card's blurb and links, a ledger of its bits with each one's rank among
- * the game's cards, and between them the card's picture, large and tilted,
- * rising over the card row.
+ * Opens when a card is tapped (one at a time): the true year beside the
+ * prior and posterior, a range chart of the three, the card's picture large
+ * in the middle, and a ledger of its bits with each one's rank among the
+ * game's cards. At the end it adds the card's blurb and links. During play
+ * the true year, the bits and the blurb (which often gives the year away)
+ * are hidden; the prior and posterior are shown, as they are known.
  */
-export default function ReviewPanel({ card, detail, onClose }: Props) {
+export default function ReviewPanel({
+  card,
+  detail,
+  hanging = false,
+  onClose,
+  placement,
+}: Props) {
+  const reduceMotion = useReducedMotion();
+  const sectionRef = React.useRef<HTMLElement | null>(null);
+  // Under the row, bring it into view (the board scrolls to it).
+  React.useEffect(() => {
+    if (placement !== "below") return;
+    const frame = window.requestAnimationFrame(() => {
+      sectionRef.current?.scrollIntoView({
+        behavior: reduceMotion ? "auto" : "smooth",
+        block: "nearest",
+      });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [placement, reduceMotion]);
   const imageCandidates = React.useMemo(
     () =>
       createWikimediaImageCandidates({
@@ -32,20 +67,32 @@ export default function ReviewPanel({ card, detail, onClose }: Props) {
     [card.image, card.imageRepo],
   );
   const { imageSrc } = useCardImage(imageCandidates);
+  const { hidden } = detail;
+
   const bits = (value: null | number, signed = false) =>
-    value === null
-      ? "–"
+    hidden || value === null
+      ? hidden
+        ? HIDDEN
+        : "–"
       : `${signed && value > 0 ? "+" : ""}${formatBitsCompact(value)}`;
-  const rankText = (rank: null | Rank) => (rank ? formatRank(rank) : "");
+  const rankText = (rank: null | Rank) =>
+    hidden ? "" : rank ? formatRank(rank) : "";
   const rankTitle = (rank: null | Rank) =>
     rank?.tied ? "Tied with another card" : undefined;
-  const placement = detail.correct
-    ? "right"
-    : detail.placementOffset !== undefined
-      ? `off by ${detail.placementOffset}`
-      : "missed";
   const tone = (value: null | number) =>
-    value === null ? undefined : value >= 0 ? styles.good : styles.bad;
+    hidden || value === null
+      ? undefined
+      : value >= 0
+        ? styles.good
+        : styles.bad;
+  const placementText =
+    detail.correct === null
+      ? "–"
+      : detail.correct
+        ? "right"
+        : detail.placementOffset !== undefined
+          ? `off by ${detail.placementOffset}`
+          : "missed";
 
   const ledger: Array<{
     label: string;
@@ -73,18 +120,42 @@ export default function ReviewPanel({ card, detail, onClose }: Props) {
     },
     {
       label: "placement",
-      tone: detail.correct ? styles.good : styles.bad,
-      value: placement,
+      tone:
+        detail.correct === null
+          ? undefined
+          : detail.correct
+            ? styles.good
+            : styles.bad,
+      value: placementText,
     },
   ];
 
   return (
-    <section
+    <motion.section
+      animate={{ opacity: 1, rotateY: 0 }}
       aria-label={`${card.title}: details`}
       className={classNames(
         styles.panel,
-        detail.correct ? styles.correct : styles.incorrect,
+        placement === "above"
+          ? styles.above
+          : hanging
+            ? styles.hanging
+            : styles.below,
+        detail.correct === null
+          ? styles.unplaced
+          : detail.correct
+            ? styles.correct
+            : styles.incorrect,
       )}
+      data-review-panel=""
+      ref={sectionRef}
+      // Turns over into view, like the card flipping to its back.
+      initial={reduceMotion ? { opacity: 0 } : { opacity: 0, rotateY: -80 }}
+      style={{ transformPerspective: 1400 }}
+      transition={{
+        duration: reduceMotion ? 0.12 : 0.38,
+        ease: [0.22, 1, 0.36, 1],
+      }}
     >
       <button
         aria-label="Close"
@@ -104,7 +175,9 @@ export default function ReviewPanel({ card, detail, onClose }: Props) {
         ) : null}
         <div className={styles.dates}>
           <span className={styles.dateLabel}>Actual</span>
-          <span className={styles.actual}>{formatYear(card.year)}</span>
+          <span className={hidden ? styles.actualHidden : styles.actual}>
+            {hidden ? HIDDEN : formatYear(card.year)}
+          </span>
           <span />
           <span className={styles.dateLabel}>Prior</span>
           <span className={styles.prior}>{detail.prior?.year ?? "–"}</span>
@@ -118,30 +191,36 @@ export default function ReviewPanel({ card, detail, onClose }: Props) {
           </span>
         </div>
         <RangeChart chart={detail.chart} />
-        <p className={styles.fact}>
-          {card.fact}{" "}
-          <span className={styles.links}>
-            <a
-              href={`https://www.wikidata.org/wiki/${card.qid}`}
-              rel="noopener noreferrer"
-              target="_blank"
-            >
-              Wikidata
-            </a>
-            {card.wikipediaSlug ? (
-              <>
-                {" · "}
-                <a
-                  href={`https://en.wikipedia.org/wiki/${card.wikipediaSlug}`}
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  Wikipedia
-                </a>
-              </>
-            ) : null}
-          </span>
-        </p>
+        {hidden ? (
+          <p className={styles.hiddenNote}>
+            The true year, the bits and the card's blurb show at the end.
+          </p>
+        ) : (
+          <p className={styles.fact}>
+            {card.fact}{" "}
+            <span className={styles.links}>
+              <a
+                href={`https://www.wikidata.org/wiki/${card.qid}`}
+                rel="noopener noreferrer"
+                target="_blank"
+              >
+                Wikidata
+              </a>
+              {card.wikipediaSlug ? (
+                <>
+                  {" · "}
+                  <a
+                    href={`https://en.wikipedia.org/wiki/${card.wikipediaSlug}`}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    Wikipedia
+                  </a>
+                </>
+              ) : null}
+            </span>
+          </p>
+        )}
       </div>
       <div className={styles.photoColumn}>
         {imageSrc ? (
@@ -175,7 +254,7 @@ export default function ReviewPanel({ card, detail, onClose }: Props) {
           </div>
         ))}
       </div>
-    </section>
+    </motion.section>
   );
 }
 
@@ -193,10 +272,11 @@ const RIGHT = WIDTH - 10;
 
 /**
  * The prior and posterior as ±1 sd bars with a dot at the centre, and the
- * true year as a line, on a shared axis.
+ * true year (once known) as a line, on a shared axis.
  */
 function RangeChart({ chart }: { chart: RevealDetail["chart"] }) {
-  const ends = [chart.truth];
+  const ends: number[] = [];
+  if (chart.truth !== null) ends.push(chart.truth);
   if (chart.prior) {
     ends.push(
       chart.prior.mu - chart.prior.sigma,
@@ -209,6 +289,7 @@ function RangeChart({ chart }: { chart: RevealDetail["chart"] }) {
       chart.posterior.median + chart.posterior.sd,
     );
   }
+  if (ends.length === 0) return null;
   let lo = Math.min(...ends);
   let hi = Math.max(...ends);
   const pad = Math.max((hi - lo) * 0.08, 5);
@@ -258,13 +339,15 @@ function RangeChart({ chart }: { chart: RevealDetail["chart"] }) {
           <circle cx={x(chart.posterior.median)} cy={26} r={3} />
         </g>
       ) : null}
-      <line
-        className={styles.truthMark}
-        x1={x(chart.truth)}
-        x2={x(chart.truth)}
-        y1={4}
-        y2={38}
-      />
+      {chart.truth !== null ? (
+        <line
+          className={styles.truthMark}
+          x1={x(chart.truth)}
+          x2={x(chart.truth)}
+          y1={4}
+          y2={38}
+        />
+      ) : null}
     </svg>
   );
 }

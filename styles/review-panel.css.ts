@@ -4,6 +4,7 @@ import { vars } from "./theme.css";
 const statusColor = createVar();
 
 export const panel = style({
+  alignItems: "flex-start",
   background: vars.color.paper,
   border: `1px solid ${vars.color.paperEdge}`,
   // Green for a card placed right, red for a misplaced one.
@@ -13,19 +14,58 @@ export const panel = style({
   display: "flex",
   flex: "0 0 auto",
   gap: "1.75rem",
-  // Up close to the card row (which keeps padding below its cards).
-  margin: `-2.5rem auto ${vars.space.xl}`,
   maxWidth: "72rem",
   padding: "1rem 1.25rem 1.125rem",
-  position: "relative",
   width: `calc(100% - 2 * ${vars.space.xl})`,
-  // Room for the lower half of the tallest picture (24rem).
-  minHeight: "13.5rem",
-  // Above the card row, so the picture can rise over it.
+});
+
+/** Final screen: in the page, up close under the card row. */
+export const below = style({
+  // Close under the row, below the cards' sticky notes.
+  margin: `-1rem auto ${vars.space.xl}`,
+  position: "relative",
   zIndex: 6,
 });
 
+/**
+ * During play, a placed card's panel: hangs below the card row (the bottom
+ * of the board), outside the fixed layout, and the board scrolls to it.
+ */
+export const hanging = style({
+  boxShadow: "0 0.75rem 2.5rem rgba(0, 0, 0, 0.18)",
+  left: 0,
+  marginLeft: "auto",
+  marginRight: "auto",
+  position: "absolute",
+  right: 0,
+  top: "calc(100% + 0.5rem)",
+  zIndex: 20,
+});
+
+/** The next card's panel: floating just above the card row. */
+export const above = style({
+  bottom: "0.75rem",
+  boxShadow: "0 0.75rem 2.5rem rgba(0, 0, 0, 0.22)",
+  left: 0,
+  marginLeft: "auto",
+  marginRight: "auto",
+  position: "absolute",
+  right: 0,
+  zIndex: 20,
+});
+
+/** Anchors an "above" panel to the top of the card row. */
+export const aboveAnchor = style({
+  flex: "0 0 auto",
+  height: 0,
+  position: "relative",
+  width: "100%",
+  zIndex: 20,
+});
+
 export const correct = style({ vars: { [statusColor]: vars.color.truth } });
+/** The card not yet placed: no verdict, so an ink rule. */
+export const unplaced = style({ vars: { [statusColor]: vars.color.ink } });
 export const incorrect = style({ vars: { [statusColor]: vars.color.miss } });
 
 export const close = style({
@@ -47,29 +87,26 @@ export const main = style({
   minWidth: 0,
 });
 
-/** The picture, centred on the panel; half of it rises over the card row. */
+/** The picture, large and tilted, in the middle of the panel. */
 export const photoColumn = style({
-  alignItems: "flex-start",
-  alignSelf: "flex-start",
+  alignSelf: "center",
   display: "flex",
-  flex: "0 0 24rem",
-  // No height of its own: the picture overflows, half above the panel (over
-  // the card row) and half into it, so the panel is only as tall as its text.
-  height: 0,
+  flex: "0 1 22rem",
   justifyContent: "center",
+  minWidth: 0,
 });
 
 export const photo = style({
   background: vars.color.photoMount,
   border: `0.4375rem solid ${vars.color.photoMount}`,
-  boxShadow: `0 0 0 0.5px ${vars.color.paperRule}, 0 0.5rem 1.5rem rgba(0, 0, 0, 0.28)`,
+  boxShadow: `0 0 0 0.5px ${vars.color.paperRule}, 0 0.375rem 1rem rgba(0, 0, 0, 0.2)`,
   boxSizing: "border-box",
   display: "block",
   height: "auto",
-  maxHeight: "24rem",
+  maxHeight: "17rem",
   maxWidth: "100%",
   objectFit: "contain",
-  transform: "translateY(-50%) rotate(-1.6deg)",
+  transform: "rotate(-1.6deg)",
   width: "auto",
 });
 
@@ -120,6 +157,8 @@ export const dateLabel = style({
 
 const dateValue = style({ fontSize: "1.375rem", lineHeight: 1.25 });
 export const actual = style([dateValue, { color: vars.color.truth }]);
+/** The true year while it's hidden: a plain "?". */
+export const actualHidden = style([dateValue, { color: vars.color.inkMuted }]);
 export const prior = style([dateValue, { color: vars.color.prior }]);
 export const posterior = style([dateValue, { color: vars.color.ink }]);
 
@@ -159,6 +198,14 @@ export const posteriorMark = style({
 export const truthMark = style({
   stroke: vars.color.truth,
   strokeWidth: 2,
+});
+
+export const hiddenNote = style({
+  color: vars.color.inkMuted,
+  fontFamily: vars.font.serif,
+  fontSize: "0.875rem",
+  fontStyle: "italic",
+  margin: "0.625rem 0 0",
 });
 
 export const fact = style({

@@ -125,7 +125,7 @@ export default function TutorialCoach(props: Props) {
       </button>
     );
   } else if (step === "curve") {
-    title = "The blue curve is your prior";
+    title = "The orange curve is your prior";
     body = (
       <>
         <p className={styles.text}>

@@ -12,8 +12,9 @@ export const lostColor = createVar();
 
 export const panel = style({
   vars: {
-    [mixColor]: "#2a78d6",
-    [priorColor]: "#2a78d6",
+    // The prior is orange everywhere (see the theme's prior colour).
+    [mixColor]: vars.color.prior,
+    [priorColor]: vars.color.prior,
     [truthColor]: vars.color.success,
     [lostColor]: "#d9412f",
   },
@@ -29,8 +30,6 @@ export const panel = style({
   zIndex: 3,
   ...darkMode({
     vars: {
-      [mixColor]: "#3987e5",
-      [priorColor]: "#3987e5",
       [lostColor]: "#e8604f",
     },
   }),
@@ -149,7 +148,7 @@ export const swatch = style({
   width: "0.875rem",
 });
 
-/** Posteriors after each placement: prior blue (oldest) to dark (newest). */
+/** Posteriors after each placement: prior orange (oldest) to dark (newest). */
 export const historySwatch = style([
   lineSwatch,
   {

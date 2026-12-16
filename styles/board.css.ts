@@ -109,7 +109,7 @@ export const bottomRevealed = style({
   paddingBottom: vars.space.lg,
 });
 
-// Index cards on the final screen: one height across the row, so their
-// year and bits lines align.
-globalStyle(`${bottomRevealed} ${playedItems}`, { alignItems: "stretch" });
-globalStyle(`${bottomRevealed} ${playedItemSlot} > *`, { display: "flex" });
+// Index cards (during play and at the end): one height across the row, so
+// their year and bits lines align.
+globalStyle(`${bottom} ${playedItems}`, { alignItems: "stretch" });
+globalStyle(`${bottom} ${playedItemSlot} > *`, { display: "flex" });

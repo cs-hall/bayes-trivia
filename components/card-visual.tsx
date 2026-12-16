@@ -85,16 +85,16 @@ export default function CardVisual(props: Props) {
   );
   const hiddenDates = useHiddenDates();
   const datesHidden = !hiddenDates.revealed;
+  // Placed cards of a hidden-date game are index cards, during play (true
+  // year and bits hidden) and at the end.
   const revealDetail =
-    hiddenDates.revealed && "played" in item
-      ? (hiddenDates.revealDetails?.[item.id] ?? null)
-      : null;
+    "played" in item ? (hiddenDates.revealDetails?.[item.id] ?? null) : null;
   const yearLabel = datesHidden
     ? (hiddenDates.labels[item.id] ?? "?")
     : item.year < 0
       ? `${Math.abs(item.year)} BCE`
       : String(item.year);
-  // Final screen: an index card with the year, prior, posterior and bits.
+  // An index card with the year, prior, posterior and bits.
   if (revealDetail && "played" in item) {
     return (
       <IndexCard

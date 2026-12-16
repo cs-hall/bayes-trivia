@@ -1179,7 +1179,7 @@ export default function BayesPanel(props: Props) {
                       ? `${focusedTitle.slice(0, 27)}…`
                       : focusedTitle;
                   const history = historyCurves;
-                  // At the end: prior (blue) → each update → final (dark),
+                  // At the end: prior (orange) → each update → final (dark),
                   // all on one density scale. Otherwise just the posterior.
                   const steps = history?.steps ?? [curve];
                   const peak = history?.peak;
@@ -1286,7 +1286,7 @@ export default function BayesPanel(props: Props) {
                 d={priorCurve}
                 fill="none"
                 // Faded while a placed card's history is shown, so its own
-                // prior (also blue) is the one that stands out.
+                // prior (also orange) is the one that stands out.
                 opacity={historyCurves ? 0.2 : 1}
                 stroke={styles.priorColor}
                 strokeWidth={priorFocused ? 3.5 : 2}
