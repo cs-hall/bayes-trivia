@@ -13,11 +13,16 @@ export const panel = style({
   display: "flex",
   flex: "0 0 auto",
   gap: "1.75rem",
-  margin: `0 auto ${vars.space.xl}`,
-  maxWidth: "52rem",
+  // Up close to the card row (which keeps padding below its cards).
+  margin: `-2.5rem auto ${vars.space.xl}`,
+  maxWidth: "72rem",
   padding: "1rem 1.25rem 1.125rem",
   position: "relative",
   width: `calc(100% - 2 * ${vars.space.xl})`,
+  // Room for the lower half of the tallest picture (24rem).
+  minHeight: "13.5rem",
+  // Above the card row, so the picture can rise over it.
+  zIndex: 6,
 });
 
 export const correct = style({ vars: { [statusColor]: vars.color.truth } });
@@ -38,8 +43,34 @@ export const close = style({
 });
 
 export const main = style({
-  flex: "1 1 26rem",
+  flex: "1 1 22rem",
   minWidth: 0,
+});
+
+/** The picture, centred on the panel; half of it rises over the card row. */
+export const photoColumn = style({
+  alignItems: "flex-start",
+  alignSelf: "flex-start",
+  display: "flex",
+  flex: "0 0 24rem",
+  // No height of its own: the picture overflows, half above the panel (over
+  // the card row) and half into it, so the panel is only as tall as its text.
+  height: 0,
+  justifyContent: "center",
+});
+
+export const photo = style({
+  background: vars.color.photoMount,
+  border: `0.4375rem solid ${vars.color.photoMount}`,
+  boxShadow: `0 0 0 0.5px ${vars.color.paperRule}, 0 0.5rem 1.5rem rgba(0, 0, 0, 0.28)`,
+  boxSizing: "border-box",
+  display: "block",
+  height: "auto",
+  maxHeight: "24rem",
+  maxWidth: "100%",
+  objectFit: "contain",
+  transform: "translateY(-50%) rotate(-1.6deg)",
+  width: "auto",
 });
 
 export const heading = style({
@@ -170,8 +201,9 @@ export const ledgerRow = style({
   alignItems: "baseline",
   display: "grid",
   gap: "0.75rem",
-  gridTemplateColumns: "1fr auto 4rem",
+  gridTemplateColumns: "1fr auto 3.5rem",
   padding: "0.3125rem 0.5rem",
+  whiteSpace: "nowrap",
   selectors: {
     "&:nth-of-type(even)": { background: vars.color.ledgerBand },
   },

@@ -15,6 +15,7 @@ export const card = style({
   display: "flex",
   flex: "1 1 auto",
   flexDirection: "column",
+  position: "relative",
   // A little wider than a playing card: the title and years need the room.
   width: `calc(${vars.size.cardWidth} + 2.5rem)`,
   userSelect: "none",
@@ -35,13 +36,18 @@ export const header = style({
   padding: "0.3125rem 0.625rem",
 });
 
-export const verdict = style({
-  color: statusColor,
+export const category = style({
+  color: vars.color.inkMuted,
+  overflow: "hidden",
+  textOverflow: "ellipsis",
   textTransform: "uppercase",
+  whiteSpace: "nowrap",
 });
 
 export const number = style({
   color: vars.color.inkMuted,
+  flex: "none",
+  marginLeft: "0.5rem",
   fontVariantNumeric: "tabular-nums",
 });
 
@@ -142,3 +148,30 @@ globalStyle(`${card}${focusedCard}`, {
   borderRadius: 0,
   boxShadow: `0 0 0 3px ${vars.color.ink}`,
 });
+
+/** Best / worst prior (top edge) and learning (bottom edge). */
+export const badge = style({
+  borderRadius: vars.radius.pill,
+  // Paper-coloured text: light on the deep green/red in light mode, dark on
+  // the paler green/red in dark mode.
+  color: vars.color.paper,
+  fontFamily: vars.font.body,
+  fontSize: vars.fontSize.xs,
+  fontWeight: vars.fontWeight.semibold,
+  left: "50%",
+  lineHeight: 1,
+  padding: `${vars.space.xxs} ${vars.space.sm}`,
+  pointerEvents: "none",
+  position: "absolute",
+  whiteSpace: "nowrap",
+  zIndex: 2,
+});
+
+export const topBadge = style({ top: 0, transform: "translate(-50%, -60%)" });
+export const bottomBadge = style({
+  bottom: 0,
+  // Mostly below the card, clear of the bits figures.
+  transform: "translate(-50%, 80%)",
+});
+export const bestBadge = style({ background: vars.color.truth });
+export const worstBadge = style({ background: vars.color.miss });

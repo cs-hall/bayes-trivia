@@ -1,7 +1,10 @@
 import classNames from "classnames";
+import React from "react";
 import { formatBitsCompact } from "../lib/bits-score";
 import { Rank, RevealDetail } from "../lib/hidden-dates-context";
+import { createWikimediaImageCandidates } from "../lib/image";
 import { formatRank } from "../lib/rank";
+import { useCardImage } from "../lib/use-card-image";
 import { PlayedCard } from "../types/cards";
 import { formatYear } from "./index-card";
 import * as styles from "../styles/review-panel.css";
@@ -15,10 +18,20 @@ interface Props {
 /**
  * Opens under the card row on the final screen when a card is tapped: the
  * true year beside the prior and posterior, a range chart of the three, the
- * card's blurb and links, and a ledger of its bits with each one's rank
- * among the game's cards.
+ * card's blurb and links, a ledger of its bits with each one's rank among
+ * the game's cards, and between them the card's picture, large and tilted,
+ * rising over the card row.
  */
 export default function ReviewPanel({ card, detail, onClose }: Props) {
+  const imageCandidates = React.useMemo(
+    () =>
+      createWikimediaImageCandidates({
+        image: card.image,
+        imageRepo: card.imageRepo,
+      }),
+    [card.image, card.imageRepo],
+  );
+  const { imageSrc } = useCardImage(imageCandidates);
   const bits = (value: null | number, signed = false) =>
     value === null
       ? "–"
@@ -129,6 +142,18 @@ export default function ReviewPanel({ card, detail, onClose }: Props) {
             ) : null}
           </span>
         </p>
+      </div>
+      <div className={styles.photoColumn}>
+        {imageSrc ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            alt=""
+            className={styles.photo}
+            crossOrigin="anonymous"
+            draggable={false}
+            src={imageSrc}
+          />
+        ) : null}
       </div>
       <div className={styles.ledger}>
         <div className={styles.ledgerHead}>

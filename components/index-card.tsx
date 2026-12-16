@@ -1,5 +1,6 @@
 import classNames from "classnames";
 import { formatBitsCompact } from "../lib/bits-score";
+import { getDeckTitle } from "../lib/categories";
 import { RevealDetail } from "../lib/hidden-dates-context";
 import { PlayedCard } from "../types/cards";
 import * as styles from "../styles/index-card.css";
@@ -19,9 +20,10 @@ export function formatYear(year: number): string {
 
 /**
  * A played card on the final screen, as a library index card: a header with
- * the verdict and the order it was dealt, the title, the picture tipped in at
+ * its category and the order it was dealt, the title, the picture tipped in at
  * a slight angle, then the true year with the prior → posterior years, and a
- * strip with the bits. Tapping opens the full numbers in a panel below the
+ * strip with the bits. Badges on the top and bottom edges mark the best and
+ * worst prior and learning. Tapping opens the full numbers in a panel below the
  * row (see ReviewPanel).
  */
 export default function IndexCard({
@@ -46,9 +48,20 @@ export default function IndexCard({
       onClick={onClick}
       style={style}
     >
+      {detail.rank ? (
+        <span
+          className={classNames(
+            styles.badge,
+            styles.topBadge,
+            detail.rank === "best" ? styles.bestBadge : styles.worstBadge,
+          )}
+        >
+          {detail.rank === "best" ? "Best prior" : "Worst prior"}
+        </span>
+      ) : null}
       <div className={styles.header}>
-        <span className={styles.verdict}>
-          {detail.correct ? "Placed right" : "Misplaced"}
+        <span className={styles.category}>
+          {getDeckTitle(item.deckId) ?? "Card"}
         </span>
         <span className={styles.number}>No. {detail.number}</span>
       </div>
@@ -99,6 +112,22 @@ export default function IndexCard({
           </span>
         </div>
       </div>
+      {detail.learning ? (
+        <span
+          className={classNames(
+            styles.badge,
+            styles.bottomBadge,
+            detail.learning === "best" ? styles.bestBadge : styles.worstBadge,
+          )}
+          title={
+            detail.learning === "best"
+              ? "The placements moved this card closest to its true year, relative to your prior"
+              : "The placements moved this card furthest from its true year, relative to your prior"
+          }
+        >
+          {detail.learning === "best" ? "Best learning" : "Worst learning"}
+        </span>
+      ) : null}
     </div>
   );
 }
