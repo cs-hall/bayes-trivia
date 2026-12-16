@@ -17,13 +17,16 @@ export const wrapper = style({
 export const list = style({
   display: "flex",
   justifyContent: "center",
-  padding: `${vars.space.xl} ${vars.space.md} ${vars.space["3xl"]}`,
+  // Tight: the deck sits above the timeline chart, and the card row below
+  // the chart needs the height.
+  padding: `${vars.space.sm} ${vars.space.md} ${vars.space.sm}`,
 });
 
+// Sized for the index-card face (see item-card.css.ts indexDeckCard).
 export const stack = style({
-  height: vars.size.cardHeight,
+  height: `calc(${vars.size.cardHeight} + 3.5rem)`,
   position: "relative",
-  width: vars.size.deckStackWidth,
+  width: `calc(${vars.size.cardWidth} + 3.75rem)`,
 });
 
 export const stackBase = style({
@@ -43,7 +46,7 @@ export const topCardSlot = style([
 ]);
 
 export const topCardAnchor = style({
-  height: vars.size.cardHeight,
+  height: `calc(${vars.size.cardHeight} + 3.5rem)`,
   position: "relative",
-  width: vars.size.cardWidth,
+  width: `calc(${vars.size.cardWidth} + 2.5rem)`,
 });

@@ -83,6 +83,29 @@ export const back = style([
   },
 ]);
 
+/**
+ * The card about to be placed, as an index card like those in the row (see
+ * index-card.css.ts), on the face of a card that still flips: sized like an
+ * index card, square-cornered, paper with an ink top rule.
+ */
+export const indexDeckCard = style({
+  height: `calc(${vars.size.cardHeight} + 3.5rem)`,
+  width: `calc(${vars.size.cardWidth} + 2.5rem)`,
+});
+
+export const indexFace = style({
+  background: vars.color.paper,
+  border: `1px solid ${vars.color.paperEdge}`,
+  borderRadius: 0,
+  borderTop: `0.3125rem solid ${vars.color.ink}`,
+  color: vars.color.ink,
+  overflow: "hidden",
+});
+
+globalStyle(`${indexDeckCard} ${cardFaces}, ${indexDeckCard} ${back}`, {
+  borderRadius: 0,
+});
+
 export const cardContent = style({
   display: "flex",
   flexDirection: "column",

@@ -7,7 +7,7 @@ import { useCardImage } from "../lib/use-card-image";
 import { useCardTheme } from "../lib/use-card-theme";
 import { PlayedCard } from "../types/cards";
 import { PreparedCard } from "../types/game";
-import IndexCard from "./index-card";
+import IndexCard, { IndexCardBody } from "./index-card";
 import * as styles from "../styles/item-card.css";
 
 type TransformValues = {
@@ -89,6 +89,9 @@ export default function CardVisual(props: Props) {
   // year and bits hidden) and at the end.
   const revealDetail =
     "played" in item ? (hiddenDates.revealDetails?.[item.id] ?? null) : null;
+  // The card about to be placed: an index card face, on a card that flips.
+  const deckDetail =
+    "played" in item ? null : (hiddenDates.deckDetails?.[item.id] ?? null);
   const yearLabel = datesHidden
     ? (hiddenDates.labels[item.id] ?? "?")
     : item.year < 0
@@ -118,6 +121,7 @@ export default function CardVisual(props: Props) {
         [styles.deckCard]: surface === "deck",
         [styles.played]: "played" in item,
         [styles.flipped]: flipped,
+        [styles.indexDeckCard]: deckDetail !== null,
       })}
       onClick={onClick}
       style={{
@@ -135,36 +139,48 @@ export default function CardVisual(props: Props) {
           style={{ transformStyle: "preserve-3d" }}
         >
           <div
-            className={styles.front}
+            className={classNames(styles.front, {
+              [styles.indexFace]: deckDetail !== null,
+            })}
             style={{ pointerEvents: flipped ? "none" : "auto" }}
           >
-            <div className={styles.cardContent}>
-              <div className={styles.top}>
-                <div className={styles.label}>{item.title}</div>
-                <div className={styles.description}>{item.subtitle ?? ""}</div>
-              </div>
-              <div className={styles.image}>
-                {imageSrc ? (
-                  <div className={styles.imageFrame}>
-                    <div className={styles.imageInner}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img
-                        alt=""
-                        className={styles.imageForeground}
-                        crossOrigin="anonymous"
-                        decoding="sync"
-                        draggable={false}
-                        loading="eager"
-                        onContextMenu={(event) => {
-                          event.preventDefault();
-                        }}
-                        src={imageSrc}
-                      />
-                    </div>
+            {deckDetail ? (
+              <IndexCardBody
+                detail={deckDetail}
+                imageSrc={imageSrc}
+                item={item}
+              />
+            ) : (
+              <div className={styles.cardContent}>
+                <div className={styles.top}>
+                  <div className={styles.label}>{item.title}</div>
+                  <div className={styles.description}>
+                    {item.subtitle ?? ""}
                   </div>
-                ) : null}
+                </div>
+                <div className={styles.image}>
+                  {imageSrc ? (
+                    <div className={styles.imageFrame}>
+                      <div className={styles.imageInner}>
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img
+                          alt=""
+                          className={styles.imageForeground}
+                          crossOrigin="anonymous"
+                          decoding="sync"
+                          draggable={false}
+                          loading="eager"
+                          onContextMenu={(event) => {
+                            event.preventDefault();
+                          }}
+                          src={imageSrc}
+                        />
+                      </div>
+                    </div>
+                  ) : null}
+                </div>
               </div>
-            </div>
+            )}
           </div>
           <div
             className={classNames(styles.back, {

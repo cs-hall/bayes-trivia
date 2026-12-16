@@ -79,16 +79,20 @@ export const wrapperWithOdds = style({
   },
 });
 
+// The top (lives and deck, or the game review) sits above the timeline
+// chart and takes only the height it needs; the card row below the chart
+// gets the rest.
 export const topWithOdds = style({
-  flex: "1 1 0",
+  flex: "0 0 auto",
   gap: vars.space.sm,
   paddingTop: vars.space.sm,
 });
 
 export const bottomWithOdds = style({
   flex: "1 1 0",
-  // Room above the card row for the bent year axis and its labels.
-  paddingTop: "1.75rem",
+  // Room between the chart's axis and the card row for the lines joining
+  // them to bend, and for the row's bent year axis and its labels.
+  paddingTop: "3.5rem",
 });
 
 /**

@@ -58,8 +58,13 @@ export interface HiddenDatesValue {
   labels: Record<string, string>;
   /** Tap on a placed card: toggles its focus. */
   onCardTap?: (id: string) => void;
-  /** Per-card estimates for the final screen (card id → detail). */
+  /** Per-card details for the placed cards' index cards (card id → detail). */
   revealDetails?: Record<string, RevealDetail>;
+  /**
+   * The same for the cards in the deck (the one about to be placed and the
+   * one under it), drawn as index cards too.
+   */
+  deckDetails?: Record<string, RevealDetail>;
   /** True once the game is over: real years and card backs are shown. */
   revealed: boolean;
 }
