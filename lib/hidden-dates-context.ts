@@ -9,12 +9,18 @@ export interface Rank {
   tied: boolean;
 }
 
-/** Shown on a card's index card and in its panel on the final screen. */
+/**
+ * Shown on a card's index card and in its panel. During play the true year
+ * and everything worked out from it (bits, ranks, badges) is unknown:
+ * `hidden` is true and those fields are null.
+ */
 export interface RevealDetail {
+  /** True during play: the true year and the bits are still hidden. */
+  hidden: boolean;
   /** Order the card was dealt in, from 1. */
   number: number;
-  /** Placed in the right slot. */
-  correct: boolean;
+  /** Placed in the right slot; null for the card not yet placed. */
+  correct: boolean | null;
   /**
    * Slots between where a misplaced card was dropped and where it belongs;
    * missing on games saved before this was recorded.
@@ -22,7 +28,7 @@ export interface RevealDetail {
   placementOffset?: number;
   /** Numbers for the panel's range chart. */
   chart: {
-    truth: number;
+    truth: number | null;
     prior: { mu: number; sigma: number } | null;
     posterior: { median: number; sd: number } | null;
   };

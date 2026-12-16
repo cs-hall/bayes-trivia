@@ -56,7 +56,9 @@ export const itemSlot = style({
 export const hiddenCardPlaceholder = style({
   height: vars.size.cardHeight,
   pointerEvents: "none",
-  width: vars.size.cardWidth,
+  // As wide as an index card (see index-card.css.ts), so the row doesn't
+  // shift when the landing card takes its place.
+  width: `calc(${vars.size.cardWidth} + 2.5rem)`,
 });
 
 export const previewGap = style({

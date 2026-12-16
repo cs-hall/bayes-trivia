@@ -22,8 +22,9 @@ export function formatYear(year: number): string {
  * A played card on the final screen, as a library index card: a header with
  * its category and the order it was dealt, the title, the picture tipped in at
  * a slight angle, then the true year with the prior → posterior years, and a
- * strip with the bits. Badges on the top and bottom edges mark the best and
- * worst prior and learning. Tapping opens the full numbers in a panel below the
+ * strip with the bits. Sticky notes on the bottom edge mark the best and
+ * worst prior (left) and learning (right). During play the true year and the
+ * bits show as "?". Tapping opens the full numbers in a panel below the
  * row (see ReviewPanel).
  */
 export default function IndexCard({
@@ -34,9 +35,10 @@ export default function IndexCard({
   onClick,
   style,
 }: Props) {
+  const { hidden } = detail;
   const bits = (value: null | number) =>
-    value === null ? "–" : formatBitsCompact(value);
-  const gain = detail.learningBits;
+    hidden ? "?" : value === null ? "–" : formatBitsCompact(value);
+  const gain = hidden ? null : detail.learningBits;
 
   return (
     <div
@@ -48,17 +50,6 @@ export default function IndexCard({
       onClick={onClick}
       style={style}
     >
-      {detail.rank ? (
-        <span
-          className={classNames(
-            styles.badge,
-            styles.topBadge,
-            detail.rank === "best" ? styles.bestBadge : styles.worstBadge,
-          )}
-        >
-          {detail.rank === "best" ? "Best prior" : "Worst prior"}
-        </span>
-      ) : null}
       <div className={styles.header}>
         <span className={styles.category}>
           {getDeckTitle(item.deckId) ?? "Card"}
@@ -87,7 +78,9 @@ export default function IndexCard({
       ) : null}
       <div className={styles.readout}>
         <div className={styles.years}>
-          <span className={styles.actual}>{formatYear(item.year)}</span>
+          <span className={styles.actual}>
+            {hidden ? "?" : formatYear(item.year)}
+          </span>
           {detail.prior || detail.posterior ? (
             <span className={styles.priorPosterior}>
               {detail.prior?.year ?? "–"} → {detail.posterior?.year ?? "–"}
@@ -112,12 +105,23 @@ export default function IndexCard({
           </span>
         </div>
       </div>
+      {detail.rank ? (
+        <span
+          className={classNames(
+            styles.note,
+            styles.priorNote,
+            detail.rank === "best" ? styles.bestNote : styles.worstNote,
+          )}
+        >
+          {detail.rank === "best" ? "Best prior" : "Worst prior"}
+        </span>
+      ) : null}
       {detail.learning ? (
         <span
           className={classNames(
-            styles.badge,
-            styles.bottomBadge,
-            detail.learning === "best" ? styles.bestBadge : styles.worstBadge,
+            styles.note,
+            styles.learningNote,
+            detail.learning === "best" ? styles.bestNote : styles.worstNote,
           )}
           title={
             detail.learning === "best"
