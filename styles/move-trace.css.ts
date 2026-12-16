@@ -1,7 +1,8 @@
 import { style } from "@vanilla-extract/css";
+import { vars } from "./theme.css";
 
-/** A clear red, stronger than the card's muted incorrect colour. */
-const red = "#d2392c";
+/** The same red as a misplaced card's top rule. */
+const red = vars.color.miss;
 
 export const overlay = style({
   left: 0,

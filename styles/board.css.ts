@@ -1,4 +1,8 @@
-import { style } from "@vanilla-extract/css";
+import { globalStyle, style } from "@vanilla-extract/css";
+import {
+  items as playedItems,
+  itemSlot as playedItemSlot,
+} from "./played-item-list.css";
 import { vars } from "./theme.css";
 
 export const wrapper = style({
@@ -33,6 +37,11 @@ export const topGameOver = style({
 export const statusArea = style({
   position: "relative",
   width: `min(100%, ${vars.size.boardStatusWidth})`,
+});
+
+/** Game over: room for the review card's score and ledger side by side. */
+export const statusAreaGameOver = style({
+  width: `min(100%, ${vars.size.contentWidthWide})`,
 });
 
 export const statusLayer = style({
@@ -97,8 +106,10 @@ export const topRevealed = style({
 
 export const bottomRevealed = style({
   flex: "0 0 auto",
-  // Room for the card row plus the year, the prior/posterior grid under it,
-  // and a "Best / Worst learning" tag.
-  minHeight: `calc(${vars.size.cardHeight} + 12rem)`,
   paddingBottom: vars.space.lg,
 });
+
+// Index cards on the final screen: one height across the row, so their
+// year and bits lines align.
+globalStyle(`${bottomRevealed} ${playedItems}`, { alignItems: "stretch" });
+globalStyle(`${bottomRevealed} ${playedItemSlot} > *`, { display: "flex" });

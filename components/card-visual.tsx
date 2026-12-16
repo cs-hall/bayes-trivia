@@ -7,7 +7,7 @@ import { useCardImage } from "../lib/use-card-image";
 import { useCardTheme } from "../lib/use-card-theme";
 import { PlayedCard } from "../types/cards";
 import { PreparedCard } from "../types/game";
-import RevealGrid from "./reveal-grid";
+import IndexCard from "./index-card";
 import * as styles from "../styles/item-card.css";
 
 type TransformValues = {
@@ -94,6 +94,20 @@ export default function CardVisual(props: Props) {
     : item.year < 0
       ? `${Math.abs(item.year)} BCE`
       : String(item.year);
+  // Final screen: an index card with the year, prior, posterior and bits.
+  if (revealDetail && "played" in item) {
+    return (
+      <IndexCard
+        className={className}
+        detail={revealDetail}
+        imageSrc={imageSrc}
+        item={item}
+        onClick={onClick}
+        style={style}
+      />
+    );
+  }
+
   const effectiveAnimateTransform = animateTransform ?? {
     rotateY: flipped ? 180 : 0,
   };
@@ -104,8 +118,6 @@ export default function CardVisual(props: Props) {
         [styles.deckCard]: surface === "deck",
         [styles.played]: "played" in item,
         [styles.flipped]: flipped,
-        [styles.bestPriorCard]: revealDetail?.rank === "best",
-        [styles.worstPriorCard]: revealDetail?.rank === "worst",
       })}
       onClick={onClick}
       style={{
@@ -113,17 +125,6 @@ export default function CardVisual(props: Props) {
         ...style,
       }}
     >
-      {revealDetail?.rank ? (
-        <span
-          className={
-            revealDetail.rank === "best"
-              ? styles.bestPriorTag
-              : styles.worstPriorTag
-          }
-        >
-          {revealDetail.rank === "best" ? "Best prior" : "Worst prior"}
-        </span>
-      ) : null}
       <div className={styles.cardScene}>
         <motion.div
           animate={effectiveAnimateTransform}
@@ -228,40 +229,6 @@ export default function CardVisual(props: Props) {
                 <span>{yearLabel}</span>
               </motion.div>
             </div>
-            {/* Outside the pill's 3D layer, so its small text stays sharp. */}
-            {revealDetail ? (
-              <div className={styles.revealDetail}>
-                <div
-                  className={
-                    revealDetail.learning === "best"
-                      ? styles.bestLearningYears
-                      : revealDetail.learning === "worst"
-                        ? styles.worstLearningYears
-                        : styles.revealYears
-                  }
-                >
-                  <RevealGrid detail={revealDetail} />
-                </div>
-                {revealDetail.learning ? (
-                  <span
-                    className={
-                      revealDetail.learning === "best"
-                        ? styles.bestLearningTag
-                        : styles.worstLearningTag
-                    }
-                    title={
-                      revealDetail.learning === "best"
-                        ? "The placements moved this card closest to its true year, relative to your prior"
-                        : "The placements moved this card furthest from its true year, relative to your prior"
-                    }
-                  >
-                    {revealDetail.learning === "best"
-                      ? "Best learning"
-                      : "Worst learning"}
-                  </span>
-                ) : null}
-              </div>
-            ) : null}
           </>
         ) : null}
       </div>

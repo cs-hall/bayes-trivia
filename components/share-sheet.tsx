@@ -43,7 +43,11 @@ export default function ShareSheet(props: Props) {
         <div aria-label="Share" className={styles.sheet} role="dialog">
           <pre className={styles.preview}>{text}</pre>
           <button
-            className={classNames(buttonStyles.button, styles.copyButton)}
+            className={classNames(
+              buttonStyles.button,
+              buttonStyles.stamp,
+              styles.copyButton,
+            )}
             onClick={copy}
             type="button"
           >

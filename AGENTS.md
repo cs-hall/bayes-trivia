@@ -10,6 +10,13 @@ Wikitrivia is a year-based timeline game backed by Wikimedia data.
 - Lint/typecheck: `bun run lint`.
 - Format: `bun run format`.
 
+## Design
+
+- Design for desktop and laptop screens first. Small screens are not a
+  priority for now and may later need a different layout altogether, so
+  don't compromise the desktop design to fit phones.
+- Open work items live in `TODO.md`.
+
 ## Content
 
 - Source queries live in `content/queries/<query-id>/`.

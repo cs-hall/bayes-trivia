@@ -8,11 +8,11 @@ export const wrapper = style({
   width: "100%",
 });
 
-/** The pill holding the text to copy. */
+/** The text to copy, as a slip of paper in the index-card style. */
 export const sheet = style({
-  background: vars.color.surface,
-  border: `${vars.size.borderWidth} solid ${vars.color.border}`,
-  borderRadius: "1rem",
+  background: vars.color.paper,
+  border: `1px solid ${vars.color.paperEdge}`,
+  borderRadius: 0,
   boxShadow: "0 0.25rem 1rem rgba(0, 0, 0, 0.12)",
   display: "flex",
   flexDirection: "column",
@@ -21,9 +21,9 @@ export const sheet = style({
 });
 
 export const preview = style({
-  color: vars.color.text,
-  fontFamily: vars.font.body,
-  fontSize: vars.fontSize.sm,
+  color: vars.color.ink,
+  fontFamily: vars.font.ledger,
+  fontSize: "0.875rem",
   lineHeight: 1.45,
   margin: 0,
   maxHeight: "40vh",

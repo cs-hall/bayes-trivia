@@ -6,7 +6,7 @@ export const summary = style({
   display: "flex",
   flexDirection: "column",
   gap: vars.space.lg,
-  width: `min(100%, ${vars.size.contentWidth})`,
+  width: `min(100%, ${vars.size.contentWidthWide})`,
 });
 
 export const dailyLabel = style([
@@ -16,7 +16,15 @@ export const dailyLabel = style([
   },
 ]);
 
-export const metaText = sectionLabel;
+/** "Next in 9h 17m" under the Share button. */
+export const metaText = style({
+  color: vars.color.inkMuted,
+  fontFamily: vars.font.ledger,
+  fontSize: "0.875rem",
+  letterSpacing: "0.04em",
+  textAlign: "center",
+  textTransform: "uppercase",
+});
 
 export const score = style({
   width: "100%",

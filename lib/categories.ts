@@ -150,6 +150,11 @@ function createSelectionRoute(
   };
 }
 
+/** A deck's display title ("Battles"), for a card's deckId; null if unknown. */
+export function getDeckTitle(deckId: string): null | string {
+  return RUNTIME_DECK_MAP.get(deckId)?.title ?? null;
+}
+
 export function getCategoryDefinitions(): CategoryDefinition[] {
   return CATEGORY_DEFINITIONS;
 }
