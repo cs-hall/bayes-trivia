@@ -64,16 +64,6 @@ export const toggleOn = style([
   },
 ]);
 
-export const collapsedToggle = style([
-  toggle,
-  {
-    background: vars.color.surface,
-    margin: `${vars.space.sm} ${vars.space.sm} 0 auto`,
-    position: "relative",
-    zIndex: 3,
-  },
-]);
-
 export const guessRow = style({
   alignItems: "center",
   display: "flex",
@@ -105,7 +95,7 @@ export const strong = style({
 export const readout = style({
   display: "flex",
   flexDirection: "column",
-  fontSize: vars.fontSize.xs,
+  fontSize: "1.125rem",
   gap: vars.space.hairline,
   lineHeight: vars.lineHeight.snug,
 });
@@ -116,16 +106,16 @@ export const legend = style({
   columnGap: vars.space.md,
   display: "flex",
   flexWrap: "wrap",
-  fontSize: vars.fontSize.xs,
+  fontSize: "1.375rem",
   rowGap: vars.space.hairline,
 });
 
 const lineSwatch = style({
   display: "inline-block",
   height: 0,
-  marginRight: vars.space.xxs,
-  verticalAlign: "0.2rem",
-  width: "0.875rem",
+  marginRight: vars.space.xs,
+  verticalAlign: "0.35rem",
+  width: "1.75rem",
 });
 
 export const priorLineSwatch = style([
@@ -142,10 +132,10 @@ export const posteriorLineSwatch = style([
 export const swatch = style({
   borderRadius: "2px",
   display: "inline-block",
-  height: "0.625rem",
-  marginRight: vars.space.xxs,
+  height: "0.875rem",
+  marginRight: vars.space.xs,
   verticalAlign: "-0.05rem",
-  width: "0.875rem",
+  width: "1.25rem",
 });
 
 /** Posteriors after each placement: prior orange (oldest) to dark (newest). */
@@ -188,28 +178,34 @@ export const chartBox = style({
 
 export const zoomControls = style({
   display: "flex",
-  gap: vars.space.hairline,
+  gap: vars.space.xs,
   marginLeft: "auto",
 });
 
+/** Zoom out / in and Fit: paper buttons in the ledger face. */
 export const zoomButton = style({
   alignItems: "center",
-  background: vars.color.surface,
-  border: `${vars.size.borderWidth} solid ${vars.color.border}`,
-  borderRadius: vars.radius.pill,
-  color: vars.color.text,
+  background: vars.color.paper,
+  border: `1px solid ${vars.color.paperEdge}`,
+  borderRadius: "0.125rem",
+  color: vars.color.ink,
   cursor: "pointer",
   display: "inline-flex",
-  font: "inherit",
-  fontSize: vars.fontSize.xs,
-  height: "1.5rem",
+  fontFamily: vars.font.ledger,
+  fontSize: "1.75rem",
+  height: "3.25rem",
   justifyContent: "center",
   lineHeight: 1,
-  minWidth: "1.5rem",
-  opacity: 0.85,
-  padding: `0 ${vars.space.xs}`,
+  minWidth: "3.25rem",
+  padding: `0 ${vars.space.md}`,
+  selectors: {
+    "&:hover:not(:disabled)": { borderColor: vars.color.ink },
+  },
   ":disabled": { cursor: "default", opacity: 0.35 },
 });
+
+/** "Fit" is a word, not a symbol: a little smaller. */
+export const zoomFit = style({ fontSize: "1.125rem" });
 
 export const canvas = style({
   display: "block",

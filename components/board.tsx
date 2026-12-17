@@ -1228,25 +1228,9 @@ export default function Board(props: Props) {
     !openingDealInFlight &&
     openingDeal === null;
 
-  const [gapOddsOpen, setGapOddsOpen] = React.useState(true);
-  React.useEffect(() => {
-    try {
-      const stored = window.localStorage.getItem("gap-odds-panel-open");
-      if (stored !== null) setGapOddsOpen(stored === "1");
-    } catch {
-      // storage unavailable: keep default
-    }
-  }, []);
-  const handleGapOddsOpenChange = React.useCallback((open: boolean) => {
-    setGapOddsOpen(open);
-    try {
-      window.localStorage.setItem("gap-odds-panel-open", open ? "1" : "0");
-    } catch {
-      // ignore
-    }
-  }, []);
   const showPanel = showLives || revealed;
-  const gapOddsExpanded = showPanel && (gapOddsOpen || awaitingFirstCard);
+  // The Bayes panel is always shown (there's no Hide button).
+  const gapOddsExpanded = showPanel;
 
   return (
     <HiddenDatesContext.Provider value={contextValue}>
@@ -1434,12 +1418,10 @@ export default function Board(props: Props) {
                 setOpeningConfirmedId(state.next.id);
               else setPriorNudge((value) => value + 1);
             }}
-            onOpenChange={handleGapOddsOpenChange}
             onReveal={handleReveal}
             onSigmaTextChange={setPriorSigmaText}
             onYearTextChange={setPriorYearText}
             previous={previous}
-            open={gapOddsOpen || awaitingFirstCard}
             revealed={revealed}
             sigmaText={priorSigmaText}
             trueYears={revealed ? state.played.map((card) => card.year) : null}

@@ -18,7 +18,9 @@ import { vars } from "../styles/theme.css";
 const MARGIN_LEFT = 14;
 const MARGIN_RIGHT = 14;
 const CHART_HEIGHT = 104;
-const AXIS_HEIGHT = 14;
+/** Chart text (axis years, curve labels), in px. */
+const LABEL_FONT = 20;
+const AXIS_HEIGHT = LABEL_FONT + 10;
 const BOX_HEIGHT = CHART_HEIGHT + AXIS_HEIGHT + 4;
 /** A normal curve is e^-1/2 ≈ 61% of its peak height at ±1 SD. */
 const SD_HEIGHT = Math.exp(-0.5);
@@ -55,11 +57,9 @@ interface Props {
   latestIndex: number | null;
   nudge: number;
   onConfirmFirstCard: () => void;
-  onOpenChange: (open: boolean) => void;
   onReveal: () => void;
   onSigmaTextChange: (value: string) => void;
   onYearTextChange: (value: string) => void;
-  open: boolean;
   /** The board before the latest placement. */
   previous: null | PreviousBoard;
   revealed: boolean;
@@ -182,11 +182,9 @@ export default function BayesPanel(props: Props) {
     latestIndex,
     nudge,
     onConfirmFirstCard,
-    onOpenChange,
     onReveal,
     onSigmaTextChange,
     onYearTextChange,
-    open,
     previous,
     revealed,
     sigmaText,
@@ -358,18 +356,6 @@ export default function BayesPanel(props: Props) {
         : null;
     return { peak: maxOf(prior, ...steps), prior, steps };
   }, [focusedHistory, focusedPrior, board, xs]);
-
-  if (!open) {
-    return (
-      <button
-        className={styles.collapsedToggle}
-        onClick={() => onOpenChange(true)}
-        type="button"
-      >
-        Show Bayes panel
-      </button>
-    );
-  }
 
   const gapLabel = (g: number) => {
     if (!board) return "";
@@ -773,13 +759,6 @@ export default function BayesPanel(props: Props) {
               >
                 Best guess {showBestGuess ? "on" : "off"}
               </button>
-              <button
-                className={styles.toggle}
-                onClick={() => onOpenChange(false)}
-                type="button"
-              >
-                Hide
-              </button>
             </span>
           )}
         </div>
@@ -788,15 +767,6 @@ export default function BayesPanel(props: Props) {
           <span className={styles.strong}>
             Posterior median ○ → true year{" "}
             <span style={{ color: styles.truthColor }}>●</span>
-          </span>
-          <span className={styles.headerActions}>
-            <button
-              className={styles.toggle}
-              onClick={() => onOpenChange(false)}
-              type="button"
-            >
-              Hide
-            </button>
           </span>
         </div>
       )}
@@ -866,7 +836,7 @@ export default function BayesPanel(props: Props) {
             <div className={styles.zoomControls}>
               {zoomedView ? (
                 <button
-                  className={styles.zoomButton}
+                  className={`${styles.zoomButton} ${styles.zoomFit}`}
                   onClick={() => setZoom(null)}
                   title="Show the whole timeline"
                   type="button"
@@ -1168,10 +1138,13 @@ export default function BayesPanel(props: Props) {
                   const post = board.posteriors[focusedIndex];
                   const height = curveHeight * 0.85;
                   const x = toX(post.median);
+                  // Near an edge, align the (up to 28-character) label
+                  // inwards so it isn't cut off.
+                  const edge = LABEL_FONT * 8;
                   const anchor =
-                    x < MARGIN_LEFT + 70
+                    x < MARGIN_LEFT + edge
                       ? "start"
-                      : x > MARGIN_LEFT + plotWidth - 70
+                      : x > MARGIN_LEFT + plotWidth - edge
                         ? "end"
                         : "middle";
                   const title =
@@ -1256,18 +1229,18 @@ export default function BayesPanel(props: Props) {
                       />
                       <text
                         fill="currentColor"
-                        fontSize={10}
+                        fontSize={LABEL_FONT}
                         fontWeight={600}
                         textAnchor={anchor}
                         x={x}
-                        y={CHART_HEIGHT - height - 14}
+                        y={CHART_HEIGHT - height - (LABEL_FONT + 6)}
                       >
                         {title}
                       </text>
                       <text
                         fill="currentColor"
                         fillOpacity={0.75}
-                        fontSize={10}
+                        fontSize={LABEL_FONT}
                         textAnchor={anchor}
                         x={x}
                         y={CHART_HEIGHT - height - 3}
@@ -1353,7 +1326,7 @@ export default function BayesPanel(props: Props) {
                 ))}
                 <text
                   fill={styles.priorColor}
-                  fontSize={10}
+                  fontSize={LABEL_FONT}
                   fontWeight={600}
                   textAnchor="middle"
                   x={(priorControls.left + priorControls.right) / 2}
@@ -1380,7 +1353,7 @@ export default function BayesPanel(props: Props) {
                     />
                     <text
                       fill={styles.priorColor}
-                      fontSize={10}
+                      fontSize={LABEL_FONT}
                       fontWeight={600}
                       textAnchor={
                         priorControls.mean < MARGIN_LEFT + 30
@@ -1414,11 +1387,11 @@ export default function BayesPanel(props: Props) {
               <text
                 fill="currentColor"
                 fillOpacity={0.55}
-                fontSize={10}
+                fontSize={LABEL_FONT}
                 key={`x${year}`}
                 textAnchor="middle"
                 x={toX(year)}
-                y={BOX_HEIGHT - 3}
+                y={BOX_HEIGHT - 5}
               >
                 {formatYear(year)}
               </text>
