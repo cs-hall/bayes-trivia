@@ -29,6 +29,8 @@ interface Props {
 }
 
 const HIDDEN = "?";
+/** Width of the picture downloaded for the panel (a standard thumb size). */
+const PANEL_IMAGE_WIDTH = 500;
 
 /**
  * Opens when a card is tapped (one at a time): the true year beside the
@@ -74,16 +76,15 @@ export default function ReviewPanel({
   }, [card.id, placement, reduceMotion]);
   const imageCandidates = React.useMemo(
     () =>
-      createWikimediaImageCandidates({
-        image: card.image,
-        imageRepo: card.imageRepo,
-      }),
+      // Larger than the cards' thumbnails, so the picture is always at
+      // least as big as its region and only ever scaled down (sharp).
+      createWikimediaImageCandidates(
+        { image: card.image, imageRepo: card.imageRepo },
+        PANEL_IMAGE_WIDTH,
+      ),
     [card.image, card.imageRepo],
   );
   const { imageSrc } = useCardImage(imageCandidates);
-  // The picture's width ÷ height, once loaded: it's scaled to fill as much
-  // of its region as its shape allows.
-  const [photoRatio, setPhotoRatio] = React.useState(4 / 3);
   const { hidden } = detail;
 
   const bits = (value: null | number, signed = false) =>
@@ -238,18 +239,7 @@ export default function ReviewPanel({
             className={styles.photo}
             crossOrigin="anonymous"
             draggable={false}
-            onLoad={(event) => {
-              const { naturalHeight, naturalWidth } = event.currentTarget;
-              if (naturalWidth > 0 && naturalHeight > 0) {
-                setPhotoRatio(naturalWidth / naturalHeight);
-              }
-            }}
             src={imageSrc}
-            style={
-              {
-                [styles.photoRatioVar]: String(photoRatio),
-              } as React.CSSProperties
-            }
           />
         ) : null}
       </div>

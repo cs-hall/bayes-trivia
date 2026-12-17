@@ -78,14 +78,14 @@ export const main = style({
 });
 
 /**
- * The picture's region, between the two text columns: the picture (with a
- * thin white mount) is scaled up as far as fits inside it, keeping its
- * shape, so a wide picture fills its width and a tall one its height.
+ * The picture's region, between the two text columns. The picture (with a
+ * thin white mount) is shown as large as fits inside it at its own shape:
+ * the downloaded picture is bigger than the region, so plain max-width and
+ * max-height scale it down to fit.
  */
 export const photoColumn = style({
   alignItems: "center",
   alignSelf: "center",
-  containerType: "size",
   display: "flex",
   flex: "1 1 22rem",
   height: "17rem",
@@ -93,23 +93,19 @@ export const photoColumn = style({
   minWidth: 0,
 });
 
-/** The picture's width ÷ height, set once it loads. */
-export const photoRatioVar = "--photo-ratio";
-const mount = "0.4375rem";
-
 export const photo = style({
-  aspectRatio: `var(${photoRatioVar}) / 1`,
   background: vars.color.photoMount,
-  border: `${mount} solid ${vars.color.photoMount}`,
+  // A thin white mount.
+  border: `0.25rem solid ${vars.color.photoMount}`,
   boxShadow: `0 0 0 0.5px ${vars.color.paperRule}, 0 0.375rem 1rem rgba(0, 0, 0, 0.2)`,
-  boxSizing: "content-box",
+  boxSizing: "border-box",
   display: "block",
-  // As wide as the region allows, or as wide as its height allows at this
-  // shape, whichever is smaller (a little inside, for the tilt).
-  width: `min(96cqw - 2 * ${mount}, (96cqh - 2 * ${mount}) * var(${photoRatioVar}))`,
   height: "auto",
-  objectFit: "cover",
+  // A little inside the region, for the tilt.
+  maxHeight: "96%",
+  maxWidth: "96%",
   transform: "rotate(-1.6deg)",
+  width: "auto",
 });
 
 export const heading = style({
