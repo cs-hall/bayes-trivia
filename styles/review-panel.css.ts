@@ -78,34 +78,38 @@ export const main = style({
 });
 
 /**
- * The picture, large and tilted, in the middle of the panel. Its column
- * takes the room the text columns leave, and the mount fills it, so the
- * picture box sits close to the text either side; a tall picture is
- * centred in the mount.
+ * The picture's region, between the two text columns: the picture (with a
+ * thin white mount) is scaled up as far as fits inside it, keeping its
+ * shape, so a wide picture fills its width and a tall one its height.
  */
 export const photoColumn = style({
+  alignItems: "center",
   alignSelf: "center",
+  containerType: "size",
   display: "flex",
   flex: "1 1 22rem",
+  height: "17rem",
   justifyContent: "center",
   minWidth: 0,
 });
 
-export const photoMount = style({
-  background: vars.color.photoMount,
-  boxShadow: `0 0 0 0.5px ${vars.color.paperRule}, 0 0.375rem 1rem rgba(0, 0, 0, 0.2)`,
-  boxSizing: "border-box",
-  maxWidth: "30rem",
-  padding: "0.4375rem",
-  transform: "rotate(-1.6deg)",
-  width: "100%",
-});
+/** The picture's width ÷ height, set once it loads. */
+export const photoRatioVar = "--photo-ratio";
+const mount = "0.4375rem";
 
 export const photo = style({
+  aspectRatio: `var(${photoRatioVar}) / 1`,
+  background: vars.color.photoMount,
+  border: `${mount} solid ${vars.color.photoMount}`,
+  boxShadow: `0 0 0 0.5px ${vars.color.paperRule}, 0 0.375rem 1rem rgba(0, 0, 0, 0.2)`,
+  boxSizing: "content-box",
   display: "block",
-  height: "17rem",
-  objectFit: "contain",
-  width: "100%",
+  // As wide as the region allows, or as wide as its height allows at this
+  // shape, whichever is smaller (a little inside, for the tilt).
+  width: `min(96cqw - 2 * ${mount}, (96cqh - 2 * ${mount}) * var(${photoRatioVar}))`,
+  height: "auto",
+  objectFit: "cover",
+  transform: "rotate(-1.6deg)",
 });
 
 export const heading = style({
@@ -263,4 +267,4 @@ export const ledgerRank = style({
 export const good = style({ color: vars.color.truth });
 export const bad = style({ color: vars.color.miss });
 
-globalStyle(`${deck} ${photo}`, { height: "13rem" });
+globalStyle(`${deck} ${photoColumn}`, { height: "13rem" });

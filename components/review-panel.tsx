@@ -81,6 +81,9 @@ export default function ReviewPanel({
     [card.image, card.imageRepo],
   );
   const { imageSrc } = useCardImage(imageCandidates);
+  // The picture's width ÷ height, once loaded: it's scaled to fill as much
+  // of its region as its shape allows.
+  const [photoRatio, setPhotoRatio] = React.useState(4 / 3);
   const { hidden } = detail;
 
   const bits = (value: null | number, signed = false) =>
@@ -229,16 +232,25 @@ export default function ReviewPanel({
       </div>
       <div className={styles.photoColumn}>
         {imageSrc ? (
-          <div className={styles.photoMount}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              alt=""
-              className={styles.photo}
-              crossOrigin="anonymous"
-              draggable={false}
-              src={imageSrc}
-            />
-          </div>
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            alt=""
+            className={styles.photo}
+            crossOrigin="anonymous"
+            draggable={false}
+            onLoad={(event) => {
+              const { naturalHeight, naturalWidth } = event.currentTarget;
+              if (naturalWidth > 0 && naturalHeight > 0) {
+                setPhotoRatio(naturalWidth / naturalHeight);
+              }
+            }}
+            src={imageSrc}
+            style={
+              {
+                [styles.photoRatioVar]: String(photoRatio),
+              } as React.CSSProperties
+            }
+          />
         ) : null}
       </div>
       <div className={styles.ledger}>
