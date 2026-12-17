@@ -15,18 +15,20 @@ export const row = style({
 });
 
 export const label = style({
-  color: vars.color.text,
-  fontWeight: vars.fontWeight.semibold,
+  color: vars.color.ink,
+  fontFamily: vars.font.serif,
+  fontSize: "1rem",
   marginRight: vars.space.xxs,
 });
 
 export const input = style({
-  background: vars.color.backdropStrong,
-  border: `${vars.size.borderWidth} solid ${vars.color.border}`,
-  borderRadius: vars.radius.md,
-  color: vars.color.text,
+  background: vars.color.paper,
+  border: `1px solid ${vars.color.paperEdge}`,
+  borderRadius: "0.125rem",
+  color: vars.color.ink,
   flex: "1 1 0",
   font: "inherit",
+  fontFamily: vars.font.serif,
   fontSize: "16px", // avoids iOS zoom-on-focus
   // No intrinsic width: the inputs share the row instead of widening the
   // (shrink-to-fit) intro panel to their default 20-character size.
@@ -57,8 +59,10 @@ export const clear = style({
 });
 
 export const hint = style({
-  color: vars.color.textMuted,
-  fontSize: vars.fontSize.xs,
+  color: vars.color.inkMuted,
+  fontFamily: vars.font.serif,
+  fontSize: "0.8125rem",
+  fontStyle: "italic",
   textAlign: "center",
 });
 

@@ -73,29 +73,37 @@ export const unplaced = style({ vars: { [statusColor]: vars.color.ink } });
 export const incorrect = style({ vars: { [statusColor]: vars.color.miss } });
 
 export const main = style({
-  flex: "1 1 22rem",
+  flex: "0 1 24rem",
   minWidth: 0,
 });
 
-/** The picture, large and tilted, in the middle of the panel. */
+/**
+ * The picture's region, between the two text columns. The picture (with a
+ * thin white mount) is shown as large as fits inside it at its own shape:
+ * the downloaded picture is bigger than the region, so plain max-width and
+ * max-height scale it down to fit.
+ */
 export const photoColumn = style({
+  alignItems: "center",
   alignSelf: "center",
   display: "flex",
-  flex: "0 1 22rem",
+  flex: "1 1 22rem",
+  height: "17rem",
   justifyContent: "center",
   minWidth: 0,
 });
 
 export const photo = style({
   background: vars.color.photoMount,
-  border: `0.4375rem solid ${vars.color.photoMount}`,
+  // A thin white mount.
+  border: `0.25rem solid ${vars.color.photoMount}`,
   boxShadow: `0 0 0 0.5px ${vars.color.paperRule}, 0 0.375rem 1rem rgba(0, 0, 0, 0.2)`,
   boxSizing: "border-box",
   display: "block",
   height: "auto",
-  maxHeight: "17rem",
-  maxWidth: "100%",
-  objectFit: "contain",
+  // A little inside the region, for the tilt.
+  maxHeight: "96%",
+  maxWidth: "96%",
   transform: "rotate(-1.6deg)",
   width: "auto",
 });
@@ -255,4 +263,4 @@ export const ledgerRank = style({
 export const good = style({ color: vars.color.truth });
 export const bad = style({ color: vars.color.miss });
 
-globalStyle(`${deck} ${photo}`, { maxHeight: "13rem" });
+globalStyle(`${deck} ${photoColumn}`, { height: "13rem" });

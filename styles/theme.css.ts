@@ -25,7 +25,8 @@ const sharedTokens = {
   easing: easingScale,
   font: {
     body: '"Inter", "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif',
-    display: '"Fraunces", "Iowan Old Style", Georgia, serif',
+    // Titles use the same serif as the index cards.
+    display: '"Source Serif 4", "Iowan Old Style", Georgia, serif',
     /** Review index cards: titles, years and dates. */
     serif: '"Source Serif 4", "Iowan Old Style", Georgia, serif',
     /** Bits figures under each review card. */
@@ -99,6 +100,10 @@ const lightTheme = {
     photoMount: "#ffffff",
     prior: "#d4700f",
     noteBest: "#cfe8b9",
+    noteCredit: "#f5e7a1",
+    // Text on sticky notes: dark in both themes (the notes stay pale).
+    noteInk: "#24211d",
+    noteInkMuted: "#6b6250",
     noteWorst: "#f6c9c0",
     truth: "#3e6b48",
     miss: "#a6262b",
@@ -166,6 +171,9 @@ const darkTheme = {
     photoMount: "#efe9dc",
     prior: "#f29d4b",
     noteBest: "#9fcf8a",
+    noteCredit: "#e3cf74",
+    noteInk: "#24211d",
+    noteInkMuted: "#5a5242",
     noteWorst: "#e8a497",
     truth: "#8dbb90",
     miss: "#e07a6c",

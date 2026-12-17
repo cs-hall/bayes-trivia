@@ -29,6 +29,8 @@ interface Props {
 }
 
 const HIDDEN = "?";
+/** Width of the picture downloaded for the panel (a standard thumb size). */
+const PANEL_IMAGE_WIDTH = 500;
 
 /**
  * Opens when a card is tapped (one at a time): the true year beside the
@@ -74,10 +76,12 @@ export default function ReviewPanel({
   }, [card.id, placement, reduceMotion]);
   const imageCandidates = React.useMemo(
     () =>
-      createWikimediaImageCandidates({
-        image: card.image,
-        imageRepo: card.imageRepo,
-      }),
+      // Larger than the cards' thumbnails, so the picture is always at
+      // least as big as its region and only ever scaled down (sharp).
+      createWikimediaImageCandidates(
+        { image: card.image, imageRepo: card.imageRepo },
+        PANEL_IMAGE_WIDTH,
+      ),
     [card.image, card.imageRepo],
   );
   const { imageSrc } = useCardImage(imageCandidates);

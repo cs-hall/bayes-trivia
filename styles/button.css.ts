@@ -2,31 +2,11 @@ import { style } from "@vanilla-extract/css";
 import { vars } from "./theme.css";
 import { action, actionContent, actionIcon, actionLabel } from "./ui.css";
 
-export const button = action({ tone: "primary" });
-
-export const fullWidth = style({
-  width: "100%",
-});
-
-export const minimal = style({
-  background: "transparent",
-  borderColor: vars.color.border,
-  boxShadow: "none",
-  color: vars.color.text,
-  selectors: {
-    "&:hover": {
-      background: `color-mix(in srgb, ${vars.color.text} 3%, transparent)`,
-      borderColor: vars.color.border,
-      color: vars.color.text,
-    },
-  },
-});
-
 /**
- * Game-over actions in the index-card style: an ink stamp with square
- * corners in the ledger face. The minimal form is ink on paper.
+ * Buttons in the index-card style: an ink stamp with square corners in the
+ * ledger face (see stamp below); minimal buttons are ink on paper.
  */
-export const stamp = style({
+const stampLook = {
   background: vars.color.ink,
   borderColor: vars.color.ink,
   borderRadius: "0.125rem",
@@ -40,7 +20,33 @@ export const stamp = style({
       color: vars.color.paper,
     },
   },
+};
+
+export const button = style([action({ tone: "primary" }), stampLook]);
+
+export const fullWidth = style({
+  width: "100%",
 });
+
+export const minimal = style({
+  background: vars.color.paper,
+  borderColor: vars.color.paperEdge,
+  boxShadow: "none",
+  color: vars.color.ink,
+  selectors: {
+    "&:hover": {
+      background: `color-mix(in srgb, ${vars.color.ink} 6%, ${vars.color.paper})`,
+      borderColor: vars.color.ink,
+      color: vars.color.ink,
+    },
+  },
+});
+
+/**
+ * Game-over actions in the index-card style: an ink stamp with square
+ * corners in the ledger face. The minimal form is ink on paper.
+ */
+export const stamp = style(stampLook);
 
 export const stampMinimal = style({
   background: vars.color.paper,

@@ -5,6 +5,7 @@ import { FreePlayRootView } from "../lib/free-play-navigation";
 import { GameDifficulty } from "../types/game";
 import { SelectionRoute } from "../types/routes";
 import DifficultySelector from "./difficulty-selector";
+import IndexPanel from "./index-panel";
 import SelectorOptionGrid, { SelectorOption } from "./selector-option-grid";
 import YearRangeSelector from "./year-range-selector";
 import * as buttonStyles from "../styles/button.css";
@@ -218,11 +219,8 @@ export default function FreePlaySelectorScreen(props: Props) {
     setDifficulty(availableDifficulties[0]);
   }, [availableDifficulties, difficulty, setDifficulty, showIntro]);
 
-  const panelContent = (
+  const panelBody = (
     <>
-      {breadcrumbs ? (
-        <div className={styles.optionLabel}>{breadcrumbs}</div>
-      ) : null}
       {showIntro ? (
         <SelectorIntro
           availableDifficulties={availableDifficulties}
@@ -243,6 +241,12 @@ export default function FreePlaySelectorScreen(props: Props) {
         />
       )}
     </>
+  );
+  // An index card: where you are (the breadcrumbs) on its header line.
+  const panelContent = (
+    <IndexPanel header={{ left: breadcrumbs ?? "Free play" }}>
+      {panelBody}
+    </IndexPanel>
   );
 
   if (insideCard) {

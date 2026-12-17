@@ -7,7 +7,8 @@ export const breadcrumbs = style({
   display: "flex",
   flexWrap: "nowrap",
   gap: vars.space.xs,
-  justifyContent: "center",
+  // On a card's header line, from the left.
+  justifyContent: "flex-start",
   width: "100%",
 });
 
@@ -20,23 +21,24 @@ export const breadcrumbItem = style({
 });
 
 export const breadcrumbSeparator = style({
-  color: vars.color.textSubtle,
-  fontSize: vars.fontSize.control,
-  fontWeight: vars.fontWeight.semibold,
+  color: vars.color.inkMuted,
+  fontFamily: vars.font.ledger,
+  fontSize: "0.8125rem",
 });
 
+/** In the ledger face, like the cards' header lines. */
 export const breadcrumbLink = style({
-  color: vars.color.textMuted,
-  fontFamily: vars.font.body,
-  fontSize: vars.fontSize.control,
-  fontWeight: vars.fontWeight.semibold,
-  letterSpacing: "0.12em",
+  color: vars.color.inkMuted,
+  fontFamily: vars.font.ledger,
+  fontSize: "0.8125rem",
+  fontWeight: 400,
+  letterSpacing: "0.02em",
   lineHeight: vars.lineHeight.tight,
   textDecoration: "none",
   textTransform: "uppercase",
   selectors: {
     "&:hover": {
-      color: vars.color.text,
+      color: vars.color.ink,
     },
   },
 });
@@ -44,7 +46,7 @@ export const breadcrumbLink = style({
 export const breadcrumbCurrent = style([
   breadcrumbLink,
   {
-    color: vars.color.accent,
+    color: vars.color.ink,
   },
 ]);
 
