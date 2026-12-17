@@ -91,7 +91,7 @@ export const topWithOdds = style({
 export const bottomWithOdds = style({
   flex: "1 1 0",
   // Room between the chart's axis and the card row for the lines joining
-  // them to bend, and for the row's bent year axis and its labels.
+  // them to bend.
   paddingTop: "3.5rem",
 });
 

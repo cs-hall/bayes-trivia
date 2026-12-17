@@ -36,20 +36,6 @@ export const dot = style({
   opacity: 0.7,
 });
 
-/** The bent year axis above the card row. */
-export const bentAxis = style({
-  fill: "none",
-  opacity: 0.45,
-  stroke: "currentColor",
-  strokeWidth: 1.25,
-});
-
-export const tickLabel = style({
-  fill: vars.color.textMuted,
-  fontSize: "10px",
-  fontVariantNumeric: "tabular-nums",
-});
-
 /** After the reveal: card → true year, in sage. Opacity is set per line,
  * like the posterior lines, so the tapped card stands out. */
 export const trueLine = style([line, { stroke: trueColor }]);

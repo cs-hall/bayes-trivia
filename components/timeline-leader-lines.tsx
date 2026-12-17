@@ -14,32 +14,23 @@ interface Props {
   medians: number[];
   rootRef: React.RefObject<HTMLDivElement | null>;
   /**
-   * After the reveal: each card's true year. The bent axis then uses the
-   * true years, and each card gets two lines: grey to its posterior median,
-   * sage to its true year.
+   * After the reveal: each card's true year. Each card then gets two lines:
+   * grey to its posterior median, sage to its true year.
    */
   trueYears?: number[] | null;
 }
 
-/** Height reserved above the card row for the bent axis (see board styles). */
+/**
+ * Height just above the card row where the lines leave the cards; the move
+ * trace's bracket starts here too (see move-trace.tsx).
+ */
 export const BENT_AXIS_GAP = 14;
-const LABEL_MIN_PX = 36;
-const NICE_STEPS = [1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000];
-const SVG_NS = "http://www.w3.org/2000/svg";
-
-function formatTick(year: number) {
-  return year < 0 ? `${-year} BC` : String(year);
-}
 
 /**
- * Two things that follow the card row as it scrolls, drags and animates:
- *
- * - A "bent" year axis just above the card row. Each card sits under its own
- *   year, and round years are spaced between neighbouring cards, so the scale
- *   stretches where cards are close in time and squeezes where they are far
- *   apart.
- * - A line from each card's spot on that axis up to the same year on the
- *   Bayes panel's (linear) axis.
+ * A line from the top of each card in the row up to its year on the Bayes
+ * chart's axis (the posterior median; after the reveal also the true year),
+ * following the row as it scrolls, drags and animates. The chart sits just
+ * above the row, so no separate axis over the cards is needed.
  *
  * Positions change every frame, so the SVG is updated directly rather than
  * through React state.
@@ -48,8 +39,6 @@ export default function TimelineLeaderLines(props: Props) {
   const { focusedIndex, ids, latestIndex, medians, rootRef, trueYears } = props;
   const neighbours = props.slotNeighbours ?? null;
   const svgRef = React.useRef<SVGSVGElement | null>(null);
-  const axisRef = React.useRef<SVGPathElement | null>(null);
-  const labelsRef = React.useRef<SVGGElement | null>(null);
   const pathRefs = React.useRef<Array<SVGPathElement | null>>([]);
   const dotRefs = React.useRef<Array<SVGCircleElement | null>>([]);
   // Reveal only: the sage true-year lines and dots.
@@ -64,9 +53,7 @@ export default function TimelineLeaderLines(props: Props) {
       frameId = window.requestAnimationFrame(update);
       const root = rootRef.current;
       const svg = svgRef.current;
-      const axisPath = axisRef.current;
-      const labels = labelsRef.current;
-      if (!root || !svg || !axisPath || !labels) return;
+      if (!root || !svg) return;
       const chartAxis = root.querySelector<HTMLElement>("[data-bayes-axis]");
       const {
         ids: currentIds,
@@ -83,11 +70,7 @@ export default function TimelineLeaderLines(props: Props) {
           list.forEach((el) => el?.setAttribute("visibility", "hidden"));
         }
       };
-      const hideAll = () => {
-        hideLines();
-        axisPath.setAttribute("visibility", "hidden");
-        labels.setAttribute("visibility", "hidden");
-      };
+      const hideAll = hideLines;
       if (!chartAxis) {
         hideAll();
         return;
@@ -112,8 +95,7 @@ export default function TimelineLeaderLines(props: Props) {
       svg.setAttribute("height", String(rootRect.height));
       const chartY = chartRect.top + chartRect.height / 2 - rootRect.top;
 
-      // Card positions in the row. The bent axis uses the true years once
-      // they are revealed, otherwise the posterior medians.
+      // Card positions in the row.
       const cards: Array<{
         i: number;
         median: number;
@@ -143,87 +125,23 @@ export default function TimelineLeaderLines(props: Props) {
         hideAll();
         return;
       }
-      const rowTop = Math.min(...cards.map((c) => c.top));
-      const axisY = rowTop - BENT_AXIS_GAP;
-
-      // ---- Bent axis: line, a tick per card, round-year ticks between ----
-      let d = `M${(cards[0].x - 24).toFixed(1)},${axisY.toFixed(1)}H${(
-        cards[cards.length - 1].x + 24
-      ).toFixed(1)}`;
-      const tickLabels: Array<{ text: string; x: number }> = [];
-      // Labels are spaced per gap between cards; also keep them apart across
-      // gaps, where two scales meet.
-      let lastLabelX = -Infinity;
-      cards.forEach((c, k) => {
-        d += `M${c.x.toFixed(1)},${(axisY - 4).toFixed(1)}V${(rowTop - 2).toFixed(1)}`;
-        const next = cards[k + 1];
-        if (!next) return;
-        const dx = next.x - c.x;
-        const dy = next.year - c.year;
-        if (!(dx > 0) || !(dy > 0)) return;
-        const pxPerYear = dx / dy;
-        const step =
-          NICE_STEPS.find((s) => s * pxPerYear >= LABEL_MIN_PX) ??
-          NICE_STEPS[NICE_STEPS.length - 1];
-        for (
-          let y = Math.ceil(c.year / step) * step;
-          y < next.year;
-          y += step
-        ) {
-          const x = c.x + (y - c.year) * pxPerYear;
-          // Keep clear of the card ticks.
-          if (x - c.x < 14 || next.x - x < 14) continue;
-          d += `M${x.toFixed(1)},${(axisY - 3).toFixed(1)}V${(axisY + 3).toFixed(1)}`;
-          if (
-            x > -40 &&
-            x < rootRect.width + 40 &&
-            x - lastLabelX >= LABEL_MIN_PX
-          ) {
-            tickLabels.push({ text: formatTick(y), x });
-            lastLabelX = x;
-          }
-        }
-      });
-      axisPath.setAttribute("d", d);
-      axisPath.setAttribute("visibility", "visible");
-
-      // Reuse a pool of <text> nodes for the round-year labels.
-      while (labels.childNodes.length < tickLabels.length) {
-        const t = document.createElementNS(SVG_NS, "text");
-        t.setAttribute("class", styles.tickLabel);
-        t.setAttribute("text-anchor", "middle");
-        labels.appendChild(t);
-      }
-      labels.childNodes.forEach((node, k) => {
-        const t = node as SVGTextElement;
-        const label = tickLabels[k];
-        if (!label) {
-          t.setAttribute("visibility", "hidden");
-          return;
-        }
-        t.textContent = label.text;
-        t.setAttribute("x", label.x.toFixed(1));
-        t.setAttribute("y", (axisY - 5).toFixed(1));
-        t.setAttribute("visibility", "visible");
-      });
-      labels.setAttribute("visibility", "visible");
-
-      // ---- Lines from the bent axis up to the Bayes chart ----
+      // ---- Lines from each card's top up to the Bayes chart ----
       hideLines();
       const drawLine = (
         path: SVGPathElement | null | undefined,
         dot: SVGCircleElement | null | undefined,
         fromX: number,
+        fromY: number,
         year: number,
         offscreen: boolean,
       ) => {
         if (!path || !dot) return;
         const t = Math.max(0, Math.min(1, (year - lo) / (hi - lo)));
         const chartX = chartRect.left + t * chartRect.width - rootRect.left;
-        const midY = (axisY + chartY) / 2;
+        const midY = (fromY + chartY) / 2;
         path.setAttribute(
           "d",
-          `M${fromX.toFixed(1)},${(axisY - 4).toFixed(1)}` +
+          `M${fromX.toFixed(1)},${fromY.toFixed(1)}` +
             `C${fromX.toFixed(1)},${midY.toFixed(1)} ` +
             `${chartX.toFixed(1)},${midY.toFixed(1)} ` +
             `${chartX.toFixed(1)},${chartY.toFixed(1)}`,
@@ -235,11 +153,14 @@ export default function TimelineLeaderLines(props: Props) {
       };
       for (const c of cards) {
         const offscreen = c.x < 0 || c.x > rootRect.width;
+        // From just inside the card's top rule.
+        const fromY = c.top + 1;
         // Grey: to the posterior median.
         drawLine(
           pathRefs.current[c.i],
           dotRefs.current[c.i],
           c.x,
+          fromY,
           c.median,
           offscreen,
         );
@@ -249,6 +170,7 @@ export default function TimelineLeaderLines(props: Props) {
             truePathRefs.current[c.i],
             trueDotRefs.current[c.i],
             c.x,
+            fromY,
             c.trueYear,
             offscreen,
           );
@@ -261,8 +183,6 @@ export default function TimelineLeaderLines(props: Props) {
 
   return (
     <svg aria-hidden="true" className={styles.overlay} ref={svgRef}>
-      <path className={styles.bentAxis} ref={axisRef} visibility="hidden" />
-      <g ref={labelsRef} visibility="hidden" />
       {ids.map((id, i) => {
         const focused =
           i === focusedIndex || (neighbours?.includes(i) ?? false);
