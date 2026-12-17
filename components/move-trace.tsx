@@ -112,12 +112,12 @@ export default function MoveTrace({
       const bottom = ref.bottom - oy;
       const mid = (left + right) / 2;
       const cardX = card.left + card.width / 2 - ox;
+      const cardTop = card.top - oy;
       const f = (n: number) => n.toFixed(1);
 
-      // From just above the bent year axis down to the bottom of the cards:
-      // a soft highlight between two red edge lines.
-      const axisY = top - AXIS_GAP;
-      const spanTop = axisY - 8;
+      // From just above the cards down to their bottom: a soft highlight
+      // between two red edge lines.
+      const spanTop = top - AXIS_GAP;
       band.setAttribute("x", f(left));
       band.setAttribute("width", f(Math.max(0, right - left)));
       band.setAttribute("y", f(spanTop));
@@ -127,13 +127,13 @@ export default function MoveTrace({
         `M${f(left)},${f(spanTop)}V${f(bottom)}` +
           `M${f(right)},${f(spanTop)}V${f(bottom)}`,
       );
-      // An arrowed arc over the axis, from the slot to the card's tick.
+      // An arrowed arc over the row, from the slot down into the card's top.
       const lift = Math.min(56, 18 + Math.abs(cardX - mid) * 0.18);
-      const endY = axisY - 3;
+      const endY = cardTop - 2;
       line.setAttribute(
         "d",
-        `M${f(mid)},${f(axisY - 5)}` +
-          `C${f(mid)},${f(axisY - lift)} ${f(cardX)},${f(axisY - lift)} ` +
+        `M${f(mid)},${f(spanTop + 2)}` +
+          `C${f(mid)},${f(spanTop - lift)} ${f(cardX)},${f(spanTop - lift)} ` +
           `${f(cardX)},${f(endY)}`,
       );
       head.setAttribute(
