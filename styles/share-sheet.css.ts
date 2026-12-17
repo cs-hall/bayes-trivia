@@ -4,15 +4,18 @@ import { vars } from "./theme.css";
 export const wrapper = style({
   display: "flex",
   flexDirection: "column",
-  gap: vars.space.sm,
   width: "100%",
 });
 
-/** The text to copy, as a slip of paper in the index-card style. */
+/**
+ * The text to copy, as a slip of paper in the index-card style, hanging
+ * straight off the Close button so it reads as that button's drop-down.
+ */
 export const sheet = style({
   background: vars.color.paper,
-  border: `1px solid ${vars.color.paperEdge}`,
+  border: `1px solid ${vars.color.ink}`,
   borderRadius: 0,
+  borderTop: "none",
   boxShadow: "0 0.25rem 1rem rgba(0, 0, 0, 0.12)",
   display: "flex",
   flexDirection: "column",
