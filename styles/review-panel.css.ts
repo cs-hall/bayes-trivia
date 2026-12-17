@@ -73,31 +73,39 @@ export const unplaced = style({ vars: { [statusColor]: vars.color.ink } });
 export const incorrect = style({ vars: { [statusColor]: vars.color.miss } });
 
 export const main = style({
-  flex: "1 1 22rem",
+  flex: "0 1 24rem",
   minWidth: 0,
 });
 
-/** The picture, large and tilted, in the middle of the panel. */
+/**
+ * The picture, large and tilted, in the middle of the panel. Its column
+ * takes the room the text columns leave, and the mount fills it, so the
+ * picture box sits close to the text either side; a tall picture is
+ * centred in the mount.
+ */
 export const photoColumn = style({
   alignSelf: "center",
   display: "flex",
-  flex: "0 1 22rem",
+  flex: "1 1 22rem",
   justifyContent: "center",
   minWidth: 0,
 });
 
-export const photo = style({
+export const photoMount = style({
   background: vars.color.photoMount,
-  border: `0.4375rem solid ${vars.color.photoMount}`,
   boxShadow: `0 0 0 0.5px ${vars.color.paperRule}, 0 0.375rem 1rem rgba(0, 0, 0, 0.2)`,
   boxSizing: "border-box",
-  display: "block",
-  height: "auto",
-  maxHeight: "17rem",
-  maxWidth: "100%",
-  objectFit: "contain",
+  maxWidth: "30rem",
+  padding: "0.4375rem",
   transform: "rotate(-1.6deg)",
-  width: "auto",
+  width: "100%",
+});
+
+export const photo = style({
+  display: "block",
+  height: "17rem",
+  objectFit: "contain",
+  width: "100%",
 });
 
 export const heading = style({
@@ -255,4 +263,4 @@ export const ledgerRank = style({
 export const good = style({ color: vars.color.truth });
 export const bad = style({ color: vars.color.miss });
 
-globalStyle(`${deck} ${photo}`, { maxHeight: "13rem" });
+globalStyle(`${deck} ${photo}`, { height: "13rem" });

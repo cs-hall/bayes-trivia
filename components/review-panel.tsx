@@ -229,14 +229,16 @@ export default function ReviewPanel({
       </div>
       <div className={styles.photoColumn}>
         {imageSrc ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            alt=""
-            className={styles.photo}
-            crossOrigin="anonymous"
-            draggable={false}
-            src={imageSrc}
-          />
+          <div className={styles.photoMount}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              alt=""
+              className={styles.photo}
+              crossOrigin="anonymous"
+              draggable={false}
+              src={imageSrc}
+            />
+          </div>
         ) : null}
       </div>
       <div className={styles.ledger}>

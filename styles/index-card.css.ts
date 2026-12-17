@@ -158,7 +158,7 @@ globalStyle(`${card}${focusedCard}`, {
 export const note = style({
   bottom: 0,
   boxShadow: "0 0.125rem 0.25rem rgba(0, 0, 0, 0.18)",
-  color: vars.color.ink,
+  color: vars.color.noteInk,
   fontFamily: vars.font.ledger,
   fontSize: "0.75rem",
   lineHeight: 1.15,

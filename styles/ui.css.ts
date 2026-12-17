@@ -156,12 +156,13 @@ export const contentStack = style([
   },
 ]);
 
+/** Small labels ("Daily · Dec 16th"), in the ledger face of the cards. */
 export const sectionLabel = style({
-  color: vars.color.text,
-  fontFamily: vars.font.body,
-  fontSize: vars.fontSize.control,
-  fontWeight: vars.fontWeight.semibold,
-  letterSpacing: "0.16em",
+  color: vars.color.ink,
+  fontFamily: vars.font.ledger,
+  fontSize: "0.875rem",
+  fontWeight: 400,
+  letterSpacing: "0.06em",
   lineHeight: vars.lineHeight.tight,
   textAlign: "center",
   textTransform: "uppercase",
@@ -186,11 +187,12 @@ export const bodyTextMuted = style([
 ]);
 
 export const heroWordmark = style({
-  color: vars.color.text,
+  color: vars.color.ink,
   fontFamily: vars.font.display,
   fontSize: vars.fontSize.hero,
-  fontWeight: vars.fontWeight.bold,
-  lineHeight: "0.94",
+  fontWeight: 600,
+  letterSpacing: "-0.01em",
+  lineHeight: "0.98",
   margin: 0,
   textWrap: "balance",
   "@media": {
@@ -209,10 +211,10 @@ export const heroStack = style([
 
 export const heroTagline = style([
   {
-    color: vars.color.textMuted,
-    fontFamily: vars.font.body,
+    color: vars.color.inkMuted,
+    fontFamily: vars.font.serif,
     fontSize: vars.fontSize.lg,
-    fontWeight: vars.fontWeight.medium,
+    fontWeight: 400,
     letterSpacing: 0,
     lineHeight: vars.lineHeight.snug,
     margin: 0,

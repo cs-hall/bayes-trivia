@@ -13,9 +13,9 @@ export const difficultyOptions = style({
     [difficultyIndexVarName]: "0",
   },
   alignItems: "center",
-  background: "transparent",
-  border: `${vars.size.borderWidth} solid ${vars.color.border}`,
-  borderRadius: vars.radius.lg,
+  background: vars.color.paper,
+  border: `1px solid ${vars.color.paperEdge}`,
+  borderRadius: "0.125rem",
   display: "grid",
   gap: vars.size.controlInset,
   gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
@@ -25,8 +25,9 @@ export const difficultyOptions = style({
 });
 
 export const difficultySlider = style({
-  background: vars.color.text,
-  borderRadius: `calc(${vars.radius.lg} - ${vars.size.controlInset})`,
+  // The chosen option, as an ink stamp.
+  background: vars.color.ink,
+  borderRadius: "0.0625rem",
   bottom: vars.size.controlInset,
   left: vars.size.controlInset,
   pointerEvents: "none",
@@ -40,8 +41,8 @@ export const difficultySlider = style({
 export const difficultyOption = style({
   background: "transparent",
   border: `${vars.size.borderWidth} solid transparent`,
-  borderRadius: `calc(${vars.radius.lg} - ${vars.size.controlInset})`,
-  color: vars.color.textMuted,
+  borderRadius: "0.0625rem",
+  color: vars.color.inkMuted,
   cursor: "pointer",
   minHeight: `calc(${vars.size.controlHeight} - (${vars.size.controlInset} * 2))`,
   padding: `${vars.size.controlPaddingBlock} ${vars.size.controlPaddingInline}`,
@@ -51,7 +52,7 @@ export const difficultyOption = style({
   zIndex: 1,
   selectors: {
     "&:hover": {
-      color: vars.color.text,
+      color: vars.color.ink,
     },
     "&:disabled": {
       cursor: "not-allowed",
@@ -60,10 +61,10 @@ export const difficultyOption = style({
 });
 
 export const active = style({
-  color: vars.color.accentText,
+  color: vars.color.paper,
   selectors: {
     "&:hover": {
-      color: vars.color.accentText,
+      color: vars.color.paper,
     },
   },
 });

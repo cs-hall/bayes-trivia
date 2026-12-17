@@ -1,4 +1,4 @@
-import { style } from "@vanilla-extract/css";
+import { globalStyle, style } from "@vanilla-extract/css";
 import { media } from "./foundation";
 import { vars } from "./theme.css";
 
@@ -45,56 +45,74 @@ export const actions = style({
   width: "100%",
 });
 
-/** A prominent card linking to the game this one is forked from. */
+/** The home card, with room below for the sticky note on its corner. */
+export const card = style({
+  marginBottom: "4rem",
+  width: `min(100%, ${vars.size.contentWidthWide})`,
+});
+
+// The title, sized for the card.
+globalStyle(`${card} h1`, { fontSize: "3.75rem" });
+
+/**
+ * The game this one is forked from, as a yellow sticky note stuck over the
+ * card's bottom-right corner.
+ */
 export const originalLink = style({
-  alignItems: "center",
-  background: vars.color.medalGoldFill,
-  border: `${vars.size.borderWidth} solid ${vars.color.medalGoldBorder}`,
-  borderRadius: vars.radius.lg,
-  color: vars.color.medalGoldText,
+  backgroundColor: vars.color.noteCredit,
+  // A darker strip along the top, where a sticky note's glue is.
+  backgroundImage:
+    "linear-gradient(180deg, rgba(0, 0, 0, 0.07) 0, rgba(0, 0, 0, 0.07) 0.3125rem, transparent 0.3125rem)",
+  bottom: 0,
+  boxShadow: "0 0.25rem 0.625rem rgba(0, 0, 0, 0.18)",
+  color: vars.color.noteInk,
   display: "flex",
   flexDirection: "column",
-  gap: vars.space.hairline,
-  padding: `${vars.space.md} ${vars.space.lg}`,
+  fontFamily: vars.font.ledger,
+  gap: "0.125rem",
+  padding: "0.75rem 0.875rem 0.625rem",
+  position: "absolute",
+  right: "-2.5rem",
+  textAlign: "left",
+  textDecoration: "none",
+  transform: "translateY(78%) rotate(2.5deg)",
+  transition: "transform 160ms ease",
+  width: "12.5rem",
   selectors: {
     "&:hover": {
-      background: vars.color.medalGoldFill,
-      borderColor: vars.color.medalGoldText,
-      color: vars.color.medalGoldText,
+      color: vars.color.noteInk,
+      transform: "translateY(75%) rotate(1deg)",
     },
     "&:focus-visible": {
       boxShadow: vars.shadow.focus,
     },
   },
-  textAlign: "center",
-  textDecoration: "none",
-  width: "100%",
 });
 
 export const originalKicker = style({
-  fontSize: vars.fontSize.xs,
-  fontWeight: vars.fontWeight.semibold,
+  color: vars.color.noteInkMuted,
+  fontSize: "0.6875rem",
   letterSpacing: "0.08em",
-  opacity: 0.8,
   textTransform: "uppercase",
 });
 
 export const originalName = style({
-  fontFamily: vars.font.display,
-  fontSize: vars.fontSize.xl,
-  fontWeight: vars.fontWeight.bold,
-  lineHeight: vars.lineHeight.tight,
+  fontFamily: vars.font.serif,
+  fontSize: "1.25rem",
+  fontWeight: 600,
+  lineHeight: 1.1,
 });
 
 export const originalMeta = style({
-  fontSize: vars.fontSize.sm,
-  fontWeight: vars.fontWeight.medium,
+  fontSize: "0.75rem",
+  lineHeight: 1.3,
 });
 
 export const about = style({});
 export const footer = style({
   bottom: 0,
   color: vars.color.textMuted,
+  fontFamily: vars.font.ledger,
   fontSize: vars.fontSize.sm,
   margin: 0,
   left: "50%",
