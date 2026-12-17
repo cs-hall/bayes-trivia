@@ -5,6 +5,7 @@ const statusColor = createVar();
 
 export const panel = style({
   alignItems: "flex-start",
+  cursor: "pointer",
   background: vars.color.paper,
   border: `1px solid ${vars.color.paperEdge}`,
   // Green for a card placed right, red for a misplaced one.
@@ -42,20 +43,23 @@ export const hanging = style({
   zIndex: 20,
 });
 
-/** The next card's panel: floating just above the card row. */
-export const above = style({
-  bottom: "0.75rem",
+/**
+ * The next card's panel: over the deck (as if the card had turned over),
+ * short enough to leave the prior inputs below it uncovered.
+ */
+export const deck = style({
   boxShadow: "0 0.75rem 2.5rem rgba(0, 0, 0, 0.22)",
   left: 0,
   marginLeft: "auto",
   marginRight: "auto",
   position: "absolute",
   right: 0,
+  top: "0.25rem",
   zIndex: 20,
 });
 
-/** Anchors an "above" panel to the top of the card row. */
-export const aboveAnchor = style({
+/** Anchors the next card's panel at the top of the deck area. */
+export const deckAnchor = style({
   flex: "0 0 auto",
   height: 0,
   position: "relative",
@@ -67,20 +71,6 @@ export const correct = style({ vars: { [statusColor]: vars.color.truth } });
 /** The card not yet placed: no verdict, so an ink rule. */
 export const unplaced = style({ vars: { [statusColor]: vars.color.ink } });
 export const incorrect = style({ vars: { [statusColor]: vars.color.miss } });
-
-export const close = style({
-  background: "none",
-  border: "none",
-  color: vars.color.inkMuted,
-  cursor: "pointer",
-  fontSize: "1.25rem",
-  lineHeight: 1,
-  padding: "0.25rem 0.5rem",
-  position: "absolute",
-  right: "0.25rem",
-  top: "0.25rem",
-  selectors: { "&:hover": { color: vars.color.ink } },
-});
 
 export const main = style({
   flex: "1 1 22rem",
@@ -114,7 +104,6 @@ export const heading = style({
   alignItems: "baseline",
   display: "flex",
   gap: "0.625rem",
-  paddingRight: "1.5rem",
 });
 
 export const number = style({
@@ -265,3 +254,5 @@ export const ledgerRank = style({
 
 export const good = style({ color: vars.color.truth });
 export const bad = style({ color: vars.color.miss });
+
+globalStyle(`${deck} ${photo}`, { maxHeight: "13rem" });

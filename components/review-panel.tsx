@@ -1,5 +1,5 @@
 import classNames from "classnames";
-import { motion, useReducedMotion } from "motion/react";
+import { motion, useAnimationControls, useReducedMotion } from "motion/react";
 import React from "react";
 import { formatBitsCompact } from "../lib/bits-score";
 import { Rank, RevealDetail } from "../lib/hidden-dates-context";
@@ -11,15 +11,15 @@ import { formatYear } from "./index-card";
 import * as styles from "../styles/review-panel.css";
 
 interface Props {
-  card: Card;
+  card: Card & { id: string };
   detail: RevealDetail;
   onClose: () => void;
   /**
-   * "above": the next card's panel, floating just above the card row.
-   * "below": a placed card's, in the page under the row (the board scrolls
-   * to it).
+   * "deck": the next card's panel, hanging just below the deck, over the
+   * timeline chart. "below": a placed card's, under the card row (the board
+   * scrolls to it during play).
    */
-  placement: "above" | "below";
+  placement: "deck" | "below";
   /**
    * During play the board's layout is fixed to the window, so a "below"
    * panel hangs off the bottom of the card row instead of joining the
@@ -46,6 +46,20 @@ export default function ReviewPanel({
   placement,
 }: Props) {
   const reduceMotion = useReducedMotion();
+  // Turns over into view, like the card flipping to its back, each time it
+  // opens or switches to another card (one panel is reused, not replaced).
+  const flip = useAnimationControls();
+  React.useEffect(() => {
+    flip.set(reduceMotion ? { opacity: 0 } : { opacity: 0, rotateY: -80 });
+    void flip.start({
+      opacity: 1,
+      rotateY: 0,
+      transition: {
+        duration: reduceMotion ? 0.12 : 0.38,
+        ease: [0.22, 1, 0.36, 1],
+      },
+    });
+  }, [card.id, flip, reduceMotion]);
   const sectionRef = React.useRef<HTMLElement | null>(null);
   // Under the row, bring it into view (the board scrolls to it).
   React.useEffect(() => {
@@ -57,7 +71,7 @@ export default function ReviewPanel({
       });
     });
     return () => window.cancelAnimationFrame(frame);
-  }, [placement, reduceMotion]);
+  }, [card.id, placement, reduceMotion]);
   const imageCandidates = React.useMemo(
     () =>
       createWikimediaImageCandidates({
@@ -132,12 +146,12 @@ export default function ReviewPanel({
 
   return (
     <motion.section
-      animate={{ opacity: 1, rotateY: 0 }}
+      animate={flip}
       aria-label={`${card.title}: details`}
       className={classNames(
         styles.panel,
-        placement === "above"
-          ? styles.above
+        placement === "deck"
+          ? styles.deck
           : hanging
             ? styles.hanging
             : styles.below,
@@ -149,22 +163,11 @@ export default function ReviewPanel({
       )}
       data-review-panel=""
       ref={sectionRef}
-      // Turns over into view, like the card flipping to its back.
-      initial={reduceMotion ? { opacity: 0 } : { opacity: 0, rotateY: -80 }}
+      // A tap anywhere on it closes it.
+      onClick={onClose}
       style={{ transformPerspective: 1400 }}
-      transition={{
-        duration: reduceMotion ? 0.12 : 0.38,
-        ease: [0.22, 1, 0.36, 1],
-      }}
+      title="Tap to close"
     >
-      <button
-        aria-label="Close"
-        className={styles.close}
-        onClick={onClose}
-        type="button"
-      >
-        ×
-      </button>
       <div className={styles.main}>
         <div className={styles.heading}>
           <span className={styles.number}>No. {detail.number}</span>
@@ -201,6 +204,7 @@ export default function ReviewPanel({
             <span className={styles.links}>
               <a
                 href={`https://www.wikidata.org/wiki/${card.qid}`}
+                onClick={(event) => event.stopPropagation()}
                 rel="noopener noreferrer"
                 target="_blank"
               >
@@ -211,6 +215,7 @@ export default function ReviewPanel({
                   {" · "}
                   <a
                     href={`https://en.wikipedia.org/wiki/${card.wikipediaSlug}`}
+                    onClick={(event) => event.stopPropagation()}
                     rel="noopener noreferrer"
                     target="_blank"
                   >

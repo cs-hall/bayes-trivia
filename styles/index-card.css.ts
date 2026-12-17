@@ -1,5 +1,5 @@
 import { createVar, globalStyle, style } from "@vanilla-extract/css";
-import { focusedCard } from "./item-card.css";
+import { focusedCard, indexFace } from "./item-card.css";
 import { vars } from "./theme.css";
 
 /** Green for a card placed right, red for a misplaced one. */
@@ -24,6 +24,8 @@ export const card = style({
 
 export const correct = style({ vars: { [statusColor]: vars.color.truth } });
 export const incorrect = style({ vars: { [statusColor]: vars.color.miss } });
+/** Not placed yet (the card about to be placed): an ink rule. */
+export const unplaced = style({ vars: { [statusColor]: vars.color.ink } });
 
 export const header = style({
   alignItems: "baseline",
@@ -88,7 +90,7 @@ export const photo = style({
   boxSizing: "border-box",
   display: "block",
   height: "auto",
-  maxHeight: vars.size.cardWidth,
+  maxHeight: `calc(${vars.size.cardWidth} * 0.8)`,
   maxWidth: "100%",
   objectFit: "contain",
   width: "auto",
@@ -185,3 +187,8 @@ export const learningNote = style({
 
 export const bestNote = style({ background: vars.color.noteBest });
 export const worstNote = style({ background: vars.color.noteWorst });
+
+// On the card about to be placed (a fixed-size card face), the picture
+// shrinks to fit so the year line and bits strip stay in view.
+globalStyle(`${indexFace} ${photoWell}`, { flex: "1 1 0", minHeight: 0 });
+globalStyle(`${indexFace} ${photo}`, { maxHeight: "100%" });

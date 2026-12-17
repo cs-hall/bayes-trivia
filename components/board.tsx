@@ -35,7 +35,7 @@ import {
   intersectYearRange,
   useFreePlayYearRange,
 } from "../lib/use-free-play-year-range";
-import { Card, PlayedCard } from "../types/cards";
+import { PlayedCard } from "../types/cards";
 import { GameDifficulty, GameState } from "../types/game";
 import { PreparedCard } from "../types/game";
 import { GameMode, SelectionRoute } from "../types/routes";
@@ -864,6 +864,9 @@ export default function Board(props: Props) {
   }, [priorsKey, bounds, latestIndex, revealed]);
   // Tapped card: enlarged above the row and highlighted on the Bayes curves.
   const [focusedId, setFocusedId] = React.useState<null | string>(null);
+  // The next card's panel opens and closes on its own: tapping cards in the
+  // row doesn't close it.
+  const [nextOpen, setNextOpen] = React.useState(false);
   const handleCardTap = React.useCallback((id: string) => {
     setFocusedId((current) => (current === id ? null : id));
   }, []);
@@ -890,8 +893,7 @@ export default function Board(props: Props) {
       ? traceCandidate
       : null;
   // The card about to be placed was tapped: its prior is the curve to show.
-  const nextFocused =
-    focusedId !== null && !revealed && focusedId === state.next?.id;
+  const nextFocused = nextOpen && !revealed && state.next !== null;
 
   // The tapped card's posterior after each placement from its own onwards
   // (the last is its posterior now, or its final one at the end). Saved
@@ -917,14 +919,17 @@ export default function Board(props: Props) {
   }, [revealed, focusedCard?.id, priorsKey, bounds]);
   // Close it when a drag starts or the timeline changes.
   React.useEffect(() => {
-    if (isDragging) setFocusedId(null);
+    if (!isDragging) return;
+    setFocusedId(null);
+    setNextOpen(false);
   }, [isDragging]);
   React.useEffect(() => {
     setFocusedId(null);
+    setNextOpen(false);
   }, [state.played.length]);
   // ...or on a tap anywhere other than a card.
   React.useEffect(() => {
-    if (focusedId === null) return;
+    if (focusedId === null && !nextOpen) return;
     const handler = (event: PointerEvent) => {
       const target = event.target as Element | null;
       if (
@@ -936,10 +941,11 @@ export default function Board(props: Props) {
         return;
       }
       setFocusedId(null);
+      setNextOpen(false);
     };
     document.addEventListener("pointerdown", handler, true);
     return () => document.removeEventListener("pointerdown", handler, true);
-  }, [focusedId]);
+  }, [focusedId, nextOpen]);
 
   const hiddenDatesValue = React.useMemo(() => {
     const labels: Record<string, string> = {};
@@ -1066,66 +1072,71 @@ export default function Board(props: Props) {
     };
   }, [bounds, focusedId, handleCardTap, hidden, revealed, state.played]);
 
-  // The one open panel: a tapped card in the row, or the card about to be
-  // placed (its prior is the one being typed in; it has no posterior yet).
   // The prior being typed in for the card about to be placed.
   const nextPriorMu = currentPrior?.mu ?? null;
   const nextPriorSigma = currentPrior?.sigma ?? null;
-  const panelTarget = React.useMemo((): null | {
-    card: Card & { id: string };
-    detail: RevealDetail;
-  } => {
-    if (focusedCard) {
-      const detail = hiddenDatesValue.revealDetails?.[focusedCard.id];
-      return detail ? { card: focusedCard, detail } : null;
-    }
-    if (nextFocused && state.next && hidden) {
-      return {
-        card: state.next,
-        detail: {
-          chart: {
-            posterior: null,
-            prior:
-              nextPriorMu !== null && nextPriorSigma !== null
-                ? { mu: nextPriorMu, sigma: nextPriorSigma }
-                : null,
-            truth: null,
-          },
-          correct: null,
-          hidden: true,
-          learning: null,
-          learningBits: null,
-          learningRank: null,
-          number: state.played.length + 1,
-          posterior: null,
-          posteriorBits: null,
-          posteriorRank: null,
-          prior:
-            nextPriorMu !== null && nextPriorSigma !== null
-              ? yearAndSpread(nextPriorMu, nextPriorSigma)
-              : null,
-          priorBits: null,
-          priorRank: null,
-          rank: null,
-        },
+  // The cards in the deck, drawn as index cards: the one about to be placed
+  // shows the prior being typed in; neither has a posterior or verdict yet.
+  const deckDetails = React.useMemo(() => {
+    if (revealed) return undefined;
+    const details: Record<string, RevealDetail> = {};
+    const add = (
+      card: null | { id: string },
+      offset: number,
+      withPrior: boolean,
+    ) => {
+      if (!card) return;
+      const prior =
+        withPrior && nextPriorMu !== null && nextPriorSigma !== null
+          ? { mu: nextPriorMu, sigma: nextPriorSigma }
+          : null;
+      details[card.id] = {
+        chart: { posterior: null, prior, truth: null },
+        correct: null,
+        hidden: true,
+        learning: null,
+        learningBits: null,
+        learningRank: null,
+        number: state.played.length + offset,
+        posterior: null,
+        posteriorBits: null,
+        posteriorRank: null,
+        prior: prior ? yearAndSpread(prior.mu, prior.sigma) : null,
+        priorBits: null,
+        priorRank: null,
+        rank: null,
       };
-    }
-    return null;
+    };
+    add(state.next, 1, true);
+    add(state.nextButOne, 2, false);
+    return details;
   }, [
-    focusedCard,
-    hidden,
-    hiddenDatesValue.revealDetails,
-    nextFocused,
     nextPriorMu,
     nextPriorSigma,
+    revealed,
     state.next,
+    state.nextButOne,
     state.played.length,
   ]);
+  const contextValue = React.useMemo(
+    () => ({ ...hiddenDatesValue, deckDetails }),
+    [deckDetails, hiddenDatesValue],
+  );
+  // A tapped card in the row (one at a time), and separately the card about
+  // to be placed.
+  const rowTarget = React.useMemo(() => {
+    if (!focusedCard) return null;
+    const detail = hiddenDatesValue.revealDetails?.[focusedCard.id];
+    return detail ? { card: focusedCard, detail } : null;
+  }, [focusedCard, hiddenDatesValue.revealDetails]);
+  const nextTarget =
+    nextFocused && state.next && deckDetails?.[state.next.id]
+      ? { card: state.next, detail: deckDetails[state.next.id] }
+      : null;
 
-  // The next card's panel floats above the row; a placed card's opens under
-  // it, in the page, as at the end.
-  const nextPanelOpen = panelTarget !== null && !focusedCard;
-  const rowPanelOpen = !revealed && panelTarget !== null && !!focusedCard;
+  // A placed card's panel opens under the row (during play the board then
+  // scrolls to it); the next card's hangs below the deck, over the chart.
+  const rowPanelOpen = !revealed && rowTarget !== null;
   // During play, back to the top when a placed card's panel closes.
   React.useEffect(() => {
     if (revealed || rowPanelOpen) return;
@@ -1238,7 +1249,7 @@ export default function Board(props: Props) {
   const gapOddsExpanded = showPanel && (gapOddsOpen || awaitingFirstCard);
 
   return (
-    <HiddenDatesContext.Provider value={hiddenDatesValue}>
+    <HiddenDatesContext.Provider value={contextValue}>
       <div
         ref={boardRef}
         className={classNames(styles.wrapper, {
@@ -1293,40 +1304,17 @@ export default function Board(props: Props) {
             trueYears={revealed ? state.played.map((card) => card.year) : null}
           />
         ) : null}
-        {showPanel ? (
-          <BayesPanel
-            awaitingFirstCard={awaitingFirstCard}
-            board={hidden?.board ?? null}
-            bounds={bounds}
-            canReveal={
-              !revealed && !isPlacementSettling && state.played.length > 0
-            }
-            dragGap={isDragging ? previewIndex : null}
-            focusedIndex={
-              focusedIndex !== null && focusedIndex >= 0 ? focusedIndex : null
-            }
-            focusedHistory={focusedHistory}
-            focusedPrior={focusedCard?.played.prior ?? null}
-            focusedTitle={focusedCard?.title ?? null}
-            priorFocused={nextFocused}
-            latestIndex={latestIndex}
-            nudge={priorNudge}
-            onConfirmFirstCard={() => {
-              if (state.next && currentPrior)
-                setOpeningConfirmedId(state.next.id);
-              else setPriorNudge((value) => value + 1);
-            }}
-            onOpenChange={handleGapOddsOpenChange}
-            onReveal={handleReveal}
-            onSigmaTextChange={setPriorSigmaText}
-            onYearTextChange={setPriorYearText}
-            previous={previous}
-            open={gapOddsOpen || awaitingFirstCard}
-            revealed={revealed}
-            sigmaText={priorSigmaText}
-            trueYears={revealed ? state.played.map((card) => card.year) : null}
-            yearText={priorYearText}
-          />
+        {/* The next card's panel opens over the deck, as if the card had
+            turned over. */}
+        {nextTarget ? (
+          <div className={reviewPanelStyles.deckAnchor}>
+            <ReviewPanel
+              card={nextTarget.card}
+              detail={nextTarget.detail}
+              onClose={() => setNextOpen(false)}
+              placement="deck"
+            />
+          </div>
         ) : null}
         <div
           className={classNames(styles.top, {
@@ -1386,7 +1374,7 @@ export default function Board(props: Props) {
               deckAnchorRef={deckAnchorRef}
               onCardTap={
                 state.next && !revealed
-                  ? () => handleCardTap(state.next!.id)
+                  ? () => setNextOpen((open) => !open)
                   : undefined
               }
               deckState={renderedDeckState.deckState}
@@ -1421,6 +1409,43 @@ export default function Board(props: Props) {
             />
           ) : null}
         </div>
+        {/* The timeline chart sits between the deck (or the game review)
+            and the card row. */}
+        {showPanel ? (
+          <BayesPanel
+            awaitingFirstCard={awaitingFirstCard}
+            board={hidden?.board ?? null}
+            bounds={bounds}
+            canReveal={
+              !revealed && !isPlacementSettling && state.played.length > 0
+            }
+            dragGap={isDragging ? previewIndex : null}
+            focusedIndex={
+              focusedIndex !== null && focusedIndex >= 0 ? focusedIndex : null
+            }
+            focusedHistory={focusedHistory}
+            focusedPrior={focusedCard?.played.prior ?? null}
+            focusedTitle={focusedCard?.title ?? null}
+            priorFocused={nextFocused}
+            latestIndex={latestIndex}
+            nudge={priorNudge}
+            onConfirmFirstCard={() => {
+              if (state.next && currentPrior)
+                setOpeningConfirmedId(state.next.id);
+              else setPriorNudge((value) => value + 1);
+            }}
+            onOpenChange={handleGapOddsOpenChange}
+            onReveal={handleReveal}
+            onSigmaTextChange={setPriorSigmaText}
+            onYearTextChange={setPriorYearText}
+            previous={previous}
+            open={gapOddsOpen || awaitingFirstCard}
+            revealed={revealed}
+            sigmaText={priorSigmaText}
+            trueYears={revealed ? state.played.map((card) => card.year) : null}
+            yearText={priorYearText}
+          />
+        ) : null}
         {traceCard?.played.placedBetween ? (
           <MoveTrace
             cardId={traceCard.id}
@@ -1429,17 +1454,6 @@ export default function Board(props: Props) {
             placedBetween={traceCard.played.placedBetween}
             rootRef={boardRef}
           />
-        ) : null}
-        {nextPanelOpen && panelTarget ? (
-          <div className={reviewPanelStyles.aboveAnchor}>
-            <ReviewPanel
-              card={panelTarget.card}
-              detail={panelTarget.detail}
-              key={panelTarget.card.id}
-              onClose={() => handleCardTap(panelTarget.card.id)}
-              placement="above"
-            />
-          </div>
         ) : null}
         <motion.div
           id="bottom"
@@ -1460,13 +1474,12 @@ export default function Board(props: Props) {
             previewIndex={previewIndex}
           />
         </motion.div>
-        {panelTarget && !nextPanelOpen ? (
+        {rowTarget ? (
           <ReviewPanel
-            card={panelTarget.card}
-            detail={panelTarget.detail}
+            card={rowTarget.card}
+            detail={rowTarget.detail}
             hanging={!revealed}
-            key={panelTarget.card.id}
-            onClose={() => handleCardTap(panelTarget.card.id)}
+            onClose={() => setFocusedId(null)}
             placement="below"
           />
         ) : null}
