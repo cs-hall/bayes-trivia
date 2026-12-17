@@ -92,7 +92,7 @@ export const bottomWithOdds = style({
   flex: "1 1 0",
   // Room between the chart's axis and the card row for the lines joining
   // them to bend.
-  paddingTop: "3.5rem",
+  paddingTop: "3rem",
 });
 
 /**

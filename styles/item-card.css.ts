@@ -89,7 +89,7 @@ export const back = style([
  * index card, square-cornered, paper with an ink top rule.
  */
 export const indexDeckCard = style({
-  height: `calc(${vars.size.cardHeight} + 3.5rem)`,
+  height: `calc(${vars.size.cardHeight} + 2.75rem)`,
   width: `calc(${vars.size.cardWidth} + 2.5rem)`,
 });
 

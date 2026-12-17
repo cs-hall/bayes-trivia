@@ -55,8 +55,6 @@ interface Props {
   /** The card about to be placed was tapped: highlight its prior. */
   priorFocused?: boolean;
   latestIndex: number | null;
-  nudge: number;
-  onConfirmFirstCard: () => void;
   onReveal: () => void;
   onSigmaTextChange: (value: string) => void;
   onYearTextChange: (value: string) => void;
@@ -180,8 +178,6 @@ export default function BayesPanel(props: Props) {
     focusedTitle,
     priorFocused = false,
     latestIndex,
-    nudge,
-    onConfirmFirstCard,
     onReveal,
     onSigmaTextChange,
     onYearTextChange,
@@ -192,9 +188,7 @@ export default function BayesPanel(props: Props) {
     yearText,
   } = props;
   const [confirmReveal, setConfirmReveal] = React.useState(false);
-  const [showNudge, setShowNudge] = React.useState(false);
   const [showBestGuess, setShowBestGuess] = useShowBestGuess();
-  const yearInputRef = React.useRef<HTMLInputElement | null>(null);
   const [boxRef, width] = useWidth();
   // While dragging the prior, the axis is frozen so it can't rescale under
   // the finger; it adapts to the new prior on release.
@@ -233,14 +227,6 @@ export default function BayesPanel(props: Props) {
   React.useEffect(() => {
     setConfirmReveal(false);
   }, [board]);
-
-  React.useEffect(() => {
-    if (nudge === 0) return;
-    setShowNudge(true);
-    yearInputRef.current?.focus();
-    const id = window.setTimeout(() => setShowNudge(false), 2600);
-    return () => window.clearTimeout(id);
-  }, [nudge]);
 
   const priorMu = parseYear(yearText);
   const sigmaValue = Number(sigmaText);
@@ -709,6 +695,43 @@ export default function BayesPanel(props: Props) {
     </button>
   ) : null;
 
+  // Zoom out / in and Fit. During play they sit top right with the other
+  // actions (saving a row for the card row below); at the end, by the legend.
+  const zoomControls = (
+    <div className={styles.zoomControls}>
+      {zoomedView ? (
+        <button
+          className={`${styles.zoomButton} ${styles.zoomFit}`}
+          onClick={() => setZoom(null)}
+          title="Show the whole timeline"
+          type="button"
+        >
+          Fit
+        </button>
+      ) : null}
+      <button
+        aria-label="Zoom out"
+        className={styles.zoomButton}
+        disabled={!zoomedView}
+        onClick={() => zoomAround(2, zoomCentre())}
+        title="Zoom out"
+        type="button"
+      >
+        −
+      </button>
+      <button
+        aria-label="Zoom in"
+        className={styles.zoomButton}
+        disabled={span <= MIN_SPAN * 1.01}
+        onClick={() => zoomAround(0.5, zoomCentre())}
+        title="Zoom in (or pinch). Drag the years to pan."
+        type="button"
+      >
+        +
+      </button>
+    </div>
+  );
+
   return (
     <section
       aria-label="Bayes panel"
@@ -716,38 +739,11 @@ export default function BayesPanel(props: Props) {
       data-bayes-panel=""
     >
       {!revealed ? (
-        <div className={styles.headerRow} data-tutorial-part="prior">
-          <label className={styles.strong} htmlFor="bayes-prior-year">
-            Prior
-          </label>
-          <input
-            className={styles.yearInput}
-            id="bayes-prior-year"
-            inputMode="text"
-            onChange={(e) => onYearTextChange(e.target.value)}
-            placeholder="e.g. 1850"
-            ref={yearInputRef}
-            value={yearText}
-          />
-          <label htmlFor="bayes-prior-sigma">±</label>
-          <input
-            aria-label="Uncertainty in years (one standard deviation)"
-            className={styles.sigmaInput}
-            id="bayes-prior-sigma"
-            inputMode="decimal"
-            onChange={(e) => onSigmaTextChange(e.target.value)}
-            value={sigmaText}
-          />
-          {awaitingFirstCard ? (
-            <button
-              className={styles.primaryButton}
-              disabled={!hasPrior}
-              onClick={onConfirmFirstCard}
-              type="button"
-            >
-              Place
-            </button>
-          ) : (
+        // Give up / Best guess: floated top right, beside the hint lines
+        // (the prior input now sits under the card, not here).
+        <div className={styles.headerFloating}>
+          {board || hasPrior ? zoomControls : null}
+          {awaitingFirstCard ? null : (
             <span className={styles.headerActions}>
               {revealButton}
               <button
@@ -770,11 +766,6 @@ export default function BayesPanel(props: Props) {
           </span>
         </div>
       )}
-      {showNudge && !revealed ? (
-        <div className={styles.nudge}>
-          Set a prior (year and ±) before placing the card.
-        </div>
-      ) : null}
       <div className={styles.readout} data-tutorial-part="readout">
         {firstLine ? (
           <div>
@@ -832,40 +823,7 @@ export default function BayesPanel(props: Props) {
               </span>
             </>
           ) : null}
-          {board || hasPrior ? (
-            <div className={styles.zoomControls}>
-              {zoomedView ? (
-                <button
-                  className={`${styles.zoomButton} ${styles.zoomFit}`}
-                  onClick={() => setZoom(null)}
-                  title="Show the whole timeline"
-                  type="button"
-                >
-                  Fit
-                </button>
-              ) : null}
-              <button
-                aria-label="Zoom out"
-                className={styles.zoomButton}
-                disabled={!zoomedView}
-                onClick={() => zoomAround(2, zoomCentre())}
-                title="Zoom out"
-                type="button"
-              >
-                −
-              </button>
-              <button
-                aria-label="Zoom in"
-                className={styles.zoomButton}
-                disabled={span <= MIN_SPAN * 1.01}
-                onClick={() => zoomAround(0.5, zoomCentre())}
-                title="Zoom in (or pinch). Drag the years to pan."
-                type="button"
-              >
-                +
-              </button>
-            </div>
-          ) : null}
+          {revealed && (board || hasPrior) ? zoomControls : null}
         </div>
       ) : null}
       <div

@@ -47,6 +47,7 @@ import MoveTrace from "./move-trace";
 import NextItemList from "./next-item-list";
 import PlacementAnimationLayer from "./placement-animation-layer";
 import PlayedItemList from "./played-item-list";
+import PriorInput from "./prior-input";
 import ReviewPanel from "./review-panel";
 import TimelineLeaderLines from "./timeline-leader-lines";
 import TutorialCoach, { STEP_FOCUS, TutorialStep } from "./tutorial-coach";
@@ -1392,6 +1393,22 @@ export default function Board(props: Props) {
               visible={deckShown}
             />
           ) : null}
+          {/* The prior for the card about to be placed, right under it. */}
+          {showPanel && !revealed && state.next ? (
+            <PriorInput
+              awaitingFirstCard={awaitingFirstCard}
+              nudge={priorNudge}
+              onConfirmFirstCard={() => {
+                if (state.next && currentPrior)
+                  setOpeningConfirmedId(state.next.id);
+                else setPriorNudge((value) => value + 1);
+              }}
+              onSigmaTextChange={setPriorSigmaText}
+              onYearTextChange={setPriorYearText}
+              sigmaText={priorSigmaText}
+              yearText={priorYearText}
+            />
+          ) : null}
         </div>
         {/* The timeline chart sits between the deck (or the game review)
             and the card row. */}
@@ -1412,12 +1429,6 @@ export default function Board(props: Props) {
             focusedTitle={focusedCard?.title ?? null}
             priorFocused={nextFocused}
             latestIndex={latestIndex}
-            nudge={priorNudge}
-            onConfirmFirstCard={() => {
-              if (state.next && currentPrior)
-                setOpeningConfirmedId(state.next.id);
-              else setPriorNudge((value) => value + 1);
-            }}
             onReveal={handleReveal}
             onSigmaTextChange={setPriorSigmaText}
             onYearTextChange={setPriorYearText}

@@ -42,6 +42,17 @@ export const headerRow = style({
   gap: vars.space.sm,
 });
 
+/** During play: just the actions, in the panel's top-right corner. */
+export const headerFloating = style({
+  alignItems: "center",
+  display: "flex",
+  gap: vars.space.xs,
+  position: "absolute",
+  right: vars.space.sm,
+  top: vars.space.xs,
+  zIndex: 1,
+});
+
 export const toggle = style({
   marginLeft: "auto",
   background: "transparent",

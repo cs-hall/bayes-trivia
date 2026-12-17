@@ -24,7 +24,7 @@ export const list = style({
 
 // Sized for the index-card face (see item-card.css.ts indexDeckCard).
 export const stack = style({
-  height: `calc(${vars.size.cardHeight} + 3.5rem)`,
+  height: `calc(${vars.size.cardHeight} + 2.75rem)`,
   position: "relative",
   width: `calc(${vars.size.cardWidth} + 3.75rem)`,
 });
@@ -46,7 +46,7 @@ export const topCardSlot = style([
 ]);
 
 export const topCardAnchor = style({
-  height: `calc(${vars.size.cardHeight} + 3.5rem)`,
+  height: `calc(${vars.size.cardHeight} + 2.75rem)`,
   position: "relative",
   width: `calc(${vars.size.cardWidth} + 2.5rem)`,
 });

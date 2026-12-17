@@ -2,6 +2,7 @@ import { animate, motion, PanInfo, useMotionValue } from "motion/react";
 import React from "react";
 import { PreparedCard } from "../types/game";
 import CardVisual from "./card-visual";
+import { vars } from "../styles/theme.css";
 
 interface DraggableDeckCardProps {
   anchorRef?: React.MutableRefObject<HTMLDivElement | null>;
@@ -102,13 +103,14 @@ export default function DraggableDeckCard(props: DraggableDeckCardProps) {
       }}
       style={{
         cursor: "grab",
-        height: 200,
+        // Sized like the index-card face it carries (item-card.css.ts).
+        height: `calc(${vars.size.cardHeight} + 2.75rem)`,
         opacity: dropAccepted ? 0 : 1,
         pointerEvents: dropAccepted ? "none" : "auto",
         position: "relative",
         touchAction: "none",
         visibility: dropAccepted ? "hidden" : "visible",
-        width: 150,
+        width: `calc(${vars.size.cardWidth} + 2.5rem)`,
         x,
         y,
         zIndex: dragging || dropAccepted ? 40 : 2,
