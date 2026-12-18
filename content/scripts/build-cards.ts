@@ -476,7 +476,7 @@ async function hydratePageViews(
         requestCount: 0,
         resolved: 0,
         resolvedAsNull: 0,
-        targetMonth: "unknown",
+        targetRange: "unknown",
         totalDurationMs: 0,
         uniqueQids: 0,
       },
@@ -660,7 +660,7 @@ async function buildCardsForQuery(
     pageViewsStats,
   } = await hydratePageViews(builtCardsWithWikipedia, metadataLog);
   console.log(
-    `[query:${query.id}] pageviews hydrated in ${formatDurationMs(pageViewsDurationMs)} for ${pageViewsStats.targetMonth}; cache hits=${pageViewsStats.cacheHits}, fetched=${pageViewsStats.cacheMisses}, resolved=${pageViewsStats.resolved}, missing=${pageViewsStats.resolvedAsNull}`,
+    `[query:${query.id}] pageviews hydrated in ${formatDurationMs(pageViewsDurationMs)} for ${pageViewsStats.targetRange}; cache hits=${pageViewsStats.cacheHits}, fetched=${pageViewsStats.cacheMisses}, resolved=${pageViewsStats.resolved}, missing=${pageViewsStats.resolvedAsNull}`,
   );
   const safeForWorkCards = builtCardsWithPopularity.filter((card) => {
     if (shouldRejectForNsfw(card)) {

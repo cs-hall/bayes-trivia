@@ -19,6 +19,14 @@ const MAX_ATTEMPTS = 20;
 const FALLBACK_RETRY_DELAY_MS = 5_000;
 const MAXLAG_BACKOFF_CAP_MS = 1_800_000;
 const DEFAULT_DELAY_MS = 1_000;
+/**
+ * Pause between page-view requests. The page-view API allows far more than
+ * this (it's a cached analytics endpoint); 10 a second keeps a full rebuild
+ * of ~17k articles to about half an hour instead of five hours.
+ */
+const PAGEVIEWS_DELAY_MS = 100;
+/** Page views are the median month of the last this many full months. */
+const PAGEVIEWS_MONTHS = 12;
 const ONE_YEAR_CACHE_TTL_MS = 365 * 24 * 60 * 60 * 1_000;
 const WIKIDATA_MAX_LAG_SECONDS = 120;
 const SITELINK_REQUEST_BATCH_SIZE = 50;
@@ -96,6 +104,11 @@ export type CachedEnwikiMetadata = {
   /** `null` means the file no longer exists on either wiki. */
   imageRepo?: ImageRepo | null;
   pageViews?: number | null;
+  /**
+   * The months `pageViews` covers, e.g. "2025-12..2026-11". Views cached for
+   * another span (or a single month, from older builds) are fetched again.
+   */
+  pageViewsRange?: string;
   summaryExtract?: string | null;
   wikipediaTitle: string | null;
   wikipediaUrl: string | null;
@@ -157,7 +170,8 @@ export type ResolveEnwikiPageViewsStats = {
   requestCount: number;
   resolved: number;
   resolvedAsNull: number;
-  targetMonth: string;
+  /** The months the views cover, e.g. "2025-12..2026-11". */
+  targetRange: string;
   totalDurationMs: number;
   uniqueQids: number;
 };
@@ -302,23 +316,43 @@ function formatTimestamp(date: Date): string {
   return `${date.getUTCFullYear()}${pad2(date.getUTCMonth() + 1)}0100`;
 }
 
-function getPreviousMonthRange(now = new Date()): {
+/** The last `PAGEVIEWS_MONTHS` full months (the current month excluded). */
+export function getPageViewsRange(now = new Date()): {
   endTimestamp: string;
-  month: string;
+  label: string;
   startTimestamp: string;
 } {
   const currentMonthStart = new Date(
     Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1),
   );
-  const previousMonthStart = new Date(
+  const firstMonthStart = new Date(
+    Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - PAGEVIEWS_MONTHS, 1),
+  );
+  const lastMonthStart = new Date(
     Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - 1, 1),
   );
 
   return {
     endTimestamp: formatTimestamp(currentMonthStart),
-    month: formatMonthKey(previousMonthStart),
-    startTimestamp: formatTimestamp(previousMonthStart),
+    label: `${formatMonthKey(firstMonthStart)}..${formatMonthKey(lastMonthStart)}`,
+    startTimestamp: formatTimestamp(firstMonthStart),
   };
+}
+
+/**
+ * Typical monthly views: the median of the months the API returns (months
+ * before an article existed aren't returned). A median rather than a mean so
+ * one month of news (a death, an anniversary) doesn't make a card look famous.
+ */
+export function medianMonthlyViews(views: readonly number[]): number | null {
+  if (views.length === 0) return null;
+  const sorted = [...views].sort((a, b) => a - b);
+  const middle = Math.floor(sorted.length / 2);
+  return Math.round(
+    sorted.length % 2 === 1
+      ? sorted[middle]
+      : (sorted[middle - 1] + sorted[middle]) / 2,
+  );
 }
 
 function isRetryableFetchError(error: unknown): error is FetchRequestError {
@@ -431,7 +465,7 @@ async function writeCache(cache: EnwikiMetadataCache) {
 
 async function fetchPageViews(
   wikipediaTitle: string,
-  range: ReturnType<typeof getPreviousMonthRange>,
+  range: ReturnType<typeof getPageViewsRange>,
   timeoutMs: number,
   options: {
     itemNumber: number;
@@ -465,7 +499,11 @@ async function fetchPageViews(
         return null;
       }
 
-      const views = response.data.items?.[0]?.views;
+      const views = medianMonthlyViews(
+        (response.data.items ?? [])
+          .map((item) => item.views)
+          .filter((value): value is number => typeof value === "number"),
+      );
       options.log?.(
         `[pageviews] ${options.itemNumber}/${options.itemCount} fetched "${wikipediaTitle}" [duration: ${Date.now() - requestStartedAt}ms] [attempt: ${attempt}] [pageViews: ${formatNumber(typeof views === "number" ? views : null)}]`,
       );
@@ -1241,8 +1279,8 @@ export async function resolveEnwikiPageViews(
 }> {
   const startedAt = Date.now();
   const timeoutMs = options.timeoutMs ?? 30_000;
-  const delayMs = options.delayMs ?? DEFAULT_DELAY_MS;
-  const range = getPreviousMonthRange();
+  const delayMs = options.delayMs ?? PAGEVIEWS_DELAY_MS;
+  const range = getPageViewsRange();
   const cache = await readCache();
   const uniqueEntries = Array.from(
     new Map(
@@ -1262,14 +1300,18 @@ export async function resolveEnwikiPageViews(
     requestCount: 0,
     resolved: 0,
     resolvedAsNull: 0,
-    targetMonth: range.month,
+    targetRange: range.label,
     totalDurationMs: 0,
     uniqueQids: uniqueEntries.length,
   };
 
   for (const entry of uniqueEntries) {
     const cached = cache[entry.qid];
-    if (cached && "pageViews" in cached) {
+    if (
+      cached &&
+      "pageViews" in cached &&
+      cached.pageViewsRange === range.label
+    ) {
       pageViewsByQid.set(entry.qid, cached.pageViews ?? null);
       stats.cacheHits += 1;
       continue;
@@ -1280,7 +1322,7 @@ export async function resolveEnwikiPageViews(
 
   stats.cacheMisses = missingEntries.length;
   options.log?.(
-    `[pageviews] cache status [qids: ${entries.length}] [unique: ${uniqueEntries.length}] [hits: ${stats.cacheHits}] [misses: ${stats.cacheMisses}] [month: ${range.month}]`,
+    `[pageviews] cache status [qids: ${entries.length}] [unique: ${uniqueEntries.length}] [hits: ${stats.cacheHits}] [misses: ${stats.cacheMisses}] [months: ${range.label}]`,
   );
 
   for (let index = 0; index < missingEntries.length; index += 1) {
@@ -1298,6 +1340,7 @@ export async function resolveEnwikiPageViews(
       image: existing?.image,
       imageRepo: existing?.imageRepo,
       pageViews: views,
+      pageViewsRange: range.label,
       summaryExtract: existing?.summaryExtract,
       wikipediaTitle: existing?.wikipediaTitle ?? entry.wikipediaTitle,
       wikipediaUrl:
@@ -1327,7 +1370,7 @@ export async function resolveEnwikiPageViews(
 
   stats.totalDurationMs = Date.now() - startedAt;
   options.log?.(
-    `[pageviews] resolved [uniqueQids: ${stats.uniqueQids}] [month: ${range.month}] [duration: ${stats.totalDurationMs}ms] [requests: ${stats.requestCount}] [found: ${stats.resolved}] [missing: ${stats.resolvedAsNull}]`,
+    `[pageviews] resolved [uniqueQids: ${stats.uniqueQids}] [months: ${range.label}] [duration: ${stats.totalDurationMs}ms] [requests: ${stats.requestCount}] [found: ${stats.resolved}] [missing: ${stats.resolvedAsNull}]`,
   );
 
   return {
