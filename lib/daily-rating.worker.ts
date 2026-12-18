@@ -1,10 +1,10 @@
 /// <reference lib="webworker" />
-import { rateDailyYears } from "./daily-rating";
+import { RatedCard, rateDailyCards } from "./daily-rating";
 
 /** Rates a daily game's cards off the main thread (a few seconds of work). */
 self.onmessage = (
-  event: MessageEvent<{ dateKey: string; years: number[] }>,
+  event: MessageEvent<{ cards: RatedCard[]; dateKey: string }>,
 ) => {
-  const { years } = event.data;
-  self.postMessage(rateDailyYears(years));
+  const { cards } = event.data;
+  self.postMessage(rateDailyCards(cards));
 };

@@ -2,9 +2,10 @@ import React from "react";
 import { useDecks } from "../components/deck-provider";
 import { createDailyStartState, fetchDailyPlan } from "./daily-plan";
 import {
-  dailyYearSequence,
+  dailyRatedSequence,
   difficultyLevel,
-  rateDailyYears,
+  RatedCard,
+  rateDailyCards,
   ReferenceResult,
 } from "./daily-rating";
 
@@ -14,7 +15,7 @@ export interface DailyRating extends ReferenceResult {
 }
 
 /** Bump when the reference player or the cut points change. */
-const RATING_VERSION = 2;
+const RATING_VERSION = 3;
 const storageKey = (dateKey: string) =>
   `bayes-trivia:daily-rating:v${RATING_VERSION}:${dateKey}`;
 
@@ -40,7 +41,10 @@ function saveRating(dateKey: string, result: ReferenceResult) {
 }
 
 /** Rate in a worker if possible, else on the main thread after a pause. */
-function rateYears(years: number[], dateKey: string): Promise<ReferenceResult> {
+function rateCards(
+  cards: RatedCard[],
+  dateKey: string,
+): Promise<ReferenceResult> {
   return new Promise((resolve) => {
     try {
       const worker = new Worker(
@@ -53,11 +57,11 @@ function rateYears(years: number[], dateKey: string): Promise<ReferenceResult> {
       };
       worker.onerror = () => {
         worker.terminate();
-        window.setTimeout(() => resolve(rateDailyYears(years)), 0);
+        window.setTimeout(() => resolve(rateDailyCards(cards)), 0);
       };
-      worker.postMessage({ dateKey, years });
+      worker.postMessage({ cards, dateKey });
     } catch {
-      window.setTimeout(() => resolve(rateDailyYears(years)), 0);
+      window.setTimeout(() => resolve(rateDailyCards(cards)), 0);
     }
   });
 }
@@ -92,8 +96,8 @@ export function useDailyRating(
         const plan = await fetchDailyPlan(dateKey);
         const result = plan
           ? { par: plan.par, rawPar: plan.rawPar }
-          : await rateYears(
-              dailyYearSequence(
+          : await rateCards(
+              dailyRatedSequence(
                 await createDailyStartState(
                   await preloadTree(),
                   loadDecks,
