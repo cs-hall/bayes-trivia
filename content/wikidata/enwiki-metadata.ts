@@ -20,11 +20,12 @@ const FALLBACK_RETRY_DELAY_MS = 5_000;
 const MAXLAG_BACKOFF_CAP_MS = 1_800_000;
 const DEFAULT_DELAY_MS = 1_000;
 /**
- * Pause between page-view requests. The page-view API allows far more than
- * this (it's a cached analytics endpoint); 10 a second keeps a full rebuild
- * of ~17k articles to about half an hour instead of five hours.
+ * Pause between page-view requests, one at a time. The page-view API has no
+ * fixed limit but asks for serial requests, and Wikimedia's global API limits
+ * (since March 2026) allow unauthenticated clients only a few thousand
+ * requests an hour; 429s are retried after their Retry-After.
  */
-const PAGEVIEWS_DELAY_MS = 100;
+const PAGEVIEWS_DELAY_MS = 1_000;
 /** Page views are the median month of the last this many full months. */
 const PAGEVIEWS_MONTHS = 12;
 const ONE_YEAR_CACHE_TTL_MS = 365 * 24 * 60 * 60 * 1_000;
