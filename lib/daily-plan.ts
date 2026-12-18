@@ -15,7 +15,7 @@ import { DAILY_DIFFICULTY } from "./daily";
 import {
   dailyCardSequence,
   difficultyLevel,
-  rateDailyYears,
+  rateDailyCards,
   ReferenceResult,
 } from "./daily-rating";
 import {
@@ -32,7 +32,7 @@ import {
 import { createSeededRandom } from "./seeded-random";
 
 /** Bump when the plan format, the deal or the rating changes. */
-export const DAILY_PLAN_VERSION = 1;
+export const DAILY_PLAN_VERSION = 2;
 /** Plans are written for this many days after the deploy. */
 export const DAILY_PLAN_DAYS = 60;
 
@@ -67,7 +67,9 @@ export async function createDailyStartState(
 /** A day's plan from its starting state. */
 export function buildDailyPlan(state: GameState, dateKey: string): DailyPlan {
   const cards = dailyCardSequence(state);
-  const rating = rateDailyYears(cards.map((card) => card.year));
+  const rating = rateDailyCards(
+    cards.map((card) => ({ pageViews: card.pageViews, year: card.year })),
+  );
   return {
     ...rating,
     cards,

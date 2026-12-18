@@ -85,9 +85,22 @@ export function dailyCardSequence(
   return cards;
 }
 
-/** The years of the cards today's game deals, in order. */
-export function dailyYearSequence(state: GameState, max = MAX_CARDS): number[] {
-  return dailyCardSequence(state, max).map((card) => card.year);
+/** What the reference player needs of each card: its year and views. */
+export interface RatedCard {
+  /** Monthly English Wikipedia page views; null if unknown. */
+  pageViews: number | null;
+  year: number;
+}
+
+/** The cards today's game deals, in order, as the reference player sees them. */
+export function dailyRatedSequence(
+  state: GameState,
+  max = MAX_CARDS,
+): RatedCard[] {
+  return dailyCardSequence(state, max).map((card) => ({
+    pageViews: card.pageViews,
+    year: card.year,
+  }));
 }
 
 export interface ReferenceResult {
@@ -97,11 +110,47 @@ export interface ReferenceResult {
   rawPar: number;
 }
 
-/** The reference player's ±: 15% of the age, within what the game allows. */
-export function referenceSigma(year: number): number {
+/**
+ * Recent events aren't known to the year: the reference player's ± never
+ * goes much below this many years, however recent the card.
+ */
+export const REFERENCE_FLOOR_YEARS = 5;
+/**
+ * Median monthly page views of the daily cards: a card this well known gets
+ * the plain ±; better known cards a narrower one, less known a wider one.
+ */
+export const REFERENCE_VIEWS = 57_500;
+/** How strongly views narrow or widen the ± (a power of the views ratio). */
+export const VIEWS_EXPONENT = 0.2;
+
+/**
+ * How well known a card is, as a factor on the ±: (typical views ÷ this
+ * card's views) ^ 0.2, kept within ½× to 2.5×. Ten times the views gives a
+ * ± about 37% narrower; a tenth of the views, about 58% wider.
+ */
+export function knownnessFactor(pageViews: number | null): number {
+  if (pageViews === null || !(pageViews > 0)) return 1;
+  return Math.min(
+    2.5,
+    Math.max(0.5, Math.pow(REFERENCE_VIEWS / pageViews, VIEWS_EXPONENT)),
+  );
+}
+
+/**
+ * The reference player's ±: 15% of the card's age, with a floor of a few
+ * years (combined in quadrature, so it only matters for recent cards),
+ * narrowed for well-known cards and widened for obscure ones; within what
+ * the game allows.
+ */
+export function referenceSigma(
+  year: number,
+  pageViews: number | null = null,
+): number {
+  const age = MAX_YEAR + 1 - year;
+  const base = Math.hypot(REFERENCE_FLOOR_YEARS, REFERENCE_SPREAD * age);
   return Math.min(
     PRIOR_SIGMA_MAX,
-    Math.max(1, REFERENCE_SPREAD * (MAX_YEAR + 1 - year)),
+    Math.max(1, base * knownnessFactor(pageViews)),
   );
 }
 
@@ -110,17 +159,17 @@ const HALF_NAT_BITS = 0.5 / Math.LN2;
 
 /** The reference player's expected Prior bits and raw score on these cards
  * (in the order they're dealt). */
-export function rateDailyYears(years: number[]): ReferenceResult {
+export function rateDailyCards(cards: RatedCard[]): ReferenceResult {
   const bounds = resolveBounds(null, null);
   const placed: { prior: Prior; year: number }[] = [];
   // P(0, 1, 2 mistakes so far); the rest of the probability is game over.
   let mistakes = [1, 0, 0];
   let par = 0;
   let rawPar = 0;
-  for (const year of years) {
+  for (const { pageViews, year } of cards) {
     const alive = mistakes[0] + mistakes[1] + mistakes[2];
     if (alive < 1e-4) break;
-    const prior = { mu: year, sigma: referenceSigma(year) };
+    const prior = { mu: year, sigma: referenceSigma(year, pageViews) };
     const bits =
       logScoreToBits(priorLogScore(prior, year, bounds), bounds) -
       HALF_NAT_BITS;
@@ -147,10 +196,10 @@ export function rateDailyYears(years: number[]): ReferenceResult {
 
 /**
  * Par Prior bits at the boundaries between levels: the quintiles of par over
- * 100 days (Dec 2026 – Mar 2027; par ranged 86–132), so about a fifth of
+ * 100 days (Dec 2026 – Mar 2027; par ranged 75–113), so about a fifth of
  * days fall in each level. Lower par = harder.
  */
-export const LEVEL_CUTS = [101, 108, 113, 121];
+export const LEVEL_CUTS = [85, 91, 95, 100];
 export const LEVEL_NAMES = ["Easy", "Fair", "Medium", "Hard", "Very hard"];
 
 /** 1 (easiest) to 5 (hardest). */
