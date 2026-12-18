@@ -43,3 +43,7 @@ cp .env.example .env
 ```
 
 Fill in `WIKITRIVIA_CONTACT_EMAIL` before running API-backed commands. The user-agent name is derived from the GitHub `origin` remote, for example `tom-james-watson/wikitrivia`.
+
+### Logging in (optional)
+
+Logged-in clients get higher Wikimedia rate limits. Create a personal token at [Special:OAuthConsumerRegistration/propose/oauth2](https://meta.wikimedia.org/wiki/Special:OAuthConsumerRegistration/propose/oauth2) on Meta (application type **Owner-only**, **Basic rights** only), and put the access token it shows in `.env` as `WIKIMEDIA_ACCESS_TOKEN`. The build logs `[auth] … set cookie …` once it's accepted; a rejected token stops it with an error. Without a token, everything works as before.

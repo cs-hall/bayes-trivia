@@ -1,3 +1,9 @@
+import {
+  ACCESS_TOKEN_ENV,
+  storeWikimediaCookies,
+  wikimediaAuthHeaders,
+} from "./wikimedia-auth";
+
 type QueryParamValue = boolean | number | string | null | undefined;
 
 type FetchJsonOptions = {
@@ -117,21 +123,33 @@ export async function fetchJson<T>(
     controller.abort();
   }, options.timeoutMs);
 
+  const url = buildUrl(input, options.searchParams);
+  // A Wikimedia access token and its cookies, if one is set in .env.
+  const auth = wikimediaAuthHeaders(url);
+  const headers = new Headers(options.headers);
+  for (const [name, value] of Object.entries(auth)) headers.set(name, value);
+
   try {
-    const response = await fetch(buildUrl(input, options.searchParams), {
+    const response = await fetch(url, {
       body: options.body,
-      headers: options.headers,
+      headers,
       method: options.method ?? "GET",
       signal: controller.signal,
     });
+    storeWikimediaCookies(url, response.headers);
     const responseBody = await response.text();
     const data = parseResponseBody(responseBody, response.headers);
     const validateStatus =
       options.validateStatus ?? ((status) => status >= 200 && status < 300);
 
     if (!validateStatus(response.status)) {
+      const rejectedToken =
+        "Authorization" in auth &&
+        (response.status === 401 || response.status === 403);
       throw new FetchRequestError(
-        `Request failed with status ${response.status}`,
+        rejectedToken
+          ? `Wikimedia rejected ${ACCESS_TOKEN_ENV} (status ${response.status}). Check the token in .env, or remove it to run without logging in.`
+          : `Request failed with status ${response.status}`,
         {
           data,
           headers: response.headers,
