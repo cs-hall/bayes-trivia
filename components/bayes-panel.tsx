@@ -19,7 +19,7 @@ const MARGIN_LEFT = 14;
 const MARGIN_RIGHT = 14;
 const CHART_HEIGHT = 104;
 /** Chart text (axis years, curve labels), in px. */
-const LABEL_FONT = 20;
+const LABEL_FONT = 15;
 const AXIS_HEIGHT = LABEL_FONT + 10;
 const BOX_HEIGHT = CHART_HEIGHT + AXIS_HEIGHT + 4;
 /** A normal curve is e^-1/2 ≈ 61% of its peak height at ±1 SD. */

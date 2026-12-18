@@ -106,7 +106,7 @@ export const strong = style({
 export const readout = style({
   display: "flex",
   flexDirection: "column",
-  fontSize: "1.125rem",
+  fontSize: "1rem",
   gap: vars.space.hairline,
   lineHeight: vars.lineHeight.snug,
 });
@@ -117,7 +117,7 @@ export const legend = style({
   columnGap: vars.space.md,
   display: "flex",
   flexWrap: "wrap",
-  fontSize: "1.375rem",
+  fontSize: "1.0625rem",
   rowGap: vars.space.hairline,
 });
 
@@ -125,8 +125,8 @@ const lineSwatch = style({
   display: "inline-block",
   height: 0,
   marginRight: vars.space.xs,
-  verticalAlign: "0.35rem",
-  width: "1.75rem",
+  verticalAlign: "0.3rem",
+  width: "1.375rem",
 });
 
 export const priorLineSwatch = style([
@@ -143,10 +143,10 @@ export const posteriorLineSwatch = style([
 export const swatch = style({
   borderRadius: "2px",
   display: "inline-block",
-  height: "0.875rem",
+  height: "0.75rem",
   marginRight: vars.space.xs,
   verticalAlign: "-0.05rem",
-  width: "1.25rem",
+  width: "1rem",
 });
 
 /** Posteriors after each placement: prior orange (oldest) to dark (newest). */
@@ -203,11 +203,11 @@ export const zoomButton = style({
   cursor: "pointer",
   display: "inline-flex",
   fontFamily: vars.font.ledger,
-  fontSize: "1.75rem",
-  height: "3.25rem",
+  fontSize: "1.375rem",
+  height: "2.5rem",
   justifyContent: "center",
   lineHeight: 1,
-  minWidth: "3.25rem",
+  minWidth: "2.5rem",
   padding: `0 ${vars.space.md}`,
   selectors: {
     "&:hover:not(:disabled)": { borderColor: vars.color.ink },
@@ -216,7 +216,7 @@ export const zoomButton = style({
 });
 
 /** "Fit" is a word, not a symbol: a little smaller. */
-export const zoomFit = style({ fontSize: "1.125rem" });
+export const zoomFit = style({ fontSize: "0.9375rem" });
 
 export const canvas = style({
   display: "block",
