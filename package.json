@@ -14,7 +14,6 @@
     "typecheck": "tsc",
     "decks:tree": "bun run content/scripts/print-deck-tree.ts",
     "decks:build": "bun run content/scripts/build-cards.ts",
-    "wikimedia:check": "bun run content/scripts/check-wikimedia-auth.ts",
     "sparql:list": "bun run content/scripts/run-sparql.ts --list",
     "sparql:run": "bun run content/scripts/run-sparql.ts",
     "start": "serve out"

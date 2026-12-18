@@ -1,71 +1,64 @@
-import { CookieJar } from "./cookie-jar";
-
 /**
  * Optional login for Wikimedia APIs: a personal (owner-only) OAuth 2 access
- * token in `.env`. With it, requests get Wikimedia's higher rate limits for
- * identified clients; without it, everything works as before at the lower
- * anonymous limits.
+ * token in `.env` as WIKIMEDIA_ACCESS_TOKEN, for higher rate limits.
+ *
+ * Wikimedia answers a request carrying the token with a short-lived signed
+ * cookie, and its edge servers check that cookie (not the token) for the rate
+ * limit, so the cookies each host sets are sent back to it for the rest of the
+ * run. They're kept in memory only. Without a token nothing changes.
  */
 export const ACCESS_TOKEN_ENV = "WIKIMEDIA_ACCESS_TOKEN";
 
-/** Cookies from Wikimedia sites, shared by every request in this run. */
-export const wikimediaCookies = new CookieJar();
+/** Cookies by host, then name. */
+const cookiesByHost = new Map<string, Map<string, string>>();
 
-/**
- * Hosts that get the token and the cookies: Wikipedia, Wikidata, Commons and
- * the wikimedia.org REST APIs (page views). The SPARQL query service has its
- * own limits and doesn't take the token.
- */
-export function isWikimediaApiHost(hostname: string): boolean {
-  const host = hostname.toLowerCase();
-  if (host === "query.wikidata.org") return false;
-  return ["wikipedia.org", "wikidata.org", "wikimedia.org"].some(
-    (domain) => host === domain || host.endsWith(`.${domain}`),
+/** Wikipedia, Wikidata, Commons and wikimedia.org; not the SPARQL service. */
+export function isWikimediaApiHost(host: string): boolean {
+  return (
+    host !== "query.wikidata.org" &&
+    /(^|\.)(wikipedia|wikidata|wikimedia)\.org$/u.test(host)
   );
 }
 
-/** The access token from `.env`, or null if none is set. */
-export function getWikimediaAccessToken(): string | null {
-  const token = process.env[ACCESS_TOKEN_ENV]?.trim();
-  if (!token || token.startsWith("your-")) return null;
-  return token;
+function accessToken(host: string): string | null {
+  if (!isWikimediaApiHost(host)) return null;
+  return process.env[ACCESS_TOKEN_ENV]?.trim() || null;
 }
 
-let announced = false;
-const hostsWithCookies = new Set<string>();
-
-/**
- * Headers to add to a request to `url`: the token and any cookies, if it's a
- * Wikimedia API host. Logs once that the token is in use.
- */
+/** The token and any cookies to send with a request to `url`. */
 export function wikimediaAuthHeaders(url: string): Record<string, string> {
-  const { hostname } = new URL(url);
-  if (!isWikimediaApiHost(hostname)) return {};
-  const token = getWikimediaAccessToken();
+  const host = new URL(url).hostname;
+  const token = accessToken(host);
   if (!token) return {};
-
-  if (!announced) {
-    announced = true;
-    console.log(`[auth] using ${ACCESS_TOKEN_ENV} for Wikimedia requests`);
+  const headers: Record<string, string> = { Authorization: `Bearer ${token}` };
+  const cookies = cookiesByHost.get(host);
+  if (cookies?.size) {
+    headers.Cookie = [...cookies].map(([k, v]) => `${k}=${v}`).join("; ");
   }
-  const headers: Record<string, string> = {
-    Authorization: `Bearer ${token}`,
-  };
-  const cookie = wikimediaCookies.header(url);
-  if (cookie) headers.Cookie = cookie;
   return headers;
 }
 
-/** Keep the cookies a Wikimedia response sets (only when using a token). */
+/** Keep the cookies a response sets (only when using a token). */
 export function storeWikimediaCookies(url: string, headers: Headers): void {
-  const { hostname } = new URL(url);
-  if (!isWikimediaApiHost(hostname) || !getWikimediaAccessToken()) return;
-  const setCookies = headers.getSetCookie();
-  if (setCookies.length === 0) return;
-  const added = wikimediaCookies.store(url, setCookies);
-  if (added.length > 0 && !hostsWithCookies.has(hostname)) {
-    hostsWithCookies.add(hostname);
-    // Names only: the values are credentials.
-    console.log(`[auth] ${hostname} set cookies: ${added.join(", ")}`);
+  const host = new URL(url).hostname;
+  if (!accessToken(host)) return;
+  for (const setCookie of headers.getSetCookie()) {
+    const [pair, ...attributes] = setCookie.split(";");
+    const separator = pair.indexOf("=");
+    if (separator <= 0) continue;
+    const name = pair.slice(0, separator).trim();
+    const value = pair.slice(separator + 1).trim();
+    let cookies = cookiesByHost.get(host);
+    if (!cookies) {
+      cookies = new Map();
+      cookiesByHost.set(host, cookies);
+      // Names only: the values are credentials.
+      console.log(`[auth] ${host} set cookie ${name}; sending it back`);
+    }
+    // Max-Age=0 (or empty value) is how a server deletes a cookie.
+    const deleted =
+      value === "" || attributes.some((a) => /^\s*max-age=0\s*$/iu.test(a));
+    if (deleted) cookies.delete(name);
+    else cookies.set(name, value);
   }
 }
