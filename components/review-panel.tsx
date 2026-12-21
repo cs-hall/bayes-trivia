@@ -16,16 +16,10 @@ interface Props {
   onClose: () => void;
   /**
    * "deck": the next card's panel, hanging just below the deck, over the
-   * timeline chart. "below": a placed card's, under the card row (the board
-   * scrolls to it during play).
+   * timeline chart. "between": a placed card's, in its own space between
+   * the timeline chart and the card row (the board scrolls).
    */
-  placement: "deck" | "below";
-  /**
-   * During play the board's layout is fixed to the window, so a "below"
-   * panel hangs off the bottom of the card row instead of joining the
-   * layout; the board scrolls down to it.
-   */
-  hanging?: boolean;
+  placement: "between" | "deck";
 }
 
 const HIDDEN = "?";
@@ -43,7 +37,6 @@ const PANEL_IMAGE_WIDTH = 500;
 export default function ReviewPanel({
   card,
   detail,
-  hanging = false,
   onClose,
   placement,
 }: Props) {
@@ -63,9 +56,9 @@ export default function ReviewPanel({
     });
   }, [card.id, flip, reduceMotion]);
   const sectionRef = React.useRef<HTMLElement | null>(null);
-  // Under the row, bring it into view (the board scrolls to it).
+  // A placed card's panel: bring it into view (the board scrolls to it).
   React.useEffect(() => {
-    if (placement !== "below") return;
+    if (placement !== "between") return;
     const frame = window.requestAnimationFrame(() => {
       sectionRef.current?.scrollIntoView({
         behavior: reduceMotion ? "auto" : "smooth",
@@ -154,11 +147,7 @@ export default function ReviewPanel({
       aria-label={`${card.title}: details`}
       className={classNames(
         styles.panel,
-        placement === "deck"
-          ? styles.deck
-          : hanging
-            ? styles.hanging
-            : styles.below,
+        placement === "deck" ? styles.deck : styles.between,
         detail.correct === null
           ? styles.unplaced
           : detail.correct
