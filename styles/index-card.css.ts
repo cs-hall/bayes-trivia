@@ -189,6 +189,18 @@ export const bestNote = style({ background: vars.color.noteBest });
 export const worstNote = style({ background: vars.color.noteWorst });
 
 // On the card about to be placed (a fixed-size card face), the picture
-// shrinks to fit so the year line and bits strip stay in view.
-globalStyle(`${indexFace} ${photoWell}`, { flex: "1 1 0", minHeight: 0 });
+// takes the height the text leaves, but never less than a small print, so
+// long text can't squeeze it away; the title stops at three lines and the
+// description at two (the card's panel has them in full).
+globalStyle(`${indexFace} ${photoWell}`, {
+  flex: "1 1 0",
+  minHeight: "4.25rem",
+});
 globalStyle(`${indexFace} ${photo}`, { maxHeight: "100%" });
+globalStyle(`${indexFace} ${title}, ${indexFace} ${subtitle}`, {
+  display: "-webkit-box",
+  overflow: "hidden",
+  WebkitBoxOrient: "vertical",
+});
+globalStyle(`${indexFace} ${title}`, { WebkitLineClamp: 3 });
+globalStyle(`${indexFace} ${subtitle}`, { WebkitLineClamp: 2 });

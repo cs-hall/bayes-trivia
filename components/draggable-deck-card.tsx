@@ -1,5 +1,6 @@
 import { animate, motion, PanInfo, useMotionValue } from "motion/react";
 import React from "react";
+import { deckCardHeight } from "../styles/deck-card";
 import { PreparedCard } from "../types/game";
 import CardVisual from "./card-visual";
 import { vars } from "../styles/theme.css";
@@ -104,7 +105,7 @@ export default function DraggableDeckCard(props: DraggableDeckCardProps) {
       style={{
         cursor: "grab",
         // Sized like the index-card face it carries (item-card.css.ts).
-        height: `calc(${vars.size.cardHeight} + 2.75rem)`,
+        height: deckCardHeight,
         opacity: dropAccepted ? 0 : 1,
         pointerEvents: dropAccepted ? "none" : "auto",
         position: "relative",

@@ -1,4 +1,5 @@
 import { style } from "@vanilla-extract/css";
+import { deckCardHeight } from "./deck-card";
 import { vars } from "./theme.css";
 
 export const container = style({
@@ -24,7 +25,7 @@ export const list = style({
 
 // Sized for the index-card face (see item-card.css.ts indexDeckCard).
 export const stack = style({
-  height: `calc(${vars.size.cardHeight} + 2.75rem)`,
+  height: deckCardHeight,
   position: "relative",
   width: `calc(${vars.size.cardWidth} + 3.75rem)`,
 });
@@ -46,7 +47,7 @@ export const topCardSlot = style([
 ]);
 
 export const topCardAnchor = style({
-  height: `calc(${vars.size.cardHeight} + 2.75rem)`,
+  height: deckCardHeight,
   position: "relative",
   width: `calc(${vars.size.cardWidth} + 2.5rem)`,
 });
