@@ -1,4 +1,5 @@
 import { createVar, globalStyle, style } from "@vanilla-extract/css";
+import { deckCardHeight } from "./deck-card";
 import { vars } from "./theme.css";
 
 export const cardBorderVar = createVar();
@@ -89,7 +90,7 @@ export const back = style([
  * index card, square-cornered, paper with an ink top rule.
  */
 export const indexDeckCard = style({
-  height: `calc(${vars.size.cardHeight} + 2.75rem)`,
+  height: deckCardHeight,
   width: `calc(${vars.size.cardWidth} + 2.5rem)`,
 });
 
