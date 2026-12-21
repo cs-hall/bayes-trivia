@@ -8,29 +8,7 @@
     "wikipediaSlug": "Donald_Trump",
     "image": "Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
     "imageRepo": "commons",
-    "pageViews": 2423340
-  },
-  {
-    "qid": "Q9696",
-    "title": "John F. Kennedy becomes president of the United States",
-    "subtitle": null,
-    "year": 1961,
-    "fact": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
-    "wikipediaSlug": "John_F._Kennedy",
-    "image": "John_F._Kennedy,_White_House_color_photo_portrait.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1054322
-  },
-  {
-    "qid": "Q1124",
-    "title": "Bill Clinton becomes president of the United States",
-    "subtitle": null,
-    "year": 1993,
-    "fact": "William Jefferson Clinton is an American politician and lawyer who served as the 42nd president of the United States from 1993 to 2001.",
-    "wikipediaSlug": "Bill_Clinton",
-    "image": "Bill_Clinton_(cropped_4).jpg",
-    "imageRepo": "commons",
-    "pageViews": 684979
+    "pageViews": 1597274
   },
   {
     "qid": "Q76",
@@ -41,7 +19,18 @@
     "wikipediaSlug": "Barack_Obama",
     "image": "President_Barack_Obama.jpg",
     "imageRepo": "commons",
-    "pageViews": 646110
+    "pageViews": 610189
+  },
+  {
+    "qid": "Q9696",
+    "title": "John F. Kennedy becomes president of the United States",
+    "subtitle": null,
+    "year": 1961,
+    "fact": "John Fitzgerald Kennedy, also known as JFK, was the 35th president of the United States, serving from 1961 until his assassination in 1963.",
+    "wikipediaSlug": "John_F._Kennedy",
+    "image": "John_F._Kennedy,_White_House_color_photo_portrait.jpg",
+    "imageRepo": "commons",
+    "pageViews": 507763
   },
   {
     "qid": "Q6279",
@@ -52,62 +41,7 @@
     "wikipediaSlug": "Joe_Biden",
     "image": "Joe_Biden_presidential_portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 519170
-  },
-  {
-    "qid": "Q207",
-    "title": "George W. Bush becomes president of the United States",
-    "subtitle": null,
-    "year": 2001,
-    "fact": "George Walker Bush is an American politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
-    "wikipediaSlug": "George_W._Bush",
-    "image": "George-W-Bush_(cropped_2).jpeg",
-    "imageRepo": "commons",
-    "pageViews": 487882
-  },
-  {
-    "qid": "Q8007",
-    "title": "Franklin Delano Roosevelt becomes president of the United States",
-    "subtitle": null,
-    "year": 1933,
-    "fact": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
-    "wikipediaSlug": "Franklin_D._Roosevelt",
-    "image": "FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 431816
-  },
-  {
-    "qid": "Q91",
-    "title": "Abraham Lincoln becomes president of the United States",
-    "subtitle": null,
-    "year": 1861,
-    "fact": "Abraham Lincoln was the 16th president of the United States, serving from 1861 until his assassination in 1865.",
-    "wikipediaSlug": "Abraham_Lincoln",
-    "image": "Abraham_Lincoln_1863_Portrait_(3x4_cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 424757
-  },
-  {
-    "qid": "Q9960",
-    "title": "Ronald Reagan becomes president of the United States",
-    "subtitle": null,
-    "year": 1981,
-    "fact": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
-    "wikipediaSlug": "Ronald_Reagan",
-    "image": "Official_Portrait_of_President_Reagan_1981.jpg",
-    "imageRepo": "commons",
-    "pageViews": 385876
-  },
-  {
-    "qid": "Q23505",
-    "title": "George H. W. Bush becomes president of the United States",
-    "subtitle": null,
-    "year": 1989,
-    "fact": "George Herbert Walker Bush was the 41st president of the United States, serving from 1989 to 1993.",
-    "wikipediaSlug": "George_H._W._Bush",
-    "image": "George_H._W._Bush_presidential_portrait_(cropped_5).jpg",
-    "imageRepo": "commons",
-    "pageViews": 367835
+    "pageViews": 484622
   },
   {
     "qid": "Q23",
@@ -118,18 +52,51 @@
     "wikipediaSlug": "George_Washington",
     "image": "Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg",
     "imageRepo": "commons",
-    "pageViews": 350336
+    "pageViews": 389260
   },
   {
-    "qid": "Q9916",
-    "title": "Dwight D. Eisenhower becomes president of the United States",
+    "qid": "Q8007",
+    "title": "Franklin Delano Roosevelt becomes president of the United States",
     "subtitle": null,
-    "year": 1953,
-    "fact": "Dwight David \"Ike\" Eisenhower was the 34th president of the United States, serving from 1953 to 1961.",
-    "wikipediaSlug": "Dwight_D._Eisenhower",
-    "image": "Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959_(cropped)(3).jpg",
+    "year": 1933,
+    "fact": "Franklin Delano Roosevelt, also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945.",
+    "wikipediaSlug": "Franklin_D._Roosevelt",
+    "image": "FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 320995
+    "pageViews": 381256
+  },
+  {
+    "qid": "Q207",
+    "title": "George W. Bush becomes president of the United States",
+    "subtitle": null,
+    "year": 2001,
+    "fact": "George Walker Bush is an American politician, businessman, and former United States Air Force officer who was the 43rd president of the United States, serving from 2001 to 2009.",
+    "wikipediaSlug": "George_W._Bush",
+    "image": "George-W-Bush_(cropped_2).jpeg",
+    "imageRepo": "commons",
+    "pageViews": 379425
+  },
+  {
+    "qid": "Q91",
+    "title": "Abraham Lincoln becomes president of the United States",
+    "subtitle": null,
+    "year": 1861,
+    "fact": "Abraham Lincoln was the 16th president of the United States, serving from 1861 until his assassination in 1865.",
+    "wikipediaSlug": "Abraham_Lincoln",
+    "image": "Abraham_Lincoln_1863_Portrait_(3x4_cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 375958
+  },
+  {
+    "qid": "Q9960",
+    "title": "Ronald Reagan becomes president of the United States",
+    "subtitle": null,
+    "year": 1981,
+    "fact": "Ronald Wilson Reagan was an American politician and actor who served as the 40th president of the United States from 1981 to 1989.",
+    "wikipediaSlug": "Ronald_Reagan",
+    "image": "Official_Portrait_of_President_Reagan_1981.jpg",
+    "imageRepo": "commons",
+    "pageViews": 338243
   },
   {
     "qid": "Q33866",
@@ -140,18 +107,40 @@
     "wikipediaSlug": "Theodore_Roosevelt",
     "image": "Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 314530
+    "pageViews": 311883
   },
   {
-    "qid": "Q23685",
-    "title": "Jimmy Carter becomes president of the United States",
+    "qid": "Q9916",
+    "title": "Dwight D. Eisenhower becomes president of the United States",
     "subtitle": null,
-    "year": 1977,
-    "fact": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
-    "wikipediaSlug": "Jimmy_Carter",
-    "image": "Jimmy_Carter_Official_Portrait2_(3x4_cropped).jpg",
+    "year": 1953,
+    "fact": "Dwight David \"Ike\" Eisenhower was the 34th president of the United States, serving from 1953 to 1961.",
+    "wikipediaSlug": "Dwight_D._Eisenhower",
+    "image": "Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959_(cropped)(3).jpg",
     "imageRepo": "commons",
-    "pageViews": 313306
+    "pageViews": 299685
+  },
+  {
+    "qid": "Q1124",
+    "title": "Bill Clinton becomes president of the United States",
+    "subtitle": null,
+    "year": 1993,
+    "fact": "William Jefferson Clinton is an American politician and lawyer who served as the 42nd president of the United States from 1993 to 2001.",
+    "wikipediaSlug": "Bill_Clinton",
+    "image": "Bill_Clinton_(cropped_4).jpg",
+    "imageRepo": "commons",
+    "pageViews": 292376
+  },
+  {
+    "qid": "Q23505",
+    "title": "George H. W. Bush becomes president of the United States",
+    "subtitle": null,
+    "year": 1989,
+    "fact": "George Herbert Walker Bush was the 41st president of the United States, serving from 1989 to 1993.",
+    "wikipediaSlug": "George_H._W._Bush",
+    "image": "George_H._W._Bush_presidential_portrait_(cropped_5).jpg",
+    "imageRepo": "commons",
+    "pageViews": 267418
   },
   {
     "qid": "Q9588",
@@ -162,51 +151,18 @@
     "wikipediaSlug": "Richard_Nixon",
     "image": "Richard_Nixon_presidential_portrait_(1).jpg",
     "imageRepo": "commons",
-    "pageViews": 308274
+    "pageViews": 265642
   },
   {
-    "qid": "Q9640",
-    "title": "Lyndon B. Johnson becomes president of the United States",
+    "qid": "Q23685",
+    "title": "Jimmy Carter becomes president of the United States",
     "subtitle": null,
-    "year": 1963,
-    "fact": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969.",
-    "wikipediaSlug": "Lyndon_B._Johnson",
-    "image": "Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(3).jpg",
+    "year": 1977,
+    "fact": "James Earl Carter Jr. was an American politician and humanitarian who served as the 39th president of the United States from 1977 to 1981.",
+    "wikipediaSlug": "Jimmy_Carter",
+    "image": "Jimmy_Carter_Official_Portrait2_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 287959
-  },
-  {
-    "qid": "Q34597",
-    "title": "James A. Garfield becomes president of the United States",
-    "subtitle": null,
-    "year": 1881,
-    "fact": "James Abram Garfield was the 20th president of the United States, serving from March 1881 until his death in September that year after being shot in July.",
-    "wikipediaSlug": "James_A._Garfield",
-    "image": "James_Abram_Garfield,_photo_portrait_seated.jpg",
-    "imageRepo": "commons",
-    "pageViews": 245538
-  },
-  {
-    "qid": "Q11613",
-    "title": "Harry S. Truman becomes president of the United States",
-    "subtitle": null,
-    "year": 1945,
-    "fact": "Harry S.",
-    "wikipediaSlug": "Harry_S._Truman",
-    "image": "TRUMAN_58-766-06_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 242849
-  },
-  {
-    "qid": "Q9582",
-    "title": "Gerald Ford becomes president of the United States",
-    "subtitle": null,
-    "year": 1974,
-    "fact": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977.",
-    "wikipediaSlug": "Gerald_Ford",
-    "image": "Gerald_Ford_presidential_portrait_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 240317
+    "pageViews": 247779
   },
   {
     "qid": "Q11812",
@@ -217,7 +173,40 @@
     "wikipediaSlug": "Thomas_Jefferson",
     "image": "Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg",
     "imageRepo": "commons",
-    "pageViews": 202603
+    "pageViews": 227254
+  },
+  {
+    "qid": "Q9640",
+    "title": "Lyndon B. Johnson becomes president of the United States",
+    "subtitle": null,
+    "year": 1963,
+    "fact": "Lyndon Baines Johnson, also known as LBJ, was the 36th president of the United States, serving from 1963 to 1969.",
+    "wikipediaSlug": "Lyndon_B._Johnson",
+    "image": "Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(3).jpg",
+    "imageRepo": "commons",
+    "pageViews": 221961
+  },
+  {
+    "qid": "Q34597",
+    "title": "James A. Garfield becomes president of the United States",
+    "subtitle": null,
+    "year": 1881,
+    "fact": "James Abram Garfield was the 20th president of the United States, serving from March 1881 until his death in September that year after being shot in July.",
+    "wikipediaSlug": "James_A._Garfield",
+    "image": "James_Abram_Garfield,_photo_portrait_seated.jpg",
+    "imageRepo": "commons",
+    "pageViews": 218277
+  },
+  {
+    "qid": "Q11613",
+    "title": "Harry S. Truman becomes president of the United States",
+    "subtitle": null,
+    "year": 1945,
+    "fact": "Harry S.",
+    "wikipediaSlug": "Harry_S._Truman",
+    "image": "TRUMAN_58-766-06_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 209808
   },
   {
     "qid": "Q34836",
@@ -231,26 +220,15 @@
     "pageViews": 177560
   },
   {
-    "qid": "Q11817",
-    "title": "Andrew Jackson becomes president of the United States",
+    "qid": "Q9582",
+    "title": "Gerald Ford becomes president of the United States",
     "subtitle": null,
-    "year": 1829,
-    "fact": "Andrew Jackson was the seventh president of the United States from 1829 to 1837.",
-    "wikipediaSlug": "Andrew_Jackson",
-    "image": "Andrew_jackson_head_(cropped).jpg",
+    "year": 1974,
+    "fact": "Gerald Rudolph Ford Jr. was the 38th president of the United States, serving from 1974 to 1977.",
+    "wikipediaSlug": "Gerald_Ford",
+    "image": "Gerald_Ford_presidential_portrait_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 167760
-  },
-  {
-    "qid": "Q34296",
-    "title": "Woodrow Wilson becomes president of the United States",
-    "subtitle": null,
-    "year": 1913,
-    "fact": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921.",
-    "wikipediaSlug": "Woodrow_Wilson",
-    "image": "President_Woodrow_Wilson_Harris_&_Ewing_(3x4_cropped_b).jpg",
-    "imageRepo": "commons",
-    "pageViews": 154471
+    "pageViews": 176419
   },
   {
     "qid": "Q11806",
@@ -261,40 +239,29 @@
     "wikipediaSlug": "John_Adams",
     "image": "John_Adams_Portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 148954
+    "pageViews": 162818
   },
   {
-    "qid": "Q35498",
-    "title": "Chester A. Arthur becomes president of the United States",
+    "qid": "Q11817",
+    "title": "Andrew Jackson becomes president of the United States",
     "subtitle": null,
-    "year": 1881,
-    "fact": "Chester Alan Arthur was the 21st president of the United States, serving from 1881 to 1885.",
-    "wikipediaSlug": "Chester_A._Arthur",
-    "image": "Chester_A._Arthur_by_Abraham_Bogardus_(cropped)_(2).jpg",
+    "year": 1829,
+    "fact": "Andrew Jackson was the seventh president of the United States from 1829 to 1837.",
+    "wikipediaSlug": "Andrew_Jackson",
+    "image": "Andrew_jackson_head_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 136203
+    "pageViews": 161006
   },
   {
-    "qid": "Q35171",
-    "title": "Grover Cleveland becomes president of the United States",
+    "qid": "Q34296",
+    "title": "Woodrow Wilson becomes president of the United States",
     "subtitle": null,
-    "year": 1885,
-    "fact": "Stephen Grover Cleveland was the 22nd and 24th president of the United States, serving from 1885 to 1889 and from 1893 to 1897.",
-    "wikipediaSlug": "Grover_Cleveland",
-    "image": "StephenGroverCleveland.jpg",
+    "year": 1913,
+    "fact": "Thomas Woodrow Wilson was the 28th president of the United States, serving from 1913 to 1921.",
+    "wikipediaSlug": "Woodrow_Wilson",
+    "image": "President_Woodrow_Wilson_Harris_&_Ewing_(3x4_cropped_b).jpg",
     "imageRepo": "commons",
-    "pageViews": 136138
-  },
-  {
-    "qid": "Q35236",
-    "title": "Herbert Hoover becomes president of the United States",
-    "subtitle": null,
-    "year": 1929,
-    "fact": "Herbert Clark Hoover was the 31st president of the United States, serving from 1929 to 1933.",
-    "wikipediaSlug": "Herbert_Hoover",
-    "image": "President_Hoover_portrait.jpg",
-    "imageRepo": "commons",
-    "pageViews": 127851
+    "pageViews": 146879
   },
   {
     "qid": "Q35041",
@@ -305,18 +272,40 @@
     "wikipediaSlug": "William_McKinley",
     "image": "McKinley_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 123350
+    "pageViews": 127617
   },
   {
-    "qid": "Q35286",
-    "title": "Warren G. Harding becomes president of the United States",
+    "qid": "Q35171",
+    "title": "Grover Cleveland becomes president of the United States",
     "subtitle": null,
-    "year": 1921,
-    "fact": "Warren Gamaliel Harding was the 29th president of the United States, serving from 1921 until his death in 1923.",
-    "wikipediaSlug": "Warren_G._Harding",
-    "image": "Warren_G._Harding_1920s_portrait_(3x4_cropped).jpg",
+    "year": 1885,
+    "fact": "Stephen Grover Cleveland was the 22nd and 24th president of the United States, serving from 1885 to 1889 and from 1893 to 1897.",
+    "wikipediaSlug": "Grover_Cleveland",
+    "image": "StephenGroverCleveland.jpg",
     "imageRepo": "commons",
-    "pageViews": 121355
+    "pageViews": 126925
+  },
+  {
+    "qid": "Q35236",
+    "title": "Herbert Hoover becomes president of the United States",
+    "subtitle": null,
+    "year": 1929,
+    "fact": "Herbert Clark Hoover was the 31st president of the United States, serving from 1929 to 1933.",
+    "wikipediaSlug": "Herbert_Hoover",
+    "image": "President_Hoover_portrait.jpg",
+    "imageRepo": "commons",
+    "pageViews": 124667
+  },
+  {
+    "qid": "Q35498",
+    "title": "Chester A. Arthur becomes president of the United States",
+    "subtitle": null,
+    "year": 1881,
+    "fact": "Chester Alan Arthur was the 21st president of the United States, serving from 1881 to 1885.",
+    "wikipediaSlug": "Chester_A._Arthur",
+    "image": "Chester_A._Arthur_by_Abraham_Bogardus_(cropped)_(2).jpg",
+    "imageRepo": "commons",
+    "pageViews": 122368
   },
   {
     "qid": "Q36023",
@@ -330,6 +319,17 @@
     "pageViews": 110047
   },
   {
+    "qid": "Q35286",
+    "title": "Warren G. Harding becomes president of the United States",
+    "subtitle": null,
+    "year": 1921,
+    "fact": "Warren Gamaliel Harding was the 29th president of the United States, serving from 1921 until his death in 1923.",
+    "wikipediaSlug": "Warren_G._Harding",
+    "image": "Warren_G._Harding_1920s_portrait_(3x4_cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 107056
+  },
+  {
     "qid": "Q35648",
     "title": "William Howard Taft becomes president of the United States",
     "subtitle": null,
@@ -341,15 +341,26 @@
     "pageViews": 104979
   },
   {
-    "qid": "Q11813",
-    "title": "James Madison becomes president of the United States",
+    "qid": "Q11869",
+    "title": "William Henry Harrison becomes president of the United States",
     "subtitle": null,
-    "year": 1809,
-    "fact": "James Madison was an American statesman, diplomat, and Founding Father who served as the fourth president of the United States from 1809 to 1817.",
-    "wikipediaSlug": "James_Madison",
-    "image": "James_Madison.jpg",
+    "year": 1841,
+    "fact": "William Henry Harrison was the ninth president of the United States, serving from March 4 to April 4, 1841, the shortest presidency in U.S. history.",
+    "wikipediaSlug": "William_Henry_Harrison",
+    "image": "William_Henry_Harrison_crop.jpg",
     "imageRepo": "commons",
-    "pageViews": 100210
+    "pageViews": 101257
+  },
+  {
+    "qid": "Q8612",
+    "title": "Andrew Johnson becomes president of the United States",
+    "subtitle": null,
+    "year": 1865,
+    "fact": "Andrew Johnson was the 17th president of the United States, serving from 1865 to 1869.",
+    "wikipediaSlug": "Andrew_Johnson",
+    "image": "Andrew_Johnson_photo_portrait_head_and_shoulders,_c1870-1880-Edit1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 97475
   },
   {
     "qid": "Q11816",
@@ -363,15 +374,15 @@
     "pageViews": 96755
   },
   {
-    "qid": "Q11869",
-    "title": "William Henry Harrison becomes president of the United States",
+    "qid": "Q11813",
+    "title": "James Madison becomes president of the United States",
     "subtitle": null,
-    "year": 1841,
-    "fact": "William Henry Harrison was the ninth president of the United States, serving from March 4 to April 4, 1841, the shortest presidency in U.S. history.",
-    "wikipediaSlug": "William_Henry_Harrison",
-    "image": "William_Henry_Harrison_crop.jpg",
+    "year": 1809,
+    "fact": "James Madison was an American statesman, diplomat, and Founding Father who served as the fourth president of the United States from 1809 to 1817.",
+    "wikipediaSlug": "James_Madison",
+    "image": "James_Madison.jpg",
     "imageRepo": "commons",
-    "pageViews": 95928
+    "pageViews": 95679
   },
   {
     "qid": "Q12325",
@@ -385,17 +396,6 @@
     "pageViews": 95381
   },
   {
-    "qid": "Q8612",
-    "title": "Andrew Johnson becomes president of the United States",
-    "subtitle": null,
-    "year": 1865,
-    "fact": "Andrew Johnson was the 17th president of the United States, serving from 1865 to 1869.",
-    "wikipediaSlug": "Andrew_Johnson",
-    "image": "Andrew_Johnson_photo_portrait_head_and_shoulders,_c1870-1880-Edit1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 94291
-  },
-  {
     "qid": "Q11820",
     "title": "Martin Van Buren becomes president of the United States",
     "subtitle": null,
@@ -404,7 +404,7 @@
     "wikipediaSlug": "Martin_Van_Buren",
     "image": "Martin_Van_Buren_by_Mathew_Brady_c1855-58-(4).jpg",
     "imageRepo": "commons",
-    "pageViews": 80667
+    "pageViews": 85192
   },
   {
     "qid": "Q11881",
@@ -440,28 +440,6 @@
     "pageViews": 71970
   },
   {
-    "qid": "Q35686",
-    "title": "Rutherford B. Hayes becomes president of the United States",
-    "subtitle": null,
-    "year": 1877,
-    "fact": "Rutherford Birchard Hayes was the 19th president of the United States, serving from 1877 to 1881.",
-    "wikipediaSlug": "Rutherford_B._Hayes",
-    "image": "President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
-    "imageRepo": "commons",
-    "pageViews": 70893
-  },
-  {
-    "qid": "Q11815",
-    "title": "James Monroe becomes president of the United States",
-    "subtitle": null,
-    "year": 1817,
-    "fact": "James Monroe was an American Founding Father who served as the fifth president of the United States from 1817 to 1825.",
-    "wikipediaSlug": "James_Monroe",
-    "image": "James_Monroe_White_House_portrait_1819_(cropped)(2).jpg",
-    "imageRepo": "commons",
-    "pageViews": 67423
-  },
-  {
     "qid": "Q35678",
     "title": "Benjamin Harrison becomes president of the United States",
     "subtitle": null,
@@ -470,18 +448,18 @@
     "wikipediaSlug": "Benjamin_Harrison",
     "image": "Pach_Brothers_-_Benjamin_Harrison_(cropped)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 65924
+    "pageViews": 64838
   },
   {
-    "qid": "Q12306",
-    "title": "Millard Fillmore becomes president of the United States",
+    "qid": "Q35686",
+    "title": "Rutherford B. Hayes becomes president of the United States",
     "subtitle": null,
-    "year": 1850,
-    "fact": "Millard Fillmore was the 13th president of the United States, serving from 1850 to 1853.",
-    "wikipediaSlug": "Millard_Fillmore",
-    "image": "Millard_Fillmore_Better_Crop.jpg",
+    "year": 1877,
+    "fact": "Rutherford Birchard Hayes was the 19th president of the United States, serving from 1877 to 1881.",
+    "wikipediaSlug": "Rutherford_B._Hayes",
+    "image": "President_Rutherford_Hayes_1870_-_1880_Restored.jpg",
     "imageRepo": "commons",
-    "pageViews": 65015
+    "pageViews": 63856
   },
   {
     "qid": "Q12312",
@@ -492,6 +470,28 @@
     "wikipediaSlug": "Franklin_Pierce",
     "image": "Mathew_Brady_-_Franklin_Pierce_-_alternate_crop_(cropped)(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 60936
+    "pageViews": 62412
+  },
+  {
+    "qid": "Q12306",
+    "title": "Millard Fillmore becomes president of the United States",
+    "subtitle": null,
+    "year": 1850,
+    "fact": "Millard Fillmore was the 13th president of the United States, serving from 1850 to 1853.",
+    "wikipediaSlug": "Millard_Fillmore",
+    "image": "Millard_Fillmore_Better_Crop.jpg",
+    "imageRepo": "commons",
+    "pageViews": 59669
+  },
+  {
+    "qid": "Q11815",
+    "title": "James Monroe becomes president of the United States",
+    "subtitle": null,
+    "year": 1817,
+    "fact": "James Monroe was an American Founding Father who served as the fifth president of the United States from 1817 to 1825.",
+    "wikipediaSlug": "James_Monroe",
+    "image": "James_Monroe_White_House_portrait_1819_(cropped)(2).jpg",
+    "imageRepo": "commons",
+    "pageViews": 59569
   }
 ]

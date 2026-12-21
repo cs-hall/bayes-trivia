@@ -8,7 +8,7 @@
     "wikipediaSlug": "Felipe_VI",
     "image": "Daiga_Mieriņa_tiekas_ar_Spānijas_karali_-_53814974005_(cropped)-2.jpg",
     "imageRepo": "commons",
-    "pageViews": 124226
+    "pageViews": 105102
   },
   {
     "qid": "Q32500",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Charles_V,_Holy_Roman_Emperor",
     "image": "Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500–1558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg",
     "imageRepo": "commons",
-    "pageViews": 99032
+    "pageViews": 100436
   },
   {
     "qid": "Q36174",
@@ -30,18 +30,7 @@
     "wikipediaSlug": "Charles_II_of_Spain",
     "image": "Juan_de_Miranda_Carreno_002.jpg",
     "imageRepo": "commons",
-    "pageViews": 97899
-  },
-  {
-    "qid": "Q19943",
-    "title": "Juan Carlos I of Spain becomes King of Spain",
-    "subtitle": null,
-    "year": 1975,
-    "fact": "Juan Carlos I is a member of the Spanish royal family who reigned as King of Spain from 22 November 1975 until his abdication on 19 June 2014.",
-    "wikipediaSlug": "Juan_Carlos_I",
-    "image": "Rey_Juan_Carlos_2013.jpg",
-    "imageRepo": "commons",
-    "pageViews": 96266
+    "pageViews": 84923
   },
   {
     "qid": "Q34417",
@@ -55,6 +44,17 @@
     "pageViews": 84821
   },
   {
+    "qid": "Q19943",
+    "title": "Juan Carlos I of Spain becomes King of Spain",
+    "subtitle": null,
+    "year": 1975,
+    "fact": "Juan Carlos I is a member of the Spanish royal family who reigned as King of Spain from 22 November 1975 until his abdication on 19 June 2014.",
+    "wikipediaSlug": "Juan_Carlos_I",
+    "image": "Rey_Juan_Carlos_2013.jpg",
+    "imageRepo": "commons",
+    "pageViews": 78048
+  },
+  {
     "qid": "Q18363",
     "title": "Alfonso XIII becomes King of Spain",
     "subtitle": null,
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Alfonso_XIII",
     "image": "Rey_Alfonso_XIII_de_España,_by_Kaulak.jpg",
     "imageRepo": "commons",
-    "pageViews": 47668
+    "pageViews": 48324
   },
   {
     "qid": "Q170467",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Philip_V_of_Spain",
     "image": "Philip_V_of_Spain.jpg",
     "imageRepo": "commons",
-    "pageViews": 44523
+    "pageViews": 44026
   },
   {
     "qid": "Q691402",
@@ -85,29 +85,7 @@
     "wikipediaSlug": "Philip_IV_of_Spain",
     "image": "Philip_IV_of_Spain_-_Velázquez_1644.jpg",
     "imageRepo": "commons",
-    "pageViews": 37366
-  },
-  {
-    "qid": "Q186256",
-    "title": "Ferdinand VII of Spain becomes King of Spain",
-    "subtitle": null,
-    "year": 1808,
-    "fact": "Ferdinand VII was King of Spain during the early 19th century.",
-    "wikipediaSlug": "Ferdinand_VII",
-    "image": "Fernando_VII_-_Vicente_López.jpg",
-    "imageRepo": "commons",
-    "pageViews": 32733
-  },
-  {
-    "qid": "Q36234",
-    "title": "Charles III of Spain becomes King of Spain",
-    "subtitle": null,
-    "year": 1759,
-    "fact": "Charles III was King of Spain from 1759 until his death in 1788.",
-    "wikipediaSlug": "Charles_III_of_Spain",
-    "image": "Charles_III_of_Spain_high_resolution.jpg",
-    "imageRepo": "commons",
-    "pageViews": 29382
+    "pageViews": 35354
   },
   {
     "qid": "Q7726",
@@ -118,18 +96,18 @@
     "wikipediaSlug": "Joseph_Bonaparte",
     "image": "Joseph-Bonaparte.jpg",
     "imageRepo": "commons",
-    "pageViews": 29069
+    "pageViews": 28937
   },
   {
-    "qid": "Q183226",
-    "title": "Charles IV of Spain becomes King of Spain",
+    "qid": "Q36234",
+    "title": "Charles III of Spain becomes King of Spain",
     "subtitle": null,
-    "year": 1788,
-    "fact": "Charles IV was King of Spain and ruler of the Spanish Empire from 1788 to 1808.",
-    "wikipediaSlug": "Charles_IV_of_Spain",
-    "image": "Carlos_IV_de_rojo.jpg",
+    "year": 1759,
+    "fact": "Charles III was King of Spain from 1759 until his death in 1788.",
+    "wikipediaSlug": "Charles_III_of_Spain",
+    "image": "Charles_III_of_Spain_high_resolution.jpg",
     "imageRepo": "commons",
-    "pageViews": 28362
+    "pageViews": 28660
   },
   {
     "qid": "Q34464",
@@ -140,7 +118,7 @@
     "wikipediaSlug": "Philip_III_of_Spain",
     "image": "Felipe_III_de_España.jpg",
     "imageRepo": "commons",
-    "pageViews": 27713
+    "pageViews": 26849
   },
   {
     "qid": "Q183085",
@@ -154,6 +132,28 @@
     "pageViews": 22376
   },
   {
+    "qid": "Q186256",
+    "title": "Ferdinand VII of Spain becomes King of Spain",
+    "subtitle": null,
+    "year": 1808,
+    "fact": "Ferdinand VII was King of Spain during the early 19th century.",
+    "wikipediaSlug": "Ferdinand_VII",
+    "image": "Fernando_VII_-_Vicente_López.jpg",
+    "imageRepo": "commons",
+    "pageViews": 22221
+  },
+  {
+    "qid": "Q183226",
+    "title": "Charles IV of Spain becomes King of Spain",
+    "subtitle": null,
+    "year": 1788,
+    "fact": "Charles IV was King of Spain and ruler of the Spanish Empire from 1788 to 1808.",
+    "wikipediaSlug": "Charles_IV_of_Spain",
+    "image": "Carlos_IV_de_rojo.jpg",
+    "imageRepo": "commons",
+    "pageViews": 17981
+  },
+  {
     "qid": "Q32347",
     "title": "Alfonso XII of Spain becomes King of Spain",
     "subtitle": null,
@@ -162,7 +162,7 @@
     "wikipediaSlug": "Alfonso_XII",
     "image": "Alfons_XII_(cropped).JPG",
     "imageRepo": "commons",
-    "pageViews": 16999
+    "pageViews": 17135
   },
   {
     "qid": "Q193157",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "Ferdinand_VI",
     "image": "Fernando_VI.jpg",
     "imageRepo": "commons",
-    "pageViews": 11390
+    "pageViews": 11063
   },
   {
     "qid": "Q32432",
@@ -195,6 +195,6 @@
     "wikipediaSlug": "Louis_I_of_Spain",
     "image": "Luis_I,_príncipe_de_Asturias2.jpg",
     "imageRepo": "commons",
-    "pageViews": 8577
+    "pageViews": 7855
   }
 ]

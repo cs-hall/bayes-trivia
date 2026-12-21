@@ -8,7 +8,7 @@
     "wikipediaSlug": "Frederick_II,_Holy_Roman_Emperor",
     "image": "Frederick_II_and_eagle.jpg",
     "imageRepo": "commons",
-    "pageViews": 37956
+    "pageViews": 35156
   },
   {
     "qid": "Q36234",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Charles_III_of_Spain",
     "image": "Charles_III_of_Spain_high_resolution.jpg",
     "imageRepo": "commons",
-    "pageViews": 29382
+    "pageViews": 28660
   },
   {
     "qid": "Q312328",
@@ -30,7 +30,18 @@
     "wikipediaSlug": "John_II_of_Aragon",
     "image": "SOAOTO_-_Folio_067R_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 4981
+    "pageViews": 5338
+  },
+  {
+    "qid": "Q209579",
+    "title": "Victor Amadeus II of Savoy becomes King of Sicily",
+    "subtitle": null,
+    "year": 1713,
+    "fact": "Victor Amadeus II was the head of the House of Savoy and ruler of the Savoyard states from 12 June 1675 until his abdication in 1730.",
+    "wikipediaSlug": "Victor_Amadeus_II",
+    "image": "Vittorio_Amedeo_II_in_Maestà_-_Google_Art_Project.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5200
   },
   {
     "qid": "Q312311",
@@ -44,17 +55,6 @@
     "pageViews": 4556
   },
   {
-    "qid": "Q209579",
-    "title": "Victor Amadeus II of Savoy becomes King of Sicily",
-    "subtitle": null,
-    "year": 1713,
-    "fact": "Victor Amadeus II was the head of the House of Savoy and ruler of the Savoyard states from 12 June 1675 until his abdication in 1730.",
-    "wikipediaSlug": "Victor_Amadeus_II",
-    "image": "Vittorio_Amedeo_II_in_Maestà_-_Google_Art_Project.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4184
-  },
-  {
     "qid": "Q332681",
     "title": "Martin of Aragon becomes King of Sicily",
     "subtitle": null,
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Martin_of_Aragon",
     "image": "Marti_l'humà.jpg",
     "imageRepo": "commons",
-    "pageViews": 3269
+    "pageViews": 4078
   },
   {
     "qid": "Q367226",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Frederick_III_of_Sicily",
     "image": "Federico_III.jpg",
     "imageRepo": "commons",
-    "pageViews": 2459
+    "pageViews": 2450
   },
   {
     "qid": "Q468616",
@@ -85,6 +85,6 @@
     "wikipediaSlug": "Martin_I_of_Sicily",
     "image": "Martin1Sicilsky.jpg",
     "imageRepo": "commons",
-    "pageViews": 1704
+    "pageViews": 1578
   }
 ]

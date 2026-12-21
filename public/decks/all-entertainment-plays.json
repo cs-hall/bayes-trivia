@@ -8,7 +8,7 @@
     "wikipediaSlug": "Hamlet",
     "image": "Edwin_Booth_Hamlet_1870.jpg",
     "imageRepo": "commons",
-    "pageViews": 257127
+    "pageViews": 131429
   },
   {
     "qid": "Q130283",
@@ -19,18 +19,7 @@
     "wikipediaSlug": "Macbeth",
     "image": "First-page-first-folio-macbeth.jpg",
     "imageRepo": "commons",
-    "pageViews": 94399
-  },
-  {
-    "qid": "Q830501",
-    "title": "‘The Importance of Being Earnest’ premieres",
-    "subtitle": "Play by Oscar Wilde",
-    "year": 1895,
-    "fact": "The Importance of Being Earnest, a Trivial Comedy for Serious People is a play by Oscar Wilde, the last of his four drawing-room plays, following Lady Windermere's Fan (1892), A Woman of No Importance (1893) and An Ideal Husband (1895).",
-    "wikipediaSlug": "The_Importance_of_Being_Earnest",
-    "image": "Algy-and-Jack-1895.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 81805
+    "pageViews": 85932
   },
   {
     "qid": "Q104871",
@@ -44,17 +33,6 @@
     "pageViews": 66663
   },
   {
-    "qid": "Q181598",
-    "title": "‘King Lear’ premieres",
-    "subtitle": "Play by William Shakespeare",
-    "year": 1606,
-    "fact": "The Tragedy of King Lear, often shortened to King Lear, is a tragedy written by William Shakespeare in late 1605 or early 1606.",
-    "wikipediaSlug": "King_Lear",
-    "image": "Cordelia's_Portion.jpg",
-    "imageRepo": "commons",
-    "pageViews": 62181
-  },
-  {
     "qid": "Q26833",
     "title": "‘Othello’ premieres",
     "subtitle": "Play by William Shakespeare",
@@ -63,7 +41,7 @@
     "wikipediaSlug": "Othello",
     "image": "Othello_and_Desdemona_in_Venice_by_Théodore_Chassériau.jpg",
     "imageRepo": "commons",
-    "pageViews": 59687
+    "pageViews": 60953
   },
   {
     "qid": "Q86440",
@@ -74,7 +52,18 @@
     "wikipediaSlug": "The_Tempest",
     "image": "First-page-first-folio-tempest.jpg",
     "imageRepo": "commons",
-    "pageViews": 50065
+    "pageViews": 49156
+  },
+  {
+    "qid": "Q181598",
+    "title": "‘King Lear’ premieres",
+    "subtitle": "Play by William Shakespeare",
+    "year": 1606,
+    "fact": "The Tragedy of King Lear, often shortened to King Lear, is a tragedy written by William Shakespeare in late 1605 or early 1606.",
+    "wikipediaSlug": "King_Lear",
+    "image": "Cordelia's_Portion.jpg",
+    "imageRepo": "commons",
+    "pageViews": 48391
   },
   {
     "qid": "Q221211",
@@ -85,7 +74,7 @@
     "wikipediaSlug": "Twelfth_Night",
     "image": "Daniel_Maclise_(1806-1870)_-_Scene_from_'Twelfth_Night'_('Malvolio_and_the_Countess')_-_N00423_-_National_Gallery.jpg",
     "imageRepo": "commons",
-    "pageViews": 40970
+    "pageViews": 42631
   },
   {
     "qid": "Q130851",
@@ -96,7 +85,18 @@
     "wikipediaSlug": "Much_Ado_About_Nothing",
     "image": "Much_Ado_Quarto.JPG",
     "imageRepo": "commons",
-    "pageViews": 38057
+    "pageViews": 39485
+  },
+  {
+    "qid": "Q830501",
+    "title": "‘The Importance of Being Earnest’ premieres",
+    "subtitle": "Play by Oscar Wilde",
+    "year": 1895,
+    "fact": "The Importance of Being Earnest, a Trivial Comedy for Serious People is a play by Oscar Wilde, the last of his four drawing-room plays, following Lady Windermere's Fan (1892), A Woman of No Importance (1893) and An Ideal Husband (1895).",
+    "wikipediaSlug": "The_Importance_of_Being_Earnest",
+    "image": "Algy-and-Jack-1895.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 37495
   },
   {
     "qid": "Q206400",
@@ -110,17 +110,6 @@
     "pageViews": 34222
   },
   {
-    "qid": "Q241077",
-    "title": "‘Antigone’ premieres",
-    "subtitle": "Play by Sophocles",
-    "year": -440,
-    "fact": "Antigone is an Athenian tragedy written by Sophocles in either 442 or 440 BC and first performed at the Festival of Dionysus of the same year.",
-    "wikipediaSlug": "Antigone_(Sophocles_play)",
-    "image": "Lytras_nikiforos_antigone_polynices.jpeg",
-    "imageRepo": "commons",
-    "pageViews": 32112
-  },
-  {
     "qid": "Q148643",
     "title": "‘Oedipus Rex’ premieres",
     "subtitle": "Play by Sophocles",
@@ -129,40 +118,7 @@
     "wikipediaSlug": "Oedipus_Rex",
     "image": "Oedipus.jpg",
     "imageRepo": "commons",
-    "pageViews": 31129
-  },
-  {
-    "qid": "Q237572",
-    "title": "‘As You Like It’ premieres",
-    "subtitle": "Play by William Shakespeare",
-    "year": 1623,
-    "fact": "As You Like It is a pastoral comedy by William Shakespeare believed to have been written in 1599 and first published in the First Folio in 1623.",
-    "wikipediaSlug": "As_You_Like_It",
-    "image": "First_Folio,_Shakespeare_-_0203.jpg",
-    "imageRepo": "commons",
-    "pageViews": 29601
-  },
-  {
-    "qid": "Q176465",
-    "title": "‘Hedda Gabler’ premieres",
-    "subtitle": "Play by Henrik Ibsen",
-    "year": 1891,
-    "fact": "Hedda Gabler is a play written by Norwegian playwright Henrik Ibsen.",
-    "wikipediaSlug": "Hedda_Gabler",
-    "image": "Nazimova_1907.jpg",
-    "imageRepo": "commons",
-    "pageViews": 29389
-  },
-  {
-    "qid": "Q669694",
-    "title": "‘A Doll's House’ premieres",
-    "subtitle": "Play by Henrik Ibsen",
-    "year": 1879,
-    "fact": "A Doll's House is a three-act play written by Norwegian playwright Henrik Ibsen.",
-    "wikipediaSlug": "A_Doll%27s_House",
-    "image": "A_Doll's_House.jpeg",
-    "imageRepo": "commons",
-    "pageViews": 29281
+    "pageViews": 32192
   },
   {
     "qid": "Q637200",
@@ -173,18 +129,40 @@
     "wikipediaSlug": "Pygmalion_(play)",
     "image": "Cover-play1913.jpg",
     "imageRepo": "commons",
-    "pageViews": 27291
+    "pageViews": 30106
   },
   {
-    "qid": "Q208094",
-    "title": "‘Peer Gynt’ premieres",
-    "subtitle": "Play by Henrik Ibsen",
-    "year": 1876,
-    "fact": "Peer Gynt is a five-act play in verse written in 1867 by the Norwegian dramatist Henrik Ibsen.",
-    "wikipediaSlug": "Peer_Gynt",
-    "image": "Henrik_Klausen_som_Peer_Gynt_-_1876_-_Ernst_Emil_Aubert_-_Oslo_Museum_-_TM.T01211_(cropped).jpg",
+    "qid": "Q237572",
+    "title": "‘As You Like It’ premieres",
+    "subtitle": "Play by William Shakespeare",
+    "year": 1623,
+    "fact": "As You Like It is a pastoral comedy by William Shakespeare believed to have been written in 1599 and first published in the First Folio in 1623.",
+    "wikipediaSlug": "As_You_Like_It",
+    "image": "First_Folio,_Shakespeare_-_0203.jpg",
     "imageRepo": "commons",
-    "pageViews": 19964
+    "pageViews": 27314
+  },
+  {
+    "qid": "Q669694",
+    "title": "‘A Doll's House’ premieres",
+    "subtitle": "Play by Henrik Ibsen",
+    "year": 1879,
+    "fact": "A Doll's House is a three-act play written by Norwegian playwright Henrik Ibsen.",
+    "wikipediaSlug": "A_Doll%27s_House",
+    "image": "A_Doll's_House.jpeg",
+    "imageRepo": "commons",
+    "pageViews": 25797
+  },
+  {
+    "qid": "Q241077",
+    "title": "‘Antigone’ premieres",
+    "subtitle": "Play by Sophocles",
+    "year": -440,
+    "fact": "Antigone is an Athenian tragedy written by Sophocles in either 442 or 440 BC and first performed at the Festival of Dionysus of the same year.",
+    "wikipediaSlug": "Antigone_(Sophocles_play)",
+    "image": "Lytras_nikiforos_antigone_polynices.jpeg",
+    "imageRepo": "commons",
+    "pageViews": 23306
   },
   {
     "qid": "Q249769",
@@ -195,7 +173,18 @@
     "wikipediaSlug": "Oresteia",
     "image": "Ajshil,_Oresteia,_Drama_SNG_v_Ljubljani_(4).jpg",
     "imageRepo": "commons",
-    "pageViews": 19398
+    "pageViews": 18633
+  },
+  {
+    "qid": "Q208094",
+    "title": "‘Peer Gynt’ premieres",
+    "subtitle": "Play by Henrik Ibsen",
+    "year": 1876,
+    "fact": "Peer Gynt is a five-act play in verse written in 1867 by the Norwegian dramatist Henrik Ibsen.",
+    "wikipediaSlug": "Peer_Gynt",
+    "image": "Henrik_Klausen_som_Peer_Gynt_-_1876_-_Ernst_Emil_Aubert_-_Oslo_Museum_-_TM.T01211_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 17452
   },
   {
     "qid": "Q753298",
@@ -206,18 +195,7 @@
     "wikipediaSlug": "Uncle_Vanya",
     "image": "Astrov_in_Uncle_Vanya_1899_Stanislavski.jpg",
     "imageRepo": "commons",
-    "pageViews": 18326
-  },
-  {
-    "qid": "Q650063",
-    "title": "‘The Seagull’ premieres",
-    "subtitle": "Play by Anton Chekhov",
-    "year": 1896,
-    "fact": "The Seagull is a play by Russian dramatist Anton Chekhov, written in 1895 and first produced in 1896.",
-    "wikipediaSlug": "The_Seagull",
-    "image": "Maly_Theatre_foto_4.jpg",
-    "imageRepo": "commons",
-    "pageViews": 17873
+    "pageViews": 16751
   },
   {
     "qid": "Q606830",
@@ -228,18 +206,18 @@
     "wikipediaSlug": "Antony_and_Cleopatra",
     "image": "Edwin_Austin_Abbey_Cleopatra_Sooth,_la,_I’ll_Help_Thus_it_must_be_Act_IV,_Scene_IV,_Antony_and_Cleopatra_1909.jpg",
     "imageRepo": "commons",
-    "pageViews": 17533
+    "pageViews": 16259
   },
   {
-    "qid": "Q753907",
-    "title": "‘Lysistrata’ premieres",
-    "subtitle": "Play by Aristophanes",
-    "year": -410,
-    "fact": "Lysistrata is an ancient Greek comedy by Aristophanes, first staged in early 411 BCE at Lenaea festival in classical Athens.",
-    "wikipediaSlug": "Lysistrata",
-    "image": "Lysistrata.jpg",
+    "qid": "Q650063",
+    "title": "‘The Seagull’ premieres",
+    "subtitle": "Play by Anton Chekhov",
+    "year": 1896,
+    "fact": "The Seagull is a play by Russian dramatist Anton Chekhov, written in 1895 and first produced in 1896.",
+    "wikipediaSlug": "The_Seagull",
+    "image": "Maly_Theatre_foto_4.jpg",
     "imageRepo": "commons",
-    "pageViews": 14913
+    "pageViews": 16026
   },
   {
     "qid": "Q743194",
@@ -250,18 +228,18 @@
     "wikipediaSlug": "The_Winter%27s_Tale",
     "image": "John_Opie_-_Winter's_Tale,_Act_II._Scene_III.jpg",
     "imageRepo": "commons",
-    "pageViews": 14808
+    "pageViews": 15880
   },
   {
-    "qid": "Q934597",
-    "title": "‘The Bacchae’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -404,
-    "fact": "The Bacchae is an ancient Greek tragedy, written by the Athenian playwright Euripides during his final years in Macedonia, at the court of Archelaus I of Macedon.",
-    "wikipediaSlug": "The_Bacchae",
-    "image": "Death_Pentheus_Louvre_G445.jpg",
+    "qid": "Q753907",
+    "title": "‘Lysistrata’ premieres",
+    "subtitle": "Play by Aristophanes",
+    "year": -410,
+    "fact": "Lysistrata is an ancient Greek comedy by Aristophanes, first staged in early 411 BCE at Lenaea festival in classical Athens.",
+    "wikipediaSlug": "Lysistrata",
+    "image": "Lysistrata.jpg",
     "imageRepo": "commons",
-    "pageViews": 14142
+    "pageViews": 14779
   },
   {
     "qid": "Q463126",
@@ -272,29 +250,18 @@
     "wikipediaSlug": "Coriolanus",
     "image": "Thomas_Lawrence_-_John_Philip_Kemble_as_Coriolanus_(1798).jpg",
     "imageRepo": "commons",
-    "pageViews": 14102
+    "pageViews": 14419
   },
   {
-    "qid": "Q1164094",
-    "title": "‘R.U.R.’ premieres",
-    "subtitle": "Play by Karel Čapek",
-    "year": 1921,
-    "fact": "R.U.R. is a 1920 science fiction play by the Czech writer Karel Čapek.",
-    "wikipediaSlug": "R.U.R.",
-    "image": "Rosumovi_Univerzální_Roboti_1920.jpg",
-    "imageRepo": "commons",
-    "pageViews": 13494
-  },
-  {
-    "qid": "Q1305319",
-    "title": "‘An Enemy of the People’ premieres",
+    "qid": "Q176465",
+    "title": "‘Hedda Gabler’ premieres",
     "subtitle": "Play by Henrik Ibsen",
-    "year": 1883,
-    "fact": "An Enemy of the People is an 1882 play by Norwegian playwright Henrik Ibsen that explores the conflict between personal integrity and societal norms.",
-    "wikipediaSlug": "An_Enemy_of_the_People",
-    "image": "En_folkefiende_forside.jpeg",
+    "year": 1891,
+    "fact": "Hedda Gabler is a play written by Norwegian playwright Henrik Ibsen.",
+    "wikipediaSlug": "Hedda_Gabler",
+    "image": "Nazimova_1907.jpg",
     "imageRepo": "commons",
-    "pageViews": 12674
+    "pageViews": 14375
   },
   {
     "qid": "Q478381",
@@ -305,18 +272,18 @@
     "wikipediaSlug": "The_Cherry_Orchard",
     "image": "The_Cherry_Orchard_MAT.jpg",
     "imageRepo": "commons",
-    "pageViews": 12619
+    "pageViews": 13338
   },
   {
-    "qid": "Q477823",
-    "title": "‘Three Sisters’ premieres",
-    "subtitle": "Play by Anton Chekhov",
-    "year": 1901,
-    "fact": "Three Sisters is a play by the Russian author and playwright Anton Chekhov.",
-    "wikipediaSlug": "Three_Sisters_(play)",
-    "image": "Three_Sisters_cover_1901.jpg",
+    "qid": "Q1164094",
+    "title": "‘R.U.R.’ premieres",
+    "subtitle": "Play by Karel Čapek",
+    "year": 1921,
+    "fact": "R.U.R. is a 1920 science fiction play by the Czech writer Karel Čapek.",
+    "wikipediaSlug": "R.U.R.",
+    "image": "Rosumovi_Univerzální_Roboti_1920.jpg",
     "imageRepo": "commons",
-    "pageViews": 12183
+    "pageViews": 13254
   },
   {
     "qid": "Q506505",
@@ -330,6 +297,17 @@
     "pageViews": 12135
   },
   {
+    "qid": "Q934597",
+    "title": "‘The Bacchae’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -404,
+    "fact": "The Bacchae is an ancient Greek tragedy, written by the Athenian playwright Euripides during his final years in Macedonia, at the court of Archelaus I of Macedon.",
+    "wikipediaSlug": "The_Bacchae",
+    "image": "Death_Pentheus_Louvre_G445.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11830
+  },
+  {
     "qid": "Q631855",
     "title": "‘Henry IV, Part 1’ premieres",
     "subtitle": "Play by William Shakespeare",
@@ -339,6 +317,17 @@
     "image": "Edwin_Austin_Abbey_-_King_Henry_IV,_Part_I,_The_King_to_the_Prince_of_Wales,_“Thou_shalt_have_charge_and_sovereign_trust_herein.”,_(Act_III,_Scene_ii)_-_1937.1171_-_Yale_University_Art_Gallery.jpg",
     "imageRepo": "commons",
     "pageViews": 11812
+  },
+  {
+    "qid": "Q477823",
+    "title": "‘Three Sisters’ premieres",
+    "subtitle": "Play by Anton Chekhov",
+    "year": 1901,
+    "fact": "Three Sisters is a play by the Russian author and playwright Anton Chekhov.",
+    "wikipediaSlug": "Three_Sisters_(play)",
+    "image": "Three_Sisters_cover_1901.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11064
   },
   {
     "qid": "Q649562",
@@ -352,26 +341,15 @@
     "pageViews": 10780
   },
   {
-    "qid": "Q665446",
-    "title": "‘Measure for Measure’ premieres",
-    "subtitle": "Play by William Shakespeare",
-    "year": 1623,
-    "fact": "Measure for Measure is a play by William Shakespeare, believed to have been written in 1603 or 1604 and first performed in 1604.",
-    "wikipediaSlug": "Measure_for_Measure",
-    "image": "John_Philip_Kemble_(1757–1823),_as_Vicentio_in_'Measure_for_Measure'_by_William_Shakespeare,_1794_British_School_Victoria_and_Albert_Museum.jpg",
+    "qid": "Q205875",
+    "title": "‘Tartuffe’ premieres",
+    "subtitle": "Play by Molière",
+    "year": 1664,
+    "fact": "Tartuffe, or The Impostor, or The Hypocrite, first performed in 1664, is a theatrical comedy by Molière.",
+    "wikipediaSlug": "Tartuffe",
+    "image": "Tartuffe.jpg",
     "imageRepo": "commons",
-    "pageViews": 10113
-  },
-  {
-    "qid": "Q1434818",
-    "title": "‘Ghosts’ premieres",
-    "subtitle": "Play by Henrik Ibsen",
-    "year": 1882,
-    "fact": "Ghosts is a play by the Norwegian playwright Henrik Ibsen.",
-    "wikipediaSlug": "Ghosts_(play)",
-    "image": "Ghosts-Ibsen.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9848
+    "pageViews": 9652
   },
   {
     "qid": "Q128610",
@@ -385,26 +363,15 @@
     "pageViews": 9652
   },
   {
-    "qid": "Q205875",
-    "title": "‘Tartuffe’ premieres",
-    "subtitle": "Play by Molière",
-    "year": 1664,
-    "fact": "Tartuffe, or The Impostor, or The Hypocrite, first performed in 1664, is a theatrical comedy by Molière.",
-    "wikipediaSlug": "Tartuffe",
-    "image": "Tartuffe.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9007
-  },
-  {
-    "qid": "Q844836",
-    "title": "‘The Merry Wives of Windsor’ premieres",
+    "qid": "Q665446",
+    "title": "‘Measure for Measure’ premieres",
     "subtitle": "Play by William Shakespeare",
-    "year": 1602,
-    "fact": "The Merry Wives of Windsor or Sir John Falstaff and the Merry Wives of Windsor is a comedy by William Shakespeare first published in 1602, though believed to have been written in or before 1597.",
-    "wikipediaSlug": "The_Merry_Wives_of_Windsor",
-    "image": "Merry_Wives_tp.jpg",
+    "year": 1623,
+    "fact": "Measure for Measure is a play by William Shakespeare, believed to have been written in 1603 or 1604 and first performed in 1604.",
+    "wikipediaSlug": "Measure_for_Measure",
+    "image": "John_Philip_Kemble_(1757–1823),_as_Vicentio_in_'Measure_for_Measure'_by_William_Shakespeare,_1794_British_School_Victoria_and_Albert_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 8812
+    "pageViews": 9282
   },
   {
     "qid": "Q730212",
@@ -415,7 +382,29 @@
     "wikipediaSlug": "Cymbeline",
     "image": "Souchon1872ImogenCymbeline.jpg",
     "imageRepo": "commons",
-    "pageViews": 8428
+    "pageViews": 9229
+  },
+  {
+    "qid": "Q1305319",
+    "title": "‘An Enemy of the People’ premieres",
+    "subtitle": "Play by Henrik Ibsen",
+    "year": 1883,
+    "fact": "An Enemy of the People is an 1882 play by Norwegian playwright Henrik Ibsen that explores the conflict between personal integrity and societal norms.",
+    "wikipediaSlug": "An_Enemy_of_the_People",
+    "image": "En_folkefiende_forside.jpeg",
+    "imageRepo": "commons",
+    "pageViews": 8850
+  },
+  {
+    "qid": "Q844836",
+    "title": "‘The Merry Wives of Windsor’ premieres",
+    "subtitle": "Play by William Shakespeare",
+    "year": 1602,
+    "fact": "The Merry Wives of Windsor or Sir John Falstaff and the Merry Wives of Windsor is a comedy by William Shakespeare first published in 1602, though believed to have been written in or before 1597.",
+    "wikipediaSlug": "The_Merry_Wives_of_Windsor",
+    "image": "Merry_Wives_tp.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8648
   },
   {
     "qid": "Q506865",
@@ -426,7 +415,29 @@
     "wikipediaSlug": "All%27s_Well_That_Ends_Well",
     "image": "First_Folio,_Shakespeare_-_0248.jpg",
     "imageRepo": "commons",
-    "pageViews": 7583
+    "pageViews": 8392
+  },
+  {
+    "qid": "Q1053387",
+    "title": "‘The Misanthrope’ premieres",
+    "subtitle": "Play by Molière",
+    "year": 1666,
+    "fact": "The Misanthrope, or the Cantankerous Lover is a 17th-century comedy of manners in verse written by Molière.",
+    "wikipediaSlug": "The_Misanthrope",
+    "image": "LeMisanthrope.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7537
+  },
+  {
+    "qid": "Q1434818",
+    "title": "‘Ghosts’ premieres",
+    "subtitle": "Play by Henrik Ibsen",
+    "year": 1882,
+    "fact": "Ghosts is a play by the Norwegian playwright Henrik Ibsen.",
+    "wikipediaSlug": "Ghosts_(play)",
+    "image": "Ghosts-Ibsen.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7217
   },
   {
     "qid": "Q846870",
@@ -437,18 +448,7 @@
     "wikipediaSlug": "Prometheus_Bound",
     "image": "Prometheus_door_Vulcanus_geketend,_SK-A-1606.jpg",
     "imageRepo": "commons",
-    "pageViews": 6723
-  },
-  {
-    "qid": "Q661222",
-    "title": "‘King John’ premieres",
-    "subtitle": "Play by William Shakespeare",
-    "year": 1598,
-    "fact": "The Life and Death of King John, by William Shakespeare, is a history play about the reign of John, King of England, the son of Henry II and Eleanor of Aquitaine, and the father of Henry III.",
-    "wikipediaSlug": "King_John_(play)",
-    "image": "Herbert_Beerbohm_Tree_(1852–1917),_as_King_John_in_'King_John'_by_William_Shakespeare_Charles_A._Buchel_(1872–1950)_Victoria_and_Albert_Museum.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6559
+    "pageViews": 6879
   },
   {
     "qid": "Q1143075",
@@ -459,7 +459,7 @@
     "wikipediaSlug": "An_Ideal_Husband",
     "image": "Ideal-husband-ILN-2.png",
     "imageRepo": "enwiki",
-    "pageViews": 6502
+    "pageViews": 6432
   },
   {
     "qid": "Q815376",
@@ -484,26 +484,26 @@
     "pageViews": 5748
   },
   {
-    "qid": "Q641378",
-    "title": "‘The Master Builder’ premieres",
-    "subtitle": "Play by Henrik Ibsen",
-    "year": 1893,
-    "fact": "The Master Builder is a play by Norwegian playwright Henrik Ibsen.",
-    "wikipediaSlug": "The_Master_Builder",
-    "image": "294_1Ibsenn.jpg",
+    "qid": "Q584729",
+    "title": "‘Pericles, Prince of Tyre’ premieres",
+    "subtitle": "Play by William Shakespeare",
+    "year": 1609,
+    "fact": "Pericles, Prince of Tyre is a Jacobean play written at least in part by William Shakespeare and included in modern editions of his collected works despite questions over its authorship, as it was not included in the First Folio.",
+    "wikipediaSlug": "Pericles,_Prince_of_Tyre",
+    "image": "Pericles_1609.jpg",
     "imageRepo": "commons",
-    "pageViews": 5696
+    "pageViews": 5743
   },
   {
-    "qid": "Q1053387",
-    "title": "‘The Misanthrope’ premieres",
-    "subtitle": "Play by Molière",
-    "year": 1666,
-    "fact": "The Misanthrope, or the Cantankerous Lover is a 17th-century comedy of manners in verse written by Molière.",
-    "wikipediaSlug": "The_Misanthrope",
-    "image": "LeMisanthrope.jpg",
+    "qid": "Q294001",
+    "title": "‘Oedipus at Colonus’ premieres",
+    "subtitle": "Play by Sophocles",
+    "year": -400,
+    "fact": "Oedipus at Colonus is the second of the three Theban plays of the Athenian tragedian Sophocles.",
+    "wikipediaSlug": "Oedipus_at_Colonus",
+    "image": "Oedipus_at_Colonus.jpg",
     "imageRepo": "commons",
-    "pageViews": 5465
+    "pageViews": 5456
   },
   {
     "qid": "Q672059",
@@ -514,29 +514,18 @@
     "wikipediaSlug": "Henry_VIII_(play)",
     "image": "Second_Folio_Title_Page_of_Henry_VIII.jpg",
     "imageRepo": "commons",
-    "pageViews": 5417
+    "pageViews": 5369
   },
   {
-    "qid": "Q1218620",
-    "title": "‘Saint Joan’ premieres",
-    "subtitle": "Play by George Bernard Shaw",
-    "year": 1923,
-    "fact": "Saint Joan is a play by George Bernard Shaw about the 15th-century French military figure Joan of Arc.",
-    "wikipediaSlug": "Saint_Joan_(play)",
-    "image": "Saint-Joan-Thorndike-1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 5415
-  },
-  {
-    "qid": "Q868447",
-    "title": "‘The Clouds’ premieres",
-    "subtitle": "Play by Aristophanes",
-    "year": -422,
-    "fact": "The Clouds is a Greek comedy play written by the playwright Aristophanes.",
-    "wikipediaSlug": "The_Clouds",
-    "image": "Socrates_in_a_basket.jpg",
+    "qid": "Q661222",
+    "title": "‘King John’ premieres",
+    "subtitle": "Play by William Shakespeare",
+    "year": 1598,
+    "fact": "The Life and Death of King John, by William Shakespeare, is a history play about the reign of John, King of England, the son of Henry II and Eleanor of Aquitaine, and the father of Henry III.",
+    "wikipediaSlug": "King_John_(play)",
+    "image": "Herbert_Beerbohm_Tree_(1852–1917),_as_King_John_in_'King_John'_by_William_Shakespeare_Charles_A._Buchel_(1872–1950)_Victoria_and_Albert_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 5285
+    "pageViews": 5302
   },
   {
     "qid": "Q284641",
@@ -550,17 +539,6 @@
     "pageViews": 5212
   },
   {
-    "qid": "Q584729",
-    "title": "‘Pericles, Prince of Tyre’ premieres",
-    "subtitle": "Play by William Shakespeare",
-    "year": 1609,
-    "fact": "Pericles, Prince of Tyre is a Jacobean play written at least in part by William Shakespeare and included in modern editions of his collected works despite questions over its authorship, as it was not included in the First Folio.",
-    "wikipediaSlug": "Pericles,_Prince_of_Tyre",
-    "image": "Pericles_1609.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5144
-  },
-  {
     "qid": "Q1216943",
     "title": "‘The Trojan Women’ premieres",
     "subtitle": "Play by Euripides",
@@ -569,18 +547,7 @@
     "wikipediaSlug": "The_Trojan_Women",
     "image": "Astianax.jpg",
     "imageRepo": "commons",
-    "pageViews": 5141
-  },
-  {
-    "qid": "Q294001",
-    "title": "‘Oedipus at Colonus’ premieres",
-    "subtitle": "Play by Sophocles",
-    "year": -400,
-    "fact": "Oedipus at Colonus is the second of the three Theban plays of the Athenian tragedian Sophocles.",
-    "wikipediaSlug": "Oedipus_at_Colonus",
-    "image": "Oedipus_at_Colonus.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5115
+    "pageViews": 5209
   },
   {
     "qid": "Q733444",
@@ -594,15 +561,15 @@
     "pageViews": 4830
   },
   {
-    "qid": "Q1217608",
-    "title": "‘The Wild Duck’ premieres",
-    "subtitle": "Play by Henrik Ibsen",
-    "year": 1884,
-    "fact": "The Wild Duck is an 1884 play by the Norwegian playwright Henrik Ibsen.",
-    "wikipediaSlug": "The_Wild_Duck",
-    "image": "Vildanden.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4746
+    "qid": "Q1218620",
+    "title": "‘Saint Joan’ premieres",
+    "subtitle": "Play by George Bernard Shaw",
+    "year": 1923,
+    "fact": "Saint Joan is a play by George Bernard Shaw about the 15th-century French military figure Joan of Arc.",
+    "wikipediaSlug": "Saint_Joan_(play)",
+    "image": "Saint-Joan-Thorndike-1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4778
   },
   {
     "qid": "Q1233770",
@@ -613,7 +580,18 @@
     "wikipediaSlug": "Iphigenia_in_Aulis",
     "image": "Jacques-Louis_David_-_The_Anger_of_Achilles_-_Google_Art_Project.jpg",
     "imageRepo": "commons",
-    "pageViews": 4577
+    "pageViews": 4663
+  },
+  {
+    "qid": "Q868447",
+    "title": "‘The Clouds’ premieres",
+    "subtitle": "Play by Aristophanes",
+    "year": -422,
+    "fact": "The Clouds is a Greek comedy play written by the playwright Aristophanes.",
+    "wikipediaSlug": "The_Clouds",
+    "image": "Socrates_in_a_basket.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4649
   },
   {
     "qid": "Q1232349",
@@ -627,26 +605,15 @@
     "pageViews": 4425
   },
   {
-    "qid": "Q1054372",
-    "title": "‘Le Bourgeois gentilhomme’ premieres",
-    "subtitle": "Play by Molière",
-    "year": 1670,
-    "fact": "Le Bourgeois gentilhomme is a five-act comédie-ballet — a play with music, dance and singing — first performed on 14 October 1670 for the court of Louis XIV at the Château of Chambord.",
-    "wikipediaSlug": "Le_Bourgeois_gentilhomme",
-    "image": "BourgeoisGentilhomme1688.jpg",
+    "qid": "Q1217608",
+    "title": "‘The Wild Duck’ premieres",
+    "subtitle": "Play by Henrik Ibsen",
+    "year": 1884,
+    "fact": "The Wild Duck is an 1884 play by the Norwegian playwright Henrik Ibsen.",
+    "wikipediaSlug": "The_Wild_Duck",
+    "image": "Vildanden.jpg",
     "imageRepo": "commons",
-    "pageViews": 4252
-  },
-  {
-    "qid": "Q389933",
-    "title": "‘The Miser’ premieres",
-    "subtitle": "Play by Molière",
-    "year": 1668,
-    "fact": "The Miser is a five-act comedy in prose by the French playwright Molière.",
-    "wikipediaSlug": "The_Miser",
-    "image": "Harpagon_Pouget.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4127
+    "pageViews": 4115
   },
   {
     "qid": "Q1164079",
@@ -657,7 +624,7 @@
     "wikipediaSlug": "The_Birds_(play)",
     "image": "Rider_BM_B1.jpg",
     "imageRepo": "commons",
-    "pageViews": 3988
+    "pageViews": 4027
   },
   {
     "qid": "Q788458",
@@ -668,18 +635,51 @@
     "wikipediaSlug": "The_Persians",
     "image": "Dariuslarge.jpg",
     "imageRepo": "commons",
-    "pageViews": 3963
+    "pageViews": 3899
   },
   {
-    "qid": "Q1212719",
-    "title": "‘The Lady from the Sea’ premieres",
-    "subtitle": "Play by Henrik Ibsen",
-    "year": 1889,
-    "fact": "The Lady from the Sea is a play written in 1888 by Norwegian playwright Henrik Ibsen inspired by the ballad Agnete og Havmanden.",
-    "wikipediaSlug": "The_Lady_from_the_Sea",
-    "image": "Ibaraki_&_Baker_in_The_Lady_from_the_Sea.jpg",
+    "qid": "Q53590",
+    "title": "‘The Two Noble Kinsmen’ premieres",
+    "subtitle": "Play by William Shakespeare",
+    "year": 1613,
+    "fact": "The Two Noble Kinsmen is a Jacobean tragicomedy, first published in 1634 and attributed jointly to John Fletcher and William Shakespeare.",
+    "wikipediaSlug": "The_Two_Noble_Kinsmen",
+    "image": "The_Two_Noble_Kinsmen_by_John_Fletcher_William_Shakespeare_1634.jpg",
     "imageRepo": "commons",
-    "pageViews": 3629
+    "pageViews": 3735
+  },
+  {
+    "qid": "Q389933",
+    "title": "‘The Miser’ premieres",
+    "subtitle": "Play by Molière",
+    "year": 1668,
+    "fact": "The Miser is a five-act comedy in prose by the French playwright Molière.",
+    "wikipediaSlug": "The_Miser",
+    "image": "Harpagon_Pouget.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3733
+  },
+  {
+    "qid": "Q641378",
+    "title": "‘The Master Builder’ premieres",
+    "subtitle": "Play by Henrik Ibsen",
+    "year": 1893,
+    "fact": "The Master Builder is a play by Norwegian playwright Henrik Ibsen.",
+    "wikipediaSlug": "The_Master_Builder",
+    "image": "294_1Ibsenn.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3709
+  },
+  {
+    "qid": "Q1054372",
+    "title": "‘Le Bourgeois gentilhomme’ premieres",
+    "subtitle": "Play by Molière",
+    "year": 1670,
+    "fact": "Le Bourgeois gentilhomme is a five-act comédie-ballet — a play with music, dance and singing — first performed on 14 October 1670 for the court of Louis XIV at the Château of Chambord.",
+    "wikipediaSlug": "Le_Bourgeois_gentilhomme",
+    "image": "BourgeoisGentilhomme1688.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3526
   },
   {
     "qid": "Q969098",
@@ -690,7 +690,18 @@
     "wikipediaSlug": "Ph%C3%A8dre",
     "image": "Racine_-_Phèdre_Act5_sc6_1677_-_césar.jpg",
     "imageRepo": "commons",
-    "pageViews": 3410
+    "pageViews": 3407
+  },
+  {
+    "qid": "Q1246408",
+    "title": "‘Alcestis’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -437,
+    "fact": "Alcestis is an Athenian tragedy by the ancient Greek playwright Euripides.",
+    "wikipediaSlug": "Alcestis_(play)",
+    "image": "Affreschi_romani_-_pompei_-_alcesti_e_admeto.JPG",
+    "imageRepo": "commons",
+    "pageViews": 3363
   },
   {
     "qid": "Q608261",
@@ -704,15 +715,26 @@
     "pageViews": 3280
   },
   {
-    "qid": "Q53590",
-    "title": "‘The Two Noble Kinsmen’ premieres",
-    "subtitle": "Play by William Shakespeare",
-    "year": 1613,
-    "fact": "The Two Noble Kinsmen is a Jacobean tragicomedy, first published in 1634 and attributed jointly to John Fletcher and William Shakespeare.",
-    "wikipediaSlug": "The_Two_Noble_Kinsmen",
-    "image": "The_Two_Noble_Kinsmen_by_John_Fletcher_William_Shakespeare_1634.jpg",
+    "qid": "Q375786",
+    "title": "‘Hippolytus’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -427,
+    "fact": "Hippolytus is an Ancient Greek tragedy by Euripides, based on the myth of Hippolytus, son of Theseus.",
+    "wikipediaSlug": "Hippolytus_(play)",
+    "image": "Hippolytus_scene,_volute-krater.jpg",
     "imageRepo": "commons",
-    "pageViews": 3250
+    "pageViews": 3242
+  },
+  {
+    "qid": "Q412341",
+    "title": "‘Ajax’ premieres",
+    "subtitle": "Play by Sophocles",
+    "year": -441,
+    "fact": "Sophocles' Ajax, or Aias, is a Greek tragedy written in the 5th century BCE.",
+    "wikipediaSlug": "Ajax_(play)",
+    "image": "Death_of_Ajax.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3181
   },
   {
     "qid": "Q1241754",
@@ -726,26 +748,15 @@
     "pageViews": 3003
   },
   {
-    "qid": "Q375786",
-    "title": "‘Hippolytus’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -427,
-    "fact": "Hippolytus is an Ancient Greek tragedy by Euripides, based on the myth of Hippolytus, son of Theseus.",
-    "wikipediaSlug": "Hippolytus_(play)",
-    "image": "Hippolytus_scene,_volute-krater.jpg",
+    "qid": "Q588161",
+    "title": "‘The Imaginary Invalid’ premieres",
+    "subtitle": "Play by Molière",
+    "year": 1673,
+    "fact": "The Imaginary Invalid, The Hypochondriac, or The Would-Be Invalid is a three-act comédie-ballet by the French playwright Molière with dance sequences and musical interludes by Marc-Antoine Charpentier.",
+    "wikipediaSlug": "The_Imaginary_Invalid",
+    "image": "Argan_in_The_Imaginary_Invalid_in_1913.jpg",
     "imageRepo": "commons",
-    "pageViews": 2979
-  },
-  {
-    "qid": "Q412341",
-    "title": "‘Ajax’ premieres",
-    "subtitle": "Play by Sophocles",
-    "year": -441,
-    "fact": "Sophocles' Ajax, or Aias, is a Greek tragedy written in the 5th century BCE.",
-    "wikipediaSlug": "Ajax_(play)",
-    "image": "Death_of_Ajax.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2918
+    "pageViews": 2997
   },
   {
     "qid": "Q1236216",
@@ -756,29 +767,7 @@
     "wikipediaSlug": "Henry_VI,_Part_2",
     "image": "First-page-first-folio-2henry6.jpg",
     "imageRepo": "commons",
-    "pageViews": 2851
-  },
-  {
-    "qid": "Q588161",
-    "title": "‘The Imaginary Invalid’ premieres",
-    "subtitle": "Play by Molière",
-    "year": 1673,
-    "fact": "The Imaginary Invalid, The Hypochondriac, or The Would-Be Invalid is a three-act comédie-ballet by the French playwright Molière with dance sequences and musical interludes by Marc-Antoine Charpentier.",
-    "wikipediaSlug": "The_Imaginary_Invalid",
-    "image": "Argan_in_The_Imaginary_Invalid_in_1913.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2732
-  },
-  {
-    "qid": "Q1246408",
-    "title": "‘Alcestis’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -437,
-    "fact": "Alcestis is an Athenian tragedy by the ancient Greek playwright Euripides.",
-    "wikipediaSlug": "Alcestis_(play)",
-    "image": "Affreschi_romani_-_pompei_-_alcesti_e_admeto.JPG",
-    "imageRepo": "commons",
-    "pageViews": 2728
+    "pageViews": 2966
   },
   {
     "qid": "Q1232635",
@@ -789,29 +778,7 @@
     "wikipediaSlug": "Edward_III_(play)",
     "image": "Edward_the_third_title_page_(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 2460
-  },
-  {
-    "qid": "Q179485",
-    "title": "‘Don Juan’ premieres",
-    "subtitle": "Play by Molière",
-    "year": 1682,
-    "fact": "Dom Juan ou le Festin de Pierre is a five-act 1665 comedy by Molière based upon the Spanish legend of Don Juan Tenorio.",
-    "wikipediaSlug": "Dom_Juan",
-    "image": "Don_Juan_(Molière).jpg",
-    "imageRepo": "commons",
-    "pageViews": 2418
-  },
-  {
-    "qid": "Q1115611",
-    "title": "‘Hecuba’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -424,
-    "fact": "Hecuba is a tragedy by Euripides, written c.",
-    "wikipediaSlug": "Hecuba_(play)",
-    "image": "Hecuba.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2185
+    "pageViews": 2676
   },
   {
     "qid": "Q1206121",
@@ -822,7 +789,73 @@
     "wikipediaSlug": "Cyclops_(play)",
     "image": "Polyphemos_reclining_and_holding_a_drinking_bowl.jpg",
     "imageRepo": "commons",
-    "pageViews": 2020
+    "pageViews": 2352
+  },
+  {
+    "qid": "Q179485",
+    "title": "‘Don Juan’ premieres",
+    "subtitle": "Play by Molière",
+    "year": 1682,
+    "fact": "Dom Juan ou le Festin de Pierre is a five-act 1665 comedy by Molière based upon the Spanish legend of Don Juan Tenorio.",
+    "wikipediaSlug": "Dom_Juan",
+    "image": "Don_Juan_(Molière).jpg",
+    "imageRepo": "commons",
+    "pageViews": 2280
+  },
+  {
+    "qid": "Q1248812",
+    "title": "‘Helen’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -411,
+    "fact": "Helen is a drama by Euripides about Helen, first produced in 412 BC for the Dionysia in a trilogy that also contained Euripides' lost Andromeda.",
+    "wikipediaSlug": "Helen_(play)",
+    "image": "Helen_Dante_Gabriel_Rossett.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2259
+  },
+  {
+    "qid": "Q1115611",
+    "title": "‘Hecuba’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -424,
+    "fact": "Hecuba is a tragedy by Euripides, written c.",
+    "wikipediaSlug": "Hecuba_(play)",
+    "image": "Hecuba.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2205
+  },
+  {
+    "qid": "Q663886",
+    "title": "‘Orestes’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -407,
+    "fact": "Orestes (408 BCE) is an Ancient Greek play by Euripides that follows the events of Orestes after he had murdered his mother.",
+    "wikipediaSlug": "Orestes_(play)",
+    "image": "Euripides,_Orestes,_Oxford,_MS._Barocci_120.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2159
+  },
+  {
+    "qid": "Q1212719",
+    "title": "‘The Lady from the Sea’ premieres",
+    "subtitle": "Play by Henrik Ibsen",
+    "year": 1889,
+    "fact": "The Lady from the Sea is a play written in 1888 by Norwegian playwright Henrik Ibsen inspired by the ballad Agnete og Havmanden.",
+    "wikipediaSlug": "The_Lady_from_the_Sea",
+    "image": "Ibaraki_&_Baker_in_The_Lady_from_the_Sea.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2064
+  },
+  {
+    "qid": "Q761731",
+    "title": "‘Thesmophoriazusae’ premieres",
+    "subtitle": "Play by Aristophanes",
+    "year": -410,
+    "fact": "Thesmophoriazusae, or Women at the Thesmophoria, is one of eleven surviving comedy plays by Aristophanes.",
+    "wikipediaSlug": "Thesmophoriazusae",
+    "image": "Kore55.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2011
   },
   {
     "qid": "Q523227",
@@ -836,28 +869,6 @@
     "pageViews": 1998
   },
   {
-    "qid": "Q761731",
-    "title": "‘Thesmophoriazusae’ premieres",
-    "subtitle": "Play by Aristophanes",
-    "year": -410,
-    "fact": "Thesmophoriazusae, or Women at the Thesmophoria, is one of eleven surviving comedy plays by Aristophanes.",
-    "wikipediaSlug": "Thesmophoriazusae",
-    "image": "Kore55.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1979
-  },
-  {
-    "qid": "Q1216139",
-    "title": "‘Suppliants’ premieres",
-    "subtitle": "Play by Aeschylus",
-    "year": -462,
-    "fact": "The Suppliants, also called The Suppliant Maidens, The Suppliant Women, or Supplices is a play by Aeschylus.",
-    "wikipediaSlug": "The_Suppliants_(Aeschylus)",
-    "image": "Ny_Carlsberg_Glyptothek_-_Rodin_-_Danaide.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1976
-  },
-  {
     "qid": "Q1215817",
     "title": "‘The Knights’ premieres",
     "subtitle": "Play by Aristophanes",
@@ -866,51 +877,7 @@
     "wikipediaSlug": "The_Knights",
     "image": "Rider_Euphronios_Louvre_G105.jpg",
     "imageRepo": "commons",
-    "pageViews": 1940
-  },
-  {
-    "qid": "Q1217552",
-    "title": "‘The Wasps’ premieres",
-    "subtitle": "Play by Aristophanes",
-    "year": -421,
-    "fact": "The Wasps is the fourth in chronological order of the eleven surviving plays by Aristophanes.",
-    "wikipediaSlug": "The_Wasps",
-    "image": "The_Jury_by_John_Morgan.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1933
-  },
-  {
-    "qid": "Q663886",
-    "title": "‘Orestes’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -407,
-    "fact": "Orestes (408 BCE) is an Ancient Greek play by Euripides that follows the events of Orestes after he had murdered his mother.",
-    "wikipediaSlug": "Orestes_(play)",
-    "image": "Euripides,_Orestes,_Oxford,_MS._Barocci_120.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1846
-  },
-  {
-    "qid": "Q1233835",
-    "title": "‘Herakles’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -419,
-    "fact": "Herakles is an Athenian tragedy by Euripides that was first performed c.",
-    "wikipediaSlug": "Herakles_(Euripides)",
-    "image": "Madrid_Krater_Asteas_MAN_Inv11094.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1786
-  },
-  {
-    "qid": "Q1248812",
-    "title": "‘Helen’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -411,
-    "fact": "Helen is a drama by Euripides about Helen, first produced in 412 BC for the Dionysia in a trilogy that also contained Euripides' lost Andromeda.",
-    "wikipediaSlug": "Helen_(play)",
-    "image": "Helen_Dante_Gabriel_Rossett.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1781
+    "pageViews": 1903
   },
   {
     "qid": "Q1415903",
@@ -921,18 +888,7 @@
     "wikipediaSlug": "Philoctetes_(Sophocles_play)",
     "image": "Philoktetes_Lemnos_Met_56.171.58.jpg",
     "imageRepo": "commons",
-    "pageViews": 1758
-  },
-  {
-    "qid": "Q540161",
-    "title": "‘Electra’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -414,
-    "fact": "Euripides' Electra is a tragedy probably written in the mid 410s BC, likely before 413 BC.",
-    "wikipediaSlug": "Electra_(Euripides_play)",
-    "image": "Orestes_Elektra_Hermes_Louvre_K544.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1640
+    "pageViews": 1874
   },
   {
     "qid": "Q893665",
@@ -943,7 +899,51 @@
     "wikipediaSlug": "Boris_Godunov_(play)",
     "image": "BorisGodounov,_p7.jpg",
     "imageRepo": "commons",
-    "pageViews": 1625
+    "pageViews": 1870
+  },
+  {
+    "qid": "Q1217552",
+    "title": "‘The Wasps’ premieres",
+    "subtitle": "Play by Aristophanes",
+    "year": -421,
+    "fact": "The Wasps is the fourth in chronological order of the eleven surviving plays by Aristophanes.",
+    "wikipediaSlug": "The_Wasps",
+    "image": "The_Jury_by_John_Morgan.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1842
+  },
+  {
+    "qid": "Q540161",
+    "title": "‘Electra’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -414,
+    "fact": "Euripides' Electra is a tragedy probably written in the mid 410s BC, likely before 413 BC.",
+    "wikipediaSlug": "Electra_(Euripides_play)",
+    "image": "Orestes_Elektra_Hermes_Louvre_K544.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1820
+  },
+  {
+    "qid": "Q1233835",
+    "title": "‘Herakles’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -419,
+    "fact": "Herakles is an Athenian tragedy by Euripides that was first performed c.",
+    "wikipediaSlug": "Herakles_(Euripides)",
+    "image": "Madrid_Krater_Asteas_MAN_Inv11094.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1778
+  },
+  {
+    "qid": "Q1216139",
+    "title": "‘Suppliants’ premieres",
+    "subtitle": "Play by Aeschylus",
+    "year": -462,
+    "fact": "The Suppliants, also called The Suppliant Maidens, The Suppliant Women, or Supplices is a play by Aeschylus.",
+    "wikipediaSlug": "The_Suppliants_(Aeschylus)",
+    "image": "Ny_Carlsberg_Glyptothek_-_Rodin_-_Danaide.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1771
   },
   {
     "qid": "Q945342",
@@ -954,7 +954,7 @@
     "wikipediaSlug": "Women_of_Trachis",
     "image": "Nessus_raping_Deianeira._Etching._Wellcome_V0035871.jpg",
     "imageRepo": "commons",
-    "pageViews": 1612
+    "pageViews": 1579
   },
   {
     "qid": "Q512807",
@@ -976,18 +976,7 @@
     "wikipediaSlug": "Andromache_(play)",
     "image": "Andromache-Captive.jpg",
     "imageRepo": "commons",
-    "pageViews": 1448
-  },
-  {
-    "qid": "Q614607",
-    "title": "‘Ion’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -413,
-    "fact": "Ion is an ancient Greek play by Euripides, thought to have been written between 414 and 412 BC.",
-    "wikipediaSlug": "Ion_(play)",
-    "image": "Seated_Euripides_Louvre_Ma343.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1326
+    "pageViews": 1480
   },
   {
     "qid": "Q937443",
@@ -998,7 +987,18 @@
     "wikipediaSlug": "The_School_for_Wives",
     "image": "L'EcoledesFemmes.jpg",
     "imageRepo": "commons",
-    "pageViews": 1275
+    "pageViews": 1441
+  },
+  {
+    "qid": "Q614607",
+    "title": "‘Ion’ premieres",
+    "subtitle": "Play by Euripides",
+    "year": -413,
+    "fact": "Ion is an ancient Greek play by Euripides, thought to have been written between 414 and 412 BC.",
+    "wikipediaSlug": "Ion_(play)",
+    "image": "Seated_Euripides_Louvre_Ma343.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1339
   },
   {
     "qid": "Q506546",
@@ -1009,29 +1009,7 @@
     "wikipediaSlug": "Seven_Against_Thebes_(play)",
     "image": "Seven_against_Thebes_Getty_Villa_92.AE.86.jpg",
     "imageRepo": "commons",
-    "pageViews": 1205
-  },
-  {
-    "qid": "Q1218375",
-    "title": "‘Les Femmes Savantes’ premieres",
-    "subtitle": "Play by Molière",
-    "year": 1672,
-    "fact": "Les Femmes savantes is a comedy by Molière in five acts, written in verse.",
-    "wikipediaSlug": "Les_Femmes_Savantes",
-    "image": "LesFemmesSavantes.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1105
-  },
-  {
-    "qid": "Q1233660",
-    "title": "‘The Phoenician Women’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -407,
-    "fact": "The Phoenician Women is a tragedy by Euripides, based on the same story as Aeschylus' play Seven Against Thebes.",
-    "wikipediaSlug": "The_Phoenician_Women",
-    "image": "Toudouze_oedipus.gif",
-    "imageRepo": "enwiki",
-    "pageViews": 1078
+    "pageViews": 1260
   },
   {
     "qid": "Q1193602",
@@ -1042,18 +1020,18 @@
     "wikipediaSlug": "Peace_(play)",
     "image": "Eirene_Ploutos_Glyptothek_Munich_219_n4.jpg",
     "imageRepo": "commons",
-    "pageViews": 1065
+    "pageViews": 1145
   },
   {
-    "qid": "Q1233203",
-    "title": "‘Herakles' Children’ premieres",
-    "subtitle": "Play by Euripides",
-    "year": -429,
-    "fact": "Children of Heracles is an Athenian tragedy written by Euripides.",
-    "wikipediaSlug": "Children_of_Heracles",
-    "image": "Associated_with_the_Karneia_Painter_-_LCS_I_283_-_the_Heraklides_in_the_sanctuary_of_Marathon_-_youths_-_Policoro_MNdS_35302_-_03.jpg",
+    "qid": "Q1218375",
+    "title": "‘Les Femmes Savantes’ premieres",
+    "subtitle": "Play by Molière",
+    "year": 1672,
+    "fact": "Les Femmes savantes is a comedy by Molière in five acts, written in verse.",
+    "wikipediaSlug": "Les_Femmes_Savantes",
+    "image": "LesFemmesSavantes.jpg",
     "imageRepo": "commons",
-    "pageViews": 1051
+    "pageViews": 1091
   },
   {
     "qid": "Q2469735",

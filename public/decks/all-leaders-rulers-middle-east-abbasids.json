@@ -8,18 +8,7 @@
     "wikipediaSlug": "Harun_al-Rashid",
     "image": "Gold_dinar_of_Harun_al-Rashid,_AH_170-193.jpg",
     "imageRepo": "commons",
-    "pageViews": 29841
-  },
-  {
-    "qid": "Q61056",
-    "title": "Al-Maʼmūn al-ʻAbbāsī becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 813,
-    "fact": "Abū al-ʿAbbās Abd Allāh ibn Hārūn al-Maʾmūn, better known by his regnal name al-Ma'mun, was the seventh Abbasid caliph, who reigned from 813 until his death in 833.",
-    "wikipediaSlug": "Al-Ma%27mun",
-    "image": "Coin_of_the_Abbasid_Caliph_al-Ma'mun.jpg",
-    "imageRepo": "commons",
-    "pageViews": 15928
+    "pageViews": 19491
   },
   {
     "qid": "Q31066",
@@ -30,7 +19,18 @@
     "wikipediaSlug": "Al-Mansur",
     "image": "Abbāsid_Caliph_al-Manṣūr_from_the_genealogy_(silsilanāma),_Cream_of_Histories_(Zübdet-üt_Tevarih,_1598).jpg",
     "imageRepo": "commons",
-    "pageViews": 14340
+    "pageViews": 9324
+  },
+  {
+    "qid": "Q61056",
+    "title": "Al-Maʼmūn al-ʻAbbāsī becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 813,
+    "fact": "Abū al-ʿAbbās Abd Allāh ibn Hārūn al-Maʾmūn, better known by his regnal name al-Ma'mun, was the seventh Abbasid caliph, who reigned from 813 until his death in 833.",
+    "wikipediaSlug": "Al-Ma%27mun",
+    "image": "Coin_of_the_Abbasid_Caliph_al-Ma'mun.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9078
   },
   {
     "qid": "Q293454",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Al-Musta%27sim",
     "image": "Dinar_Abbasside_-_al-Musta'sim_bi-llah_-_641_AH_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 10656
-  },
-  {
-    "qid": "Q284550",
-    "title": "Al-Mu'tasim becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 833,
-    "fact": "Abū Isḥāq Muḥammad ibn Hārūn al-Rashīd, better known by his regnal name al-Muʿtaṣim biʾllāh, was the eighth Abbasid caliph, ruling from 833 until his death in 842.",
-    "wikipediaSlug": "Al-Mu%27tasim",
-    "image": "Abbasid_Dinar_-_Al-Mu'tasim-225h.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9327
+    "pageViews": 7505
   },
   {
     "qid": "Q252087",
@@ -63,18 +52,18 @@
     "wikipediaSlug": "Al-Saffah",
     "image": "Balami_-_Tarikhnama_-_Abu'l-'Abbas_al-Saffah_is_proclaimed_the_first_'Abbasid_Caliph_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 8826
+    "pageViews": 6480
   },
   {
-    "qid": "Q293482",
-    "title": "Al-Mahdi becomes Abbasid caliph",
+    "qid": "Q284550",
+    "title": "Al-Mu'tasim becomes Abbasid caliph",
     "subtitle": null,
-    "year": 775,
-    "fact": "Abū ʿAbd Allāh Muḥammad ibn ʿAbd Allāh al-Manṣūr, better known by his regnal name al-Mahdī, was the third Abbasid Caliph who reigned from 775 to his death in 785.",
-    "wikipediaSlug": "Al-Mahdi",
-    "image": "Abbasid_Dinar_-_Al_Mahdi_-_167_AH_(783_AD).jpg",
+    "year": 833,
+    "fact": "Abū Isḥāq Muḥammad ibn Hārūn al-Rashīd, better known by his regnal name al-Muʿtaṣim biʾllāh, was the eighth Abbasid caliph, ruling from 833 until his death in 842.",
+    "wikipediaSlug": "Al-Mu%27tasim",
+    "image": "Abbasid_Dinar_-_Al-Mu'tasim-225h.jpg",
     "imageRepo": "commons",
-    "pageViews": 7484
+    "pageViews": 5664
   },
   {
     "qid": "Q220789",
@@ -85,7 +74,18 @@
     "wikipediaSlug": "Al-Mutawakkil",
     "image": "Al-Mutawakkil.png",
     "imageRepo": "commons",
-    "pageViews": 7064
+    "pageViews": 5413
+  },
+  {
+    "qid": "Q293482",
+    "title": "Al-Mahdi becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 775,
+    "fact": "Abū ʿAbd Allāh Muḥammad ibn ʿAbd Allāh al-Manṣūr, better known by his regnal name al-Mahdī, was the third Abbasid Caliph who reigned from 775 to his death in 785.",
+    "wikipediaSlug": "Al-Mahdi",
+    "image": "Abbasid_Dinar_-_Al_Mahdi_-_167_AH_(783_AD).jpg",
+    "imageRepo": "commons",
+    "pageViews": 4460
   },
   {
     "qid": "Q293495",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Al-Amin",
     "image": "Abbasid_Dinar_-_Al_Amin_-_195_AH_(811_AD).jpg",
     "imageRepo": "commons",
-    "pageViews": 6401
+    "pageViews": 4293
   },
   {
     "qid": "Q293490",
@@ -107,18 +107,7 @@
     "wikipediaSlug": "Al-Hadi",
     "image": "Dirhem_of_Al-Hadi,_AH_170.jpg",
     "imageRepo": "commons",
-    "pageViews": 5250
-  },
-  {
-    "qid": "Q284567",
-    "title": "Al-Muʻtaḍid billāh becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 892,
-    "fact": "Abū al-ʿAbbās Aḥmad ibn Ṭalḥa ibn Jaʿfar ibn Muḥammad ibn Hārūn, better known by his regnal name al-Muʿtaḍid bi-llāh, was the caliph of the Abbasid Caliphate from 892 until his death in 902.",
-    "wikipediaSlug": "Al-Mu%27tadid",
-    "image": "Dinar_of_al-Mu'tadid,_AH_285.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3985
+    "pageViews": 3134
   },
   {
     "qid": "Q284750",
@@ -129,7 +118,18 @@
     "wikipediaSlug": "Al-Nasir",
     "image": "Talisman_Gate_in_Baghdad.jpg",
     "imageRepo": "commons",
-    "pageViews": 3616
+    "pageViews": 2941
+  },
+  {
+    "qid": "Q284567",
+    "title": "Al-Muʻtaḍid billāh becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 892,
+    "fact": "Abū al-ʿAbbās Aḥmad ibn Ṭalḥa ibn Jaʿfar ibn Muḥammad ibn Hārūn, better known by his regnal name al-Muʿtaḍid bi-llāh, was the caliph of the Abbasid Caliphate from 892 until his death in 902.",
+    "wikipediaSlug": "Al-Mu%27tadid",
+    "image": "Dinar_of_al-Mu'tadid,_AH_285.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2777
   },
   {
     "qid": "Q284585",
@@ -140,29 +140,7 @@
     "wikipediaSlug": "Al-Wathiq",
     "image": "Dinar_of_al-Wathiq,_AH_227-232.jpg",
     "imageRepo": "commons",
-    "pageViews": 3586
-  },
-  {
-    "qid": "Q281989",
-    "title": "Al-Mu'tazz becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 866,
-    "fact": "Abū ʿAbd Allāh Muḥammad ibn Jaʿfar ibn Muḥammad ibn Hārūn al-Muʿtazz bi-ʾLlāh, better known by his regnal title al-Muʿtazz bi-ʾLlāh was the Abbasid caliph from 866 to 869, during a period of extreme internal instability within the Abbasid Caliphate, known as the \"Anarchy at Samarra\".",
-    "wikipediaSlug": "Al-Mu%27tazz",
-    "image": "Dinar_of_al-Mu'tazz,_AH_253.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3375
-  },
-  {
-    "qid": "Q284721",
-    "title": "Al-Muʻtamad ʻalá Allāh becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 870,
-    "fact": "Abu’l-ʿAbbās Aḥmad ibn Jaʿfar ibn Muḥammad ibn Hārūn al-Muʿtamid ʿalā’Llāh, better known by his regnal name al-Muʿtamid ʿalā 'llāh, was the caliph of the Abbasid Caliphate from 870 to 892.",
-    "wikipediaSlug": "Al-Mu%27tamid",
-    "image": "Dinar_of_al-Mu'tamid,_AH_271.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3264
+    "pageViews": 2553
   },
   {
     "qid": "Q201465",
@@ -173,7 +151,29 @@
     "wikipediaSlug": "Al-Muqtadir",
     "image": "Dinar_of_al-Muqtadir_with_Abu'l-Abbas_and_Amid_al-Dawla.jpg",
     "imageRepo": "commons",
-    "pageViews": 3137
+    "pageViews": 2530
+  },
+  {
+    "qid": "Q284721",
+    "title": "Al-Muʻtamad ʻalá Allāh becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 870,
+    "fact": "Abu’l-ʿAbbās Aḥmad ibn Jaʿfar ibn Muḥammad ibn Hārūn al-Muʿtamid ʿalā’Llāh, better known by his regnal name al-Muʿtamid ʿalā 'llāh, was the caliph of the Abbasid Caliphate from 870 to 892.",
+    "wikipediaSlug": "Al-Mu%27tamid",
+    "image": "Dinar_of_al-Mu'tamid,_AH_271.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2460
+  },
+  {
+    "qid": "Q281989",
+    "title": "Al-Mu'tazz becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 866,
+    "fact": "Abū ʿAbd Allāh Muḥammad ibn Jaʿfar ibn Muḥammad ibn Hārūn al-Muʿtazz bi-ʾLlāh, better known by his regnal title al-Muʿtazz bi-ʾLlāh was the Abbasid caliph from 866 to 869, during a period of extreme internal instability within the Abbasid Caliphate, known as the \"Anarchy at Samarra\".",
+    "wikipediaSlug": "Al-Mu%27tazz",
+    "image": "Dinar_of_al-Mu'tazz,_AH_253.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2243
   },
   {
     "qid": "Q293626",
@@ -184,7 +184,7 @@
     "wikipediaSlug": "Al-Qa%27im_(Abbasid_caliph_at_Baghdad)",
     "image": "TughrilCoin.jpg",
     "imageRepo": "commons",
-    "pageViews": 2879
+    "pageViews": 2141
   },
   {
     "qid": "Q284012",
@@ -195,7 +195,7 @@
     "wikipediaSlug": "Al-Muntasir",
     "image": "Dirhem_of_al-Muntasir,_AH_247-248.jpg",
     "imageRepo": "commons",
-    "pageViews": 2828
+    "pageViews": 2055
   },
   {
     "qid": "Q284157",
@@ -206,7 +206,7 @@
     "wikipediaSlug": "Al-Musta%27in",
     "image": "Dinar_of_Al-Musta'in,_AH_248-252.jpg",
     "imageRepo": "commons",
-    "pageViews": 2537
+    "pageViews": 1768
   },
   {
     "qid": "Q284427",
@@ -217,7 +217,7 @@
     "wikipediaSlug": "Al-Qadir",
     "image": "Mahmud_coin_minted_in_Ghazni.jpg",
     "imageRepo": "commons",
-    "pageViews": 2203
+    "pageViews": 1674
   },
   {
     "qid": "Q293458",
@@ -228,7 +228,7 @@
     "wikipediaSlug": "Al-Muhtadi",
     "image": "Dirham_of_al-Muhtadi,_AH_255-256.jpg",
     "imageRepo": "commons",
-    "pageViews": 2196
+    "pageViews": 1600
   },
   {
     "qid": "Q284701",
@@ -239,7 +239,7 @@
     "wikipediaSlug": "Al-Muktafi",
     "image": "Dinar_of_al-Muktafi,_AH_292.jpg",
     "imageRepo": "commons",
-    "pageViews": 2090
+    "pageViews": 1475
   },
   {
     "qid": "Q284730",
@@ -250,40 +250,7 @@
     "wikipediaSlug": "Al-Muti%27",
     "image": "MansurISamanidCoinHistoryofIran.jpg",
     "imageRepo": "commons",
-    "pageViews": 1824
-  },
-  {
-    "qid": "Q284711",
-    "title": "Al-Qahir becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 932,
-    "fact": "Abū al-Manṣūr Muḥammad ibn Aḥmad ibn Ṭalḥa ibn Jaʿfar ibn Muḥammad ibn Hārūn al-Qāhir bi'Llāh, usually known simply by his regnal title al-Qahir bi'Llah, was the nineteenth caliph of the Abbasid Caliphate from 932 to 934.",
-    "wikipediaSlug": "Al-Qahir",
-    "image": "Gold_dinar_of_al-Qahir,_AH_320-322.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1723
-  },
-  {
-    "qid": "Q293683",
-    "title": "Al-Muqtadi becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 1075,
-    "fact": "Abū'l-Qasim ʿAbd Allāh ibn Muhammad ibn al-Qa'im better known by his regnal name al-Muqtadi was the Abbasid caliph in Baghdad from 1075 to 1094.",
-    "wikipediaSlug": "Al-Muqtadi",
-    "image": "Dinar_of_Abbasid_caliph_of_Baghdad_al-muqtadi.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1701
-  },
-  {
-    "qid": "Q293442",
-    "title": "Al-Rāḍī billāh becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 934,
-    "fact": "Abu'l-Abbas Muhammad ibn Ja'far al-Muqtadir, usually simply known by his regnal name al-Radi bi'llah, was the twentieth Caliph of the Abbasid Caliphate, reigning from 934 to his death.",
-    "wikipediaSlug": "Al-Radi",
-    "image": "Gold_dinar_of_al-Radi,_323_AH.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1700
+    "pageViews": 1324
   },
   {
     "qid": "Q293621",
@@ -294,7 +261,29 @@
     "wikipediaSlug": "Al-Mustarshid",
     "image": "Al-Mustarshid_Billah_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 1691
+    "pageViews": 1257
+  },
+  {
+    "qid": "Q284711",
+    "title": "Al-Qahir becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 932,
+    "fact": "Abū al-Manṣūr Muḥammad ibn Aḥmad ibn Ṭalḥa ibn Jaʿfar ibn Muḥammad ibn Hārūn al-Qāhir bi'Llāh, usually known simply by his regnal title al-Qahir bi'Llah, was the nineteenth caliph of the Abbasid Caliphate from 932 to 934.",
+    "wikipediaSlug": "Al-Qahir",
+    "image": "Gold_dinar_of_al-Qahir,_AH_320-322.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1252
+  },
+  {
+    "qid": "Q293683",
+    "title": "Al-Muqtadi becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 1075,
+    "fact": "Abū'l-Qasim ʿAbd Allāh ibn Muhammad ibn al-Qa'im better known by his regnal name al-Muqtadi was the Abbasid caliph in Baghdad from 1075 to 1094.",
+    "wikipediaSlug": "Al-Muqtadi",
+    "image": "Dinar_of_Abbasid_caliph_of_Baghdad_al-muqtadi.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1247
   },
   {
     "qid": "Q293646",
@@ -305,29 +294,18 @@
     "wikipediaSlug": "Al-Mustadi",
     "image": "Turquoise_glass_stamp_of_calif_Mustadi_1170_1180.jpg",
     "imageRepo": "commons",
-    "pageViews": 1641
+    "pageViews": 1204
   },
   {
-    "qid": "Q284759",
-    "title": "Al-Muttaqi becomes Abbasid caliph",
+    "qid": "Q293442",
+    "title": "Al-Rāḍī billāh becomes Abbasid caliph",
     "subtitle": null,
-    "year": 940,
-    "fact": "Abu Ishaq Ibrahim ibn Jaʿfar al-Muqtadir better known by his regnal title al-Muttaqi was the Abbasid Caliph in Baghdad from 940 to 944.",
-    "wikipediaSlug": "Al-Muttaqi",
-    "image": "Dirham_of_al-Muttaqi.jpg",
+    "year": 934,
+    "fact": "Abu'l-Abbas Muhammad ibn Ja'far al-Muqtadir, usually simply known by his regnal name al-Radi bi'llah, was the twentieth Caliph of the Abbasid Caliphate, reigning from 934 to his death.",
+    "wikipediaSlug": "Al-Radi",
+    "image": "Gold_dinar_of_al-Radi,_323_AH.jpg",
     "imageRepo": "commons",
-    "pageViews": 1574
-  },
-  {
-    "qid": "Q293640",
-    "title": "Al-Mustakfī billāh becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 944,
-    "fact": "Abu al-Qasim Abd Allah ibn Ali, commonly known by his regnal name al-Mustakfi, was the Abbasid caliph in Baghdad from 944 to 946.",
-    "wikipediaSlug": "Al-Mustakfi",
-    "image": "Dirham_of_al_Al-Mustakfi_334h.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1541
+    "pageViews": 1155
   },
   {
     "qid": "Q293545",
@@ -338,7 +316,29 @@
     "wikipediaSlug": "Al-Mustansir_I",
     "image": "Dirham_of_Al-Mustansir,_AH_623-640.jpg",
     "imageRepo": "commons",
-    "pageViews": 1476
+    "pageViews": 1145
+  },
+  {
+    "qid": "Q293640",
+    "title": "Al-Mustakfī billāh becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 944,
+    "fact": "Abu al-Qasim Abd Allah ibn Ali, commonly known by his regnal name al-Mustakfi, was the Abbasid caliph in Baghdad from 944 to 946.",
+    "wikipediaSlug": "Al-Mustakfi",
+    "image": "Dirham_of_al_Al-Mustakfi_334h.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1049
+  },
+  {
+    "qid": "Q284759",
+    "title": "Al-Muttaqi becomes Abbasid caliph",
+    "subtitle": null,
+    "year": 940,
+    "fact": "Abu Ishaq Ibrahim ibn Jaʿfar al-Muqtadir better known by his regnal title al-Muttaqi was the Abbasid Caliph in Baghdad from 940 to 944.",
+    "wikipediaSlug": "Al-Muttaqi",
+    "image": "Dirham_of_al-Muttaqi.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1047
   },
   {
     "qid": "Q293450",
@@ -349,28 +349,6 @@
     "wikipediaSlug": "Al-Zahir_bi-Amr_Allah",
     "image": "Qarlughids._Sind._Saif_al-Din_al-Hasan_1239-1249_In_the_name_of_the_Abbasid_Caliph,_al-Zahir_struck_1225-1226.jpg",
     "imageRepo": "commons",
-    "pageViews": 1392
-  },
-  {
-    "qid": "Q293509",
-    "title": "Al-Rashid becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 1135,
-    "fact": "Abu Ja'far al-Mansur ibn al-Faḍl al-Mustarshid bi'llah usually known by his regnal name Al-Rashid bi'llah was the Abbasid caliph in Baghdad from 1135 to 1136.",
-    "wikipediaSlug": "Al-Rashid_Billah",
-    "image": "Rashed_belah_tomb.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1326
-  },
-  {
-    "qid": "Q293448",
-    "title": "Al-Mustanjid becomes Abbasid caliph",
-    "subtitle": null,
-    "year": 1160,
-    "fact": "Abu al-Muẓaffar Yusuf ibn Muhammad al-Muqtafi better known by his regnal name al-Mustanjid bi-llah was the Abbasid caliph in Baghdad from 1160 to 1170.",
-    "wikipediaSlug": "Al-Mustanjid",
-    "image": "Dinar_of_Abbasid_caliph_al-Mustanjid_557_AH.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1282
+    "pageViews": 1018
   }
 ]

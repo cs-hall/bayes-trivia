@@ -8,29 +8,7 @@
     "wikipediaSlug": "Pedro_S%C3%A1nchez",
     "image": "Pedro_Sánchez_in_2026.jpg",
     "imageRepo": "commons",
-    "pageViews": 278235
-  },
-  {
-    "qid": "Q214367",
-    "title": "Adolfo Suárez becomes prime minister of Spain",
-    "subtitle": null,
-    "year": 1976,
-    "fact": "Adolfo Suárez González, 1st Duke of Suárez was a Spanish lawyer and politician.",
-    "wikipediaSlug": "Adolfo_Su%C3%A1rez",
-    "image": "Adolfo_Suárez_1979c_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 28700
-  },
-  {
-    "qid": "Q10819",
-    "title": "Mariano Rajoy becomes prime minister of Spain",
-    "subtitle": null,
-    "year": 2011,
-    "fact": "Mariano Rajoy Brey is a Spanish politician who served as Prime Minister of Spain from 2011 to 2018.",
-    "wikipediaSlug": "Mariano_Rajoy",
-    "image": "Mariano_Rajoy_in_2018.jpg",
-    "imageRepo": "commons",
-    "pageViews": 16797
+    "pageViews": 95750
   },
   {
     "qid": "Q41395",
@@ -41,18 +19,18 @@
     "wikipediaSlug": "Jos%C3%A9_Luis_Rodr%C3%ADguez_Zapatero",
     "image": "José_Luis_Rodríguez_Zapatero_en_el_III_Foro_Mundial_de_Derechos_Humanos_2023_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 13986
+    "pageViews": 12974
   },
   {
-    "qid": "Q55637",
-    "title": "José María Aznar becomes prime minister of Spain",
+    "qid": "Q10819",
+    "title": "Mariano Rajoy becomes prime minister of Spain",
     "subtitle": null,
-    "year": 1996,
-    "fact": "José María Aznar López is a Spanish politician who was the prime minister of Spain from 1996 to 2004.",
-    "wikipediaSlug": "Jos%C3%A9_Mar%C3%ADa_Aznar",
-    "image": "Aznar_Kyriakides_2020_(cropped).jpg",
+    "year": 2011,
+    "fact": "Mariano Rajoy Brey is a Spanish politician who served as Prime Minister of Spain from 2011 to 2018.",
+    "wikipediaSlug": "Mariano_Rajoy",
+    "image": "Mariano_Rajoy_in_2018.jpg",
     "imageRepo": "commons",
-    "pageViews": 13929
+    "pageViews": 10681
   },
   {
     "qid": "Q313117",
@@ -63,7 +41,18 @@
     "wikipediaSlug": "Luis_Carrero_Blanco",
     "image": "Luis_Carrero_Blanco.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 10981
+    "pageViews": 10504
+  },
+  {
+    "qid": "Q214367",
+    "title": "Adolfo Suárez becomes prime minister of Spain",
+    "subtitle": null,
+    "year": 1976,
+    "fact": "Adolfo Suárez González, 1st Duke of Suárez was a Spanish lawyer and politician.",
+    "wikipediaSlug": "Adolfo_Su%C3%A1rez",
+    "image": "Adolfo_Suárez_1979c_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 9648
   },
   {
     "qid": "Q156799",
@@ -74,7 +63,18 @@
     "wikipediaSlug": "Felipe_Gonz%C3%A1lez",
     "image": "Felipe_González_recibe_al_presidente_de_la_Diputación_General_de_Aragón_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 10037
+    "pageViews": 9117
+  },
+  {
+    "qid": "Q55637",
+    "title": "José María Aznar becomes prime minister of Spain",
+    "subtitle": null,
+    "year": 1996,
+    "fact": "José María Aznar López is a Spanish politician who was the prime minister of Spain from 1996 to 2004.",
+    "wikipediaSlug": "Jos%C3%A9_Mar%C3%ADa_Aznar",
+    "image": "Aznar_Kyriakides_2020_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 9060
   },
   {
     "qid": "Q365172",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Leopoldo_Calvo-Sotelo",
     "image": "Visita_de_Leopoldo_Calvo-Sotelo_a_El_Puerto_de_Santa_María_(centered).jpg",
     "imageRepo": "commons",
-    "pageViews": 2755
+    "pageViews": 2598
   },
   {
     "qid": "Q645325",
@@ -107,6 +107,6 @@
     "wikipediaSlug": "Torcuato_Fern%C3%A1ndez-Miranda",
     "image": "Torcuato_fernandez_miranda.jpg",
     "imageRepo": "commons",
-    "pageViews": 1447
+    "pageViews": 1323
   }
 ]

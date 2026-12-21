@@ -8,7 +8,7 @@
     "wikipediaSlug": "Catherine_the_Great",
     "image": "Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg",
     "imageRepo": "commons",
-    "pageViews": 214573
+    "pageViews": 167500
   },
   {
     "qid": "Q40787",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Nicholas_II",
     "image": "Mikola_II_(cropped)-2.jpg",
     "imageRepo": "commons",
-    "pageViews": 136397
+    "pageViews": 139468
   },
   {
     "qid": "Q8479",
@@ -30,18 +30,7 @@
     "wikipediaSlug": "Peter_the_Great",
     "image": "Inconnu_d'après_J.-M._Nattier,_Portrait_de_Pierre_Ier_(musée_de_l’Ermitage).jpg",
     "imageRepo": "commons",
-    "pageViews": 89263
-  },
-  {
-    "qid": "Q151789",
-    "title": "Peter III of Russia becomes Emperor of all the Russias",
-    "subtitle": null,
-    "year": 1762,
-    "fact": "Peter III Fyodorovich was Emperor of Russia from 5 January 1762 until 9 July of the same year, when he was overthrown by his wife, Catherine II.",
-    "wikipediaSlug": "Peter_III_of_Russia",
-    "image": "Coronation_portrait_of_Peter_III_of_Russia_-1761.JPG",
-    "imageRepo": "commons",
-    "pageViews": 75492
+    "pageViews": 84993
   },
   {
     "qid": "Q83171",
@@ -52,7 +41,7 @@
     "wikipediaSlug": "Alexander_II_of_Russia",
     "image": "Zar_Alexander_II_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 74048
+    "pageViews": 73515
   },
   {
     "qid": "Q120180",
@@ -63,18 +52,18 @@
     "wikipediaSlug": "Alexander_III_of_Russia",
     "image": "Tsar_Alexander_III_c._1885.jpg",
     "imageRepo": "commons",
-    "pageViews": 68706
+    "pageViews": 72483
   },
   {
-    "qid": "Q15189",
-    "title": "Paul I of Russia becomes Emperor of all the Russias",
+    "qid": "Q151789",
+    "title": "Peter III of Russia becomes Emperor of all the Russias",
     "subtitle": null,
-    "year": 1796,
-    "fact": "Paul I was Emperor of Russia from 1796 until his assassination in 1801.",
-    "wikipediaSlug": "Paul_I_of_Russia",
-    "image": "Emperor_Paul_I_of_Russia.png",
+    "year": 1762,
+    "fact": "Peter III Fyodorovich was Emperor of Russia from 5 January 1762 until 9 July of the same year, when he was overthrown by his wife, Catherine II.",
+    "wikipediaSlug": "Peter_III_of_Russia",
+    "image": "Coronation_portrait_of_Peter_III_of_Russia_-1761.JPG",
     "imageRepo": "commons",
-    "pageViews": 65495
+    "pageViews": 61765
   },
   {
     "qid": "Q15193",
@@ -85,7 +74,7 @@
     "wikipediaSlug": "Alexander_I_of_Russia",
     "image": "Alexander_I_of_Russia_by_G.Dawe_(c._1818-1825,_Royal_coll._of_UK)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 58091
+    "pageViews": 54956
   },
   {
     "qid": "Q130734",
@@ -96,18 +85,18 @@
     "wikipediaSlug": "Nicholas_I_of_Russia",
     "image": "Botman_-_Emperor_Nicholas_I_(cropped)_(b).jpg",
     "imageRepo": "commons",
-    "pageViews": 57106
+    "pageViews": 54937
   },
   {
-    "qid": "Q15208",
-    "title": "Catherine I of Russia becomes Empress of all the Russias",
+    "qid": "Q15189",
+    "title": "Paul I of Russia becomes Emperor of all the Russias",
     "subtitle": null,
-    "year": 1725,
-    "fact": "Catherine I was Empress of Russia from 1725 to 1727.",
-    "wikipediaSlug": "Catherine_I_of_Russia",
-    "image": "Catherine_I_of_Russia_by_Nattier.jpg",
+    "year": 1796,
+    "fact": "Paul I was Emperor of Russia from 1796 until his assassination in 1801.",
+    "wikipediaSlug": "Paul_I_of_Russia",
+    "image": "Emperor_Paul_I_of_Russia.png",
     "imageRepo": "commons",
-    "pageViews": 40053
+    "pageViews": 52815
   },
   {
     "qid": "Q130752",
@@ -118,18 +107,18 @@
     "wikipediaSlug": "Elizabeth_of_Russia",
     "image": "Elizabeth_of_Russia_by_V.Eriksen.jpg",
     "imageRepo": "commons",
-    "pageViews": 39716
+    "pageViews": 35625
   },
   {
-    "qid": "Q160227",
-    "title": "Peter II of Russia becomes Emperor of all the Russias",
+    "qid": "Q15208",
+    "title": "Catherine I of Russia becomes Empress of all the Russias",
     "subtitle": null,
-    "year": 1727,
-    "fact": "Peter II Alexeyevich was Emperor of Russia from 1727 until 1730, when he died at the age of 14.",
-    "wikipediaSlug": "Peter_II_of_Russia",
-    "image": "Portrait_of_Emperor_Peter_II_Alexeyevich_-_Google_Cultural_Institute.jpg",
+    "year": 1725,
+    "fact": "Catherine I was Empress of Russia from 1725 to 1727.",
+    "wikipediaSlug": "Catherine_I_of_Russia",
+    "image": "Catherine_I_of_Russia_by_Nattier.jpg",
     "imageRepo": "commons",
-    "pageViews": 21962
+    "pageViews": 33363
   },
   {
     "qid": "Q160165",
@@ -140,18 +129,18 @@
     "wikipediaSlug": "Anna_of_Russia",
     "image": "Louis_Caravaque,_Portrait_of_Empress_Anna_Ioannovna_(1730).jpg",
     "imageRepo": "commons",
-    "pageViews": 21658
+    "pageViews": 20032
   },
   {
-    "qid": "Q151781",
-    "title": "Ivan VI of Russia becomes Emperor of all the Russias",
+    "qid": "Q160227",
+    "title": "Peter II of Russia becomes Emperor of all the Russias",
     "subtitle": null,
-    "year": 1740,
-    "fact": "Ivan VI Antonovich, also known as Ioann Antonovich, was Emperor of Russia from October 1740 until he was overthrown by his cousin Elizabeth Petrovna in December 1741.",
-    "wikipediaSlug": "Ivan_VI_of_Russia",
-    "image": "Ivan_VI_Antonovich_(Oranienbaum).jpg",
+    "year": 1727,
+    "fact": "Peter II Alexeyevich was Emperor of Russia from 1727 until 1730, when he died at the age of 14.",
+    "wikipediaSlug": "Peter_II_of_Russia",
+    "image": "Portrait_of_Emperor_Peter_II_Alexeyevich_-_Google_Cultural_Institute.jpg",
     "imageRepo": "commons",
-    "pageViews": 18569
+    "pageViews": 19040
   },
   {
     "qid": "Q154444",
@@ -162,6 +151,17 @@
     "wikipediaSlug": "Grand_Duke_Michael_Alexandrovich_of_Russia",
     "image": "Mihail_II.jpg",
     "imageRepo": "commons",
-    "pageViews": 16016
+    "pageViews": 18660
+  },
+  {
+    "qid": "Q151781",
+    "title": "Ivan VI of Russia becomes Emperor of all the Russias",
+    "subtitle": null,
+    "year": 1740,
+    "fact": "Ivan VI Antonovich, also known as Ioann Antonovich, was Emperor of Russia from October 1740 until he was overthrown by his cousin Elizabeth Petrovna in December 1741.",
+    "wikipediaSlug": "Ivan_VI_of_Russia",
+    "image": "Ivan_VI_Antonovich_(Oranienbaum).jpg",
+    "imageRepo": "commons",
+    "pageViews": 16387
   }
 ]

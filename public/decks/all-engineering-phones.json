@@ -8,7 +8,7 @@
     "wikipediaSlug": "IPhone_12",
     "image": "IPhone_12_Blue.svg",
     "imageRepo": "commons",
-    "pageViews": 48618
+    "pageViews": 30979
   },
   {
     "qid": "Q26831164",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "IPhone_7",
     "image": "IPhone_7_Jet_Black.svg",
     "imageRepo": "commons",
-    "pageViews": 36054
+    "pageViews": 26228
   },
   {
     "qid": "Q23309966",
@@ -30,18 +30,7 @@
     "wikipediaSlug": "IPhone_SE_(1st_generation)",
     "image": "IPhone_SE_in_silver.png",
     "imageRepo": "commons",
-    "pageViews": 25347
-  },
-  {
-    "qid": "Q67216142",
-    "title": "IPhone 11 Pro debuts",
-    "subtitle": "Cell Phone",
-    "year": 2019,
-    "fact": "The iPhone 11 Pro and iPhone 11 Pro Max are smartphones developed and marketed by Apple.",
-    "wikipediaSlug": "IPhone_11_Pro",
-    "image": "IPhone_11_Pro_Midnight_Green.svg",
-    "imageRepo": "commons",
-    "pageViews": 19138
+    "pageViews": 19258
   },
   {
     "qid": "Q300859",
@@ -52,18 +41,18 @@
     "wikipediaSlug": "IPhone_3GS",
     "image": "IPhone_3G_or_3GS_digital_render.png",
     "imageRepo": "commons",
-    "pageViews": 15588
+    "pageViews": 15464
   },
   {
-    "qid": "Q223895",
-    "title": "Nokia N95 debuts",
+    "qid": "Q67216142",
+    "title": "IPhone 11 Pro debuts",
     "subtitle": "Cell Phone",
-    "year": 2006,
-    "fact": "The Nokia N95 and Nokia N95 8GB are high-end mobile phones produced by Nokia as part of their former Nseries line of multimedia mobile devices.",
-    "wikipediaSlug": "Nokia_N95",
-    "image": "Nokia_N95_Front_1.jpg",
+    "year": 2019,
+    "fact": "The iPhone 11 Pro and iPhone 11 Pro Max are smartphones developed and marketed by Apple.",
+    "wikipediaSlug": "IPhone_11_Pro",
+    "image": "IPhone_11_Pro_Midnight_Green.svg",
     "imageRepo": "commons",
-    "pageViews": 9422
+    "pageViews": 14622
   },
   {
     "qid": "Q336434",
@@ -74,7 +63,18 @@
     "wikipediaSlug": "N-Gage",
     "image": "Nokia-NGage-LL.png",
     "imageRepo": "commons",
-    "pageViews": 8962
+    "pageViews": 9080
+  },
+  {
+    "qid": "Q223895",
+    "title": "Nokia N95 debuts",
+    "subtitle": "Cell Phone",
+    "year": 2006,
+    "fact": "The Nokia N95 and Nokia N95 8GB are high-end mobile phones produced by Nokia as part of their former Nseries line of multimedia mobile devices.",
+    "wikipediaSlug": "Nokia_N95",
+    "image": "Nokia_N95_Front_1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8832
   },
   {
     "qid": "Q5812783",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Samsung_Galaxy_S4",
     "image": "Samsung_Galaxy_S4_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 8743
+    "pageViews": 8236
   },
   {
     "qid": "Q762020",
@@ -96,18 +96,7 @@
     "wikipediaSlug": "Xperia_Play",
     "image": "Sony-Xperia-Play-Open-FL.jpg",
     "imageRepo": "commons",
-    "pageViews": 6278
-  },
-  {
-    "qid": "Q65062493",
-    "title": "Samsung Galaxy A10 debuts",
-    "subtitle": "Cell Phone",
-    "year": 2019,
-    "fact": "The Samsung Galaxy A10 is an entry-level Android smartphone developed by Samsung Electronics.",
-    "wikipediaSlug": "Samsung_Galaxy_A10",
-    "image": "GalaxyA10.png",
-    "imageRepo": "commons",
-    "pageViews": 5217
+    "pageViews": 5604
   },
   {
     "qid": "Q84882182",
@@ -118,7 +107,7 @@
     "wikipediaSlug": "Samsung_Galaxy_Z_Flip",
     "image": "Samsung_Galaxy_Z_Flip_fold_cr.jpg",
     "imageRepo": "commons",
-    "pageViews": 4976
+    "pageViews": 5299
   },
   {
     "qid": "Q49046",
@@ -129,18 +118,18 @@
     "wikipediaSlug": "Galaxy_Nexus",
     "image": "Samsung_Galaxy_Nexus_Render.png",
     "imageRepo": "commons",
-    "pageViews": 3746
+    "pageViews": 3805
   },
   {
-    "qid": "Q250825",
-    "title": "Samsung Galaxy Note II debuts",
+    "qid": "Q65062493",
+    "title": "Samsung Galaxy A10 debuts",
     "subtitle": "Cell Phone",
-    "year": 2012,
-    "fact": "The Samsung Galaxy Note II is an Android phablet smartphone developed, marketed and manufactured by Samsung Electronics.",
-    "wikipediaSlug": "Samsung_Galaxy_Note_II",
-    "image": "Samsung_Galaxy_Note_II.png",
+    "year": 2019,
+    "fact": "The Samsung Galaxy A10 is an entry-level Android smartphone developed by Samsung Electronics.",
+    "wikipediaSlug": "Samsung_Galaxy_A10",
+    "image": "GalaxyA10.png",
     "imageRepo": "commons",
-    "pageViews": 2716
+    "pageViews": 3133
   },
   {
     "qid": "Q21031158",
@@ -151,7 +140,18 @@
     "wikipediaSlug": "Nexus_5X",
     "image": "Nexus_5X_(White).jpg",
     "imageRepo": "commons",
-    "pageViews": 2677
+    "pageViews": 2719
+  },
+  {
+    "qid": "Q250825",
+    "title": "Samsung Galaxy Note II debuts",
+    "subtitle": "Cell Phone",
+    "year": 2012,
+    "fact": "The Samsung Galaxy Note II is an Android phablet smartphone developed, marketed and manufactured by Samsung Electronics.",
+    "wikipediaSlug": "Samsung_Galaxy_Note_II",
+    "image": "Samsung_Galaxy_Note_II.png",
+    "imageRepo": "commons",
+    "pageViews": 2554
   },
   {
     "qid": "Q490473",
@@ -162,7 +162,7 @@
     "wikipediaSlug": "Samsung_Galaxy_S_III_Mini",
     "image": "Samsung_Galaxy_S_III_Mini_logo.png",
     "imageRepo": "commons",
-    "pageViews": 2478
+    "pageViews": 1985
   },
   {
     "qid": "Q60199034",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "Xiaomi_Pocophone_F1",
     "image": "Xiaomi_Poco_F1_on_Wikipedia.jpg",
     "imageRepo": "commons",
-    "pageViews": 2280
+    "pageViews": 1976
   },
   {
     "qid": "Q13416758",
@@ -184,6 +184,6 @@
     "wikipediaSlug": "Samsung_Galaxy_S4_Mini",
     "image": "Samsung_Galaxy_S4_mini.png",
     "imageRepo": "commons",
-    "pageViews": 2070
+    "pageViews": 1781
   }
 ]

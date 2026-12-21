@@ -1,16 +1,5 @@
 [
   {
-    "qid": "Q485023",
-    "title": "Danjong of Joseon becomes king of Joseon Dynasty",
-    "subtitle": null,
-    "year": 1452,
-    "fact": "Danjong, personal name Yi Hong-wi, was the sixth monarch of the Joseon dynasty of Korea.",
-    "wikipediaSlug": "Danjong_of_Joseon",
-    "image": "영모전_단종_어진_2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 28959
-  },
-  {
     "qid": "Q37682",
     "title": "Sejong the Great becomes king of Joseon Dynasty",
     "subtitle": null,
@@ -19,7 +8,7 @@
     "wikipediaSlug": "Sejong_the_Great",
     "image": "King_Sejong_the_Great_-_Government_Standard_Portrait.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 26983
+    "pageViews": 21499
   },
   {
     "qid": "Q257425",
@@ -30,18 +19,7 @@
     "wikipediaSlug": "Gojong_of_Korea",
     "image": "Gojong_of_the_Korean_Empire_02.jpg",
     "imageRepo": "commons",
-    "pageViews": 19468
-  },
-  {
-    "qid": "Q334308",
-    "title": "Sejo of Joseon becomes king of Joseon Dynasty",
-    "subtitle": null,
-    "year": 1455,
-    "fact": "Sejo, personal name Yi Yu, sometimes known as Grand Prince Suyang, was the seventh monarch of the Joseon dynasty of Korea.",
-    "wikipediaSlug": "Sejo_of_Joseon",
-    "image": "세조_어진_초본.jpg",
-    "imageRepo": "commons",
-    "pageViews": 18701
+    "pageViews": 20240
   },
   {
     "qid": "Q378483",
@@ -52,18 +30,7 @@
     "wikipediaSlug": "Taejo_of_Joseon",
     "image": "King_Taejo_Yi_02.jpg",
     "imageRepo": "commons",
-    "pageViews": 13095
-  },
-  {
-    "qid": "Q14304",
-    "title": "Taejong of Joseon becomes king of Joseon Dynasty",
-    "subtitle": null,
-    "year": 1400,
-    "fact": "Taejong, personal name Yi Pangwŏn, was the third monarch of the Joseon dynasty of Korea and the father of Sejong the Great.",
-    "wikipediaSlug": "Taejong_of_Joseon",
-    "image": "Taejong.JPG",
-    "imageRepo": "commons",
-    "pageViews": 12685
+    "pageViews": 12975
   },
   {
     "qid": "Q26530",
@@ -74,7 +41,40 @@
     "wikipediaSlug": "Jeongjo_of_Joseon",
     "image": "Çoson_Kralı_Conqco.jpg",
     "imageRepo": "commons",
-    "pageViews": 12218
+    "pageViews": 12536
+  },
+  {
+    "qid": "Q485023",
+    "title": "Danjong of Joseon becomes king of Joseon Dynasty",
+    "subtitle": null,
+    "year": 1452,
+    "fact": "Danjong, personal name Yi Hong-wi, was the sixth monarch of the Joseon dynasty of Korea.",
+    "wikipediaSlug": "Danjong_of_Joseon",
+    "image": "영모전_단종_어진_2.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11085
+  },
+  {
+    "qid": "Q14304",
+    "title": "Taejong of Joseon becomes king of Joseon Dynasty",
+    "subtitle": null,
+    "year": 1400,
+    "fact": "Taejong, personal name Yi Pangwŏn, was the third monarch of the Joseon dynasty of Korea and the father of Sejong the Great.",
+    "wikipediaSlug": "Taejong_of_Joseon",
+    "image": "Taejong.JPG",
+    "imageRepo": "commons",
+    "pageViews": 10041
+  },
+  {
+    "qid": "Q334308",
+    "title": "Sejo of Joseon becomes king of Joseon Dynasty",
+    "subtitle": null,
+    "year": 1455,
+    "fact": "Sejo, personal name Yi Yu, sometimes known as Grand Prince Suyang, was the seventh monarch of the Joseon dynasty of Korea.",
+    "wikipediaSlug": "Sejo_of_Joseon",
+    "image": "세조_어진_초본.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9820
   },
   {
     "qid": "Q485009",
@@ -85,7 +85,18 @@
     "wikipediaSlug": "Yeongjo_of_Joseon",
     "image": "Portrait_of_King_Yeongjo_-_Chae_Yong_Shin_(蔡龍臣_1850-1941)_Cho_Seok-jin_(趙錫晉_1853-1920)_et_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 9072
+    "pageViews": 9570
+  },
+  {
+    "qid": "Q485664",
+    "title": "Sukjong of Joseon becomes king of Joseon Dynasty",
+    "subtitle": null,
+    "year": 1674,
+    "fact": "Sukjong, personal name Yi Sun, was the 19th monarch of the Joseon dynasty of Korea.",
+    "wikipediaSlug": "Sukjong_of_Joseon",
+    "image": "Sukjong_of_Joseon.png",
+    "imageRepo": "commons",
+    "pageViews": 7049
   },
   {
     "qid": "Q484359",
@@ -97,17 +108,6 @@
     "image": "朝鮮宣祖.jpg",
     "imageRepo": "commons",
     "pageViews": 6426
-  },
-  {
-    "qid": "Q485664",
-    "title": "Sukjong of Joseon becomes king of Joseon Dynasty",
-    "subtitle": null,
-    "year": 1674,
-    "fact": "Sukjong, personal name Yi Sun, was the 19th monarch of the Joseon dynasty of Korea.",
-    "wikipediaSlug": "Sukjong_of_Joseon",
-    "image": "Sukjong_of_Joseon.png",
-    "imageRepo": "commons",
-    "pageViews": 6147
   },
   {
     "qid": "Q459964",
@@ -129,6 +129,6 @@
     "wikipediaSlug": "Heonjong_of_Joseon",
     "image": "朝鮮憲宗哲孝大王御真.jpeg",
     "imageRepo": "commons",
-    "pageViews": 4386
+    "pageViews": 4691
   }
 ]

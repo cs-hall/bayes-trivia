@@ -1,16 +1,5 @@
 [
   {
-    "qid": "Q139676879",
-    "title": "MV Hondius hantavirus outbreak begins",
-    "subtitle": "Disease outbreak",
-    "year": 2026,
-    "fact": "In April 2026, an outbreak of hantavirus infection caused by the Andes virus was identified on the Dutch cruise ship MV Hondius.",
-    "wikipediaSlug": "MV_Hondius_hantavirus_outbreak",
-    "image": "MV_Hondius_in_10_May_2026.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1036423
-  },
-  {
     "qid": "Q18341002",
     "title": "Second plague pandemic begins",
     "subtitle": "Disease outbreak",
@@ -19,7 +8,18 @@
     "wikipediaSlug": "Second_plague_pandemic",
     "image": "Paul_Fürst,_Der_Doctor_Schnabel_von_Rom_(coloured_version).png",
     "imageRepo": "commons",
-    "pageViews": 14798
+    "pageViews": 14608
+  },
+  {
+    "qid": "Q139676879",
+    "title": "MV Hondius hantavirus outbreak begins",
+    "subtitle": "Disease outbreak",
+    "year": 2026,
+    "fact": "In April 2026, an outbreak of hantavirus infection caused by the Andes virus was identified on the Dutch cruise ship MV Hondius.",
+    "wikipediaSlug": "MV_Hondius_hantavirus_outbreak",
+    "image": "MV_Hondius_in_10_May_2026.jpg",
+    "imageRepo": "commons",
+    "pageViews": 12725
   },
   {
     "qid": "Q1259178",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Third_plague_pandemic",
     "image": "Man_being_injected_by_doctor,_during_the_outbreak_of_bubonic_Wellcome_V0029287.jpg",
     "imageRepo": "commons",
-    "pageViews": 8716
+    "pageViews": 7758
   },
   {
     "qid": "Q96377989",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "First_plague_pandemic",
     "image": "Plaguet03.jpg",
     "imageRepo": "commons",
-    "pageViews": 6135
+    "pageViews": 6127
   },
   {
     "qid": "Q668811",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "1846%E2%80%931860_cholera_pandemic",
     "image": "Fedotov_cholera.jpg",
     "imageRepo": "commons",
-    "pageViews": 3097
+    "pageViews": 2732
   },
   {
     "qid": "Q15562333",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Seventh_cholera_pandemic",
     "image": "Cholera_rehydration_nurses.jpg",
     "imageRepo": "commons",
-    "pageViews": 1681
+    "pageViews": 2313
   },
   {
     "qid": "Q2646216",
@@ -85,6 +85,6 @@
     "wikipediaSlug": "1881%E2%80%931896_cholera_pandemic",
     "image": "Professors_Koch_and_Pfeiffer_working_in_a_laboratory,_invest_Wellcome_L0030175.jpg",
     "imageRepo": "commons",
-    "pageViews": 1253
+    "pageViews": 1483
   }
 ]

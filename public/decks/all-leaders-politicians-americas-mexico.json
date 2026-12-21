@@ -8,18 +8,7 @@
     "wikipediaSlug": "Claudia_Sheinbaum",
     "image": "Claudia_Sheinbaum_in_2025_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 164964
-  },
-  {
-    "qid": "Q182276",
-    "title": "Benito Juárez becomes president of Mexico",
-    "subtitle": null,
-    "year": 1858,
-    "fact": "Benito Pablo Juárez García was a Mexican politician, military officer, and lawyer who served as the 26th president of Mexico from 1858 until his death in 1872.",
-    "wikipediaSlug": "Benito_Ju%C3%A1rez",
-    "image": "Photograph_of_Benito_Juarez.jpg",
-    "imageRepo": "commons",
-    "pageViews": 78958
+    "pageViews": 148562
   },
   {
     "qid": "Q189145",
@@ -30,7 +19,7 @@
     "wikipediaSlug": "Antonio_L%C3%B3pez_de_Santa_Anna",
     "image": "Antonio_Lopez_de_Santa_Anna_c1853.png",
     "imageRepo": "commons",
-    "pageViews": 47326
+    "pageViews": 43372
   },
   {
     "qid": "Q318508",
@@ -41,7 +30,18 @@
     "wikipediaSlug": "Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
     "image": "Andrés_Manuel_López_Obrador_2022.jpg",
     "imageRepo": "commons",
-    "pageViews": 38045
+    "pageViews": 30817
+  },
+  {
+    "qid": "Q182276",
+    "title": "Benito Juárez becomes president of Mexico",
+    "subtitle": null,
+    "year": 1858,
+    "fact": "Benito Pablo Juárez García was a Mexican politician, military officer, and lawyer who served as the 26th president of Mexico from 1858 until his death in 1872.",
+    "wikipediaSlug": "Benito_Ju%C3%A1rez",
+    "image": "Photograph_of_Benito_Juarez.jpg",
+    "imageRepo": "commons",
+    "pageViews": 30148
   },
   {
     "qid": "Q150688",
@@ -52,18 +52,7 @@
     "wikipediaSlug": "Porfirio_D%C3%ADaz",
     "image": "Porfirio_diaz.jpg",
     "imageRepo": "commons",
-    "pageViews": 31308
-  },
-  {
-    "qid": "Q296718",
-    "title": "Lázaro Cárdenas becomes president of Mexico",
-    "subtitle": null,
-    "year": 1934,
-    "fact": "Lázaro Cárdenas del Río was a Mexican army officer and politician who served as president of Mexico from 1934 to 1940.",
-    "wikipediaSlug": "L%C3%A1zaro_C%C3%A1rdenas",
-    "image": "Lazaro_cardenas2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 28645
+    "pageViews": 28955
   },
   {
     "qid": "Q296741",
@@ -74,40 +63,7 @@
     "wikipediaSlug": "Enrique_Pe%C3%B1a_Nieto",
     "image": "Enrique_Pena_Nieto.jpg",
     "imageRepo": "commons",
-    "pageViews": 27863
-  },
-  {
-    "qid": "Q57269",
-    "title": "Felipe Calderón becomes president of Mexico",
-    "subtitle": null,
-    "year": 2006,
-    "fact": "Felipe de Jesús Calderón Hinojosa is a Mexican politician and lawyer who served as the 63rd president of Mexico from 2006 to 2012 and Secretary of Energy during the presidency of Vicente Fox between 2003 and 2004.",
-    "wikipediaSlug": "Felipe_Calder%C3%B3n",
-    "image": "Presidente_Felipe_Calderon_(cropped)_(b).jpg",
-    "imageRepo": "commons",
-    "pageViews": 21232
-  },
-  {
-    "qid": "Q216766",
-    "title": "Francisco I. Madero becomes president of Mexico",
-    "subtitle": null,
-    "year": 1911,
-    "fact": "Francisco Ignacio Madero González was a Mexican businessman, revolutionary, writer, politician and statesman who served as the 37th president of Mexico from 1911 until he was deposed and assassinated in a coup d'état in February 1913.",
-    "wikipediaSlug": "Francisco_I._Madero",
-    "image": "Francisco_I_Madero.jpg",
-    "imageRepo": "commons",
-    "pageViews": 20688
-  },
-  {
-    "qid": "Q190572",
-    "title": "Vicente Fox becomes president of Mexico",
-    "subtitle": null,
-    "year": 2000,
-    "fact": "Vicente Fox Quesada is a Mexican businessman and politician who served as the 62nd president of Mexico from 2000 to 2006.",
-    "wikipediaSlug": "Vicente_Fox",
-    "image": "Vicente_Fox_Official_Photo_2000_(Cropped)_(b).jpg",
-    "imageRepo": "commons",
-    "pageViews": 19160
+    "pageViews": 19646
   },
   {
     "qid": "Q315633",
@@ -118,18 +74,51 @@
     "wikipediaSlug": "Carlos_Salinas_de_Gortari",
     "image": "Carlos_Salinas.jpg",
     "imageRepo": "commons",
-    "pageViews": 14506
+    "pageViews": 15897
   },
   {
-    "qid": "Q315613",
-    "title": "José López Portillo becomes president of Mexico",
+    "qid": "Q190572",
+    "title": "Vicente Fox becomes president of Mexico",
     "subtitle": null,
-    "year": 1976,
-    "fact": "José Guillermo Abel López Portillo y Pacheco was a Mexican writer, lawyer, and politician affiliated with the Institutional Revolutionary Party (PRI) who served as the 58th president of Mexico from 1976 to 1982.",
-    "wikipediaSlug": "Jos%C3%A9_L%C3%B3pez_Portillo",
-    "image": "Jose_Lopez_Portillo_new.jpg",
+    "year": 2000,
+    "fact": "Vicente Fox Quesada is a Mexican businessman and politician who served as the 62nd president of Mexico from 2000 to 2006.",
+    "wikipediaSlug": "Vicente_Fox",
+    "image": "Vicente_Fox_Official_Photo_2000_(Cropped)_(b).jpg",
     "imageRepo": "commons",
-    "pageViews": 13608
+    "pageViews": 15531
+  },
+  {
+    "qid": "Q57269",
+    "title": "Felipe Calderón becomes president of Mexico",
+    "subtitle": null,
+    "year": 2006,
+    "fact": "Felipe de Jesús Calderón Hinojosa is a Mexican politician and lawyer who served as the 63rd president of Mexico from 2006 to 2012 and Secretary of Energy during the presidency of Vicente Fox between 2003 and 2004.",
+    "wikipediaSlug": "Felipe_Calder%C3%B3n",
+    "image": "Presidente_Felipe_Calderon_(cropped)_(b).jpg",
+    "imageRepo": "commons",
+    "pageViews": 15414
+  },
+  {
+    "qid": "Q216766",
+    "title": "Francisco I. Madero becomes president of Mexico",
+    "subtitle": null,
+    "year": 1911,
+    "fact": "Francisco Ignacio Madero González was a Mexican businessman, revolutionary, writer, politician and statesman who served as the 37th president of Mexico from 1911 until he was deposed and assassinated in a coup d'état in February 1913.",
+    "wikipediaSlug": "Francisco_I._Madero",
+    "image": "Francisco_I_Madero.jpg",
+    "imageRepo": "commons",
+    "pageViews": 14839
+  },
+  {
+    "qid": "Q296718",
+    "title": "Lázaro Cárdenas becomes president of Mexico",
+    "subtitle": null,
+    "year": 1934,
+    "fact": "Lázaro Cárdenas del Río was a Mexican army officer and politician who served as president of Mexico from 1934 to 1940.",
+    "wikipediaSlug": "L%C3%A1zaro_C%C3%A1rdenas",
+    "image": "Lazaro_cardenas2.jpg",
+    "imageRepo": "commons",
+    "pageViews": 13496
   },
   {
     "qid": "Q313122",
@@ -140,7 +129,7 @@
     "wikipediaSlug": "Venustiano_Carranza",
     "image": "Portrait_of_Venustiano_Carranza_(cropped)(b).jpg",
     "imageRepo": "commons",
-    "pageViews": 13267
+    "pageViews": 11370
   },
   {
     "qid": "Q217498",
@@ -151,7 +140,18 @@
     "wikipediaSlug": "%C3%81lvaro_Obreg%C3%B3n",
     "image": "Obregón_Salido,_Álvaro_(cropped)(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 13000
+    "pageViews": 11099
+  },
+  {
+    "qid": "Q315613",
+    "title": "José López Portillo becomes president of Mexico",
+    "subtitle": null,
+    "year": 1976,
+    "fact": "José Guillermo Abel López Portillo y Pacheco was a Mexican writer, lawyer, and politician affiliated with the Institutional Revolutionary Party (PRI) who served as the 58th president of Mexico from 1976 to 1982.",
+    "wikipediaSlug": "Jos%C3%A9_L%C3%B3pez_Portillo",
+    "image": "Jose_Lopez_Portillo_new.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8378
   },
   {
     "qid": "Q298149",
@@ -162,6 +162,6 @@
     "wikipediaSlug": "Ernesto_Zedillo",
     "image": "Ernesto_Zedillo_Ponce_de_Leon_Official_Photo_1999_(cropped)(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 9623
+    "pageViews": 8181
   }
 ]

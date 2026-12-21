@@ -8,7 +8,7 @@
     "wikipediaSlug": "Hirohito",
     "image": "Hirohito_in_dress_uniform_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 153733
+    "pageViews": 136585
   },
   {
     "qid": "Q217096",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Naruhito",
     "image": "Emperor_Naruhito_20250611_(54582524056,_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 104504
+    "pageViews": 95251
   },
   {
     "qid": "Q37979",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Emperor_Taish%C5%8D",
     "image": "Emperor_Taishō_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 39439
+    "pageViews": 40010
   },
   {
     "qid": "Q200188",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Emperor_Nink%C5%8D",
     "image": "Emperor_Ninkō.jpg",
     "imageRepo": "commons",
-    "pageViews": 8910
+    "pageViews": 8792
   },
   {
     "qid": "Q329792",
@@ -96,18 +96,7 @@
     "wikipediaSlug": "Emperor_Kinmei",
     "image": "Emperor_Kinmei.jpg",
     "imageRepo": "commons",
-    "pageViews": 8619
-  },
-  {
-    "qid": "Q349287",
-    "title": "Emperor Sutoku becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1123,
-    "fact": "Emperor Sutoku was the 75th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Sutoku",
-    "image": "Emperor_Sutoku2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8358
+    "pageViews": 8241
   },
   {
     "qid": "Q313806",
@@ -118,18 +107,7 @@
     "wikipediaSlug": "Emperor_K%C5%8Dkaku",
     "image": "Emperor_Kōkaku.jpg",
     "imageRepo": "commons",
-    "pageViews": 8094
-  },
-  {
-    "qid": "Q357235",
-    "title": "Yūryaku becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 457,
-    "fact": "Emperor Yūryaku was the 21st Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Y%C5%ABryaku",
-    "image": "Tennō_Yūryaku_detail.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8026
+    "pageViews": 7965
   },
   {
     "qid": "Q349440",
@@ -140,18 +118,18 @@
     "wikipediaSlug": "Emperor_Go-Y%C5%8Dzei",
     "image": "Emperor_Go-Yozei3.jpg",
     "imageRepo": "commons",
-    "pageViews": 7451
+    "pageViews": 7367
   },
   {
-    "qid": "Q335181",
-    "title": "Tenmu becomes Emperor of Japan",
+    "qid": "Q357235",
+    "title": "Yūryaku becomes Emperor of Japan",
     "subtitle": null,
-    "year": 672,
-    "fact": "Emperor Tenmu was the 40th emperor of Japan according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Tenmu",
-    "image": "Emperor_Tenmu.jpg",
+    "year": 457,
+    "fact": "Emperor Yūryaku was the 21st Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Y%C5%ABryaku",
+    "image": "Tennō_Yūryaku_detail.jpg",
     "imageRepo": "commons",
-    "pageViews": 6124
+    "pageViews": 6543
   },
   {
     "qid": "Q230525",
@@ -162,7 +140,7 @@
     "wikipediaSlug": "Empress_Go-Sakuramachi",
     "image": "Empress_Go-Sakuramachi.jpg",
     "imageRepo": "commons",
-    "pageViews": 6095
+    "pageViews": 5905
   },
   {
     "qid": "Q314846",
@@ -173,7 +151,7 @@
     "wikipediaSlug": "Emperor_Kanmu",
     "image": "Emperor_Kammu_large.jpg",
     "imageRepo": "commons",
-    "pageViews": 5613
+    "pageViews": 5529
   },
   {
     "qid": "Q298057",
@@ -184,7 +162,18 @@
     "wikipediaSlug": "Empress_Suiko",
     "image": "Empress_Suiko_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 5604
+    "pageViews": 5442
+  },
+  {
+    "qid": "Q335181",
+    "title": "Tenmu becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 672,
+    "fact": "Emperor Tenmu was the 40th emperor of Japan according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Tenmu",
+    "image": "Emperor_Tenmu.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5424
   },
   {
     "qid": "Q313942",
@@ -195,18 +184,18 @@
     "wikipediaSlug": "Emperor_Go-Daigo",
     "image": "Go-Daigo.jpg",
     "imageRepo": "commons",
-    "pageViews": 5158
+    "pageViews": 5250
   },
   {
-    "qid": "Q314063",
-    "title": "Go-Momozono becomes Emperor of Japan",
+    "qid": "Q349287",
+    "title": "Emperor Sutoku becomes Emperor of Japan",
     "subtitle": null,
-    "year": 1771,
-    "fact": "Emperor Go-Momozono was the 118th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Momozono",
-    "image": "Emperor_Go-Momozono.jpg",
+    "year": 1123,
+    "fact": "Emperor Sutoku was the 75th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Sutoku",
+    "image": "Emperor_Sutoku2.jpg",
     "imageRepo": "commons",
-    "pageViews": 4971
+    "pageViews": 4745
   },
   {
     "qid": "Q316651",
@@ -220,6 +209,17 @@
     "pageViews": 4624
   },
   {
+    "qid": "Q314063",
+    "title": "Go-Momozono becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1771,
+    "fact": "Emperor Go-Momozono was the 118th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Momozono",
+    "image": "Emperor_Go-Momozono.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4456
+  },
+  {
     "qid": "Q313119",
     "title": "Nintoku becomes Emperor of Japan",
     "subtitle": null,
@@ -228,7 +228,7 @@
     "wikipediaSlug": "Emperor_Nintoku",
     "image": "Nintoku-tennō_detail.jpg",
     "imageRepo": "commons",
-    "pageViews": 4415
+    "pageViews": 4149
   },
   {
     "qid": "Q120564",
@@ -239,7 +239,7 @@
     "wikipediaSlug": "Empress_Meish%C5%8D",
     "image": "Meisho_of_Japan.jpg",
     "imageRepo": "commons",
-    "pageViews": 4286
+    "pageViews": 4125
   },
   {
     "qid": "Q334076",
@@ -250,7 +250,7 @@
     "wikipediaSlug": "Emperor_%C5%8Cgimachi",
     "image": "Emperor_Ogimachi.jpg",
     "imageRepo": "commons",
-    "pageViews": 4175
+    "pageViews": 4031
   },
   {
     "qid": "Q320229",
@@ -261,7 +261,7 @@
     "wikipediaSlug": "Emperor_Go-Mizunoo",
     "image": "Emperor_Go-Mizunoo2.jpg",
     "imageRepo": "commons",
-    "pageViews": 3958
+    "pageViews": 3836
   },
   {
     "qid": "Q313801",
@@ -272,51 +272,7 @@
     "wikipediaSlug": "Emperor_Higashiyama",
     "image": "Emperor_Higashiyama.jpg",
     "imageRepo": "commons",
-    "pageViews": 3882
-  },
-  {
-    "qid": "Q313808",
-    "title": "Emperor Reigen becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1663,
-    "fact": "Satohito, posthumously honored as Emperor Reigen was the 112th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Reigen",
-    "image": "Emperor_Reigen.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3441
-  },
-  {
-    "qid": "Q316654",
-    "title": "Emperor Saga becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 809,
-    "fact": "Emperor Saga was the 52nd emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Saga",
-    "image": "Emperor_Saga_large.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3434
-  },
-  {
-    "qid": "Q349263",
-    "title": "Shōmu becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 724,
-    "fact": "Emperor Shōmu was the 45th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Sh%C5%8Dmu",
-    "image": "Emperor_Shomu.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3433
-  },
-  {
-    "qid": "Q316658",
-    "title": "Go-Toba becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1183,
-    "fact": "Emperor Go-Toba was the 82nd emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Toba",
-    "image": "Emperor_Go-Toba.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3416
+    "pageViews": 3742
   },
   {
     "qid": "Q314802",
@@ -327,7 +283,18 @@
     "wikipediaSlug": "Emperor_Tenji",
     "image": "Emperor-Tenji.png",
     "imageRepo": "commons",
-    "pageViews": 3414
+    "pageViews": 3633
+  },
+  {
+    "qid": "Q313808",
+    "title": "Emperor Reigen becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1663,
+    "fact": "Satohito, posthumously honored as Emperor Reigen was the 112th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Reigen",
+    "image": "Emperor_Reigen.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3427
   },
   {
     "qid": "Q313864",
@@ -338,18 +305,29 @@
     "wikipediaSlug": "Emperor_Momozono",
     "image": "Emperor_Momozono.jpg",
     "imageRepo": "commons",
-    "pageViews": 3404
+    "pageViews": 3306
   },
   {
-    "qid": "Q349243",
-    "title": "Seiwa becomes Emperor of Japan",
+    "qid": "Q349263",
+    "title": "Shōmu becomes Emperor of Japan",
     "subtitle": null,
-    "year": 858,
-    "fact": "Emperor Seiwa was the 56th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Seiwa",
-    "image": "Emperor_Seiwa.jpg",
+    "year": 724,
+    "fact": "Emperor Shōmu was the 45th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Sh%C5%8Dmu",
+    "image": "Emperor_Shomu.jpg",
     "imageRepo": "commons",
-    "pageViews": 3140
+    "pageViews": 3293
+  },
+  {
+    "qid": "Q316658",
+    "title": "Go-Toba becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1183,
+    "fact": "Emperor Go-Toba was the 82nd emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Toba",
+    "image": "Emperor_Go-Toba.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3227
   },
   {
     "qid": "Q313870",
@@ -371,18 +349,29 @@
     "wikipediaSlug": "Emperor_Go-Shirakawa",
     "image": "Emperor_Goshirakawa,myōhōin.jpg",
     "imageRepo": "commons",
-    "pageViews": 3117
+    "pageViews": 3125
   },
   {
-    "qid": "Q232026",
-    "title": "Jitō becomes Empress of Japan",
+    "qid": "Q349243",
+    "title": "Seiwa becomes Emperor of Japan",
     "subtitle": null,
-    "year": 686,
-    "fact": "Empress Jitō was the 41st monarch of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Empress_Jit%C5%8D",
-    "image": "Empress_Jito_by_Katsukawa_Shunsho.png",
+    "year": 858,
+    "fact": "Emperor Seiwa was the 56th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Seiwa",
+    "image": "Emperor_Seiwa.jpg",
     "imageRepo": "commons",
-    "pageViews": 3104
+    "pageViews": 3051
+  },
+  {
+    "qid": "Q316654",
+    "title": "Emperor Saga becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 809,
+    "fact": "Emperor Saga was the 52nd emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Saga",
+    "image": "Emperor_Saga_large.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2989
   },
   {
     "qid": "Q179971",
@@ -393,7 +382,18 @@
     "wikipediaSlug": "Emperor_Ch%C5%ABai",
     "image": "Tennō_Chūaii_thumb.gif",
     "imageRepo": "commons",
-    "pageViews": 3029
+    "pageViews": 2952
+  },
+  {
+    "qid": "Q232026",
+    "title": "Jitō becomes Empress of Japan",
+    "subtitle": null,
+    "year": 686,
+    "fact": "Empress Jitō was the 41st monarch of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Empress_Jit%C5%8D",
+    "image": "Empress_Jito_by_Katsukawa_Shunsho.png",
+    "imageRepo": "commons",
+    "pageViews": 2947
   },
   {
     "qid": "Q314817",
@@ -404,18 +404,7 @@
     "wikipediaSlug": "Emperor_Nakamikado",
     "image": "Emperor_Nakamikado.jpg",
     "imageRepo": "commons",
-    "pageViews": 3011
-  },
-  {
-    "qid": "Q349467",
-    "title": "Go-Nara becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1526,
-    "fact": "Emperor Go-Nara was the 105th Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Nara",
-    "image": "Emperor_Go-Nara.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2841
+    "pageViews": 2929
   },
   {
     "qid": "Q349277",
@@ -429,6 +418,17 @@
     "pageViews": 2816
   },
   {
+    "qid": "Q349467",
+    "title": "Go-Nara becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1526,
+    "fact": "Emperor Go-Nara was the 105th Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Nara",
+    "image": "Emperor_Go-Nara.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2647
+  },
+  {
     "qid": "Q329765",
     "title": "Go-Kōmyō becomes Emperor of Japan",
     "subtitle": null,
@@ -437,7 +437,7 @@
     "wikipediaSlug": "Emperor_Go-K%C5%8Dmy%C5%8D",
     "image": "Emperor_Go-Kōmyō.jpg",
     "imageRepo": "commons",
-    "pageViews": 2651
+    "pageViews": 2510
   },
   {
     "qid": "Q316637",
@@ -448,7 +448,7 @@
     "wikipediaSlug": "Emperor_Bidatsu",
     "image": "Emperor_Bidatsu.jpg",
     "imageRepo": "commons",
-    "pageViews": 2603
+    "pageViews": 2447
   },
   {
     "qid": "Q349414",
@@ -459,40 +459,7 @@
     "wikipediaSlug": "Emperor_Go-Sai",
     "image": "Emperor_Go-Sai.jpg",
     "imageRepo": "commons",
-    "pageViews": 2557
-  },
-  {
-    "qid": "Q361010",
-    "title": "Emperor Ankō becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 454,
-    "fact": "Emperor Ankō was the 20th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Ank%C5%8D",
-    "image": "Emperor_Ankō.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2441
-  },
-  {
-    "qid": "Q349452",
-    "title": "Go-Kashiwabara becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1500,
-    "fact": "Emperor Go-Kashiwabara was the 104th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Kashiwabara",
-    "image": "Emperor_Go-Kashiwabara.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2299
-  },
-  {
-    "qid": "Q123052",
-    "title": "Go-Komatsu becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1392,
-    "fact": "Emperor Go-Komatsu was the 100th emperor of Japan, according to the traditional order of succession, and the sixth and final Emperor of the Northern Court.",
-    "wikipediaSlug": "Emperor_Go-Komatsu",
-    "image": "Emperor_Go-Komatsu.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2295
+    "pageViews": 2432
   },
   {
     "qid": "Q329761",
@@ -503,40 +470,40 @@
     "wikipediaSlug": "Emperor_Jomei",
     "image": "Emperor_Jomei.jpg",
     "imageRepo": "commons",
-    "pageViews": 2265
+    "pageViews": 2212
   },
   {
-    "qid": "Q440538",
-    "title": "Go-Uda becomes Emperor of Japan",
+    "qid": "Q357261",
+    "title": "Takakura becomes Emperor of Japan",
     "subtitle": null,
-    "year": 1274,
-    "fact": "Emperor Go-Uda was the 91st emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Uda",
-    "image": "Emperor_Go-Uda.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2238
-  },
-  {
-    "qid": "Q380623",
-    "title": "Go-Tsuchimikado becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1464,
-    "fact": "Emperor Go-Tsuchimikado was the 103rd emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Tsuchimikado",
-    "image": "Emperor_Go-Tsuchimikado.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2232
-  },
-  {
-    "qid": "Q451926",
-    "title": "Go-Hanazono becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1428,
-    "fact": "Emperor Go-Hanazono was the 102nd emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Hanazono",
-    "image": "Emperor_Go-Hanazono2.jpg",
+    "year": 1168,
+    "fact": "Emperor Takakura was the 80th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Takakura",
+    "image": "Emperor_Takakura.jpg",
     "imageRepo": "commons",
     "pageViews": 2211
+  },
+  {
+    "qid": "Q123052",
+    "title": "Go-Komatsu becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1392,
+    "fact": "Emperor Go-Komatsu was the 100th emperor of Japan, according to the traditional order of succession, and the sixth and final Emperor of the Northern Court.",
+    "wikipediaSlug": "Emperor_Go-Komatsu",
+    "image": "Emperor_Go-Komatsu.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2178
+  },
+  {
+    "qid": "Q449540",
+    "title": "Ichijō becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 986,
+    "fact": "Emperor Ichijō was the 66th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Ichij%C5%8D",
+    "image": "Emperor_Ichijō.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2155
   },
   {
     "qid": "Q357273",
@@ -547,7 +514,18 @@
     "wikipediaSlug": "Emperor_Seinei",
     "image": "Orekidai_seinei.png",
     "imageRepo": "commons",
-    "pageViews": 2152
+    "pageViews": 2146
+  },
+  {
+    "qid": "Q349452",
+    "title": "Go-Kashiwabara becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1500,
+    "fact": "Emperor Go-Kashiwabara was the 104th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Kashiwabara",
+    "image": "Emperor_Go-Kashiwabara.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2133
   },
   {
     "qid": "Q329753",
@@ -561,26 +539,15 @@
     "pageViews": 2113
   },
   {
-    "qid": "Q349281",
-    "title": "Yōmei becomes Emperor of Japan",
+    "qid": "Q380623",
+    "title": "Go-Tsuchimikado becomes Emperor of Japan",
     "subtitle": null,
-    "year": 585,
-    "fact": "Emperor Yōmei was the 31st Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Y%C5%8Dmei",
-    "image": "Yomeitenno.jpg",
+    "year": 1464,
+    "fact": "Emperor Go-Tsuchimikado was the 103rd emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Tsuchimikado",
+    "image": "Emperor_Go-Tsuchimikado.jpg",
     "imageRepo": "commons",
-    "pageViews": 2110
-  },
-  {
-    "qid": "Q317980",
-    "title": "Kōtoku becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 645,
-    "fact": "Emperor Kōtoku was the 36th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_K%C5%8Dtoku",
-    "image": "Emperor_Kotoku.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2101
+    "pageViews": 2102
   },
   {
     "qid": "Q349284",
@@ -594,48 +561,15 @@
     "pageViews": 2100
   },
   {
-    "qid": "Q349258",
-    "title": "Ingyō becomes Emperor of Japan",
+    "qid": "Q451926",
+    "title": "Go-Hanazono becomes Emperor of Japan",
     "subtitle": null,
-    "year": 412,
-    "fact": "Emperor Ingyō was the 19th Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Ingy%C5%8D",
-    "image": "Emperor_Ingyō.jpg",
+    "year": 1428,
+    "fact": "Emperor Go-Hanazono was the 102nd emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Hanazono",
+    "image": "Emperor_Go-Hanazono2.jpg",
     "imageRepo": "commons",
     "pageViews": 2093
-  },
-  {
-    "qid": "Q329704",
-    "title": "Richū becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 400,
-    "fact": "Emperor Richū, also known as Ōenoizahowake no Mikoto (大兄去来穂別尊) was the 17th Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Rich%C5%AB",
-    "image": "Emperor_Richū.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2091
-  },
-  {
-    "qid": "Q449540",
-    "title": "Ichijō becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 986,
-    "fact": "Emperor Ichijō was the 66th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Ichij%C5%8D",
-    "image": "Emperor_Ichijō.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2072
-  },
-  {
-    "qid": "Q334644",
-    "title": "Buretsu becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 499,
-    "fact": "Emperor Buretsu was the 25th legendary Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Buretsu",
-    "image": "Emperor_Buretsu.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2070
   },
   {
     "qid": "Q349267",
@@ -649,15 +583,37 @@
     "pageViews": 2059
   },
   {
-    "qid": "Q357261",
-    "title": "Takakura becomes Emperor of Japan",
+    "qid": "Q440538",
+    "title": "Go-Uda becomes Emperor of Japan",
     "subtitle": null,
-    "year": 1168,
-    "fact": "Emperor Takakura was the 80th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Takakura",
-    "image": "Emperor_Takakura.jpg",
+    "year": 1274,
+    "fact": "Emperor Go-Uda was the 91st emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Uda",
+    "image": "Emperor_Go-Uda.jpg",
     "imageRepo": "commons",
-    "pageViews": 2033
+    "pageViews": 2056
+  },
+  {
+    "qid": "Q317980",
+    "title": "Kōtoku becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 645,
+    "fact": "Emperor Kōtoku was the 36th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_K%C5%8Dtoku",
+    "image": "Emperor_Kotoku.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2045
+  },
+  {
+    "qid": "Q329704",
+    "title": "Richū becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 400,
+    "fact": "Emperor Richū, also known as Ōenoizahowake no Mikoto (大兄去来穂別尊) was the 17th Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Rich%C5%AB",
+    "image": "Emperor_Richū.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2037
   },
   {
     "qid": "Q60949",
@@ -671,6 +627,28 @@
     "pageViews": 2029
   },
   {
+    "qid": "Q349281",
+    "title": "Yōmei becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 585,
+    "fact": "Emperor Yōmei was the 31st Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Y%C5%8Dmei",
+    "image": "Yomeitenno.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2012
+  },
+  {
+    "qid": "Q361010",
+    "title": "Emperor Ankō becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 454,
+    "fact": "Emperor Ankō was the 20th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Ank%C5%8D",
+    "image": "Emperor_Ankō.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1964
+  },
+  {
     "qid": "Q329728",
     "title": "Senka becomes Emperor of Japan",
     "subtitle": null,
@@ -679,7 +657,7 @@
     "wikipediaSlug": "Emperor_Senka",
     "image": "Emperor_Senka.jpg",
     "imageRepo": "commons",
-    "pageViews": 1974
+    "pageViews": 1887
   },
   {
     "qid": "Q316672",
@@ -690,40 +668,7 @@
     "wikipediaSlug": "Emperor_Seimu",
     "image": "Emperor_Seimu.jpg",
     "imageRepo": "commons",
-    "pageViews": 1947
-  },
-  {
-    "qid": "Q349238",
-    "title": "Sushun becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 587,
-    "fact": "Emperor Sushun was the 32nd Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Sushun",
-    "image": "Emperor_Sushun.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1908
-  },
-  {
-    "qid": "Q958662",
-    "title": "Kōnin becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 770,
-    "fact": "Emperor Kōnin was the 49th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_K%C5%8Dnin",
-    "image": "Emperor_Kōnin.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1899
-  },
-  {
-    "qid": "Q360966",
-    "title": "Emperor Kenzō becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 485,
-    "fact": "Emperor Kenzō was the 23rd legendary emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Kenz%C5%8D",
-    "image": "Emperor_Kenzō.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1884
+    "pageViews": 1885
   },
   {
     "qid": "Q357246",
@@ -734,7 +679,18 @@
     "wikipediaSlug": "Emperor_Monmu",
     "image": "Emperor_Monmu_portrait.png",
     "imageRepo": "commons",
-    "pageViews": 1868
+    "pageViews": 1882
+  },
+  {
+    "qid": "Q349258",
+    "title": "Ingyō becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 412,
+    "fact": "Emperor Ingyō was the 19th Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Ingy%C5%8D",
+    "image": "Emperor_Ingyō.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1864
   },
   {
     "qid": "Q451864",
@@ -745,18 +701,29 @@
     "wikipediaSlug": "Emperor_Go-Kameyama",
     "image": "Emperor_Go-Kameyama.jpg",
     "imageRepo": "commons",
-    "pageViews": 1849
+    "pageViews": 1857
   },
   {
-    "qid": "Q357266",
-    "title": "Emperor Ninken becomes Emperor of Japan",
+    "qid": "Q958662",
+    "title": "Kōnin becomes Emperor of Japan",
     "subtitle": null,
-    "year": 488,
-    "fact": "Emperor Ninken was the 24th legendary emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Ninken",
-    "image": "Emperor_Ninken.jpg",
+    "year": 770,
+    "fact": "Emperor Kōnin was the 49th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_K%C5%8Dnin",
+    "image": "Emperor_Kōnin.jpg",
     "imageRepo": "commons",
-    "pageViews": 1847
+    "pageViews": 1840
+  },
+  {
+    "qid": "Q349238",
+    "title": "Sushun becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 587,
+    "fact": "Emperor Sushun was the 32nd Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Sushun",
+    "image": "Emperor_Sushun.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1828
   },
   {
     "qid": "Q45844",
@@ -767,29 +734,40 @@
     "wikipediaSlug": "Emperor_Go-Sanj%C5%8D",
     "image": "Emperor_Go-sanjō.jpg",
     "imageRepo": "commons",
-    "pageViews": 1815
+    "pageViews": 1765
   },
   {
-    "qid": "Q241765",
-    "title": "Ankan becomes Emperor of Japan",
+    "qid": "Q360966",
+    "title": "Emperor Kenzō becomes Emperor of Japan",
     "subtitle": null,
-    "year": 531,
-    "fact": "Emperor Ankan was the 27th Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Ankan",
-    "image": "Emperor_Ankan.jpg",
+    "year": 485,
+    "fact": "Emperor Kenzō was the 23rd legendary emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Kenz%C5%8D",
+    "image": "Emperor_Kenzō.jpg",
     "imageRepo": "commons",
-    "pageViews": 1814
+    "pageViews": 1747
   },
   {
-    "qid": "Q329769",
-    "title": "Emperor Hanzei becomes Emperor of Japan",
+    "qid": "Q334644",
+    "title": "Buretsu becomes Emperor of Japan",
     "subtitle": null,
-    "year": 406,
-    "fact": "Emperor Hanzei also known as Emperor Hansho, was the 18th Emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Hanzei",
-    "image": "Emperor_Hanzei.jpg",
+    "year": 499,
+    "fact": "Emperor Buretsu was the 25th legendary Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Buretsu",
+    "image": "Emperor_Buretsu.jpg",
     "imageRepo": "commons",
-    "pageViews": 1746
+    "pageViews": 1740
+  },
+  {
+    "qid": "Q349280",
+    "title": "Yōzei becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 876,
+    "fact": "Emperor Yōzei was the 57th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Y%C5%8Dzei",
+    "image": "Hyakuninisshu_013.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1737
   },
   {
     "qid": "Q373997",
@@ -803,28 +781,6 @@
     "pageViews": 1737
   },
   {
-    "qid": "Q349280",
-    "title": "Yōzei becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 876,
-    "fact": "Emperor Yōzei was the 57th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Y%C5%8Dzei",
-    "image": "Hyakuninisshu_013.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1722
-  },
-  {
-    "qid": "Q440447",
-    "title": "Go-Murakami becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1339,
-    "fact": "Emperor Go-Murakami was the 97th emperor of Japan, according to the traditional order of succession, and a member of the Southern Court during the Nanboku-chō period of rival courts.",
-    "wikipediaSlug": "Emperor_Go-Murakami",
-    "image": "Emperor_Go-Murakami_cropped.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1720
-  },
-  {
     "qid": "Q357269",
     "title": "Tsuchimikado becomes Emperor of Japan",
     "subtitle": null,
@@ -833,51 +789,7 @@
     "wikipediaSlug": "Emperor_Tsuchimikado",
     "image": "Emperor_Tsuchimikado.jpg",
     "imageRepo": "commons",
-    "pageViews": 1700
-  },
-  {
-    "qid": "Q451827",
-    "title": "Shōkō becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1412,
-    "fact": "Emperor Shōkō was the 101st emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Sh%C5%8Dk%C5%8D",
-    "image": "Emperor_Shōkō_by_Kōtarō_Miyake.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1693
-  },
-  {
-    "qid": "Q349259",
-    "title": "Emperor Go-Saga becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1242,
-    "fact": "Emperor Go-Saga was the 88th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Saga",
-    "image": "Emperor_Go-Saga.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1689
-  },
-  {
-    "qid": "Q353558",
-    "title": "Emperor Heizei becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 806,
-    "fact": "Emperor Heizei, also known as Heijō-tennō, was the 51st emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Heizei",
-    "image": "Emperor_Heizei.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1675
-  },
-  {
-    "qid": "Q349271",
-    "title": "Ninmyō becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 833,
-    "fact": "Emperor Ninmyō was the 54th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Ninmy%C5%8D",
-    "image": "仁明天皇_日本の第54代天皇.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1658
+    "pageViews": 1705
   },
   {
     "qid": "Q349246",
@@ -888,18 +800,62 @@
     "wikipediaSlug": "Emperor_Go-Fukakusa",
     "image": "Emperor_Go-Fukakusa.jpg",
     "imageRepo": "commons",
-    "pageViews": 1641
+    "pageViews": 1698
   },
   {
-    "qid": "Q357225",
-    "title": "Montoku becomes Emperor of Japan",
+    "qid": "Q349271",
+    "title": "Ninmyō becomes Emperor of Japan",
     "subtitle": null,
-    "year": 850,
-    "fact": "Emperor Montoku was the 55th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Montoku",
-    "image": "Emperor_Montoku.jpg",
+    "year": 833,
+    "fact": "Emperor Ninmyō was the 54th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Ninmy%C5%8D",
+    "image": "仁明天皇_日本の第54代天皇.jpg",
     "imageRepo": "commons",
-    "pageViews": 1613
+    "pageViews": 1697
+  },
+  {
+    "qid": "Q440447",
+    "title": "Go-Murakami becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1339,
+    "fact": "Emperor Go-Murakami was the 97th emperor of Japan, according to the traditional order of succession, and a member of the Southern Court during the Nanboku-chō period of rival courts.",
+    "wikipediaSlug": "Emperor_Go-Murakami",
+    "image": "Emperor_Go-Murakami_cropped.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1654
+  },
+  {
+    "qid": "Q349259",
+    "title": "Emperor Go-Saga becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1242,
+    "fact": "Emperor Go-Saga was the 88th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Saga",
+    "image": "Emperor_Go-Saga.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1649
+  },
+  {
+    "qid": "Q353558",
+    "title": "Emperor Heizei becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 806,
+    "fact": "Emperor Heizei, also known as Heijō-tennō, was the 51st emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Heizei",
+    "image": "Emperor_Heizei.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1642
+  },
+  {
+    "qid": "Q329769",
+    "title": "Emperor Hanzei becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 406,
+    "fact": "Emperor Hanzei also known as Emperor Hansho, was the 18th Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Hanzei",
+    "image": "Emperor_Hanzei.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1641
   },
   {
     "qid": "Q374015",
@@ -910,7 +866,29 @@
     "wikipediaSlug": "Emperor_Murakami",
     "image": "Emperor_Murakami_cropped.jpg",
     "imageRepo": "commons",
-    "pageViews": 1587
+    "pageViews": 1630
+  },
+  {
+    "qid": "Q451827",
+    "title": "Shōkō becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1412,
+    "fact": "Emperor Shōkō was the 101st emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Sh%C5%8Dk%C5%8D",
+    "image": "Emperor_Shōkō_by_Kōtarō_Miyake.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1627
+  },
+  {
+    "qid": "Q357266",
+    "title": "Emperor Ninken becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 488,
+    "fact": "Emperor Ninken was the 24th legendary emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Ninken",
+    "image": "Emperor_Ninken.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1624
   },
   {
     "qid": "Q373949",
@@ -921,7 +899,18 @@
     "wikipediaSlug": "Emperor_Fushimi",
     "image": "Emperor_Fushimi.jpg",
     "imageRepo": "commons",
-    "pageViews": 1587
+    "pageViews": 1614
+  },
+  {
+    "qid": "Q241765",
+    "title": "Ankan becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 531,
+    "fact": "Emperor Ankan was the 27th Emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Ankan",
+    "image": "Emperor_Ankan.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1601
   },
   {
     "qid": "Q374104",
@@ -943,7 +932,18 @@
     "wikipediaSlug": "Emperor_Horikawa",
     "image": "堀河天皇.jpg",
     "imageRepo": "commons",
-    "pageViews": 1539
+    "pageViews": 1556
+  },
+  {
+    "qid": "Q357225",
+    "title": "Montoku becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 850,
+    "fact": "Emperor Montoku was the 55th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Montoku",
+    "image": "Emperor_Montoku.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1551
   },
   {
     "qid": "Q440518",
@@ -957,17 +957,6 @@
     "pageViews": 1524
   },
   {
-    "qid": "Q357221",
-    "title": "Go-Horikawa becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1221,
-    "fact": "Emperor Go-Horikawa was the 86th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Horikawa",
-    "image": "Emperor_Go-Horikawa.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1524
-  },
-  {
     "qid": "Q440149",
     "title": "Nijō becomes Emperor of Japan",
     "subtitle": null,
@@ -976,7 +965,29 @@
     "wikipediaSlug": "Emperor_Nij%C5%8D",
     "image": "Emperor_Nijō.jpg",
     "imageRepo": "commons",
-    "pageViews": 1510
+    "pageViews": 1523
+  },
+  {
+    "qid": "Q349296",
+    "title": "Go-Suzaku becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1036,
+    "fact": "Emperor Go-Suzaku was the 69th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Suzaku",
+    "image": "頼道と実資.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1504
+  },
+  {
+    "qid": "Q357221",
+    "title": "Go-Horikawa becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1221,
+    "fact": "Emperor Go-Horikawa was the 86th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Go-Horikawa",
+    "image": "Emperor_Go-Horikawa.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1494
   },
   {
     "qid": "Q440503",
@@ -987,7 +998,7 @@
     "wikipediaSlug": "Emperor_Hanazono",
     "image": "Emperor_Hanazono_detail.jpg",
     "imageRepo": "commons",
-    "pageViews": 1486
+    "pageViews": 1484
   },
   {
     "qid": "Q440454",
@@ -1001,17 +1012,6 @@
     "pageViews": 1482
   },
   {
-    "qid": "Q374136",
-    "title": "Emperor Junna becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 823,
-    "fact": "Emperor Junna was the 53rd emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Junna",
-    "image": "Emperor_Junna.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1466
-  },
-  {
     "qid": "Q360972",
     "title": "Emperor Kameyama becomes Emperor of Japan",
     "subtitle": null,
@@ -1020,7 +1020,29 @@
     "wikipediaSlug": "Emperor_Kameyama",
     "image": "Emperor_Kameyama.jpg",
     "imageRepo": "commons",
-    "pageViews": 1462
+    "pageViews": 1460
+  },
+  {
+    "qid": "Q357249",
+    "title": "Juntoku becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1210,
+    "fact": "Emperor Juntoku of the Jōgen was the 84th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Juntoku",
+    "image": "Emperor_Juntoku_large.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1439
+  },
+  {
+    "qid": "Q374136",
+    "title": "Emperor Junna becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 823,
+    "fact": "Emperor Junna was the 53rd emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Junna",
+    "image": "Emperor_Junna.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1434
   },
   {
     "qid": "Q357231",
@@ -1031,40 +1053,7 @@
     "wikipediaSlug": "Emperor_Sanj%C5%8D",
     "image": "Emperor_Sanjō.jpg",
     "imageRepo": "commons",
-    "pageViews": 1458
-  },
-  {
-    "qid": "Q374020",
-    "title": "Emperor Shijō becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1232,
-    "fact": "Emperor Shijō was the 87th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Shij%C5%8D",
-    "image": "Emperor_Shijō.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1447
-  },
-  {
-    "qid": "Q349296",
-    "title": "Go-Suzaku becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1036,
-    "fact": "Emperor Go-Suzaku was the 69th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Go-Suzaku",
-    "image": "頼道と実資.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1429
-  },
-  {
-    "qid": "Q361000",
-    "title": "Emperor Kazan becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 984,
-    "fact": "Emperor Kazan was the 65th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Kazan",
-    "image": "Emperor_Kazan.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1404
+    "pageViews": 1405
   },
   {
     "qid": "Q356060",
@@ -1078,39 +1067,6 @@
     "pageViews": 1391
   },
   {
-    "qid": "Q357046",
-    "title": "Rokujō becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1165,
-    "fact": "Emperor Rokujō was the 79th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Rokuj%C5%8D",
-    "image": "Emperor_Rokujō_by_Kōtarō_Miyake.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1385
-  },
-  {
-    "qid": "Q464039",
-    "title": "Chōkei becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1368,
-    "fact": "Emperor Chōkei was the 98th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Ch%C5%8Dkei",
-    "image": "Emperor_Chokei.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1381
-  },
-  {
-    "qid": "Q357249",
-    "title": "Juntoku becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 1210,
-    "fact": "Emperor Juntoku of the Jōgen was the 84th emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Juntoku",
-    "image": "Emperor_Juntoku_large.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1374
-  },
-  {
     "qid": "Q374087",
     "title": "Go-Ichijō becomes Emperor of Japan",
     "subtitle": null,
@@ -1119,18 +1075,7 @@
     "wikipediaSlug": "Emperor_Go-Ichij%C5%8D",
     "image": "Emperor_Go-Ichijo.jpg",
     "imageRepo": "commons",
-    "pageViews": 1352
-  },
-  {
-    "qid": "Q361019",
-    "title": "Suzaku becomes Emperor of Japan",
-    "subtitle": null,
-    "year": 930,
-    "fact": "Emperor Suzaku was the 61st emperor of Japan, according to the traditional order of succession.",
-    "wikipediaSlug": "Emperor_Suzaku",
-    "image": "Emperor_Suzaku.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1314
+    "pageViews": 1373
   },
   {
     "qid": "Q374125",
@@ -1141,7 +1086,62 @@
     "wikipediaSlug": "Emperor_Reizei",
     "image": "Emperor_reizei.jpg",
     "imageRepo": "commons",
-    "pageViews": 1286
+    "pageViews": 1371
+  },
+  {
+    "qid": "Q464039",
+    "title": "Chōkei becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1368,
+    "fact": "Emperor Chōkei was the 98th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Ch%C5%8Dkei",
+    "image": "Emperor_Chokei.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1356
+  },
+  {
+    "qid": "Q361019",
+    "title": "Suzaku becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 930,
+    "fact": "Emperor Suzaku was the 61st emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Suzaku",
+    "image": "Emperor_Suzaku.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1350
+  },
+  {
+    "qid": "Q361000",
+    "title": "Emperor Kazan becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 984,
+    "fact": "Emperor Kazan was the 65th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Kazan",
+    "image": "Emperor_Kazan.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1332
+  },
+  {
+    "qid": "Q374020",
+    "title": "Emperor Shijō becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1232,
+    "fact": "Emperor Shijō was the 87th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Shij%C5%8D",
+    "image": "Emperor_Shijō.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1328
+  },
+  {
+    "qid": "Q357046",
+    "title": "Rokujō becomes Emperor of Japan",
+    "subtitle": null,
+    "year": 1165,
+    "fact": "Emperor Rokujō was the 79th emperor of Japan, according to the traditional order of succession.",
+    "wikipediaSlug": "Emperor_Rokuj%C5%8D",
+    "image": "Emperor_Rokujō_by_Kōtarō_Miyake.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1312
   },
   {
     "qid": "Q357253",
@@ -1174,7 +1174,7 @@
     "wikipediaSlug": "Emperor_Go-K%C5%8Dgon",
     "image": "Emperor_Go-Kōgon.jpg",
     "imageRepo": "commons",
-    "pageViews": 1238
+    "pageViews": 1236
   },
   {
     "qid": "Q357242",
@@ -1185,6 +1185,6 @@
     "wikipediaSlug": "Emperor_K%C5%8Dbun",
     "image": "Emperor_Koubunn.jpg",
     "imageRepo": "commons",
-    "pageViews": 1202
+    "pageViews": 1168
   }
 ]

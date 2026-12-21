@@ -8,7 +8,7 @@
     "wikipediaSlug": "Luiz_In%C3%A1cio_Lula_da_Silva",
     "image": "Foto_oficial_do_Presidente_da_República_Luiz_Inácio_Lula_da_Silva.jpg",
     "imageRepo": "commons",
-    "pageViews": 98215
+    "pageViews": 96096
   },
   {
     "qid": "Q10304982",
@@ -19,18 +19,7 @@
     "wikipediaSlug": "Jair_Bolsonaro",
     "image": "Jair_Bolsonaro_2019_Portrait_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 81789
-  },
-  {
-    "qid": "Q34982",
-    "title": "João Goulart becomes president of Brazil",
-    "subtitle": null,
-    "year": 1961,
-    "fact": "João Belchior Marques Goulart, commonly known as Jango, was a Brazilian politician who served as the 24th president of Brazil from 1961 until a military coup d'état deposed him in 1964.",
-    "wikipediaSlug": "Jo%C3%A3o_Goulart",
-    "image": "João_“Jango”_Goulart,_Presidente_do_Brasil,_foto_oficial,_1961.jpg",
-    "imageRepo": "commons",
-    "pageViews": 24400
+    "pageViews": 80135
   },
   {
     "qid": "Q40722",
@@ -41,7 +30,7 @@
     "wikipediaSlug": "Dilma_Rousseff",
     "image": "Dilma_Rousseff_-_foto_oficial_2011-01-09.jpg",
     "imageRepo": "commons",
-    "pageViews": 19285
+    "pageViews": 21333
   },
   {
     "qid": "Q156844",
@@ -52,7 +41,7 @@
     "wikipediaSlug": "Get%C3%BAlio_Vargas",
     "image": "Getulio_Vargas_(1930).jpg",
     "imageRepo": "commons",
-    "pageViews": 16764
+    "pageViews": 16073
   },
   {
     "qid": "Q463533",
@@ -63,18 +52,18 @@
     "wikipediaSlug": "Michel_Temer",
     "image": "Michel_Temer_(foto_oficial).jpg",
     "imageRepo": "commons",
-    "pageViews": 13983
+    "pageViews": 13154
   },
   {
-    "qid": "Q155824",
-    "title": "Juscelino Kubitschek becomes president of Brazil",
+    "qid": "Q34982",
+    "title": "João Goulart becomes president of Brazil",
     "subtitle": null,
-    "year": 1956,
-    "fact": "Juscelino Kubitschek de Oliveira, also known by his initials JK, was a Brazilian politician who served as the 21st president of Brazil from 1956 to 1961.",
-    "wikipediaSlug": "Juscelino_Kubitschek",
-    "image": "Juscelino_Kubitschek_in_1956.jpg",
+    "year": 1961,
+    "fact": "João Belchior Marques Goulart, commonly known as Jango, was a Brazilian politician who served as the 24th president of Brazil from 1961 until a military coup d'état deposed him in 1964.",
+    "wikipediaSlug": "Jo%C3%A3o_Goulart",
+    "image": "João_“Jango”_Goulart,_Presidente_do_Brasil,_foto_oficial,_1961.jpg",
     "imageRepo": "commons",
-    "pageViews": 8660
+    "pageViews": 10159
   },
   {
     "qid": "Q230578",
@@ -85,18 +74,18 @@
     "wikipediaSlug": "Fernando_Henrique_Cardoso",
     "image": "Fernando_Henrique_Cardoso_(1999).jpg",
     "imageRepo": "commons",
-    "pageViews": 7756
+    "pageViews": 8808
   },
   {
-    "qid": "Q236503",
-    "title": "Fernando Collor de Mello becomes president of Brazil",
+    "qid": "Q155824",
+    "title": "Juscelino Kubitschek becomes president of Brazil",
     "subtitle": null,
-    "year": 1990,
-    "fact": "Fernando Affonso Collor de Mello is a Brazilian politician who served as the 32nd president of Brazil from 1990 to 1992, when he resigned in a failed attempt to stop his impeachment trial by the Brazilian Senate.",
-    "wikipediaSlug": "Fernando_Collor_de_Mello",
-    "image": "Foto_oficial_do_presidente_Fernando_Collor_de_Melo._(38405801411).jpg",
+    "year": 1956,
+    "fact": "Juscelino Kubitschek de Oliveira, also known by his initials JK, was a Brazilian politician who served as the 21st president of Brazil from 1956 to 1961.",
+    "wikipediaSlug": "Juscelino_Kubitschek",
+    "image": "Juscelino_Kubitschek_in_1956.jpg",
     "imageRepo": "commons",
-    "pageViews": 6183
+    "pageViews": 7522
   },
   {
     "qid": "Q244997",
@@ -107,18 +96,18 @@
     "wikipediaSlug": "Jos%C3%A9_Sarney",
     "image": "Foto_Oficial_Sarney_EBC.jpg",
     "imageRepo": "commons",
-    "pageViews": 6024
+    "pageViews": 5404
   },
   {
-    "qid": "Q485946",
-    "title": "Itamar Franco becomes president of Brazil",
+    "qid": "Q236503",
+    "title": "Fernando Collor de Mello becomes president of Brazil",
     "subtitle": null,
-    "year": 1992,
-    "fact": "Itamar Augusto Cautiero Franco was a Brazilian politician who served as the 33rd president of Brazil from 29 December 1992 to 1 January 1995.",
-    "wikipediaSlug": "Itamar_Franco",
-    "image": "Itamar_Franco_Faixa_Presidencial.jpg",
+    "year": 1990,
+    "fact": "Fernando Affonso Collor de Mello is a Brazilian politician who served as the 32nd president of Brazil from 1990 to 1992, when he resigned in a failed attempt to stop his impeachment trial by the Brazilian Senate.",
+    "wikipediaSlug": "Fernando_Collor_de_Mello",
+    "image": "Foto_oficial_do_presidente_Fernando_Collor_de_Melo._(38405801411).jpg",
     "imageRepo": "commons",
-    "pageViews": 4987
+    "pageViews": 5274
   },
   {
     "qid": "Q294430",
@@ -129,7 +118,18 @@
     "wikipediaSlug": "Humberto_de_Alencar_Castelo_Branco",
     "image": "Humberto_Castelo_Branco,_presidente_do_Brasil,_1964_(cropped_2).jpg",
     "imageRepo": "commons",
-    "pageViews": 4616
+    "pageViews": 4117
+  },
+  {
+    "qid": "Q485946",
+    "title": "Itamar Franco becomes president of Brazil",
+    "subtitle": null,
+    "year": 1992,
+    "fact": "Itamar Augusto Cautiero Franco was a Brazilian politician who served as the 33rd president of Brazil from 29 December 1992 to 1 January 1995.",
+    "wikipediaSlug": "Itamar_Franco",
+    "image": "Itamar_Franco_Faixa_Presidencial.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4034
   },
   {
     "qid": "Q200812",

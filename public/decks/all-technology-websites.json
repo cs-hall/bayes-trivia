@@ -19,7 +19,7 @@
     "wikipediaSlug": "Facebook",
     "image": "Facebook_user_page.png",
     "imageRepo": "enwiki",
-    "pageViews": 1120515
+    "pageViews": 731936
   },
   {
     "qid": "Q48938223",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "TikTok",
     "image": "Douyin_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 451528
+    "pageViews": 391500
   },
   {
     "qid": "Q918",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "X_(social_network)",
     "image": "X_(formerly_Twitter)_logo_late_2025.svg",
     "imageRepo": "commons",
-    "pageViews": 317200
+    "pageViews": 314008
   },
   {
     "qid": "Q1136",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Reddit",
     "image": "Old_reddit,_2025.png",
     "imageRepo": "enwiki",
-    "pageViews": 193090
+    "pageViews": 213051
   },
   {
     "qid": "Q364",
@@ -63,29 +63,7 @@
     "wikipediaSlug": "GitHub",
     "image": "GitHub_Invertocat_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 166779
-  },
-  {
-    "qid": "Q116933",
-    "title": "‘VK’ launches",
-    "subtitle": "Social networking service",
-    "year": 2006,
-    "fact": "VK is a Russian online social media and social networking service based in Saint Petersburg.",
-    "wikipediaSlug": "VK_(service)",
-    "image": "VK's_home_page_(February_2026).png",
-    "imageRepo": "commons",
-    "pageViews": 145532
-  },
-  {
-    "qid": "Q116947",
-    "title": "‘Messenger’ launches",
-    "subtitle": "Website",
-    "year": 2011,
-    "fact": "Messenger is an American proprietary instant messaging service developed by Meta Platforms, the company that operates Facebook.",
-    "wikipediaSlug": "Facebook_Messenger",
-    "image": "Facebook_Messenger_logo_2025.svg",
-    "imageRepo": "commons",
-    "pageViews": 120605
+    "pageViews": 163007
   },
   {
     "qid": "Q135622",
@@ -96,7 +74,18 @@
     "wikipediaSlug": "Google_Translate",
     "image": "Google_Translate_screenshot.png",
     "imageRepo": "commons",
-    "pageViews": 112315
+    "pageViews": 127979
+  },
+  {
+    "qid": "Q116947",
+    "title": "‘Messenger’ launches",
+    "subtitle": "Website",
+    "year": 2011,
+    "fact": "Messenger is an American proprietary instant messaging service developed by Meta Platforms, the company that operates Facebook.",
+    "wikipediaSlug": "Facebook_Messenger",
+    "image": "Facebook_Messenger_logo_2025.svg",
+    "imageRepo": "commons",
+    "pageViews": 94866
   },
   {
     "qid": "Q37312",
@@ -107,18 +96,7 @@
     "wikipediaSlug": "IMDb",
     "image": "IMDB_Logo_2016.svg",
     "imageRepo": "commons",
-    "pageViews": 66500
-  },
-  {
-    "qid": "Q78194383",
-    "title": "‘Bluesky’ launches",
-    "subtitle": "Social networking service",
-    "year": 2021,
-    "fact": "Bluesky is an American microblogging social media service.",
-    "wikipediaSlug": "Bluesky",
-    "image": "Bluesky_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 57379
+    "pageViews": 71084
   },
   {
     "qid": "Q3077586",
@@ -129,18 +107,7 @@
     "wikipediaSlug": "Bilibili",
     "image": "Bilibili_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 51928
-  },
-  {
-    "qid": "Q18712091",
-    "title": "‘8Chan/kun’ launches",
-    "subtitle": "Online community",
-    "year": 2013,
-    "fact": "8kun, previously called 8chan, Infinitechan or Infinitychan, is an imageboard website composed of user-created message boards.",
-    "wikipediaSlug": "8chan",
-    "image": "8kun_logo_2021.png",
-    "imageRepo": "enwiki",
-    "pageViews": 51041
+    "pageViews": 54947
   },
   {
     "qid": "Q769222",
@@ -151,7 +118,7 @@
     "wikipediaSlug": "Dailymotion",
     "image": "Boulevard_Malesherbes,_140.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 51036
+    "pageViews": 54169
   },
   {
     "qid": "Q5445894",
@@ -162,7 +129,18 @@
     "wikipediaSlug": "FetLife",
     "image": "FetLife_user_page_2025.png",
     "imageRepo": "enwiki",
-    "pageViews": 43687
+    "pageViews": 47423
+  },
+  {
+    "qid": "Q78194383",
+    "title": "‘Bluesky’ launches",
+    "subtitle": "Social networking service",
+    "year": 2021,
+    "fact": "Bluesky is an American microblogging social media service.",
+    "wikipediaSlug": "Bluesky",
+    "image": "Bluesky_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 46940
   },
   {
     "qid": "Q40984",
@@ -176,17 +154,6 @@
     "pageViews": 43061
   },
   {
-    "qid": "Q2299611",
-    "title": "‘Yelp’ launches",
-    "subtitle": "Social networking service",
-    "year": 2004,
-    "fact": "Yelp Inc. is an American company that develops the Yelp.com website and the Yelp mobile app, which publishes crowd-sourced reviews about businesses.",
-    "wikipediaSlug": "Yelp",
-    "image": "Yelp_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 41964
-  },
-  {
     "qid": "Q63225180",
     "title": "‘Kiwi Farms’ launches",
     "subtitle": "Online community",
@@ -198,37 +165,15 @@
     "pageViews": 41708
   },
   {
-    "qid": "Q55637991",
-    "title": "‘Xiaohongshu’ launches",
-    "subtitle": "Social networking service",
-    "year": 2013,
-    "fact": "Xiaohongshu, known in English as RedNote, is a Chinese social networking and e-commerce platform.",
-    "wikipediaSlug": "Xiaohongshu",
-    "image": "SOHO_Fuxing_Plaza_(20250610160414).jpg",
-    "imageRepo": "commons",
-    "pageViews": 40677
-  },
-  {
-    "qid": "Q568769",
-    "title": "‘SoundCloud’ launches",
-    "subtitle": "Social networking service",
-    "year": 2007,
-    "fact": "SoundCloud is a German audio streaming service owned and operated by SoundCloud Global Limited & Co.",
-    "wikipediaSlug": "SoundCloud",
-    "image": "SoundCloud_Homepage.png",
-    "imageRepo": "enwiki",
-    "pageViews": 37509
-  },
-  {
-    "qid": "Q14772",
-    "title": "‘Baidu’ launches",
+    "qid": "Q18712091",
+    "title": "‘8Chan/kun’ launches",
     "subtitle": "Online community",
-    "year": 2000,
-    "fact": "Baidu, Inc. is a Chinese multinational technology company specializing in Internet services and artificial intelligence.",
-    "wikipediaSlug": "Baidu",
-    "image": "Baidu_Technology_Park_at_ZPark_Phase_II_(20220502113650).jpg",
-    "imageRepo": "commons",
-    "pageViews": 34236
+    "year": 2013,
+    "fact": "8kun, previously called 8chan, Infinitechan or Infinitychan, is an imageboard website composed of user-created message boards.",
+    "wikipediaSlug": "8chan",
+    "image": "8kun_logo_2021.png",
+    "imageRepo": "enwiki",
+    "pageViews": 40477
   },
   {
     "qid": "Q99438379",
@@ -239,7 +184,18 @@
     "wikipediaSlug": "YouTube_Shorts",
     "image": "YouTube_Shorts_player,_opened_on_a_video.png",
     "imageRepo": "commons",
-    "pageViews": 33783
+    "pageViews": 37973
+  },
+  {
+    "qid": "Q568769",
+    "title": "‘SoundCloud’ launches",
+    "subtitle": "Social networking service",
+    "year": 2007,
+    "fact": "SoundCloud is a German audio streaming service owned and operated by SoundCloud Global Limited & Co.",
+    "wikipediaSlug": "SoundCloud",
+    "image": "SoundCloud_Homepage.png",
+    "imageRepo": "enwiki",
+    "pageViews": 34478
   },
   {
     "qid": "Q120281745",
@@ -250,62 +206,40 @@
     "wikipediaSlug": "Threads_(social_network)",
     "image": "Threads_(app).svg",
     "imageRepo": "commons",
-    "pageViews": 32923
+    "pageViews": 34460
   },
   {
-    "qid": "Q973054",
-    "title": "‘Rakuten Group, Inc.’ launches",
+    "qid": "Q14772",
+    "title": "‘Baidu’ launches",
     "subtitle": "Online community",
-    "year": 1997,
-    "fact": "Rakuten Group, Inc. is a Japanese technology conglomerate headquartered in Tokyo.",
-    "wikipediaSlug": "Rakuten",
-    "image": "Rakuten_HQ.jpg",
+    "year": 2000,
+    "fact": "Baidu, Inc. is a Chinese multinational technology company specializing in Internet services and artificial intelligence.",
+    "wikipediaSlug": "Baidu",
+    "image": "Baidu_Technology_Park_at_ZPark_Phase_II_(20220502113650).jpg",
     "imageRepo": "commons",
-    "pageViews": 29856
+    "pageViews": 32494
   },
   {
-    "qid": "Q602471",
-    "title": "‘LINE’ launches",
-    "subtitle": "Social networking service",
-    "year": 2011,
-    "fact": "Line is a Japanese freeware app and service for instant messaging and social networking, operated by the Japanese company LY Corporation, co-owned by SoftBank Group and Naver.",
-    "wikipediaSlug": "Line_(software)",
-    "image": "LINE_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 29434
-  },
-  {
-    "qid": "Q1123836",
-    "title": "‘Odnoklassniki’ launches",
+    "qid": "Q116933",
+    "title": "‘VK’ launches",
     "subtitle": "Social networking service",
     "year": 2006,
-    "fact": "Odnoklassniki, abbreviated as OK or OK.ru, is a social networking service and online video sharing website primarily in Russia and former Soviet Republics.",
-    "wikipediaSlug": "Odnoklassniki",
-    "image": "Logo_Odnoklassniki_2023.svg",
+    "fact": "VK is a Russian online social media and social networking service based in Saint Petersburg.",
+    "wikipediaSlug": "VK_(service)",
+    "image": "VK's_home_page_(February_2026).png",
     "imageRepo": "commons",
-    "pageViews": 28999
+    "pageViews": 31154
   },
   {
-    "qid": "Q3700238",
-    "title": "‘Vine’ launches",
-    "subtitle": "Online community",
-    "year": 2013,
-    "fact": "Vine was a short-form video hosting service where users could share up to 6-second-long looping video clips.",
-    "wikipediaSlug": "Vine_(service)",
-    "image": "Vine_wordmark.svg",
-    "imageRepo": "commons",
-    "pageViews": 28954
-  },
-  {
-    "qid": "Q115680335",
-    "title": "‘Hinge’ launches",
+    "qid": "Q55637991",
+    "title": "‘Xiaohongshu’ launches",
     "subtitle": "Social networking service",
-    "year": 2012,
-    "fact": "Hinge is an online dating application.",
-    "wikipediaSlug": "Hinge_(app)",
-    "image": "Hinge_logo.svg",
+    "year": 2013,
+    "fact": "Xiaohongshu, known in English as RedNote, is a Chinese social networking and e-commerce platform.",
+    "wikipediaSlug": "Xiaohongshu",
+    "image": "SOHO_Fuxing_Plaza_(20250610160414).jpg",
     "imageRepo": "commons",
-    "pageViews": 28375
+    "pageViews": 30034
   },
   {
     "qid": "Q2630118",
@@ -316,7 +250,29 @@
     "wikipediaSlug": "TMZ",
     "image": "TMZLogo.svg",
     "imageRepo": "commons",
-    "pageViews": 28065
+    "pageViews": 28507
+  },
+  {
+    "qid": "Q973054",
+    "title": "‘Rakuten Group, Inc.’ launches",
+    "subtitle": "Online community",
+    "year": 1997,
+    "fact": "Rakuten Group, Inc. is a Japanese technology conglomerate headquartered in Tokyo.",
+    "wikipediaSlug": "Rakuten",
+    "image": "Rakuten_HQ.jpg",
+    "imageRepo": "commons",
+    "pageViews": 27644
+  },
+  {
+    "qid": "Q3700238",
+    "title": "‘Vine’ launches",
+    "subtitle": "Online community",
+    "year": 2013,
+    "fact": "Vine was a short-form video hosting service where users could share up to 6-second-long looping video clips.",
+    "wikipediaSlug": "Vine_(service)",
+    "image": "Vine_wordmark.svg",
+    "imageRepo": "commons",
+    "pageViews": 27434
   },
   {
     "qid": "Q283233",
@@ -327,7 +283,7 @@
     "wikipediaSlug": "WeChat",
     "image": "WeChat_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 27772
+    "pageViews": 26746
   },
   {
     "qid": "Q213602",
@@ -338,29 +294,18 @@
     "wikipediaSlug": "Google_Street_View",
     "image": "Google_Street_View_icon.svg",
     "imageRepo": "commons",
-    "pageViews": 26965
+    "pageViews": 25328
   },
   {
-    "qid": "Q51711",
-    "title": "‘Quora’ launches",
-    "subtitle": "Online community",
-    "year": 2009,
-    "fact": "Quora is an American social question-and-answer website and online knowledge market headquartered in Mountain View, California.",
-    "wikipediaSlug": "Quora",
-    "image": "Quora_screenshot.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 23852
-  },
-  {
-    "qid": "Q117459359",
-    "title": "‘BreachForums’ launches",
-    "subtitle": "Online community",
-    "year": 2022,
-    "fact": "BreachForums, sometimes referred to as Breached, is an English-language black hat–hacking crime forum.",
-    "wikipediaSlug": "BreachForums",
-    "image": "BreachForums_logo.png",
+    "qid": "Q115680335",
+    "title": "‘Hinge’ launches",
+    "subtitle": "Social networking service",
+    "year": 2012,
+    "fact": "Hinge is an online dating application.",
+    "wikipediaSlug": "Hinge_(app)",
+    "image": "Hinge_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 23183
+    "pageViews": 24864
   },
   {
     "qid": "Q7575658",
@@ -371,7 +316,29 @@
     "wikipediaSlug": "Speedtest.net",
     "image": "SpeedTest_by_Ookla_for_Android.png",
     "imageRepo": "commons",
-    "pageViews": 22656
+    "pageViews": 24748
+  },
+  {
+    "qid": "Q602471",
+    "title": "‘LINE’ launches",
+    "subtitle": "Social networking service",
+    "year": 2011,
+    "fact": "Line is a Japanese freeware app and service for instant messaging and social networking, operated by the Japanese company LY Corporation, co-owned by SoftBank Group and Naver.",
+    "wikipediaSlug": "Line_(software)",
+    "image": "LINE_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 23879
+  },
+  {
+    "qid": "Q51711",
+    "title": "‘Quora’ launches",
+    "subtitle": "Online community",
+    "year": 2009,
+    "fact": "Quora is an American social question-and-answer website and online knowledge market headquartered in Mountain View, California.",
+    "wikipediaSlug": "Quora",
+    "image": "Quora_screenshot.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 21174
   },
   {
     "qid": "Q504063",
@@ -382,62 +349,7 @@
     "wikipediaSlug": "Discogs",
     "image": "Discogs_logo_black.svg",
     "imageRepo": "commons",
-    "pageViews": 22570
-  },
-  {
-    "qid": "Q110972973",
-    "title": "‘Sanctioned Suicide’ launches",
-    "subtitle": "Online community",
-    "year": 2018,
-    "fact": "Sanctioned Suicide is an internet forum known for its open discussion and encouragement of suicide and suicide methods.",
-    "wikipediaSlug": "Sanctioned_Suicide",
-    "image": "Sanctioned_Suicide.svg",
-    "imageRepo": "commons",
-    "pageViews": 21512
-  },
-  {
-    "qid": "Q23214788",
-    "title": "‘Have I Been Pwned?’ launches",
-    "subtitle": "Website",
-    "year": 2013,
-    "fact": "Have I Been Pwned?",
-    "wikipediaSlug": "Have_I_Been_Pwned%3F",
-    "image": "Have_I_Been_Pwned_(2025_rebrand)_-_Logo_Have_I_Been_Pwned.svg",
-    "imageRepo": "commons",
-    "pageViews": 18117
-  },
-  {
-    "qid": "Q64221183",
-    "title": "‘Amino’ launches",
-    "subtitle": "Social networking service",
-    "year": 2016,
-    "fact": "Amino was a social media application originally developed by Narvii, Inc.",
-    "wikipediaSlug": "Amino_(app)",
-    "image": "The_logo_of_Amino_(app)_since_2023.png",
-    "imageRepo": "enwiki",
-    "pageViews": 16773
-  },
-  {
-    "qid": "Q222909",
-    "title": "‘2Channel’ launches",
-    "subtitle": "Online community",
-    "year": 1999,
-    "fact": "2channel, also known as 2ch, Channel 2, and sometimes retrospectively as 2ch.net, was an anonymous Japanese textboard founded in 1999 by Hiroyuki Nishimura.",
-    "wikipediaSlug": "2channel",
-    "image": "Topimage_(2ch).png",
-    "imageRepo": "enwiki",
-    "pageViews": 16236
-  },
-  {
-    "qid": "Q103204",
-    "title": "‘Flickr’ launches",
-    "subtitle": "Online community",
-    "year": 2004,
-    "fact": "Flickr is an image and video hosting service, as well as an online community, founded in Canada and headquartered in the United States.",
-    "wikipediaSlug": "Flickr",
-    "image": "Flickr_screenshot.png",
-    "imageRepo": "enwiki",
-    "pageViews": 16171
+    "pageViews": 20448
   },
   {
     "qid": "Q16829376",
@@ -448,29 +360,7 @@
     "wikipediaSlug": "Chess.com",
     "image": "Chess.com_Homepage_(as_of_December_2017).PNG",
     "imageRepo": "enwiki",
-    "pageViews": 15979
-  },
-  {
-    "qid": "Q58166",
-    "title": "‘ICQ’ launches",
-    "subtitle": "Social networking service",
-    "year": 1996,
-    "fact": "ICQ was a cross-platform instant messaging (IM) and VoIP client founded in June 1996 by Yair Goldfinger, Sefi Vigiser, Amnon Amir, Arik Vardi, and Arik's father, Yossi Vardi.",
-    "wikipediaSlug": "ICQ",
-    "image": "Logo_ICQ.svg",
-    "imageRepo": "commons",
-    "pageViews": 15905
-  },
-  {
-    "qid": "Q65073105",
-    "title": "‘Quibi’ launches",
-    "subtitle": "Website",
-    "year": 2020,
-    "fact": "Quibi was an American short-form streaming platform that generated content for viewing on mobile devices.",
-    "wikipediaSlug": "Quibi",
-    "image": "Quibi_logo_purple.svg",
-    "imageRepo": "commons",
-    "pageViews": 15161
+    "pageViews": 18652
   },
   {
     "qid": "Q159540",
@@ -481,73 +371,18 @@
     "wikipediaSlug": "Encyclopedia_Dramatica",
     "image": "Encyclopedia_Dramatica_(logo).svg",
     "imageRepo": "commons",
-    "pageViews": 15099
+    "pageViews": 17961
   },
   {
-    "qid": "Q92526",
-    "title": "‘Weibo’ launches",
-    "subtitle": "Social networking service",
-    "year": 2010,
-    "fact": "Weibo, or Sina Weibo, is a Chinese microblogging (weibo) website.",
-    "wikipediaSlug": "Weibo",
-    "image": "Sina_Weibo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 14719
-  },
-  {
-    "qid": "Q19831807",
-    "title": "‘Lichess’ launches",
-    "subtitle": "Online community",
-    "year": 2010,
-    "fact": "Lichess is an internet chess server that is free and open-source, run by a non-profit organization of the same name.",
-    "wikipediaSlug": "Lichess",
-    "image": "Lichess_homepage.png",
-    "imageRepo": "commons",
-    "pageViews": 14138
-  },
-  {
-    "qid": "Q220577",
-    "title": "‘Google Analytics’ launches",
+    "qid": "Q23214788",
+    "title": "‘Have I Been Pwned?’ launches",
     "subtitle": "Website",
-    "year": 2005,
-    "fact": "Google Analytics is a web analytics service offered by Google that tracks and reports website traffic and mobile app traffic and events, currently as a platform inside the Google Marketing Platform brand.",
-    "wikipediaSlug": "Google_Analytics",
-    "image": "2025-05-26_Google_Analytics_dashboard.png",
-    "imageRepo": "enwiki",
-    "pageViews": 13638
-  },
-  {
-    "qid": "Q569172",
-    "title": "‘Neopets’ launches",
-    "subtitle": "Website",
-    "year": 1999,
-    "fact": "Neopets is a free-to-play virtual pet browser game.",
-    "wikipediaSlug": "Neopets",
-    "image": "Neopets_logo_2024.png",
-    "imageRepo": "enwiki",
-    "pageViews": 13611
-  },
-  {
-    "qid": "Q28134981",
-    "title": "‘Gab’ launches",
-    "subtitle": "Social networking service",
-    "year": 2016,
-    "fact": "Gab is an American alt-tech microblogging and social networking service.",
-    "wikipediaSlug": "Gab_(social_network)",
-    "image": "Gab_text_logo.svg",
+    "year": 2013,
+    "fact": "Have I Been Pwned?",
+    "wikipediaSlug": "Have_I_Been_Pwned%3F",
+    "image": "Have_I_Been_Pwned_(2025_rebrand)_-_Logo_Have_I_Been_Pwned.svg",
     "imageRepo": "commons",
-    "pageViews": 13558
-  },
-  {
-    "qid": "Q113640505",
-    "title": "‘NAFO’ launches",
-    "subtitle": "Online community",
-    "year": 2022,
-    "fact": "The North Atlantic Fella Organization is an Internet meme and social media movement dedicated to countering Russian propaganda and disinformation about the 2022 Russian invasion of Ukraine.",
-    "wikipediaSlug": "NAFO_(group)",
-    "image": "NAFO_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 13541
+    "pageViews": 17895
   },
   {
     "qid": "Q549037",
@@ -558,7 +393,84 @@
     "wikipediaSlug": "Stack_Overflow",
     "image": "Stackoverflow.com_questions.png",
     "imageRepo": "commons",
-    "pageViews": 13362
+    "pageViews": 17452
+  },
+  {
+    "qid": "Q65073105",
+    "title": "‘Quibi’ launches",
+    "subtitle": "Website",
+    "year": 2020,
+    "fact": "Quibi was an American short-form streaming platform that generated content for viewing on mobile devices.",
+    "wikipediaSlug": "Quibi",
+    "image": "Quibi_logo_purple.svg",
+    "imageRepo": "commons",
+    "pageViews": 16874
+  },
+  {
+    "qid": "Q220577",
+    "title": "‘Google Analytics’ launches",
+    "subtitle": "Website",
+    "year": 2005,
+    "fact": "Google Analytics is a web analytics service offered by Google that tracks and reports website traffic and mobile app traffic and events, currently as a platform inside the Google Marketing Platform brand.",
+    "wikipediaSlug": "Google_Analytics",
+    "image": "2025-05-26_Google_Analytics_dashboard.png",
+    "imageRepo": "enwiki",
+    "pageViews": 15731
+  },
+  {
+    "qid": "Q103204",
+    "title": "‘Flickr’ launches",
+    "subtitle": "Online community",
+    "year": 2004,
+    "fact": "Flickr is an image and video hosting service, as well as an online community, founded in Canada and headquartered in the United States.",
+    "wikipediaSlug": "Flickr",
+    "image": "Flickr_screenshot.png",
+    "imageRepo": "enwiki",
+    "pageViews": 15675
+  },
+  {
+    "qid": "Q110972973",
+    "title": "‘Sanctioned Suicide’ launches",
+    "subtitle": "Online community",
+    "year": 2018,
+    "fact": "Sanctioned Suicide is an internet forum known for its open discussion and encouragement of suicide and suicide methods.",
+    "wikipediaSlug": "Sanctioned_Suicide",
+    "image": "Sanctioned_Suicide.svg",
+    "imageRepo": "commons",
+    "pageViews": 15471
+  },
+  {
+    "qid": "Q222909",
+    "title": "‘2Channel’ launches",
+    "subtitle": "Online community",
+    "year": 1999,
+    "fact": "2channel, also known as 2ch, Channel 2, and sometimes retrospectively as 2ch.net, was an anonymous Japanese textboard founded in 1999 by Hiroyuki Nishimura.",
+    "wikipediaSlug": "2channel",
+    "image": "Topimage_(2ch).png",
+    "imageRepo": "enwiki",
+    "pageViews": 15169
+  },
+  {
+    "qid": "Q2299611",
+    "title": "‘Yelp’ launches",
+    "subtitle": "Social networking service",
+    "year": 2004,
+    "fact": "Yelp Inc. is an American company that develops the Yelp.com website and the Yelp mobile app, which publishes crowd-sourced reviews about businesses.",
+    "wikipediaSlug": "Yelp",
+    "image": "Yelp_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 14824
+  },
+  {
+    "qid": "Q19831807",
+    "title": "‘Lichess’ launches",
+    "subtitle": "Online community",
+    "year": 2010,
+    "fact": "Lichess is an internet chess server that is free and open-source, run by a non-profit organization of the same name.",
+    "wikipediaSlug": "Lichess",
+    "image": "Lichess_homepage.png",
+    "imageRepo": "commons",
+    "pageViews": 13935
   },
   {
     "qid": "Q115926044",
@@ -569,7 +481,84 @@
     "wikipediaSlug": "YouTube_Studio",
     "image": "YouTube_Studio_on_Linux_Screenshot.png",
     "imageRepo": "enwiki",
-    "pageViews": 12337
+    "pageViews": 13778
+  },
+  {
+    "qid": "Q64221183",
+    "title": "‘Amino’ launches",
+    "subtitle": "Social networking service",
+    "year": 2016,
+    "fact": "Amino was a social media application originally developed by Narvii, Inc.",
+    "wikipediaSlug": "Amino_(app)",
+    "image": "The_logo_of_Amino_(app)_since_2023.png",
+    "imageRepo": "enwiki",
+    "pageViews": 13610
+  },
+  {
+    "qid": "Q28134981",
+    "title": "‘Gab’ launches",
+    "subtitle": "Social networking service",
+    "year": 2016,
+    "fact": "Gab is an American alt-tech microblogging and social networking service.",
+    "wikipediaSlug": "Gab_(social_network)",
+    "image": "Gab_text_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 13392
+  },
+  {
+    "qid": "Q92526",
+    "title": "‘Weibo’ launches",
+    "subtitle": "Social networking service",
+    "year": 2010,
+    "fact": "Weibo, or Sina Weibo, is a Chinese microblogging (weibo) website.",
+    "wikipediaSlug": "Weibo",
+    "image": "Sina_Weibo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 13388
+  },
+  {
+    "qid": "Q58166",
+    "title": "‘ICQ’ launches",
+    "subtitle": "Social networking service",
+    "year": 1996,
+    "fact": "ICQ was a cross-platform instant messaging (IM) and VoIP client founded in June 1996 by Yair Goldfinger, Sefi Vigiser, Amnon Amir, Arik Vardi, and Arik's father, Yossi Vardi.",
+    "wikipediaSlug": "ICQ",
+    "image": "Logo_ICQ.svg",
+    "imageRepo": "commons",
+    "pageViews": 13096
+  },
+  {
+    "qid": "Q569172",
+    "title": "‘Neopets’ launches",
+    "subtitle": "Website",
+    "year": 1999,
+    "fact": "Neopets is a free-to-play virtual pet browser game.",
+    "wikipediaSlug": "Neopets",
+    "image": "Neopets_logo_2024.png",
+    "imageRepo": "enwiki",
+    "pageViews": 12458
+  },
+  {
+    "qid": "Q117459359",
+    "title": "‘BreachForums’ launches",
+    "subtitle": "Online community",
+    "year": 2022,
+    "fact": "BreachForums, sometimes referred to as Breached, is an English-language black hat–hacking crime forum.",
+    "wikipediaSlug": "BreachForums",
+    "image": "BreachForums_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 11974
+  },
+  {
+    "qid": "Q1123836",
+    "title": "‘Odnoklassniki’ launches",
+    "subtitle": "Social networking service",
+    "year": 2006,
+    "fact": "Odnoklassniki, abbreviated as OK or OK.ru, is a social networking service and online video sharing website primarily in Russia and former Soviet Republics.",
+    "wikipediaSlug": "Odnoklassniki",
+    "image": "Logo_Odnoklassniki_2023.svg",
+    "imageRepo": "commons",
+    "pageViews": 11692
   },
   {
     "qid": "Q29468697",
@@ -580,18 +569,7 @@
     "wikipediaSlug": "R/place",
     "image": "R-place_2023_final.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 12003
-  },
-  {
-    "qid": "Q13980547",
-    "title": "‘Less Wrong’ launches",
-    "subtitle": "Online community",
-    "year": 2009,
-    "fact": "LessWrong is a community blog and forum focused on discussion of cognitive biases, philosophy, psychology, economics, rationality, and artificial intelligence, among other topics.",
-    "wikipediaSlug": "LessWrong",
-    "image": "LessWrong_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 11569
+    "pageViews": 9976
   },
   {
     "qid": "Q7021239",
@@ -605,17 +583,6 @@
     "pageViews": 9730
   },
   {
-    "qid": "Q47015540",
-    "title": "‘Kuaishou’ launches",
-    "subtitle": "Social networking service",
-    "year": 2015,
-    "fact": "Kuaishou Technology is a Chinese publicly traded partly state-owned holding company based in Haidian District, Beijing, that was founded in 2011 by Hua Su (宿华) and Cheng Yixiao (程一笑).",
-    "wikipediaSlug": "Kuaishou",
-    "image": "Kuaishou_office_at_CMID_(20231115080409).jpg",
-    "imageRepo": "commons",
-    "pageViews": 9698
-  },
-  {
     "qid": "Q231396",
     "title": "‘Orkut’ launches",
     "subtitle": "Social networking service",
@@ -624,29 +591,40 @@
     "wikipediaSlug": "Orkut",
     "image": "Orkut-sign.png",
     "imageRepo": "enwiki",
-    "pageViews": 9534
+    "pageViews": 9495
   },
   {
-    "qid": "Q813559",
-    "title": "‘Bebo’ launches",
-    "subtitle": "Social networking service",
-    "year": 2005,
-    "fact": "Bebo was an American social networking website that originally operated from 2005 until its bankruptcy in 2013.",
-    "wikipediaSlug": "Bebo",
-    "image": "Logo_Bebo.svg",
-    "imageRepo": "commons",
-    "pageViews": 9014
-  },
-  {
-    "qid": "Q28228919",
-    "title": "‘R/The_Donald’ launches",
+    "qid": "Q113640505",
+    "title": "‘NAFO’ launches",
     "subtitle": "Online community",
-    "year": 2015,
-    "fact": "r/The_Donald was a subreddit where participants created discussions and internet memes in support of U.S. president Donald Trump.",
-    "wikipediaSlug": "R/The_Donald",
-    "image": "The_Donald.png",
+    "year": 2022,
+    "fact": "The North Atlantic Fella Organization is an Internet meme and social media movement dedicated to countering Russian propaganda and disinformation about the 2022 Russian invasion of Ukraine.",
+    "wikipediaSlug": "NAFO_(group)",
+    "image": "NAFO_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 8409
+    "pageViews": 8886
+  },
+  {
+    "qid": "Q13980547",
+    "title": "‘Less Wrong’ launches",
+    "subtitle": "Online community",
+    "year": 2009,
+    "fact": "LessWrong is a community blog and forum focused on discussion of cognitive biases, philosophy, psychology, economics, rationality, and artificial intelligence, among other topics.",
+    "wikipediaSlug": "LessWrong",
+    "image": "LessWrong_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 8844
+  },
+  {
+    "qid": "Q47015540",
+    "title": "‘Kuaishou’ launches",
+    "subtitle": "Social networking service",
+    "year": 2015,
+    "fact": "Kuaishou Technology is a Chinese publicly traded partly state-owned holding company based in Haidian District, Beijing, that was founded in 2011 by Hua Su (宿华) and Cheng Yixiao (程一笑).",
+    "wikipediaSlug": "Kuaishou",
+    "image": "Kuaishou_office_at_CMID_(20231115080409).jpg",
+    "imageRepo": "commons",
+    "pageViews": 8787
   },
   {
     "qid": "Q23895358",
@@ -657,106 +635,18 @@
     "wikipediaSlug": "Slither.io",
     "image": "Slither.png",
     "imageRepo": "enwiki",
-    "pageViews": 8382
+    "pageViews": 8520
   },
   {
-    "qid": "Q219523",
-    "title": "‘LiveJournal’ launches",
+    "qid": "Q813559",
+    "title": "‘Bebo’ launches",
     "subtitle": "Social networking service",
-    "year": 1999,
-    "fact": "LiveJournal, formerly stylised as LiVEJOURNAL, is a Russian-owned social networking service where users can keep a blog, journal, or diary.",
-    "wikipediaSlug": "LiveJournal",
-    "image": "LiveJournal_icon.svg",
-    "imageRepo": "commons",
-    "pageViews": 8308
-  },
-  {
-    "qid": "Q371060",
-    "title": "‘Google Reader’ launches",
-    "subtitle": "Website",
     "year": 2005,
-    "fact": "Google Reader was an RSS/Atom feed aggregator service operated by Google.",
-    "wikipediaSlug": "Google_Reader",
-    "image": "Google_Reader_logo.png",
+    "fact": "Bebo was an American social networking website that originally operated from 2005 until its bankruptcy in 2013.",
+    "wikipediaSlug": "Bebo",
+    "image": "Logo_Bebo.svg",
     "imageRepo": "commons",
-    "pageViews": 8260
-  },
-  {
-    "qid": "Q16958215",
-    "title": "‘INaturalist’ launches",
-    "subtitle": "Online community",
-    "year": 2008,
-    "fact": "iNaturalist is an American 501(c)(3) nonprofit social network of naturalists, citizen scientists, and biologists built on the concept of mapping and sharing observations of biodiversity across the globe. iNaturalist may be accessed via its website or from its mobile applications. iNaturalist includes an automated species identification tool, and users further assist each other in identifying organisms from photographs and sound recordings.",
-    "wikipediaSlug": "INaturalist",
-    "image": "INaturalist_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 8213
-  },
-  {
-    "qid": "Q1777270",
-    "title": "‘Hi5’ launches",
-    "subtitle": "Social networking service",
-    "year": 2000,
-    "fact": "hi5 is an American social networking service based in San Francisco, California.",
-    "wikipediaSlug": "Hi5",
-    "image": "Hi5_new.png",
-    "imageRepo": "commons",
-    "pageViews": 8073
-  },
-  {
-    "qid": "Q2777905",
-    "title": "‘Academia.edu’ launches",
-    "subtitle": "Social networking service",
-    "year": 2008,
-    "fact": "Academia.edu is a commercial platform for sharing academic research that is uploaded and distributed by researchers from around the world.",
-    "wikipediaSlug": "Academia.edu",
-    "image": "Screenshot_of_Academia.edu_(26_Dec_2017).PNG",
-    "imageRepo": "enwiki",
-    "pageViews": 7298
-  },
-  {
-    "qid": "Q60691066",
-    "title": "‘Pleroma’ launches",
-    "subtitle": "Social networking service",
-    "year": 2016,
-    "fact": "Pleroma is a free and open-source microblogging social networking service.",
-    "wikipediaSlug": "Pleroma_(software)",
-    "image": "Pleroma-FE_UI_screenshot_2020.png",
-    "imageRepo": "commons",
-    "pageViews": 7297
-  },
-  {
-    "qid": "Q96310034",
-    "title": "‘Iron March’ launches",
-    "subtitle": "Online community",
-    "year": 2011,
-    "fact": "Iron March was a neo-fascist web forum open from 2011 to 2017.",
-    "wikipediaSlug": "Iron_March",
-    "image": "Logo_of_Ironmarch.org.svg",
-    "imageRepo": "commons",
-    "pageViews": 7031
-  },
-  {
-    "qid": "Q88239185",
-    "title": "‘R/WallStreetBets’ launches",
-    "subtitle": "Online community",
-    "year": 2012,
-    "fact": "r/wallstreetbets, also known as WallStreetBets or WSB, is a subreddit where participants discuss stock and option trading.",
-    "wikipediaSlug": "R/wallstreetbets",
-    "image": "WallStreetBets.png",
-    "imageRepo": "enwiki",
-    "pageViews": 6876
-  },
-  {
-    "qid": "Q131910",
-    "title": "‘Viva Engage’ launches",
-    "subtitle": "Social networking service",
-    "year": 2008,
-    "fact": "Viva Engage is an enterprise social networking service that is part of the Microsoft 365 family of products.",
-    "wikipediaSlug": "Viva_Engage",
-    "image": "Viva_Engage_Logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 6778
+    "pageViews": 8257
   },
   {
     "qid": "Q183718",
@@ -767,29 +657,29 @@
     "wikipediaSlug": "Last.fm",
     "image": "Last.fm_website_screenshot_(2026-06-02).webp",
     "imageRepo": "enwiki",
-    "pageViews": 6558
+    "pageViews": 7967
   },
   {
-    "qid": "Q18591947",
-    "title": "‘Blued’ launches",
-    "subtitle": "Social networking service",
-    "year": 2012,
-    "fact": "Blued is a gay social network app.",
-    "wikipediaSlug": "Blued_(app)",
-    "image": "Blued_Logo_appstore.svg",
-    "imageRepo": "commons",
-    "pageViews": 6436
-  },
-  {
-    "qid": "Q1191246",
-    "title": "‘Futaba Channel’ launches",
+    "qid": "Q28228919",
+    "title": "‘R/The_Donald’ launches",
     "subtitle": "Online community",
-    "year": 2001,
-    "fact": "Futaba Channel, or Futaba for short, also sometimes called 2chan, is a Japanese imageboard.",
-    "wikipediaSlug": "Futaba_Channel",
-    "image": "2chan_main_page.png",
+    "year": 2015,
+    "fact": "r/The_Donald was a subreddit where participants created discussions and internet memes in support of U.S. president Donald Trump.",
+    "wikipediaSlug": "R/The_Donald",
+    "image": "The_Donald.png",
+    "imageRepo": "enwiki",
+    "pageViews": 7861
+  },
+  {
+    "qid": "Q219523",
+    "title": "‘LiveJournal’ launches",
+    "subtitle": "Social networking service",
+    "year": 1999,
+    "fact": "LiveJournal, formerly stylised as LiVEJOURNAL, is a Russian-owned social networking service where users can keep a blog, journal, or diary.",
+    "wikipediaSlug": "LiveJournal",
+    "image": "LiveJournal_icon.svg",
     "imageRepo": "commons",
-    "pageViews": 6077
+    "pageViews": 7780
   },
   {
     "qid": "Q4939834",
@@ -800,150 +690,62 @@
     "wikipediaSlug": "Bollywood_Hungama",
     "image": "Bollywoodhungamascreenshot.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 6034
+    "pageViews": 7190
   },
   {
-    "qid": "Q277421",
-    "title": "‘9GAG’ launches",
+    "qid": "Q1777270",
+    "title": "‘Hi5’ launches",
+    "subtitle": "Social networking service",
+    "year": 2000,
+    "fact": "hi5 is an American social networking service based in San Francisco, California.",
+    "wikipediaSlug": "Hi5",
+    "image": "Hi5_new.png",
+    "imageRepo": "commons",
+    "pageViews": 7146
+  },
+  {
+    "qid": "Q2777905",
+    "title": "‘Academia.edu’ launches",
     "subtitle": "Social networking service",
     "year": 2008,
-    "fact": "9gag is an online platform and social media website based in Hong Kong, which allows its users to upload and share user-generated content or other content from external social media websites.",
-    "wikipediaSlug": "9gag",
-    "image": "9gag_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 6027
-  },
-  {
-    "qid": "Q1138914",
-    "title": "‘OkCupid’ launches",
-    "subtitle": "Social networking service",
-    "year": 2004,
-    "fact": "OkCupid is a U.S.-based, internationally operating online dating, friendship, and formerly also a social networking website and application.",
-    "wikipediaSlug": "OkCupid",
-    "image": "OkCupid_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 5982
-  },
-  {
-    "qid": "Q540",
-    "title": "‘Hyphanet’ launches",
-    "subtitle": "Social networking service",
-    "year": 2000,
-    "fact": "Hyphanet is a peer-to-peer platform for censorship-resistant, anonymous communication.",
-    "wikipediaSlug": "Hyphanet",
-    "image": "Freenet_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 5818
-  },
-  {
-    "qid": "Q1426432",
-    "title": "‘SlideShare’ launches",
-    "subtitle": "Online community",
-    "year": 2006,
-    "fact": "SlideShare is an American hosting service, now owned by Scribd, for professional content including presentations, infographics, documents, and videos.",
-    "wikipediaSlug": "SlideShare",
-    "image": "Slideshare_preview.png",
+    "fact": "Academia.edu is a commercial platform for sharing academic research that is uploaded and distributed by researchers from around the world.",
+    "wikipediaSlug": "Academia.edu",
+    "image": "Screenshot_of_Academia.edu_(26_Dec_2017).PNG",
     "imageRepo": "enwiki",
-    "pageViews": 5713
+    "pageViews": 6836
   },
   {
-    "qid": "Q60455989",
-    "title": "‘Dvach’ launches",
+    "qid": "Q88239185",
+    "title": "‘R/WallStreetBets’ launches",
     "subtitle": "Online community",
-    "year": 2009,
-    "fact": "Dvach, also known as 2ch, is the largest Russian anonymous imageboard.",
-    "wikipediaSlug": "Dvach",
-    "image": "2ch.hk_main_page.png",
-    "imageRepo": "commons",
-    "pageViews": 5614
-  },
-  {
-    "qid": "Q1625371",
-    "title": "‘Meetup.com’ launches",
-    "subtitle": "Social networking service",
-    "year": 2002,
-    "fact": "Meetup is an American social media platform and social networking service for hosting and organizing in-person and virtual activities, gatherings, and events for people and communities of similar interests, hobbies, and professions.",
-    "wikipediaSlug": "Meetup",
-    "image": "Meetup_Logo.png",
-    "imageRepo": "commons",
-    "pageViews": 5415
-  },
-  {
-    "qid": "Q84777032",
-    "title": "‘Lemmy’ launches",
-    "subtitle": "Website",
-    "year": 2019,
-    "fact": "Lemmy is free and open-source, social news aggregation software for running self-hosted discussion forums.",
-    "wikipediaSlug": "Lemmy_(social_network)",
-    "image": "Lemmy_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 5368
-  },
-  {
-    "qid": "Q28957086",
-    "title": "‘Yubo’ launches",
-    "subtitle": "Social networking service",
-    "year": 2015,
-    "fact": "Yubo is a French social networking platform and app developed by TWELVE APP in 2015.",
-    "wikipediaSlug": "Yubo",
-    "image": "Yubo_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 5361
-  },
-  {
-    "qid": "Q117384741",
-    "title": "‘Lemon8’ launches",
-    "subtitle": "Social networking service",
-    "year": 2020,
-    "fact": "Lemon8 is a social media app owned by Heliophilia Pte.",
-    "wikipediaSlug": "Lemon8",
-    "image": "Lemon8_icon.png",
+    "year": 2012,
+    "fact": "r/wallstreetbets, also known as WallStreetBets or WSB, is a subreddit where participants discuss stock and option trading.",
+    "wikipediaSlug": "R/wallstreetbets",
+    "image": "WallStreetBets.png",
     "imageRepo": "enwiki",
-    "pageViews": 5193
+    "pageViews": 6755
   },
   {
-    "qid": "Q1145963",
-    "title": "‘Rate Your Music’ launches",
-    "subtitle": "Social networking service",
-    "year": 2000,
-    "fact": "Rate Your Music is a social cataloging website for music releases and films.",
-    "wikipediaSlug": "Rate_Your_Music",
-    "image": "Rate_Your_Music_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 5170
-  },
-  {
-    "qid": "Q16045816",
-    "title": "‘Aparat’ launches",
+    "qid": "Q16958215",
+    "title": "‘INaturalist’ launches",
     "subtitle": "Online community",
-    "year": 2011,
-    "fact": "Aparat is an Iranian video-sharing and social media platform established in 2011 by Saba Idea.",
-    "wikipediaSlug": "Aparat",
-    "image": "Aparat_logo_colour.svg",
+    "year": 2008,
+    "fact": "iNaturalist is an American 501(c)(3) nonprofit social network of naturalists, citizen scientists, and biologists built on the concept of mapping and sharing observations of biodiversity across the globe. iNaturalist may be accessed via its website or from its mobile applications. iNaturalist includes an automated species identification tool, and users further assist each other in identifying organisms from photographs and sound recordings.",
+    "wikipediaSlug": "INaturalist",
+    "image": "INaturalist_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 5145
+    "pageViews": 6427
   },
   {
-    "qid": "Q16646841",
-    "title": "‘The Visual Novel Database’ launches",
+    "qid": "Q1191246",
+    "title": "‘Futaba Channel’ launches",
     "subtitle": "Online community",
-    "year": 2007,
-    "fact": "The Visual Novel Database is an online database, wiki and Internet forum for visual novels.",
-    "wikipediaSlug": "The_Visual_Novel_Database",
-    "image": "Screenshot_of_the_vndb.org_site.png",
+    "year": 2001,
+    "fact": "Futaba Channel, or Futaba for short, also sometimes called 2chan, is a Japanese imageboard.",
+    "wikipediaSlug": "Futaba_Channel",
+    "image": "2chan_main_page.png",
     "imageRepo": "commons",
-    "pageViews": 4648
-  },
-  {
-    "qid": "Q22661177",
-    "title": "‘Zenodo’ launches",
-    "subtitle": "Online community",
-    "year": 2013,
-    "fact": "Zenodo is a general-purpose open repository developed under the European OpenAIRE program and operated by CERN.",
-    "wikipediaSlug": "Zenodo",
-    "image": "Zenodo-gradient-square.svg",
-    "imageRepo": "commons",
-    "pageViews": 4549
+    "pageViews": 6194
   },
   {
     "qid": "Q65924658",
@@ -954,7 +756,128 @@
     "wikipediaSlug": "Douyin",
     "image": "Douyin_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 4462
+    "pageViews": 5949
+  },
+  {
+    "qid": "Q1138914",
+    "title": "‘OkCupid’ launches",
+    "subtitle": "Social networking service",
+    "year": 2004,
+    "fact": "OkCupid is a U.S.-based, internationally operating online dating, friendship, and formerly also a social networking website and application.",
+    "wikipediaSlug": "OkCupid",
+    "image": "OkCupid_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5892
+  },
+  {
+    "qid": "Q96310034",
+    "title": "‘Iron March’ launches",
+    "subtitle": "Online community",
+    "year": 2011,
+    "fact": "Iron March was a neo-fascist web forum open from 2011 to 2017.",
+    "wikipediaSlug": "Iron_March",
+    "image": "Logo_of_Ironmarch.org.svg",
+    "imageRepo": "commons",
+    "pageViews": 5608
+  },
+  {
+    "qid": "Q1625371",
+    "title": "‘Meetup.com’ launches",
+    "subtitle": "Social networking service",
+    "year": 2002,
+    "fact": "Meetup is an American social media platform and social networking service for hosting and organizing in-person and virtual activities, gatherings, and events for people and communities of similar interests, hobbies, and professions.",
+    "wikipediaSlug": "Meetup",
+    "image": "Meetup_Logo.png",
+    "imageRepo": "commons",
+    "pageViews": 5487
+  },
+  {
+    "qid": "Q84777032",
+    "title": "‘Lemmy’ launches",
+    "subtitle": "Website",
+    "year": 2019,
+    "fact": "Lemmy is free and open-source, social news aggregation software for running self-hosted discussion forums.",
+    "wikipediaSlug": "Lemmy_(social_network)",
+    "image": "Lemmy_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5136
+  },
+  {
+    "qid": "Q1145963",
+    "title": "‘Rate Your Music’ launches",
+    "subtitle": "Social networking service",
+    "year": 2000,
+    "fact": "Rate Your Music is a social cataloging website for music releases and films.",
+    "wikipediaSlug": "Rate_Your_Music",
+    "image": "Rate_Your_Music_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5122
+  },
+  {
+    "qid": "Q277421",
+    "title": "‘9GAG’ launches",
+    "subtitle": "Social networking service",
+    "year": 2008,
+    "fact": "9gag is an online platform and social media website based in Hong Kong, which allows its users to upload and share user-generated content or other content from external social media websites.",
+    "wikipediaSlug": "9gag",
+    "image": "9gag_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5114
+  },
+  {
+    "qid": "Q131910",
+    "title": "‘Viva Engage’ launches",
+    "subtitle": "Social networking service",
+    "year": 2008,
+    "fact": "Viva Engage is an enterprise social networking service that is part of the Microsoft 365 family of products.",
+    "wikipediaSlug": "Viva_Engage",
+    "image": "Viva_Engage_Logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 5105
+  },
+  {
+    "qid": "Q540",
+    "title": "‘Hyphanet’ launches",
+    "subtitle": "Social networking service",
+    "year": 2000,
+    "fact": "Hyphanet is a peer-to-peer platform for censorship-resistant, anonymous communication.",
+    "wikipediaSlug": "Hyphanet",
+    "image": "Freenet_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5074
+  },
+  {
+    "qid": "Q60455989",
+    "title": "‘Dvach’ launches",
+    "subtitle": "Online community",
+    "year": 2009,
+    "fact": "Dvach, also known as 2ch, is the largest Russian anonymous imageboard.",
+    "wikipediaSlug": "Dvach",
+    "image": "2ch.hk_main_page.png",
+    "imageRepo": "commons",
+    "pageViews": 4948
+  },
+  {
+    "qid": "Q371060",
+    "title": "‘Google Reader’ launches",
+    "subtitle": "Website",
+    "year": 2005,
+    "fact": "Google Reader was an RSS/Atom feed aggregator service operated by Google.",
+    "wikipediaSlug": "Google_Reader",
+    "image": "Google_Reader_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 4947
+  },
+  {
+    "qid": "Q117384741",
+    "title": "‘Lemon8’ launches",
+    "subtitle": "Social networking service",
+    "year": 2020,
+    "fact": "Lemon8 is a social media app owned by Heliophilia Pte.",
+    "wikipediaSlug": "Lemon8",
+    "image": "Lemon8_icon.png",
+    "imageRepo": "enwiki",
+    "pageViews": 4892
   },
   {
     "qid": "Q98382038",
@@ -965,18 +888,40 @@
     "wikipediaSlug": "Triller_(app)",
     "image": "Triller_Apple_App_Store_icon.svg",
     "imageRepo": "commons",
-    "pageViews": 4137
+    "pageViews": 4698
   },
   {
-    "qid": "Q1758399",
-    "title": "‘PlayStation Home’ launches",
+    "qid": "Q18591947",
+    "title": "‘Blued’ launches",
     "subtitle": "Social networking service",
-    "year": 2008,
-    "fact": "PlayStation Home was a virtual 3D social gaming platform developed by Sony Computer Entertainment's London Studio for the PlayStation 3 (PS3) on the PlayStation Network (PSN).",
-    "wikipediaSlug": "PlayStation_Home",
-    "image": "PlayStation_Home_Logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 4102
+    "year": 2012,
+    "fact": "Blued is a gay social network app.",
+    "wikipediaSlug": "Blued_(app)",
+    "image": "Blued_Logo_appstore.svg",
+    "imageRepo": "commons",
+    "pageViews": 4481
+  },
+  {
+    "qid": "Q22661177",
+    "title": "‘Zenodo’ launches",
+    "subtitle": "Online community",
+    "year": 2013,
+    "fact": "Zenodo is a general-purpose open repository developed under the European OpenAIRE program and operated by CERN.",
+    "wikipediaSlug": "Zenodo",
+    "image": "Zenodo-gradient-square.svg",
+    "imageRepo": "commons",
+    "pageViews": 4284
+  },
+  {
+    "qid": "Q28957086",
+    "title": "‘Yubo’ launches",
+    "subtitle": "Social networking service",
+    "year": 2015,
+    "fact": "Yubo is a French social networking platform and app developed by TWELVE APP in 2015.",
+    "wikipediaSlug": "Yubo",
+    "image": "Yubo_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 4272
   },
   {
     "qid": "Q887528",
@@ -987,18 +932,29 @@
     "wikipediaSlug": "BoardGameGeek",
     "image": "BoardGameGeek_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 3968
+    "pageViews": 4205
   },
   {
-    "qid": "Q176243",
-    "title": "‘Classmates’ launches",
-    "subtitle": "Social networking service",
-    "year": 1995,
-    "fact": "classmates.com is an American social networking service.",
-    "wikipediaSlug": "Classmates.com",
-    "image": "Classmateslogo.jpg",
+    "qid": "Q1426432",
+    "title": "‘SlideShare’ launches",
+    "subtitle": "Online community",
+    "year": 2006,
+    "fact": "SlideShare is an American hosting service, now owned by Scribd, for professional content including presentations, infographics, documents, and videos.",
+    "wikipediaSlug": "SlideShare",
+    "image": "Slideshare_preview.png",
     "imageRepo": "enwiki",
-    "pageViews": 3946
+    "pageViews": 4017
+  },
+  {
+    "qid": "Q16045816",
+    "title": "‘Aparat’ launches",
+    "subtitle": "Online community",
+    "year": 2011,
+    "fact": "Aparat is an Iranian video-sharing and social media platform established in 2011 by Saba Idea.",
+    "wikipediaSlug": "Aparat",
+    "image": "Aparat_logo_colour.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 3920
   },
   {
     "qid": "Q16723302",
@@ -1009,7 +965,7 @@
     "wikipediaSlug": "Yandex_Taxi",
     "image": "Yandex.Taxi_on_Moscow_streets.jpg",
     "imageRepo": "commons",
-    "pageViews": 3797
+    "pageViews": 3680
   },
   {
     "qid": "Q107392911",
@@ -1020,29 +976,18 @@
     "wikipediaSlug": "Gettr",
     "image": "Gettr_2022_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 3760
+    "pageViews": 3612
   },
   {
-    "qid": "Q60691545",
-    "title": "‘Pixelfed’ launches",
+    "qid": "Q1758399",
+    "title": "‘PlayStation Home’ launches",
     "subtitle": "Social networking service",
-    "year": 2018,
-    "fact": "Pixelfed is a free and open-source image sharing social network service.",
-    "wikipediaSlug": "Pixelfed",
-    "image": "Pixelfed_logo_multicolor_(September_2018).svg",
-    "imageRepo": "commons",
-    "pageViews": 3688
-  },
-  {
-    "qid": "Q55637066",
-    "title": "‘Vero’ launches",
-    "subtitle": "Social networking service",
-    "year": 2015,
-    "fact": "Vero is a social media platform and mobile app company.",
-    "wikipediaSlug": "Vero_(app)",
-    "image": "Vero_logo_2020.png",
+    "year": 2008,
+    "fact": "PlayStation Home was a virtual 3D social gaming platform developed by Sony Computer Entertainment's London Studio for the PlayStation 3 (PS3) on the PlayStation Network (PSN).",
+    "wikipediaSlug": "PlayStation_Home",
+    "image": "PlayStation_Home_Logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 3479
+    "pageViews": 3507
   },
   {
     "qid": "Q281055",
@@ -1056,6 +1001,28 @@
     "pageViews": 3402
   },
   {
+    "qid": "Q176243",
+    "title": "‘Classmates’ launches",
+    "subtitle": "Social networking service",
+    "year": 1995,
+    "fact": "classmates.com is an American social networking service.",
+    "wikipediaSlug": "Classmates.com",
+    "image": "Classmateslogo.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 3342
+  },
+  {
+    "qid": "Q60691545",
+    "title": "‘Pixelfed’ launches",
+    "subtitle": "Social networking service",
+    "year": 2018,
+    "fact": "Pixelfed is a free and open-source image sharing social network service.",
+    "wikipediaSlug": "Pixelfed",
+    "image": "Pixelfed_logo_multicolor_(September_2018).svg",
+    "imageRepo": "commons",
+    "pageViews": 3275
+  },
+  {
     "qid": "Q2621214",
     "title": "‘Geni.com’ launches",
     "subtitle": "Social networking service",
@@ -1064,7 +1031,7 @@
     "wikipediaSlug": "Geni.com",
     "image": "Geni_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 3358
+    "pageViews": 3250
   },
   {
     "qid": "Q3916680",
@@ -1089,59 +1056,15 @@
     "pageViews": 3077
   },
   {
-    "qid": "Q16971795",
-    "title": "‘Brainly’ launches",
+    "qid": "Q9032999",
+    "title": "‘Miiverse’ launches",
     "subtitle": "Social networking service",
-    "year": 2018,
-    "fact": "Brainly is an education technology company founded in Kraków, Poland and headquartered in New York City.",
-    "wikipediaSlug": "Brainly",
-    "image": "Brainly_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 2952
-  },
-  {
-    "qid": "Q7605173",
-    "title": "‘Dribbble’ launches",
-    "subtitle": "Social networking service",
-    "year": 2009,
-    "fact": "Dribbble is a self-promotion and social networking platform for digital designers.",
-    "wikipediaSlug": "Dribbble",
-    "image": "Dribbble_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 2939
-  },
-  {
-    "qid": "Q1051289",
-    "title": "‘Mixi’ launches",
-    "subtitle": "Social networking service",
-    "year": 2004,
-    "fact": "Mixi is an online Japanese social networking service.",
-    "wikipediaSlug": "Mixi",
-    "image": "Mixi_text_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 2909
-  },
-  {
-    "qid": "Q15898172",
-    "title": "‘Zhihu’ launches",
-    "subtitle": "Online community",
-    "year": 2011,
-    "fact": "Zhihu is a Chinese social question and answer site and news aggregator.",
-    "wikipediaSlug": "Zhihu",
-    "image": "Zhihu_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 2873
-  },
-  {
-    "qid": "Q107123627",
-    "title": "‘SpaceHey’ launches",
-    "subtitle": "Social networking service",
-    "year": 2020,
-    "fact": "SpaceHey is an English-language online social network operated by the German company tibush GmbH and headquartered in Pfullingen.",
-    "wikipediaSlug": "SpaceHey",
-    "image": "Spacehey_homepage,_October_2023.png",
+    "year": 2012,
+    "fact": "Miiverse was a social network developed by Nintendo that operated from 2012 to 2017.",
+    "wikipediaSlug": "Miiverse",
+    "image": "Miiverse_Wii_U_screenshot.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2852
+    "pageViews": 3043
   },
   {
     "qid": "Q22662086",
@@ -1152,7 +1075,18 @@
     "wikipediaSlug": "Miitomo",
     "image": "Miitomo_Android_icon.webp",
     "imageRepo": "enwiki",
-    "pageViews": 2845
+    "pageViews": 3029
+  },
+  {
+    "qid": "Q15898172",
+    "title": "‘Zhihu’ launches",
+    "subtitle": "Online community",
+    "year": 2011,
+    "fact": "Zhihu is a Chinese social question and answer site and news aggregator.",
+    "wikipediaSlug": "Zhihu",
+    "image": "Zhihu_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2898
   },
   {
     "qid": "Q1464506",
@@ -1163,7 +1097,29 @@
     "wikipediaSlug": "Friendica",
     "image": "Friendica_Logo.png",
     "imageRepo": "commons",
-    "pageViews": 2812
+    "pageViews": 2884
+  },
+  {
+    "qid": "Q7605173",
+    "title": "‘Dribbble’ launches",
+    "subtitle": "Social networking service",
+    "year": 2009,
+    "fact": "Dribbble is a self-promotion and social networking platform for digital designers.",
+    "wikipediaSlug": "Dribbble",
+    "image": "Dribbble_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2877
+  },
+  {
+    "qid": "Q16971795",
+    "title": "‘Brainly’ launches",
+    "subtitle": "Social networking service",
+    "year": 2018,
+    "fact": "Brainly is an education technology company founded in Kraków, Poland and headquartered in New York City.",
+    "wikipediaSlug": "Brainly",
+    "image": "Brainly_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2825
   },
   {
     "qid": "Q1419343",
@@ -1177,15 +1133,15 @@
     "pageViews": 2796
   },
   {
-    "qid": "Q9032999",
-    "title": "‘Miiverse’ launches",
+    "qid": "Q55637066",
+    "title": "‘Vero’ launches",
     "subtitle": "Social networking service",
-    "year": 2012,
-    "fact": "Miiverse was a social network developed by Nintendo that operated from 2012 to 2017.",
-    "wikipediaSlug": "Miiverse",
-    "image": "Miiverse_Wii_U_screenshot.jpg",
+    "year": 2015,
+    "fact": "Vero is a social media platform and mobile app company.",
+    "wikipediaSlug": "Vero_(app)",
+    "image": "Vero_logo_2020.png",
     "imageRepo": "enwiki",
-    "pageViews": 2676
+    "pageViews": 2660
   },
   {
     "qid": "Q97621095",
@@ -1196,7 +1152,7 @@
     "wikipediaSlug": "Koo_(social_network)",
     "image": "Koo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 2653
+    "pageViews": 2626
   },
   {
     "qid": "Q29760",
@@ -1207,18 +1163,29 @@
     "wikipediaSlug": "Cyworld",
     "image": "Cyworld.jpg",
     "imageRepo": "commons",
-    "pageViews": 2631
+    "pageViews": 2450
   },
   {
-    "qid": "Q98148856",
-    "title": "‘Nexta’ launches",
+    "qid": "Q16646841",
+    "title": "‘The Visual Novel Database’ launches",
     "subtitle": "Online community",
-    "year": 2015,
-    "fact": "Nexta is a Belarusian media outlet that is primarily distributed through Telegram and YouTube channels.",
-    "wikipediaSlug": "Nexta",
-    "image": "Nexta_logo.png",
+    "year": 2007,
+    "fact": "The Visual Novel Database is an online database, wiki and Internet forum for visual novels.",
+    "wikipediaSlug": "The_Visual_Novel_Database",
+    "image": "Screenshot_of_the_vndb.org_site.png",
     "imageRepo": "commons",
-    "pageViews": 2627
+    "pageViews": 2426
+  },
+  {
+    "qid": "Q1051289",
+    "title": "‘Mixi’ launches",
+    "subtitle": "Social networking service",
+    "year": 2004,
+    "fact": "Mixi is an online Japanese social networking service.",
+    "wikipediaSlug": "Mixi",
+    "image": "Mixi_text_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2424
   },
   {
     "qid": "Q21006490",
@@ -1229,7 +1196,7 @@
     "wikipediaSlug": "Minds_(social_network)",
     "image": "Minds_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 2379
+    "pageViews": 2329
   },
   {
     "qid": "Q110063145",
@@ -1240,18 +1207,7 @@
     "wikipediaSlug": "R/antiwork",
     "image": "Antiwork_logo.webp",
     "imageRepo": "commons",
-    "pageViews": 2241
-  },
-  {
-    "qid": "Q986608",
-    "title": "‘Qzone’ launches",
-    "subtitle": "Social networking service",
-    "year": 2005,
-    "fact": "Qzone is a social networking website based in China which was created by Tencent in 2005.",
-    "wikipediaSlug": "Qzone",
-    "image": "Qzone_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2191
+    "pageViews": 2283
   },
   {
     "qid": "Q18208301",
@@ -1262,40 +1218,29 @@
     "wikipediaSlug": "Wikiwand",
     "image": "Wikiwand_Logo_V2.jpg",
     "imageRepo": "commons",
-    "pageViews": 2178
+    "pageViews": 2217
   },
   {
-    "qid": "Q28667159",
-    "title": "‘Pikabu’ launches",
-    "subtitle": "Social networking service",
-    "year": 2009,
-    "fact": "Pikabu is a social news website from Russia with an emphasis on user-generated content, where users can submit links, images, gifs, and videos which will then be voted by the community.",
-    "wikipediaSlug": "Pikabu",
-    "image": "Pikabu_Screenshot.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2075
-  },
-  {
-    "qid": "Q28417611",
-    "title": "‘LIHKG Forum’ launches",
+    "qid": "Q3077675",
+    "title": "‘AcFun’ launches",
     "subtitle": "Online community",
-    "year": 2016,
-    "fact": "LIHKG is a multi-category forum website based in Hong Kong.",
-    "wikipediaSlug": "LIHKG",
-    "image": "LIHKG_pig_mascot_immortalized_at_香港の不自由展_exhibition_in_Tokyo.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1891
+    "year": 2007,
+    "fact": "AcFun, also known as A Site for short, is a Chinese video sharing website.",
+    "wikipediaSlug": "AcFun",
+    "image": "AcFun_screenshot_2020.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2216
   },
   {
-    "qid": "Q32111",
-    "title": "‘Plurk’ launches",
-    "subtitle": "Social networking service",
-    "year": 2008,
-    "fact": "Plurk is a free social networking and microblogging service that allows users to send updates through short messages or links, which can be up to 360 text characters in length.",
-    "wikipediaSlug": "Plurk",
-    "image": "Plurk_logo_2018.svg",
+    "qid": "Q98148856",
+    "title": "‘Nexta’ launches",
+    "subtitle": "Online community",
+    "year": 2015,
+    "fact": "Nexta is a Belarusian media outlet that is primarily distributed through Telegram and YouTube channels.",
+    "wikipediaSlug": "Nexta",
+    "image": "Nexta_logo.png",
     "imageRepo": "commons",
-    "pageViews": 1781
+    "pageViews": 2091
   },
   {
     "qid": "Q3775045",
@@ -1306,7 +1251,29 @@
     "wikipediaSlug": "Grand_Comics_Database",
     "image": "Grand_Comics_Database_logo.png",
     "imageRepo": "commons",
-    "pageViews": 1778
+    "pageViews": 2079
+  },
+  {
+    "qid": "Q986608",
+    "title": "‘Qzone’ launches",
+    "subtitle": "Social networking service",
+    "year": 2005,
+    "fact": "Qzone is a social networking website based in China which was created by Tencent in 2005.",
+    "wikipediaSlug": "Qzone",
+    "image": "Qzone_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2017
+  },
+  {
+    "qid": "Q107123627",
+    "title": "‘SpaceHey’ launches",
+    "subtitle": "Social networking service",
+    "year": 2020,
+    "fact": "SpaceHey is an English-language online social network operated by the German company tibush GmbH and headquartered in Pfullingen.",
+    "wikipediaSlug": "SpaceHey",
+    "image": "Spacehey_homepage,_October_2023.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2006
   },
   {
     "qid": "Q18136409",
@@ -1317,7 +1284,18 @@
     "wikipediaSlug": "Ello_(social_network)",
     "image": "Social_Network_Ello_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 1763
+    "pageViews": 1856
+  },
+  {
+    "qid": "Q28417611",
+    "title": "‘LIHKG Forum’ launches",
+    "subtitle": "Online community",
+    "year": 2016,
+    "fact": "LIHKG is a multi-category forum website based in Hong Kong.",
+    "wikipediaSlug": "LIHKG",
+    "image": "LIHKG_pig_mascot_immortalized_at_香港の不自由展_exhibition_in_Tokyo.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1719
   },
   {
     "qid": "Q784022",
@@ -1328,29 +1306,29 @@
     "wikipediaSlug": "Renren",
     "image": "Xiaonei_homepage.png",
     "imageRepo": "enwiki",
-    "pageViews": 1684
+    "pageViews": 1704
   },
   {
-    "qid": "Q1138672",
-    "title": "‘Netlog’ launches",
+    "qid": "Q32111",
+    "title": "‘Plurk’ launches",
     "subtitle": "Social networking service",
-    "year": 2004,
-    "fact": "Netlog was a Belgian social networking service targeted at the global youth demographic.",
-    "wikipediaSlug": "Netlog",
-    "image": "Netlog.svg",
+    "year": 2008,
+    "fact": "Plurk is a free social networking and microblogging service that allows users to send updates through short messages or links, which can be up to 360 text characters in length.",
+    "wikipediaSlug": "Plurk",
+    "image": "Plurk_logo_2018.svg",
     "imageRepo": "commons",
-    "pageViews": 1608
+    "pageViews": 1609
   },
   {
-    "qid": "Q4299858",
-    "title": "‘My World@Mail.Ru’ launches",
+    "qid": "Q60691066",
+    "title": "‘Pleroma’ launches",
     "subtitle": "Social networking service",
-    "year": 2007,
-    "fact": "My World@Mail.Ru is a social networking service which is a part of Mail.ru portal.",
-    "wikipediaSlug": "My_World@Mail.Ru",
-    "image": "MyWorldMailRu-logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1559
+    "year": 2016,
+    "fact": "Pleroma is a free and open-source microblogging social networking service.",
+    "wikipediaSlug": "Pleroma_(software)",
+    "image": "Pleroma-FE_UI_screenshot_2020.png",
+    "imageRepo": "commons",
+    "pageViews": 1557
   },
   {
     "qid": "Q5350642",
@@ -1364,6 +1342,17 @@
     "pageViews": 1488
   },
   {
+    "qid": "Q1138672",
+    "title": "‘Netlog’ launches",
+    "subtitle": "Social networking service",
+    "year": 2004,
+    "fact": "Netlog was a Belgian social networking service targeted at the global youth demographic.",
+    "wikipediaSlug": "Netlog",
+    "image": "Netlog.svg",
+    "imageRepo": "commons",
+    "pageViews": 1473
+  },
+  {
     "qid": "Q25384440",
     "title": "‘OpenHistoricalMap’ launches",
     "subtitle": "Online community",
@@ -1375,15 +1364,15 @@
     "pageViews": 1446
   },
   {
-    "qid": "Q1049664",
-    "title": "‘OpenFeint’ launches",
+    "qid": "Q28667159",
+    "title": "‘Pikabu’ launches",
     "subtitle": "Social networking service",
     "year": 2009,
-    "fact": "OpenFeint was a social platform for mobile games for devices running on Android or iOS.",
-    "wikipediaSlug": "OpenFeint",
-    "image": "OpenFeint_2.7.5_home_screen.png",
+    "fact": "Pikabu is a social news website from Russia with an emphasis on user-generated content, where users can submit links, images, gifs, and videos which will then be voted by the community.",
+    "wikipediaSlug": "Pikabu",
+    "image": "Pikabu_Screenshot.png",
     "imageRepo": "enwiki",
-    "pageViews": 1424
+    "pageViews": 1441
   },
   {
     "qid": "Q111048345",
@@ -1394,29 +1383,29 @@
     "wikipediaSlug": "IT_Army_of_Ukraine",
     "image": "IT_Army_of_Ukraine_badge.svg",
     "imageRepo": "enwiki",
-    "pageViews": 1392
+    "pageViews": 1407
   },
   {
-    "qid": "Q3077675",
-    "title": "‘AcFun’ launches",
-    "subtitle": "Online community",
-    "year": 2007,
-    "fact": "AcFun, also known as A Site for short, is a Chinese video sharing website.",
-    "wikipediaSlug": "AcFun",
-    "image": "AcFun_screenshot_2020.png",
+    "qid": "Q1049664",
+    "title": "‘OpenFeint’ launches",
+    "subtitle": "Social networking service",
+    "year": 2009,
+    "fact": "OpenFeint was a social platform for mobile games for devices running on Android or iOS.",
+    "wikipediaSlug": "OpenFeint",
+    "image": "OpenFeint_2.7.5_home_screen.png",
     "imageRepo": "enwiki",
-    "pageViews": 1362
+    "pageViews": 1393
   },
   {
-    "qid": "Q17492436",
-    "title": "‘EA Play’ launches",
+    "qid": "Q2642057",
+    "title": "‘Banglapedia’ launches",
     "subtitle": "Website",
-    "year": 2014,
-    "fact": "EA Play is a subscription-based video game service from Electronic Arts for the Xbox One, Xbox Series X/S, PlayStation 4, PlayStation 5 and Microsoft Windows platforms, offering access to selected games published by Electronic Arts along with additional incentives.",
-    "wikipediaSlug": "EA_Play",
-    "image": "EA_Play_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 1315
+    "year": 2003,
+    "fact": "Banglapedia: the National Encyclopedia of Bangladesh is the first Bangladeshi encyclopedia.",
+    "wikipediaSlug": "Banglapedia",
+    "image": "Banglapedia.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 1355
   },
   {
     "qid": "Q65245762",
@@ -1438,51 +1427,18 @@
     "wikipediaSlug": "Hello_(social_network)",
     "image": "Hello_logo.png",
     "imageRepo": "commons",
-    "pageViews": 1288
+    "pageViews": 1273
   },
   {
-    "qid": "Q735181",
-    "title": "‘Call of Duty: Elite’ launches",
+    "qid": "Q17492436",
+    "title": "‘EA Play’ launches",
     "subtitle": "Website",
-    "year": 2011,
-    "fact": "Call of Duty: Elite was an online service created by the Activision subsidiary Beachhead Studios for the multiplayer portion for the first-person shooter video game series Call of Duty.",
-    "wikipediaSlug": "Call_of_Duty:_Elite",
-    "image": "Call_of_Duty_ELITE_Logo.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1268
-  },
-  {
-    "qid": "Q2642057",
-    "title": "‘Banglapedia’ launches",
-    "subtitle": "Website",
-    "year": 2003,
-    "fact": "Banglapedia: the National Encyclopedia of Bangladesh is the first Bangladeshi encyclopedia.",
-    "wikipediaSlug": "Banglapedia",
-    "image": "Banglapedia.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 1214
-  },
-  {
-    "qid": "Q28773",
-    "title": "‘Identi.ca’ launches",
-    "subtitle": "Social networking service",
-    "year": 2008,
-    "fact": "identi.ca is a free and open-source social networking and blogging service based on the pump.io software, using the Activity Streams protocol.",
-    "wikipediaSlug": "Identi.ca",
-    "image": "Identi.ca_logo_svg.svg",
+    "year": 2014,
+    "fact": "EA Play is a subscription-based video game service from Electronic Arts for the Xbox One, Xbox Series X/S, PlayStation 4, PlayStation 5 and Microsoft Windows platforms, offering access to selected games published by Electronic Arts along with additional incentives.",
+    "wikipediaSlug": "EA_Play",
+    "image": "EA_Play_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 1207
-  },
-  {
-    "qid": "Q1051021",
-    "title": "‘ASmallWorld’ launches",
-    "subtitle": "Social networking service",
-    "year": 2004,
-    "fact": "ASMALLWORLD operates a digital travel & luxury lifestyle eco-system based in Zürich, Switzerland, that encourages its members to find inspiration, book unique journeys, and connect with like-minded members.",
-    "wikipediaSlug": "ASmallWorld",
-    "image": "ASW_Winter_Weekend_Gstaad.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1168
+    "pageViews": 1263
   },
   {
     "qid": "Q1056882",
@@ -1493,40 +1449,40 @@
     "wikipediaSlug": "Hyves",
     "image": "Hyves_HQ.jpg",
     "imageRepo": "commons",
-    "pageViews": 1151
+    "pageViews": 1234
   },
   {
-    "qid": "Q86678330",
-    "title": "‘Mobilizon’ launches",
+    "qid": "Q4299858",
+    "title": "‘My World@Mail.Ru’ launches",
     "subtitle": "Social networking service",
-    "year": 2019,
-    "fact": "Mobilizon is an open source software for event planning and group management, launched in October 2020 by Framasoft to offer a free alternative to the platforms of GAFAM.",
-    "wikipediaSlug": "Mobilizon",
-    "image": "Mobilizon_EN.png",
-    "imageRepo": "commons",
-    "pageViews": 1113
+    "year": 2007,
+    "fact": "My World@Mail.Ru is a social networking service which is a part of Mail.ru portal.",
+    "wikipediaSlug": "My_World@Mail.Ru",
+    "image": "MyWorldMailRu-logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1199
   },
   {
-    "qid": "Q16927750",
-    "title": "‘23Snaps’ launches",
-    "subtitle": "Social networking service",
-    "year": 2012,
-    "fact": "23snaps Ltd. is a free, private social network for users to upload photos, videos, measurements and stories of their children to a digital journal and privately share those updates with other family members or close friends. 23snaps is available online and on mobile devices and launched 1 June 2012.",
-    "wikipediaSlug": "23snaps",
-    "image": "23snaps_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 1079
-  },
-  {
-    "qid": "Q181592",
-    "title": "‘JDN Viadeo’ launches",
+    "qid": "Q1051021",
+    "title": "‘ASmallWorld’ launches",
     "subtitle": "Social networking service",
     "year": 2004,
-    "fact": "Viadeo is a Web 2.0 professional social network whose members include business owners, entrepreneurs and managers.",
-    "wikipediaSlug": "Viadeo",
-    "image": "Logo_Viadeo.png",
+    "fact": "ASMALLWORLD operates a digital travel & luxury lifestyle eco-system based in Zürich, Switzerland, that encourages its members to find inspiration, book unique journeys, and connect with like-minded members.",
+    "wikipediaSlug": "ASmallWorld",
+    "image": "ASW_Winter_Weekend_Gstaad.jpg",
     "imageRepo": "commons",
-    "pageViews": 1077
+    "pageViews": 1161
+  },
+  {
+    "qid": "Q28773",
+    "title": "‘Identi.ca’ launches",
+    "subtitle": "Social networking service",
+    "year": 2008,
+    "fact": "identi.ca is a free and open-source social networking and blogging service based on the pump.io software, using the Activity Streams protocol.",
+    "wikipediaSlug": "Identi.ca",
+    "image": "Identi.ca_logo_svg.svg",
+    "imageRepo": "commons",
+    "pageViews": 1158
   },
   {
     "qid": "Q876646",
@@ -1537,17 +1493,6 @@
     "wikipediaSlug": "Windows_Live_Spaces",
     "image": "Windows_live_spaces.PNG",
     "imageRepo": "enwiki",
-    "pageViews": 1057
-  },
-  {
-    "qid": "Q3368754",
-    "title": "‘PatientsLikeMe’ launches",
-    "subtitle": "Social networking service",
-    "year": 2005,
-    "fact": "PatientsLikeMe (PLM) is an integrated community, health management, and real-world data platform.",
-    "wikipediaSlug": "PatientsLikeMe",
-    "image": "StephenProfile2011.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1011
+    "pageViews": 1045
   }
 ]

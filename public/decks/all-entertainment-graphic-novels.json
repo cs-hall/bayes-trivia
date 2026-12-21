@@ -1,16 +1,5 @@
 [
   {
-    "qid": "Q756604",
-    "title": "‘Persepolis’ is published",
-    "subtitle": "Graphic novel by Marjane Satrapi",
-    "year": 2000,
-    "fact": "Persepolis is a series of autobiographical graphic novels by Marjane Satrapi that depict her childhood and early adult years in Iran and Austria during and after the Islamic Revolution.",
-    "wikipediaSlug": "Persepolis_(comics)",
-    "image": "Persepolis-books1and2-covers.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 37406
-  },
-  {
     "qid": "Q59696",
     "title": "‘Maus’ is published",
     "subtitle": "Graphic novel by Art Spiegelman",
@@ -19,7 +8,7 @@
     "wikipediaSlug": "Maus",
     "image": "Maus_(volume_1)_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 32343
+    "pageViews": 29222
   },
   {
     "qid": "Q240358",
@@ -30,7 +19,18 @@
     "wikipediaSlug": "Batman:_The_Killing_Joke",
     "image": "Killingjoke.JPG",
     "imageRepo": "enwiki",
-    "pageViews": 15238
+    "pageViews": 18624
+  },
+  {
+    "qid": "Q756604",
+    "title": "‘Persepolis’ is published",
+    "subtitle": "Graphic novel by Marjane Satrapi",
+    "year": 2000,
+    "fact": "Persepolis is a series of autobiographical graphic novels by Marjane Satrapi that depict her childhood and early adult years in Iran and Austria during and after the Islamic Revolution.",
+    "wikipediaSlug": "Persepolis_(comics)",
+    "image": "Persepolis-books1and2-covers.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 15953
   },
   {
     "qid": "Q115010844",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "The_Electric_State",
     "image": "The_electric_state_book_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 5824
+    "pageViews": 5211
   },
   {
     "qid": "Q648304",
@@ -52,18 +52,7 @@
     "wikipediaSlug": "Tintin_in_the_Land_of_the_Soviets",
     "image": "The_Adventures_of_Tintin_-_01_-_Tintin_in_the_Land_of_the_Soviets.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 4718
-  },
-  {
-    "qid": "Q1114530",
-    "title": "‘Understanding Comics: The Invisible Art’ is published",
-    "subtitle": "Graphic novel by Scott McCloud",
-    "year": 1993,
-    "fact": "Understanding Comics: The Invisible Art is a 1993 non-fiction work of comics by American cartoonist Scott McCloud.",
-    "wikipediaSlug": "Understanding_Comics",
-    "image": "UnderstandingComics.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 3667
+    "pageViews": 4507
   },
   {
     "qid": "Q4743234",
@@ -77,17 +66,6 @@
     "pageViews": 3393
   },
   {
-    "qid": "Q109266172",
-    "title": "‘Gender Queer’ is published",
-    "subtitle": "Graphic novel by Maia Kobabe",
-    "year": 2019,
-    "fact": "Gender Queer: A Memoir is a 2019 American graphic memoir written and illustrated by Maia Kobabe.",
-    "wikipediaSlug": "Gender_Queer:_A_Memoir",
-    "image": "Gender_Queer,_2019_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 3046
-  },
-  {
     "qid": "Q3228373",
     "title": "‘Blue Is the Warmest Color’ is published",
     "subtitle": "Graphic novel by Jul' Maroh",
@@ -96,18 +74,29 @@
     "wikipediaSlug": "Blue_Is_the_Warmest_Color_(comics)",
     "image": "Cover_Blue_Angel_Maroh.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2927
+    "pageViews": 3342
   },
   {
-    "qid": "Q2085034",
-    "title": "‘A Contract with God’ is published",
-    "subtitle": "Graphic novel by Will Eisner",
-    "year": 1978,
-    "fact": "A Contract with God and Other Tenement Stories is a graphic novel by American cartoonist Will Eisner published in 1978.",
-    "wikipediaSlug": "A_Contract_with_God",
-    "image": "A_Contract_with_God_-_Baronet_trade_paper.jpg",
+    "qid": "Q109266172",
+    "title": "‘Gender Queer’ is published",
+    "subtitle": "Graphic novel by Maia Kobabe",
+    "year": 2019,
+    "fact": "Gender Queer: A Memoir is a 2019 American graphic memoir written and illustrated by Maia Kobabe.",
+    "wikipediaSlug": "Gender_Queer:_A_Memoir",
+    "image": "Gender_Queer,_2019_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2863
+    "pageViews": 3181
+  },
+  {
+    "qid": "Q1114530",
+    "title": "‘Understanding Comics: The Invisible Art’ is published",
+    "subtitle": "Graphic novel by Scott McCloud",
+    "year": 1993,
+    "fact": "Understanding Comics: The Invisible Art is a 1993 non-fiction work of comics by American cartoonist Scott McCloud.",
+    "wikipediaSlug": "Understanding_Comics",
+    "image": "UnderstandingComics.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 2943
   },
   {
     "qid": "Q166199",
@@ -118,29 +107,18 @@
     "wikipediaSlug": "The_Crab_with_the_Golden_Claws",
     "image": "The_Adventures_of_Tintin_-_09_-_The_Crab_with_the_Golden_Claws.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2758
+    "pageViews": 2712
   },
   {
-    "qid": "Q17481085",
-    "title": "‘Seconds’ is published",
-    "subtitle": "Graphic novel by Bryan Lee O'Malley",
-    "year": 2014,
-    "fact": "Seconds is a graphic novel by Bryan Lee O'Malley.",
-    "wikipediaSlug": "Seconds_(comics)",
-    "image": "Seconds_Cover.jpg",
+    "qid": "Q2085034",
+    "title": "‘A Contract with God’ is published",
+    "subtitle": "Graphic novel by Will Eisner",
+    "year": 1978,
+    "fact": "A Contract with God and Other Tenement Stories is a graphic novel by American cartoonist Will Eisner published in 1978.",
+    "wikipediaSlug": "A_Contract_with_God",
+    "image": "A_Contract_with_God_-_Baronet_trade_paper.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2557
-  },
-  {
-    "qid": "Q4869356",
-    "title": "‘Batman: Earth One’ is published",
-    "subtitle": "Graphic novel by",
-    "year": 2012,
-    "fact": "Batman: Earth One is a series of American graphic novels written by Geoff Johns and illustrated by Gary Frank.",
-    "wikipediaSlug": "Batman:_Earth_One",
-    "image": "Batman-_Earth_One.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 2399
+    "pageViews": 2664
   },
   {
     "qid": "Q1189798",
@@ -151,18 +129,7 @@
     "wikipediaSlug": "Joker_(graphic_novel)",
     "image": "Joker_graphic_novel_Cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2069
-  },
-  {
-    "qid": "Q115818130",
-    "title": "‘Ducks: Two Years in the Oil Sands’ is published",
-    "subtitle": "Graphic novel by Kate Beaton",
-    "year": 2022,
-    "fact": "Ducks: Two Years in the Oil Sands is an autobiographical comic by Canadian cartoonist Kate Beaton.",
-    "wikipediaSlug": "Ducks:_Two_Years_in_the_Oil_Sands",
-    "image": "Cover_of_Ducks_-_Two_Years_in_the_Oil_Sands,_by_Kate_Beaton.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 2043
+    "pageViews": 2602
   },
   {
     "qid": "Q2891563",
@@ -173,40 +140,29 @@
     "wikipediaSlug": "Batman_%26_Dracula_trilogy",
     "image": "Batman_and_Dracula_Red_Rain_-_First_Edition_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1981
+    "pageViews": 2542
   },
   {
-    "qid": "Q2537008",
-    "title": "‘Logicomix’ is published",
+    "qid": "Q4869356",
+    "title": "‘Batman: Earth One’ is published",
     "subtitle": "Graphic novel by",
-    "year": 2008,
-    "fact": "Logicomix: An Epic Search for Truth is a graphic novel about the foundational quest in mathematics, written by Apostolos Doxiadis, author of Uncle Petros and Goldbach's Conjecture, and theoretical computer scientist Christos Papadimitriou.",
-    "wikipediaSlug": "Logicomix",
-    "image": "Logicomix_cover.jpg",
+    "year": 2012,
+    "fact": "Batman: Earth One is a series of American graphic novels written by Geoff Johns and illustrated by Gary Frank.",
+    "wikipediaSlug": "Batman:_Earth_One",
+    "image": "Batman-_Earth_One.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1811
+    "pageViews": 2518
   },
   {
-    "qid": "Q645531",
-    "title": "‘Habibi’ is published",
-    "subtitle": "Graphic novel by Craig Thompson",
-    "year": 2011,
-    "fact": "Habibi is a black-and-white graphic novel by Craig Thompson published by Pantheon in September 2011.",
-    "wikipediaSlug": "Habibi_(graphic_novel)",
-    "image": "HabibiCover.jpg",
+    "qid": "Q115818130",
+    "title": "‘Ducks: Two Years in the Oil Sands’ is published",
+    "subtitle": "Graphic novel by Kate Beaton",
+    "year": 2022,
+    "fact": "Ducks: Two Years in the Oil Sands is an autobiographical comic by Canadian cartoonist Kate Beaton.",
+    "wikipediaSlug": "Ducks:_Two_Years_in_the_Oil_Sands",
+    "image": "Cover_of_Ducks_-_Two_Years_in_the_Oil_Sands,_by_Kate_Beaton.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1781
-  },
-  {
-    "qid": "Q21511960",
-    "title": "‘This One Summer’ is published",
-    "subtitle": "Graphic novel by Mariko Tamaki",
-    "year": 2014,
-    "fact": "This One Summer is a graphic novel written by Mariko Tamaki and illustrated by Jillian Tamaki published by First Second Books in 2014.",
-    "wikipediaSlug": "This_One_Summer",
-    "image": "This_One_Summer_Book_Cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1640
+    "pageViews": 2203
   },
   {
     "qid": "Q47514925",
@@ -217,7 +173,18 @@
     "wikipediaSlug": "My_Favorite_Thing_Is_Monsters",
     "image": "My_Favorite_Thing_Is_Monsters_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1600
+    "pageViews": 1805
+  },
+  {
+    "qid": "Q645531",
+    "title": "‘Habibi’ is published",
+    "subtitle": "Graphic novel by Craig Thompson",
+    "year": 2011,
+    "fact": "Habibi is a black-and-white graphic novel by Craig Thompson published by Pantheon in September 2011.",
+    "wikipediaSlug": "Habibi_(graphic_novel)",
+    "image": "HabibiCover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1796
   },
   {
     "qid": "Q2868403",
@@ -228,7 +195,40 @@
     "wikipediaSlug": "Asterios_Polyp",
     "image": "Asterios-polyp-bookcover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1491
+    "pageViews": 1773
+  },
+  {
+    "qid": "Q2537008",
+    "title": "‘Logicomix’ is published",
+    "subtitle": "Graphic novel by",
+    "year": 2008,
+    "fact": "Logicomix: An Epic Search for Truth is a graphic novel about the foundational quest in mathematics, written by Apostolos Doxiadis, author of Uncle Petros and Goldbach's Conjecture, and theoretical computer scientist Christos Papadimitriou.",
+    "wikipediaSlug": "Logicomix",
+    "image": "Logicomix_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1751
+  },
+  {
+    "qid": "Q21511960",
+    "title": "‘This One Summer’ is published",
+    "subtitle": "Graphic novel by Mariko Tamaki",
+    "year": 2014,
+    "fact": "This One Summer is a graphic novel written by Mariko Tamaki and illustrated by Jillian Tamaki published by First Second Books in 2014.",
+    "wikipediaSlug": "This_One_Summer",
+    "image": "This_One_Summer_Book_Cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1508
+  },
+  {
+    "qid": "Q17481085",
+    "title": "‘Seconds’ is published",
+    "subtitle": "Graphic novel by Bryan Lee O'Malley",
+    "year": 2014,
+    "fact": "Seconds is a graphic novel by Bryan Lee O'Malley.",
+    "wikipediaSlug": "Seconds_(comics)",
+    "image": "Seconds_Cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1493
   },
   {
     "qid": "Q903000",
@@ -239,29 +239,7 @@
     "wikipediaSlug": "Death:_The_High_Cost_of_Living",
     "image": "Death-_The_High_Cost_of_Living.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1478
-  },
-  {
-    "qid": "Q3576735",
-    "title": "‘In the Shadow of No Towers’ is published",
-    "subtitle": "Graphic novel by Art Spiegelman",
-    "year": 2004,
-    "fact": "In the Shadow of No Towers is a 2004 work of comics by American cartoonist Art Spiegelman.",
-    "wikipediaSlug": "In_the_Shadow_of_No_Towers",
-    "image": "In_the_Shadow_of_No_Towers.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1229
-  },
-  {
-    "qid": "Q4710",
-    "title": "‘The Sandman: Endless Nights’ is published",
-    "subtitle": "Graphic novel by Neil Gaiman",
-    "year": 2003,
-    "fact": "The Sandman: Endless Nights is a graphic novel written by Neil Gaiman as a follow-up to his Sandman series.",
-    "wikipediaSlug": "The_Sandman:_Endless_Nights",
-    "image": "Endless_Nights_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1187
+    "pageViews": 1461
   },
   {
     "qid": "Q92182",
@@ -272,6 +250,28 @@
     "wikipediaSlug": "Cowboys_%26_Aliens_(comics)",
     "image": "Cowboy-and-aliens-cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1147
+    "pageViews": 1451
+  },
+  {
+    "qid": "Q3576735",
+    "title": "‘In the Shadow of No Towers’ is published",
+    "subtitle": "Graphic novel by Art Spiegelman",
+    "year": 2004,
+    "fact": "In the Shadow of No Towers is a 2004 work of comics by American cartoonist Art Spiegelman.",
+    "wikipediaSlug": "In_the_Shadow_of_No_Towers",
+    "image": "In_the_Shadow_of_No_Towers.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1358
+  },
+  {
+    "qid": "Q4710",
+    "title": "‘The Sandman: Endless Nights’ is published",
+    "subtitle": "Graphic novel by Neil Gaiman",
+    "year": 2003,
+    "fact": "The Sandman: Endless Nights is a graphic novel written by Neil Gaiman as a follow-up to his Sandman series.",
+    "wikipediaSlug": "The_Sandman:_Endless_Nights",
+    "image": "Endless_Nights_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1087
   }
 ]

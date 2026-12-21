@@ -8,7 +8,7 @@
     "wikipediaSlug": "Leopold_II_of_Belgium",
     "image": "Leopold_ii_garter_knight.jpg",
     "imageRepo": "commons",
-    "pageViews": 105458
+    "pageViews": 101466
   },
   {
     "qid": "Q155004",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Philippe_of_Belgium",
     "image": "King_Philippe_of_Belgium_(January_2025).jpg",
     "imageRepo": "commons",
-    "pageViews": 41070
+    "pageViews": 45250
   },
   {
     "qid": "Q12971",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Leopold_I_of_Belgium",
     "image": "NICAISE_Leopold_ANV.jpg",
     "imageRepo": "commons",
-    "pageViews": 34037
+    "pageViews": 32345
   },
   {
     "qid": "Q3911",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Albert_II_of_Belgium",
     "image": "Albert_II,_King_of_Belgium.jpg",
     "imageRepo": "commons",
-    "pageViews": 28220
+    "pageViews": 31371
   },
   {
     "qid": "Q12973",
@@ -52,18 +52,7 @@
     "wikipediaSlug": "Leopold_III_of_Belgium",
     "image": "Leopold_III_(1934).jpg",
     "imageRepo": "commons",
-    "pageViews": 26470
-  },
-  {
-    "qid": "Q12976",
-    "title": "Baudouin I of Belgium becomes King of the Belgians",
-    "subtitle": null,
-    "year": 1951,
-    "fact": "Baudouin was King of the Belgians from 17 July 1951 until his death in 1993.",
-    "wikipediaSlug": "Baudouin_of_Belgium",
-    "image": "King_Baudouin_of_Belgium_(2).jpg",
-    "imageRepo": "commons",
-    "pageViews": 25075
+    "pageViews": 29986
   },
   {
     "qid": "Q55008046",
@@ -74,6 +63,17 @@
     "wikipediaSlug": "Albert_I_of_Belgium",
     "image": "Portrait_of_Albert_I_of_Belgium_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 24663
+    "pageViews": 28413
+  },
+  {
+    "qid": "Q12976",
+    "title": "Baudouin I of Belgium becomes King of the Belgians",
+    "subtitle": null,
+    "year": 1951,
+    "fact": "Baudouin was King of the Belgians from 17 July 1951 until his death in 1993.",
+    "wikipediaSlug": "Baudouin_of_Belgium",
+    "image": "King_Baudouin_of_Belgium_(2).jpg",
+    "imageRepo": "commons",
+    "pageViews": 27240
   }
 ]

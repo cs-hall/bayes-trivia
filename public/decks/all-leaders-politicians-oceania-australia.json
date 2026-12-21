@@ -8,18 +8,7 @@
     "wikipediaSlug": "Anthony_Albanese",
     "image": "Anthony_Albanese_portrait_(re-crop).jpg",
     "imageRepo": "commons",
-    "pageViews": 102328
-  },
-  {
-    "qid": "Q51330",
-    "title": "John Howard becomes prime minister of Australia",
-    "subtitle": null,
-    "year": 1996,
-    "fact": "John Winston Howard is an Australian former politician who served as the 25th prime minister of Australia from 1996 to 2007, holding office as leader of the Liberal Party of Australia.",
-    "wikipediaSlug": "John_Howard",
-    "image": "Howard_John_BANNER.jpg",
-    "imageRepo": "commons",
-    "pageViews": 31765
+    "pageViews": 87886
   },
   {
     "qid": "Q312722",
@@ -30,7 +19,18 @@
     "wikipediaSlug": "Harold_Holt",
     "image": "HaroldHolt.jpg",
     "imageRepo": "commons",
-    "pageViews": 30456
+    "pageViews": 26815
+  },
+  {
+    "qid": "Q43135",
+    "title": "Kevin Rudd becomes prime minister of Australia",
+    "subtitle": null,
+    "year": 2007,
+    "fact": "Kevin Michael Rudd is an Australian diplomat and former politician who served as the 26th prime minister of Australia from 2007 to 2010 and in 2013.",
+    "wikipediaSlug": "Kevin_Rudd",
+    "image": "Kevin_Michael_Rudd_HOM_2023_Portrait_(3x4_cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 26450
   },
   {
     "qid": "Q348577",
@@ -44,15 +44,15 @@
     "pageViews": 26327
   },
   {
-    "qid": "Q7436908",
-    "title": "Scott Morrison becomes prime minister of Australia",
+    "qid": "Q51330",
+    "title": "John Howard becomes prime minister of Australia",
     "subtitle": null,
-    "year": 2018,
-    "fact": "Scott John Morrison is an Australian former politician who served as the 30th prime minister of Australia and the leader of the Liberal Party from 2018 to 2022.",
-    "wikipediaSlug": "Scott_Morrison",
-    "image": "Scott_Morrison_portrait.jpg",
+    "year": 1996,
+    "fact": "John Winston Howard is an Australian former politician who served as the 25th prime minister of Australia from 1996 to 2007, holding office as leader of the Liberal Party of Australia.",
+    "wikipediaSlug": "John_Howard",
+    "image": "Howard_John_BANNER.jpg",
     "imageRepo": "commons",
-    "pageViews": 24716
+    "pageViews": 24819
   },
   {
     "qid": "Q41563",
@@ -66,26 +66,15 @@
     "pageViews": 23784
   },
   {
-    "qid": "Q23333",
-    "title": "Gough Whitlam becomes prime minister of Australia",
+    "qid": "Q7436908",
+    "title": "Scott Morrison becomes prime minister of Australia",
     "subtitle": null,
-    "year": 1972,
-    "fact": "Edward Gough Whitlam was the 21st prime minister of Australia, serving from December 1972 to November 1975.",
-    "wikipediaSlug": "Gough_Whitlam",
-    "image": "Gough_Whitlam_at_the_Lodge_1974.jpg",
+    "year": 2018,
+    "fact": "Scott John Morrison is an Australian former politician who served as the 30th prime minister of Australia and the leader of the Liberal Party from 2018 to 2022.",
+    "wikipediaSlug": "Scott_Morrison",
+    "image": "Scott_Morrison_portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 22500
-  },
-  {
-    "qid": "Q43135",
-    "title": "Kevin Rudd becomes prime minister of Australia",
-    "subtitle": null,
-    "year": 2007,
-    "fact": "Kevin Michael Rudd is an Australian diplomat and former politician who served as the 26th prime minister of Australia from 2007 to 2010 and in 2013.",
-    "wikipediaSlug": "Kevin_Rudd",
-    "image": "Kevin_Michael_Rudd_HOM_2023_Portrait_(3x4_cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 21647
+    "pageViews": 22719
   },
   {
     "qid": "Q927550",
@@ -110,6 +99,17 @@
     "pageViews": 18490
   },
   {
+    "qid": "Q23333",
+    "title": "Gough Whitlam becomes prime minister of Australia",
+    "subtitle": null,
+    "year": 1972,
+    "fact": "Edward Gough Whitlam was the 21st prime minister of Australia, serving from December 1972 to November 1975.",
+    "wikipediaSlug": "Gough_Whitlam",
+    "image": "Gough_Whitlam_at_the_Lodge_1974.jpg",
+    "imageRepo": "commons",
+    "pageViews": 17650
+  },
+  {
     "qid": "Q242654",
     "title": "Paul Keating becomes prime minister of Australia",
     "subtitle": null,
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Paul_Keating",
     "image": "Keating_Paul_Portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 15671
+    "pageViews": 16695
   },
   {
     "qid": "Q214438",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Robert_Menzies",
     "image": "Portrait_Menzies_1950s.jpg",
     "imageRepo": "commons",
-    "pageViews": 15447
+    "pageViews": 15979
   },
   {
     "qid": "Q356261",
@@ -140,7 +140,7 @@
     "wikipediaSlug": "William_McMahon",
     "image": "William_McMahon_1972_b&w.jpg",
     "imageRepo": "commons",
-    "pageViews": 12718
+    "pageViews": 11235
   },
   {
     "qid": "Q23375",
@@ -151,7 +151,7 @@
     "wikipediaSlug": "John_Curtin",
     "image": "JohnCurtin.jpg",
     "imageRepo": "commons",
-    "pageViews": 11807
+    "pageViews": 11212
   },
   {
     "qid": "Q315979",
@@ -162,18 +162,7 @@
     "wikipediaSlug": "Malcolm_Fraser",
     "image": "Malcolm_Fraser_1977_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 10035
-  },
-  {
-    "qid": "Q23342",
-    "title": "Edmund Barton becomes prime minister of Australia",
-    "subtitle": null,
-    "year": 1901,
-    "fact": "Sir Edmund \"Toby\" Barton was an Australian politician, barrister and jurist who served as the first prime minister of Australia from 1901 to 1903.",
-    "wikipediaSlug": "Edmund_Barton",
-    "image": "Edmund_Barton_-_Swiss_Studios_(b&w).jpg",
-    "imageRepo": "commons",
-    "pageViews": 9514
+    "pageViews": 9386
   },
   {
     "qid": "Q356411",
@@ -187,15 +176,15 @@
     "pageViews": 7125
   },
   {
-    "qid": "Q313805",
-    "title": "Alfred Deakin becomes prime minister of Australia",
+    "qid": "Q23342",
+    "title": "Edmund Barton becomes prime minister of Australia",
     "subtitle": null,
-    "year": 1903,
-    "fact": "Alfred Deakin was an Australian politician who served as the second prime minister of Australia from 1903 to 1904, 1905 to 1908, and 1909 to 1910.",
-    "wikipediaSlug": "Alfred_Deakin",
-    "image": "AlfredDeakin.jpeg",
+    "year": 1901,
+    "fact": "Sir Edmund \"Toby\" Barton was an Australian politician, barrister and jurist who served as the first prime minister of Australia from 1901 to 1903.",
+    "wikipediaSlug": "Edmund_Barton",
+    "image": "Edmund_Barton_-_Swiss_Studios_(b&w).jpg",
     "imageRepo": "commons",
-    "pageViews": 7043
+    "pageViews": 6812
   },
   {
     "qid": "Q152666",
@@ -206,18 +195,7 @@
     "wikipediaSlug": "Billy_Hughes",
     "image": "Billy_Hughes_1919.jpg",
     "imageRepo": "commons",
-    "pageViews": 6131
-  },
-  {
-    "qid": "Q23386",
-    "title": "John McEwen becomes prime minister of Australia",
-    "subtitle": null,
-    "year": 1967,
-    "fact": "Sir John McEwen was an Australian politician and farmer who served as the 18th prime minister of Australia from 1967 to 1968, in a caretaker capacity following the disappearance of prime minister Harold Holt.",
-    "wikipediaSlug": "John_McEwen",
-    "image": "John_McEwen_1957_v2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5810
+    "pageViews": 6712
   },
   {
     "qid": "Q23379",
@@ -228,7 +206,29 @@
     "wikipediaSlug": "Ben_Chifley",
     "image": "Benchifley.jpg",
     "imageRepo": "commons",
-    "pageViews": 5359
+    "pageViews": 5413
+  },
+  {
+    "qid": "Q313805",
+    "title": "Alfred Deakin becomes prime minister of Australia",
+    "subtitle": null,
+    "year": 1903,
+    "fact": "Alfred Deakin was an Australian politician who served as the second prime minister of Australia from 1903 to 1904, 1905 to 1908, and 1909 to 1910.",
+    "wikipediaSlug": "Alfred_Deakin",
+    "image": "AlfredDeakin.jpeg",
+    "imageRepo": "commons",
+    "pageViews": 5350
+  },
+  {
+    "qid": "Q23386",
+    "title": "John McEwen becomes prime minister of Australia",
+    "subtitle": null,
+    "year": 1967,
+    "fact": "Sir John McEwen was an Australian politician and farmer who served as the 18th prime minister of Australia from 1967 to 1968, in a caretaker capacity following the disappearance of prime minister Harold Holt.",
+    "wikipediaSlug": "John_McEwen",
+    "image": "John_McEwen_1957_v2.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4645
   },
   {
     "qid": "Q370966",
@@ -250,18 +250,7 @@
     "wikipediaSlug": "Andrew_Fisher",
     "image": "Andrew_Fisher_1912_(b&w).jpg",
     "imageRepo": "commons",
-    "pageViews": 3960
-  },
-  {
-    "qid": "Q459146",
-    "title": "Frank Forde becomes prime minister of Australia",
-    "subtitle": null,
-    "year": 1945,
-    "fact": "Francis Michael Forde was an Australian politician who served as the 15th prime minister of Australia from 6 to 13 July 1945, in a caretaker capacity following the death of John Curtin.",
-    "wikipediaSlug": "Frank_Forde",
-    "image": "Frank_Forde_1945.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3486
+    "pageViews": 3697
   },
   {
     "qid": "Q23347",
@@ -272,7 +261,18 @@
     "wikipediaSlug": "Chris_Watson",
     "image": "ChrisWatsonSepia_crop.jpg",
     "imageRepo": "commons",
-    "pageViews": 3377
+    "pageViews": 3297
+  },
+  {
+    "qid": "Q459146",
+    "title": "Frank Forde becomes prime minister of Australia",
+    "subtitle": null,
+    "year": 1945,
+    "fact": "Francis Michael Forde was an Australian politician who served as the 15th prime minister of Australia from 6 to 13 July 1945, in a caretaker capacity following the death of John Curtin.",
+    "wikipediaSlug": "Frank_Forde",
+    "image": "Frank_Forde_1945.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3258
   },
   {
     "qid": "Q23358",
@@ -283,7 +283,7 @@
     "wikipediaSlug": "Stanley_Bruce",
     "image": "Stanley_Bruce_1930.jpg",
     "imageRepo": "commons",
-    "pageViews": 3040
+    "pageViews": 3094
   },
   {
     "qid": "Q23369",
@@ -294,7 +294,7 @@
     "wikipediaSlug": "Arthur_Fadden",
     "image": "FaddenPEO.jpg",
     "imageRepo": "commons",
-    "pageViews": 2679
+    "pageViews": 2554
   },
   {
     "qid": "Q370926",
@@ -305,7 +305,7 @@
     "wikipediaSlug": "Earle_Page",
     "image": "Earle_Page_-_Falk_Studios_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 2612
+    "pageViews": 2503
   },
   {
     "qid": "Q23362",
@@ -316,7 +316,7 @@
     "wikipediaSlug": "James_Scullin",
     "image": "Portrait_of_James_H._Scullin_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 2554
+    "pageViews": 2496
   },
   {
     "qid": "Q356230",
@@ -327,6 +327,6 @@
     "wikipediaSlug": "Joseph_Cook",
     "image": "Joseph_Cook_-_Crown_Studios_03.jpg",
     "imageRepo": "commons",
-    "pageViews": 2030
+    "pageViews": 1959
   }
 ]

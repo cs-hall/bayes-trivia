@@ -1,5 +1,16 @@
 [
   {
+    "qid": "Q6383803",
+    "title": "Keir Starmer becomes prime minister of the United Kingdom",
+    "subtitle": null,
+    "year": 2024,
+    "fact": "Sir Keir Rodney Starmer is a British politician and lawyer who has served as Prime Minister of the United Kingdom since 2024 and as Leader of the Labour Party since 2020.",
+    "wikipediaSlug": "Keir_Starmer",
+    "image": "Prime_Minister_Keir_Starmer_Portrait_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 336493
+  },
+  {
     "qid": "Q269909",
     "title": "Andy Burnham becomes prime minister of the United Kingdom",
     "subtitle": null,
@@ -8,7 +19,7 @@
     "wikipediaSlug": "Andy_Burnham",
     "image": "Prime_Minister_Andy_Burnham_portrait_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 2765352
+    "pageViews": 314167
   },
   {
     "qid": "Q8016",
@@ -19,18 +30,7 @@
     "wikipediaSlug": "Winston_Churchill",
     "image": "Sir_Winston_Churchill_-_19086236948_(restored).jpg",
     "imageRepo": "commons",
-    "pageViews": 408300
-  },
-  {
-    "qid": "Q6383803",
-    "title": "Keir Starmer becomes prime minister of the United Kingdom",
-    "subtitle": null,
-    "year": 2024,
-    "fact": "Sir Keir Rodney Starmer is a British politician and lawyer who has served as Prime Minister of the United Kingdom since 2024 and as Leader of the Labour Party since 2020.",
-    "wikipediaSlug": "Keir_Starmer",
-    "image": "Prime_Minister_Keir_Starmer_Portrait_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 358544
+    "pageViews": 310460
   },
   {
     "qid": "Q7416",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Margaret_Thatcher",
     "image": "Margaret_Thatcher_stock_portrait_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 197373
+    "pageViews": 200306
   },
   {
     "qid": "Q20055561",
@@ -52,18 +52,7 @@
     "wikipediaSlug": "Rishi_Sunak",
     "image": "Portrait_of_Prime_Minister_Rishi_Sunak_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 172280
-  },
-  {
-    "qid": "Q9545",
-    "title": "Tony Blair becomes prime minister of the United Kingdom",
-    "subtitle": null,
-    "year": 1997,
-    "fact": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
-    "wikipediaSlug": "Tony_Blair",
-    "image": "Tony_Blair_(2010).jpg",
-    "imageRepo": "commons",
-    "pageViews": 167402
+    "pageViews": 149010
   },
   {
     "qid": "Q180589",
@@ -74,7 +63,18 @@
     "wikipediaSlug": "Boris_Johnson",
     "image": "Boris_Johnson_official_portrait_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 139510
+    "pageViews": 135650
+  },
+  {
+    "qid": "Q9545",
+    "title": "Tony Blair becomes prime minister of the United Kingdom",
+    "subtitle": null,
+    "year": 1997,
+    "fact": "Sir Anthony Charles Lynton Blair is a British politician who served as Prime Minister of the United Kingdom from 1997 to 2007 and Leader of the Labour Party from 1994 to 2007.",
+    "wikipediaSlug": "Tony_Blair",
+    "image": "Tony_Blair_(2010).jpg",
+    "imageRepo": "commons",
+    "pageViews": 126262
   },
   {
     "qid": "Q272201",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Liz_Truss",
     "image": "Official_portrait_of_Liz_Truss_(3x4_cropped_b).jpg",
     "imageRepo": "commons",
-    "pageViews": 106702
+    "pageViews": 111999
   },
   {
     "qid": "Q128956",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Harold_Wilson",
     "image": "President_Gerald_Ford_and_British_Prime_Minister_Harold_Wilson_(crop).jpg",
     "imageRepo": "commons",
-    "pageViews": 88178
+    "pageViews": 86103
   },
   {
     "qid": "Q192",
@@ -110,6 +110,17 @@
     "pageViews": 83011
   },
   {
+    "qid": "Q128995",
+    "title": "Anthony Eden becomes prime minister of the United Kingdom",
+    "subtitle": null,
+    "year": 1955,
+    "fact": "Robert Anthony Eden, 1st Earl of Avon, was a British politician and military officer who served as Prime Minister of the United Kingdom and Leader of the Conservative Party from 1955 until his resignation in 1957.",
+    "wikipediaSlug": "Anthony_Eden",
+    "image": "Anthony_Eden_(retouched).jpg",
+    "imageRepo": "commons",
+    "pageViews": 70690
+  },
+  {
     "qid": "Q10664",
     "title": "Neville Chamberlain becomes prime minister of the United Kingdom",
     "subtitle": null,
@@ -118,7 +129,7 @@
     "wikipediaSlug": "Neville_Chamberlain",
     "image": "Neville-Chamberlain.jpg",
     "imageRepo": "commons",
-    "pageViews": 77268
+    "pageViews": 70501
   },
   {
     "qid": "Q9559",
@@ -129,29 +140,7 @@
     "wikipediaSlug": "John_Major",
     "image": "John_Major_1993_(3).jpg",
     "imageRepo": "commons",
-    "pageViews": 72317
-  },
-  {
-    "qid": "Q128995",
-    "title": "Anthony Eden becomes prime minister of the United Kingdom",
-    "subtitle": null,
-    "year": 1955,
-    "fact": "Robert Anthony Eden, 1st Earl of Avon, was a British politician and military officer who served as Prime Minister of the United Kingdom and Leader of the Conservative Party from 1955 until his resignation in 1957.",
-    "wikipediaSlug": "Anthony_Eden",
-    "image": "Anthony_Eden_(retouched).jpg",
-    "imageRepo": "commons",
-    "pageViews": 71678
-  },
-  {
-    "qid": "Q10648",
-    "title": "Gordon Brown becomes prime minister of the United Kingdom",
-    "subtitle": null,
-    "year": 2007,
-    "fact": "James Gordon Brown is a British politician who served as Prime Minister of the United Kingdom and Leader of the Labour Party from 2007 to 2010.",
-    "wikipediaSlug": "Gordon_Brown",
-    "image": "Gordon_Brown_(2008).jpg",
-    "imageRepo": "commons",
-    "pageViews": 62879
+    "pageViews": 68740
   },
   {
     "qid": "Q264766",
@@ -162,7 +151,18 @@
     "wikipediaSlug": "Theresa_May",
     "image": "Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 62117
+    "pageViews": 65467
+  },
+  {
+    "qid": "Q10648",
+    "title": "Gordon Brown becomes prime minister of the United Kingdom",
+    "subtitle": null,
+    "year": 2007,
+    "fact": "James Gordon Brown is a British politician who served as Prime Minister of the United Kingdom and Leader of the Labour Party from 2007 to 2010.",
+    "wikipediaSlug": "Gordon_Brown",
+    "image": "Gordon_Brown_(2008).jpg",
+    "imageRepo": "commons",
+    "pageViews": 61923
   },
   {
     "qid": "Q129006",
@@ -173,18 +173,7 @@
     "wikipediaSlug": "Clement_Attlee",
     "image": "Person_attlee2.jpg",
     "imageRepo": "commons",
-    "pageViews": 59869
-  },
-  {
-    "qid": "Q82006",
-    "title": "Benjamin Disraeli becomes prime minister of the United Kingdom",
-    "subtitle": null,
-    "year": 1868,
-    "fact": "Benjamin Disraeli, 1st Earl of Beaconsfield, was a British statesman, Conservative politician and writer who twice served as Prime Minister of the United Kingdom.",
-    "wikipediaSlug": "Benjamin_Disraeli",
-    "image": "Benjamin_Disraeli,_Earl_of_Beaconsfield_(3x4_cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 54412
+    "pageViews": 55091
   },
   {
     "qid": "Q128967",
@@ -195,7 +184,7 @@
     "wikipediaSlug": "Edward_Heath",
     "image": "Edward_Heath_4_Allan_Warren.jpg",
     "imageRepo": "commons",
-    "pageViews": 52152
+    "pageViews": 51838
   },
   {
     "qid": "Q128985",
@@ -206,7 +195,18 @@
     "wikipediaSlug": "Harold_Macmillan",
     "image": "Harold_Macmillan.jpg",
     "imageRepo": "commons",
-    "pageViews": 50408
+    "pageViews": 51716
+  },
+  {
+    "qid": "Q82006",
+    "title": "Benjamin Disraeli becomes prime minister of the United Kingdom",
+    "subtitle": null,
+    "year": 1868,
+    "fact": "Benjamin Disraeli, 1st Earl of Beaconsfield, was a British statesman, Conservative politician and writer who twice served as Prime Minister of the United Kingdom.",
+    "wikipediaSlug": "Benjamin_Disraeli",
+    "image": "Benjamin_Disraeli,_Earl_of_Beaconsfield_(3x4_cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 51476
   },
   {
     "qid": "Q134982",
@@ -217,7 +217,7 @@
     "wikipediaSlug": "David_Lloyd_George",
     "image": "David_Lloyd_George.jpg",
     "imageRepo": "commons",
-    "pageViews": 44594
+    "pageViews": 43464
   },
   {
     "qid": "Q9576",
@@ -228,7 +228,7 @@
     "wikipediaSlug": "James_Callaghan",
     "image": "James_Callaghan_(1975).jpg",
     "imageRepo": "commons",
-    "pageViews": 43745
+    "pageViews": 42029
   },
   {
     "qid": "Q128902",
@@ -239,18 +239,7 @@
     "wikipediaSlug": "William_Pitt_the_Younger",
     "image": "OlderPittThe_Younger.jpg",
     "imageRepo": "commons",
-    "pageViews": 38817
-  },
-  {
-    "qid": "Q166714",
-    "title": "H. H. Asquith becomes prime minister of the United Kingdom",
-    "subtitle": null,
-    "year": 1908,
-    "fact": "Herbert Henry Asquith, 1st Earl of Oxford and Asquith was a British statesman who was Prime Minister of the United Kingdom from 1908 to 1916.",
-    "wikipediaSlug": "H._H._Asquith",
-    "image": "Herbert_Henry_Asquith.jpg",
-    "imageRepo": "commons",
-    "pageViews": 34376
+    "pageViews": 34907
   },
   {
     "qid": "Q160852",
@@ -261,7 +250,18 @@
     "wikipediaSlug": "William_Ewart_Gladstone",
     "image": "William_Ewart_Gladstone,_1892_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 31246
+    "pageViews": 33492
+  },
+  {
+    "qid": "Q166714",
+    "title": "H. H. Asquith becomes prime minister of the United Kingdom",
+    "subtitle": null,
+    "year": 1908,
+    "fact": "Herbert Henry Asquith, 1st Earl of Oxford and Asquith was a British statesman who was Prime Minister of the United Kingdom from 1908 to 1916.",
+    "wikipediaSlug": "H._H._Asquith",
+    "image": "Herbert_Henry_Asquith.jpg",
+    "imageRepo": "commons",
+    "pageViews": 33103
   },
   {
     "qid": "Q128976",
@@ -272,18 +272,7 @@
     "wikipediaSlug": "Alec_Douglas-Home",
     "image": "Alec_Douglas-Home_(c1963).jpg",
     "imageRepo": "commons",
-    "pageViews": 30462
-  },
-  {
-    "qid": "Q181875",
-    "title": "Robert Peel becomes prime minister of the United Kingdom",
-    "subtitle": null,
-    "year": 1834,
-    "fact": "Sir Robert Peel, 2nd Baronet, was a British Conservative statesman who twice was Prime Minister of the United Kingdom, and simultaneously was Chancellor of the Exchequer (1834–1835).",
-    "wikipediaSlug": "Robert_Peel",
-    "image": "Sir_Robert_Peel,_2nd_Bt_by_Henry_William_Pickersgill-detail.jpg",
-    "imageRepo": "commons",
-    "pageViews": 29113
+    "pageViews": 31092
   },
   {
     "qid": "Q166635",
@@ -294,18 +283,18 @@
     "wikipediaSlug": "Stanley_Baldwin",
     "image": "Stanley_Baldwin_1932.jpg",
     "imageRepo": "commons",
-    "pageViews": 28997
+    "pageViews": 27617
   },
   {
-    "qid": "Q19008",
-    "title": "Arthur Balfour becomes prime minister of the United Kingdom",
+    "qid": "Q181875",
+    "title": "Robert Peel becomes prime minister of the United Kingdom",
     "subtitle": null,
-    "year": 1902,
-    "fact": "Arthur James Balfour, 1st Earl of Balfour, was a British statesman and Conservative politician who served as Prime Minister of the United Kingdom from 1902 to 1905.",
-    "wikipediaSlug": "Arthur_Balfour",
-    "image": "A.J._Balfour_LCCN2014682753_(cropped).jpg",
+    "year": 1834,
+    "fact": "Sir Robert Peel, 2nd Baronet, was a British Conservative statesman who twice was Prime Minister of the United Kingdom, and simultaneously was Chancellor of the Exchequer (1834–1835).",
+    "wikipediaSlug": "Robert_Peel",
+    "image": "Sir_Robert_Peel,_2nd_Bt_by_Henry_William_Pickersgill-detail.jpg",
     "imageRepo": "commons",
-    "pageViews": 24200
+    "pageViews": 27210
   },
   {
     "qid": "Q104190",
@@ -316,7 +305,7 @@
     "wikipediaSlug": "Robert_Walpole",
     "image": "Robert-Walpole-1st-Earl-of-Orford.jpg",
     "imageRepo": "commons",
-    "pageViews": 24096
+    "pageViews": 25851
   },
   {
     "qid": "Q166646",
@@ -327,7 +316,18 @@
     "wikipediaSlug": "Ramsay_MacDonald",
     "image": "J._Ramsay_MacDonald_LCCN2014715885_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 22374
+    "pageViews": 23435
+  },
+  {
+    "qid": "Q19008",
+    "title": "Arthur Balfour becomes prime minister of the United Kingdom",
+    "subtitle": null,
+    "year": 1902,
+    "fact": "Arthur James Balfour, 1st Earl of Balfour, was a British statesman and Conservative politician who served as Prime Minister of the United Kingdom from 1902 to 1905.",
+    "wikipediaSlug": "Arthur_Balfour",
+    "image": "A.J._Balfour_LCCN2014682753_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 20722
   },
   {
     "qid": "Q294662",
@@ -338,7 +338,7 @@
     "wikipediaSlug": "Charles_Grey,_2nd_Earl_Grey",
     "image": "Grey2.jpg",
     "imageRepo": "commons",
-    "pageViews": 19519
+    "pageViews": 16458
   },
   {
     "qid": "Q208663",
@@ -349,18 +349,7 @@
     "wikipediaSlug": "William_Pitt,_1st_Earl_of_Chatham",
     "image": "William_Pitt,_1st_Earl_of_Chatham_by_William_Hoare.jpg",
     "imageRepo": "commons",
-    "pageViews": 16742
-  },
-  {
-    "qid": "Q166663",
-    "title": "Bonar Law becomes prime minister of the United Kingdom",
-    "subtitle": null,
-    "year": 1922,
-    "fact": "Andrew Bonar Law was a British statesman and politician who was Prime Minister of the United Kingdom from October 1922 to May 1923.",
-    "wikipediaSlug": "Bonar_Law",
-    "image": "Bonar_Law_1923_portrait_by_Walter_Stoneman_(3x4_cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 15198
+    "pageViews": 15302
   },
   {
     "qid": "Q233992",
@@ -371,7 +360,18 @@
     "wikipediaSlug": "Spencer_Perceval",
     "image": "Spencer_Perceval_by_George_Francis_Joseph.jpg",
     "imageRepo": "commons",
-    "pageViews": 12639
+    "pageViews": 14324
+  },
+  {
+    "qid": "Q166663",
+    "title": "Bonar Law becomes prime minister of the United Kingdom",
+    "subtitle": null,
+    "year": 1922,
+    "fact": "Andrew Bonar Law was a British statesman and politician who was Prime Minister of the United Kingdom from October 1922 to May 1923.",
+    "wikipediaSlug": "Bonar_Law",
+    "image": "Bonar_Law_1923_portrait_by_Walter_Stoneman_(3x4_cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 14312
   },
   {
     "qid": "Q157259",
@@ -382,7 +382,7 @@
     "wikipediaSlug": "John_Russell,_1st_Earl_Russell",
     "image": "John-Russell-1st-Earl-Russell_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 11272
+    "pageViews": 10982
   },
   {
     "qid": "Q219731",
@@ -393,7 +393,7 @@
     "wikipediaSlug": "George_Canning",
     "image": "George_Canning,_Prime_Minister_of_The_United_Kingdom.jpg",
     "imageRepo": "commons",
-    "pageViews": 8744
+    "pageViews": 9078
   },
   {
     "qid": "Q106618",
@@ -404,7 +404,7 @@
     "wikipediaSlug": "Henry_Campbell-Bannerman",
     "image": "Sir-Henry-Campbell-Bannerman.jpg",
     "imageRepo": "commons",
-    "pageViews": 8278
+    "pageViews": 8592
   },
   {
     "qid": "Q294651",
@@ -415,7 +415,7 @@
     "wikipediaSlug": "John_Stuart,_3rd_Earl_of_Bute",
     "image": "John_Stuart,_3rd_Earl_of_Bute,_by_Joshua_Reynolds.jpg",
     "imageRepo": "commons",
-    "pageViews": 7142
+    "pageViews": 6291
   },
   {
     "qid": "Q244616",
@@ -426,7 +426,7 @@
     "wikipediaSlug": "George_Grenville",
     "image": "George_Grenville_(1712–1770)_by_William_Hoare_(1707-1792).jpg",
     "imageRepo": "commons",
-    "pageViews": 4823
+    "pageViews": 4829
   },
   {
     "qid": "Q244766",
@@ -437,6 +437,6 @@
     "wikipediaSlug": "Henry_Pelham",
     "image": "Henry_Pelham_by_William_Hoare.jpg",
     "imageRepo": "commons",
-    "pageViews": 4545
+    "pageViews": 4602
   }
 ]

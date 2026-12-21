@@ -1,36 +1,14 @@
 [
   {
-    "qid": "Q19909",
-    "title": "‘France Musique’ launches",
-    "subtitle": "Radio station",
-    "year": 1954,
-    "fact": "France Musique is a French national public radio channel owned and operated by Radio France.",
-    "wikipediaSlug": "France_Musique",
-    "image": "France_Musique_logo_2021.svg",
+    "qid": "Q11148",
+    "title": "‘The Guardian’ launches",
+    "subtitle": "Newspaper",
+    "year": 1821,
+    "fact": "The Guardian is a British daily newspaper.",
+    "wikipediaSlug": "The_Guardian",
+    "image": "The_Guardian_2018.svg",
     "imageRepo": "commons",
-    "pageViews": 1019730
-  },
-  {
-    "qid": "Q186068",
-    "title": "‘Fox News’ launches",
-    "subtitle": "TV channel",
-    "year": 1996,
-    "fact": "The Fox News Channel (FNC), often referred to as Fox News, is an American multinational conservative news and political commentary television channel and website based in New York City.",
-    "wikipediaSlug": "Fox_News",
-    "image": "Fox_News_Channel_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 139686
-  },
-  {
-    "qid": "Q122864421",
-    "title": "‘Fresh and Fit Podcast’ starts",
-    "subtitle": "Men's-right podcast",
-    "year": 2020,
-    "fact": "The Fresh and Fit Podcast is a show hosted by Sudanese American blogger Amrou Fudl, known online by the pseudonym Myron Gaines, and Barbadian American Walter Weekes, who goes by the moniker \"FreshPrinceCEO\".",
-    "wikipediaSlug": "Fresh_and_Fit_Podcast",
-    "image": "Fresh_&_Fit_logo.jpg",
-    "imageRepo": "commons",
-    "pageViews": 133923
+    "pageViews": 115587
   },
   {
     "qid": "Q48340",
@@ -41,18 +19,7 @@
     "wikipediaSlug": "CNN",
     "image": "CNN_Logo_(2014).svg",
     "imageRepo": "commons",
-    "pageViews": 133098
-  },
-  {
-    "qid": "Q11148",
-    "title": "‘The Guardian’ launches",
-    "subtitle": "Newspaper",
-    "year": 1821,
-    "fact": "The Guardian is a British daily newspaper.",
-    "wikipediaSlug": "The_Guardian",
-    "image": "The_Guardian_2018.svg",
-    "imageRepo": "commons",
-    "pageViews": 132174
+    "pageViews": 99929
   },
   {
     "qid": "Q154958",
@@ -63,18 +30,7 @@
     "wikipediaSlug": "Nickelodeon",
     "image": "Nickelodeon_2023_logo_(outline).svg",
     "imageRepo": "commons",
-    "pageViews": 104191
-  },
-  {
-    "qid": "Q310172",
-    "title": "‘Al Arabiya’ launches",
-    "subtitle": "TV channel",
-    "year": 2003,
-    "fact": "Al Arabiya is a Saudi Arabian state-owned international Arabic-language television news channel.",
-    "wikipediaSlug": "Al_Arabiya",
-    "image": "Al_Arabiya_-Logo_(1).png",
-    "imageRepo": "commons",
-    "pageViews": 98508
+    "pageViews": 94268
   },
   {
     "qid": "Q708290",
@@ -85,18 +41,7 @@
     "wikipediaSlug": "Cartoon_Network",
     "image": "Cartoon_Network_2010_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 97260
-  },
-  {
-    "qid": "Q1160945",
-    "title": "‘BBC News’ launches",
-    "subtitle": "Newspaper",
-    "year": 1922,
-    "fact": "BBC News is an operational business division of the British Broadcasting Corporation (BBC) responsible for the gathering and broadcasting of news and current affairs in the UK and around the world.",
-    "wikipediaSlug": "BBC_News",
-    "image": "BBC_News_2022_(Alt).svg",
-    "imageRepo": "commons",
-    "pageViews": 88864
+    "pageViews": 84793
   },
   {
     "qid": "Q210534",
@@ -107,7 +52,7 @@
     "wikipediaSlug": "Daily_Mail",
     "image": "Daily_Mail_10_July_2021.png",
     "imageRepo": "enwiki",
-    "pageViews": 87576
+    "pageViews": 79377
   },
   {
     "qid": "Q501070",
@@ -118,18 +63,18 @@
     "wikipediaSlug": "Channel_4",
     "image": "Channel_4_(On_Demand)_2023.svg",
     "imageRepo": "enwiki",
-    "pageViews": 81304
+    "pageViews": 76200
   },
   {
-    "qid": "Q166180",
-    "title": "‘France 24’ launches",
+    "qid": "Q186068",
+    "title": "‘Fox News’ launches",
     "subtitle": "TV channel",
-    "year": 2006,
-    "fact": "France 24 is a French state-owned publicly funded international news television network based in Paris.",
-    "wikipediaSlug": "France_24",
-    "image": "France_24_logo_(2013).svg",
+    "year": 1996,
+    "fact": "The Fox News Channel (FNC), often referred to as Fox News, is an American multinational conservative news and political commentary television channel and website based in New York City.",
+    "wikipediaSlug": "Fox_News",
+    "image": "Fox_News_Channel_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 80994
+    "pageViews": 75331
   },
   {
     "qid": "Q23633",
@@ -140,7 +85,7 @@
     "wikipediaSlug": "HBO",
     "image": "HBO_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 80348
+    "pageViews": 69502
   },
   {
     "qid": "Q166032",
@@ -151,18 +96,18 @@
     "wikipediaSlug": "The_Washington_Post",
     "image": "The-Washington-Post-10-June-2020.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 72025
+    "pageViews": 58984
   },
   {
-    "qid": "Q824451",
-    "title": "‘Boston Globe’ launches",
+    "qid": "Q1160945",
+    "title": "‘BBC News’ launches",
     "subtitle": "Newspaper",
-    "year": 1872,
-    "fact": "The Boston Globe, also known locally as the Globe, is an American daily newspaper founded and based in Boston, Massachusetts.",
-    "wikipediaSlug": "The_Boston_Globe",
-    "image": "The_Boston_Globe,_April_18,_2011.jpeg",
-    "imageRepo": "enwiki",
-    "pageViews": 71755
+    "year": 1922,
+    "fact": "BBC News is an operational business division of the British Broadcasting Corporation (BBC) responsible for the gathering and broadcasting of news and current affairs in the UK and around the world.",
+    "wikipediaSlug": "BBC_News",
+    "image": "BBC_News_2022_(Alt).svg",
+    "imageRepo": "commons",
+    "pageViews": 55705
   },
   {
     "qid": "Q46807",
@@ -173,51 +118,18 @@
     "wikipediaSlug": "The_Times_of_India",
     "image": "The_Times_of_India_cover_03-22-10.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 57161
+    "pageViews": 54337
   },
   {
-    "qid": "Q178837",
-    "title": "‘Disney Channel’ launches",
+    "qid": "Q166180",
+    "title": "‘France 24’ launches",
     "subtitle": "TV channel",
-    "year": 1983,
-    "fact": "Disney Channel is an American pay television channel that serves as the flagship property of Disney Branded Television, a unit of the Disney Entertainment business segment of the Walt Disney Company.",
-    "wikipediaSlug": "Disney_Channel",
-    "image": "DisneyChannelHQ.JPG",
+    "year": 2006,
+    "fact": "France 24 is a French state-owned publicly funded international news television network based in Paris.",
+    "wikipediaSlug": "France_24",
+    "image": "France_24_logo_(2013).svg",
     "imageRepo": "commons",
-    "pageViews": 55602
-  },
-  {
-    "qid": "Q192621",
-    "title": "‘The Daily Telegraph’ launches",
-    "subtitle": "Newspaper",
-    "year": 1855,
-    "fact": "The Daily Telegraph, known online and elsewhere as The Telegraph, is a British daily broadsheet conservative newspaper published in London by Telegraph Media Group and distributed in the United Kingdom and internationally.",
-    "wikipediaSlug": "The_Daily_Telegraph",
-    "image": "The_Daily_Telegraph_(British_newspaper)_front_page.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 50672
-  },
-  {
-    "qid": "Q50008",
-    "title": "‘The Times’ launches",
-    "subtitle": "Newspaper",
-    "year": 1785,
-    "fact": "The Times is a British daily national newspaper based in London.",
-    "wikipediaSlug": "The_Times",
-    "image": "Thetimespapercover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 47647
-  },
-  {
-    "qid": "Q211374",
-    "title": "‘New York Post’ launches",
-    "subtitle": "Newspaper",
-    "year": 1801,
-    "fact": "The New York Post (NY Post), founded as the New York Evening Post (originally New-York Evening Post), is an American conservative daily tabloid newspaper published in New York City.",
-    "wikipediaSlug": "New_York_Post",
-    "image": "New_York_Post_Cover.webp",
-    "imageRepo": "enwiki",
-    "pageViews": 44794
+    "pageViews": 47734
   },
   {
     "qid": "Q8478",
@@ -228,18 +140,73 @@
     "wikipediaSlug": "Euronews",
     "image": "Euronews_Logo_2025.svg",
     "imageRepo": "commons",
-    "pageViews": 44791
+    "pageViews": 46990
   },
   {
-    "qid": "Q2877626",
-    "title": "‘NBC News’ launches",
+    "qid": "Q178837",
+    "title": "‘Disney Channel’ launches",
     "subtitle": "TV channel",
-    "year": 1940,
-    "fact": "NBC News is the news division of the American broadcast television network NBC.",
-    "wikipediaSlug": "NBC_News",
-    "image": "NBC_News_(2023).svg",
+    "year": 1983,
+    "fact": "Disney Channel is an American pay television channel that serves as the flagship property of Disney Branded Television, a unit of the Disney Entertainment business segment of the Walt Disney Company.",
+    "wikipediaSlug": "Disney_Channel",
+    "image": "DisneyChannelHQ.JPG",
     "imageRepo": "commons",
-    "pageViews": 32463
+    "pageViews": 46848
+  },
+  {
+    "qid": "Q50008",
+    "title": "‘The Times’ launches",
+    "subtitle": "Newspaper",
+    "year": 1785,
+    "fact": "The Times is a British daily national newspaper based in London.",
+    "wikipediaSlug": "The_Times",
+    "image": "Thetimespapercover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 44123
+  },
+  {
+    "qid": "Q192621",
+    "title": "‘The Daily Telegraph’ launches",
+    "subtitle": "Newspaper",
+    "year": 1855,
+    "fact": "The Daily Telegraph, known online and elsewhere as The Telegraph, is a British daily broadsheet conservative newspaper published in London by Telegraph Media Group and distributed in the United Kingdom and internationally.",
+    "wikipediaSlug": "The_Daily_Telegraph",
+    "image": "The_Daily_Telegraph_(British_newspaper)_front_page.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 43607
+  },
+  {
+    "qid": "Q310172",
+    "title": "‘Al Arabiya’ launches",
+    "subtitle": "TV channel",
+    "year": 2003,
+    "fact": "Al Arabiya is a Saudi Arabian state-owned international Arabic-language television news channel.",
+    "wikipediaSlug": "Al_Arabiya",
+    "image": "Al_Arabiya_-Logo_(1).png",
+    "imageRepo": "commons",
+    "pageViews": 42757
+  },
+  {
+    "qid": "Q211374",
+    "title": "‘New York Post’ launches",
+    "subtitle": "Newspaper",
+    "year": 1801,
+    "fact": "The New York Post (NY Post), founded as the New York Evening Post (originally New-York Evening Post), is an American conservative daily tabloid newspaper published in New York City.",
+    "wikipediaSlug": "New_York_Post",
+    "image": "New_York_Post_Cover.webp",
+    "imageRepo": "enwiki",
+    "pageViews": 38332
+  },
+  {
+    "qid": "Q122864421",
+    "title": "‘Fresh and Fit Podcast’ starts",
+    "subtitle": "Men's-right podcast",
+    "year": 2020,
+    "fact": "The Fresh and Fit Podcast is a show hosted by Sudanese American blogger Amrou Fudl, known online by the pseudonym Myron Gaines, and Barbadian American Walter Weekes, who goes by the moniker \"FreshPrinceCEO\".",
+    "wikipediaSlug": "Fresh_and_Fit_Podcast",
+    "image": "Fresh_&_Fit_logo.jpg",
+    "imageRepo": "commons",
+    "pageViews": 37456
   },
   {
     "qid": "Q188515",
@@ -261,95 +228,18 @@
     "wikipediaSlug": "Comedy_Central",
     "image": "Comedy_Central_2018.svg",
     "imageRepo": "commons",
-    "pageViews": 31482
+    "pageViews": 29060
   },
   {
-    "qid": "Q23589",
-    "title": "‘Showtime’ launches",
+    "qid": "Q2877626",
+    "title": "‘NBC News’ launches",
     "subtitle": "TV channel",
-    "year": 1976,
-    "fact": "Showtime is an American premium television network and the flagship property of Showtime Networks, a sub-division of the Paramount Media Networks division of Paramount Skydance Corporation.",
-    "wikipediaSlug": "Showtime_(TV_network)",
-    "image": "Showtime.svg",
+    "year": 1940,
+    "fact": "NBC News is the news division of the American broadcast television network NBC.",
+    "wikipediaSlug": "NBC_News",
+    "image": "NBC_News_(2023).svg",
     "imageRepo": "commons",
-    "pageViews": 28314
-  },
-  {
-    "qid": "Q216393",
-    "title": "‘Haaretz’ launches",
-    "subtitle": "Newspaper",
-    "year": 1919,
-    "fact": "Haaretz is an Israeli daily newspaper.",
-    "wikipediaSlug": "Haaretz",
-    "image": "HADASHOT_HAARETZ_(NATIONAL_NEWS)_DAILY_OF_THE_EARLY_20S.jpg",
-    "imageRepo": "commons",
-    "pageViews": 27793
-  },
-  {
-    "qid": "Q30323986",
-    "title": "‘The Joe Rogan Experience’ starts",
-    "subtitle": "Podcast",
-    "year": 2009,
-    "fact": "The Joe Rogan Experience is a podcast hosted by American comedian, presenter, and UFC color commentator Joe Rogan.",
-    "wikipediaSlug": "The_Joe_Rogan_Experience",
-    "image": "The_Joe_Rogan_Experience_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 27591
-  },
-  {
-    "qid": "Q1858139",
-    "title": "‘Disney XD’ launches",
-    "subtitle": "TV channel",
-    "year": 2009,
-    "fact": "Disney XD is an American pay television channel owned by the Disney Branded Television and Disney Entertainment units of The Walt Disney Company.",
-    "wikipediaSlug": "Disney_XD",
-    "image": "2015_Disney_XD_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 27440
-  },
-  {
-    "qid": "Q287171",
-    "title": "‘ABC News’ launches",
-    "subtitle": "TV channel",
-    "year": 1945,
-    "fact": "ABC News is the news division of the American television network ABC.",
-    "wikipediaSlug": "ABC_News_(United_States)",
-    "image": "ABC_News_logo_2021.svg",
-    "imageRepo": "commons",
-    "pageViews": 26922
-  },
-  {
-    "qid": "Q651228",
-    "title": "‘FX’ launches",
-    "subtitle": "TV channel",
-    "year": 1994,
-    "fact": "FX is an American pay television channel owned by FX Networks, a division of the Disney Entertainment business segment of the Walt Disney Company.",
-    "wikipediaSlug": "FX_(TV_channel)",
-    "image": "FX_International_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 25325
-  },
-  {
-    "qid": "Q936111",
-    "title": "‘CBeebies’ launches",
-    "subtitle": "TV channel",
-    "year": 2002,
-    "fact": "CBeebies is a British free-to-air public broadcast children's television channel owned and operated by the BBC.",
-    "wikipediaSlug": "CBeebies",
-    "image": "CBeebies_logo_with_outline.svg",
-    "imageRepo": "commons",
-    "pageViews": 24524
-  },
-  {
-    "qid": "Q7098695",
-    "title": "‘Grand Ole Opry’ starts",
-    "subtitle": null,
-    "year": 1925,
-    "fact": "The Grand Ole Opry is a regular live country-music radio broadcast originating from Nashville, Tennessee, on WSM, held between two and five nights per week, depending on the time of year.",
-    "wikipediaSlug": "Grand_Ole_Opry",
-    "image": "Grand_Ole_Opry_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 24106
+    "pageViews": 27552
   },
   {
     "qid": "Q110573472",
@@ -360,29 +250,73 @@
     "wikipediaSlug": "Kill_Tony",
     "image": "Kill_Tony_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 23685
+    "pageViews": 27207
   },
   {
-    "qid": "Q190534",
-    "title": "‘News of the World’ launches",
-    "subtitle": "Newspaper",
-    "year": 1843,
-    "fact": "The News of the World was a weekly national \"red top\" tabloid newspaper published every Sunday in the United Kingdom from 1843 to 2011.",
-    "wikipediaSlug": "News_of_the_World",
-    "image": "News_of_the_World_Logo_2009.svg",
+    "qid": "Q23589",
+    "title": "‘Showtime’ launches",
+    "subtitle": "TV channel",
+    "year": 1976,
+    "fact": "Showtime is an American premium television network and the flagship property of Showtime Networks, a sub-division of the Paramount Media Networks division of Paramount Skydance Corporation.",
+    "wikipediaSlug": "Showtime_(TV_network)",
+    "image": "Showtime.svg",
     "imageRepo": "commons",
-    "pageViews": 23663
+    "pageViews": 25773
   },
   {
-    "qid": "Q61503",
-    "title": "‘The Hollywood Reporter’ launches",
-    "subtitle": "Newspaper",
-    "year": 1930,
-    "fact": "The Hollywood Reporter (THR) is an American digital and print magazine which focuses on the film, television, theatre, and entertainment industries.",
-    "wikipediaSlug": "The_Hollywood_Reporter",
-    "image": "19_May_2021_The_Hollywood_Reporter_Cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 22428
+    "qid": "Q287171",
+    "title": "‘ABC News’ launches",
+    "subtitle": "TV channel",
+    "year": 1945,
+    "fact": "ABC News is the news division of the American television network ABC.",
+    "wikipediaSlug": "ABC_News_(United_States)",
+    "image": "ABC_News_logo_2021.svg",
+    "imageRepo": "commons",
+    "pageViews": 24226
+  },
+  {
+    "qid": "Q1858139",
+    "title": "‘Disney XD’ launches",
+    "subtitle": "TV channel",
+    "year": 2009,
+    "fact": "Disney XD is an American pay television channel owned by the Disney Branded Television and Disney Entertainment units of The Walt Disney Company.",
+    "wikipediaSlug": "Disney_XD",
+    "image": "2015_Disney_XD_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 24016
+  },
+  {
+    "qid": "Q7098695",
+    "title": "‘Grand Ole Opry’ starts",
+    "subtitle": null,
+    "year": 1925,
+    "fact": "The Grand Ole Opry is a regular live country-music radio broadcast originating from Nashville, Tennessee, on WSM, held between two and five nights per week, depending on the time of year.",
+    "wikipediaSlug": "Grand_Ole_Opry",
+    "image": "Grand_Ole_Opry_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 23791
+  },
+  {
+    "qid": "Q936111",
+    "title": "‘CBeebies’ launches",
+    "subtitle": "TV channel",
+    "year": 2002,
+    "fact": "CBeebies is a British free-to-air public broadcast children's television channel owned and operated by the BBC.",
+    "wikipediaSlug": "CBeebies",
+    "image": "CBeebies_logo_with_outline.svg",
+    "imageRepo": "commons",
+    "pageViews": 23633
+  },
+  {
+    "qid": "Q651228",
+    "title": "‘FX’ launches",
+    "subtitle": "TV channel",
+    "year": 1994,
+    "fact": "FX is an American pay television channel owned by FX Networks, a division of the Disney Entertainment business segment of the Walt Disney Company.",
+    "wikipediaSlug": "FX_(TV_channel)",
+    "image": "FX_International_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 23412
   },
   {
     "qid": "Q294660",
@@ -393,40 +327,18 @@
     "wikipediaSlug": "AMC_(TV_channel)",
     "image": "AMC_logo_2019.svg",
     "imageRepo": "commons",
-    "pageViews": 21746
+    "pageViews": 21627
   },
   {
-    "qid": "Q688333",
-    "title": "‘TNT’ launches",
-    "subtitle": "TV channel",
-    "year": 1988,
-    "fact": "TNT is an American basic cable television channel owned by the Global Linear Networks unit of Warner Bros.",
-    "wikipediaSlug": "TNT_(American_TV_network)",
-    "image": "TNT_(TV_Channel).svg",
-    "imageRepo": "commons",
-    "pageViews": 21530
-  },
-  {
-    "qid": "Q26963078",
-    "title": "‘Chapo Trap House’ starts",
-    "subtitle": "American satirical podcast about politics, media & culture",
-    "year": 2016,
-    "fact": "Chapo Trap House is an American socialist political comedy podcast launched in March 2016 and hosted by Will Menaker, Felix Biederman, Matt Christman, and Amber A'Lee Frost.",
-    "wikipediaSlug": "Chapo_Trap_House",
-    "image": "DEA_Patch_-_Cocaine_Intelligence_Unit.png",
-    "imageRepo": "commons",
-    "pageViews": 20787
-  },
-  {
-    "qid": "Q48989",
-    "title": "‘ZDF’ launches",
-    "subtitle": "TV channel",
-    "year": 1963,
-    "fact": "ZDF, short for Zweites Deutsches Fernsehen, is a German public-service television broadcaster based in Mainz, Rhineland-Palatinate.",
-    "wikipediaSlug": "ZDF",
-    "image": "ZDF_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 20368
+    "qid": "Q61503",
+    "title": "‘The Hollywood Reporter’ launches",
+    "subtitle": "Newspaper",
+    "year": 1930,
+    "fact": "The Hollywood Reporter (THR) is an American digital and print magazine which focuses on the film, television, theatre, and entertainment industries.",
+    "wikipediaSlug": "The_Hollywood_Reporter",
+    "image": "19_May_2021_The_Hollywood_Reporter_Cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 21371
   },
   {
     "qid": "Q248713",
@@ -437,7 +349,18 @@
     "wikipediaSlug": "USA_Network",
     "image": "USA_Network_2020.svg",
     "imageRepo": "commons",
-    "pageViews": 19938
+    "pageViews": 21285
+  },
+  {
+    "qid": "Q30323986",
+    "title": "‘The Joe Rogan Experience’ starts",
+    "subtitle": "Podcast",
+    "year": 2009,
+    "fact": "The Joe Rogan Experience is a podcast hosted by American comedian, presenter, and UFC color commentator Joe Rogan.",
+    "wikipediaSlug": "The_Joe_Rogan_Experience",
+    "image": "The_Joe_Rogan_Experience_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 20363
   },
   {
     "qid": "Q926175",
@@ -448,29 +371,29 @@
     "wikipediaSlug": "The_Hindu",
     "image": "NewsPaperTheHindu.png",
     "imageRepo": "enwiki",
-    "pageViews": 19662
+    "pageViews": 19926
   },
   {
-    "qid": "Q203078",
-    "title": "‘VH1 USA’ launches",
-    "subtitle": "TV channel",
-    "year": 1985,
-    "fact": "VH1 is an American basic cable television network launched on January 1, 1985, and is currently owned by Paramount Skydance through its network division's MTV Entertainment Group unit, based in New York City.",
-    "wikipediaSlug": "VH1",
-    "image": "VH1_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 19626
-  },
-  {
-    "qid": "Q7739683",
-    "title": "‘The Hill’ launches",
+    "qid": "Q216393",
+    "title": "‘Haaretz’ launches",
     "subtitle": "Newspaper",
-    "year": 1994,
-    "fact": "The Hill, formed in 1994, is an American newspaper and digital media company based in Washington, D.C.",
-    "wikipediaSlug": "The_Hill_(newspaper)",
-    "image": "The_Hill_(2020-01-15).svg",
+    "year": 1919,
+    "fact": "Haaretz is an Israeli daily newspaper.",
+    "wikipediaSlug": "Haaretz",
+    "image": "HADASHOT_HAARETZ_(NATIONAL_NEWS)_DAILY_OF_THE_EARLY_20S.jpg",
     "imageRepo": "commons",
-    "pageViews": 19453
+    "pageViews": 19905
+  },
+  {
+    "qid": "Q26963078",
+    "title": "‘Chapo Trap House’ starts",
+    "subtitle": "American satirical podcast about politics, media & culture",
+    "year": 2016,
+    "fact": "Chapo Trap House is an American socialist political comedy podcast launched in March 2016 and hosted by Will Menaker, Felix Biederman, Matt Christman, and Amber A'Lee Frost.",
+    "wikipediaSlug": "Chapo_Trap_House",
+    "image": "DEA_Patch_-_Cocaine_Intelligence_Unit.png",
+    "imageRepo": "commons",
+    "pageViews": 19822
   },
   {
     "qid": "Q1145764",
@@ -481,18 +404,18 @@
     "wikipediaSlug": "Guiding_Light",
     "image": "Guiding_Light_final_logo.jpg",
     "imageRepo": "commons",
-    "pageViews": 18888
+    "pageViews": 19440
   },
   {
-    "qid": "Q157906",
-    "title": "‘Boomerang’ launches",
+    "qid": "Q203078",
+    "title": "‘VH1 USA’ launches",
     "subtitle": "TV channel",
-    "year": 1992,
-    "fact": "Boomerang is an American cable television network owned by the Global Linear Networks division of Warner Bros.",
-    "wikipediaSlug": "Boomerang_(TV_network)",
-    "image": "Boomerang_2014_logo.svg",
+    "year": 1985,
+    "fact": "VH1 is an American basic cable television network launched on January 1, 1985, and is currently owned by Paramount Skydance through its network division's MTV Entertainment Group unit, based in New York City.",
+    "wikipediaSlug": "VH1",
+    "image": "VH1_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 18535
+    "pageViews": 19382
   },
   {
     "qid": "Q749719",
@@ -506,59 +429,48 @@
     "pageViews": 18015
   },
   {
-    "qid": "Q912429",
-    "title": "‘Press TV’ launches",
+    "qid": "Q48989",
+    "title": "‘ZDF’ launches",
     "subtitle": "TV channel",
-    "year": 2007,
-    "fact": "PressED TV is an Iranian state-owned news media organisation, owned by Islamic Republic of Iran Broadcasting (IRIB), that broadcasts in the English and French languages.",
-    "wikipediaSlug": "Press_TV",
-    "image": "Press_TV_logo.svg",
+    "year": 1963,
+    "fact": "ZDF, short for Zweites Deutsches Fernsehen, is a German public-service television broadcaster based in Mainz, Rhineland-Palatinate.",
+    "wikipediaSlug": "ZDF",
+    "image": "ZDF_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 17998
+    "pageViews": 17724
   },
   {
-    "qid": "Q795598",
-    "title": "‘BBC Radio 4’ launches",
-    "subtitle": "Radio station",
-    "year": 1967,
-    "fact": "BBC Radio 4 is a British national radio station owned and operated by the BBC.",
-    "wikipediaSlug": "BBC_Radio_4",
-    "image": "BBC_Radio_4_2022.svg",
+    "qid": "Q157906",
+    "title": "‘Boomerang’ launches",
+    "subtitle": "TV channel",
+    "year": 1992,
+    "fact": "Boomerang is an American cable television network owned by the Global Linear Networks division of Warner Bros.",
+    "wikipediaSlug": "Boomerang_(TV_network)",
+    "image": "Boomerang_2014_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 17700
+    "pageViews": 17658
   },
   {
-    "qid": "Q386813",
-    "title": "‘The Archers’ starts",
-    "subtitle": null,
-    "year": 1951,
-    "fact": "The Archers is a British radio soap opera currently broadcast on BBC Radio 4, the corporation's main spoken-word station.",
-    "wikipediaSlug": "The_Archers",
-    "image": "TheArchersLogo.jpg",
+    "qid": "Q96401395",
+    "title": "‘Red Scare’ starts",
+    "subtitle": "American cultural commentary and humor podcast",
+    "year": 2018,
+    "fact": "Red Scare is an American cultural commentary and humor podcast founded in March 2018 and hosted by Dasha Nekrasova and Anna Khachiyan.",
+    "wikipediaSlug": "Red_Scare_(podcast)",
+    "image": "RedScarePodcastLogo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 17526
+    "pageViews": 17289
   },
   {
-    "qid": "Q336197",
-    "title": "‘The Observer’ launches",
+    "qid": "Q824451",
+    "title": "‘Boston Globe’ launches",
     "subtitle": "Newspaper",
-    "year": 1791,
-    "fact": "The Observer is a British newspaper published on Sundays.",
-    "wikipediaSlug": "The_Observer",
-    "image": "The_Observer_30_November_2025.jpg",
+    "year": 1872,
+    "fact": "The Boston Globe, also known locally as the Globe, is an American daily newspaper founded and based in Boston, Massachusetts.",
+    "wikipediaSlug": "The_Boston_Globe",
+    "image": "The_Boston_Globe,_April_18,_2011.jpeg",
     "imageRepo": "enwiki",
-    "pageViews": 17363
-  },
-  {
-    "qid": "Q1954757",
-    "title": "‘The Economic Times’ launches",
-    "subtitle": "Newspaper",
-    "year": 1961,
-    "fact": "The Economic Times is an Indian English-language business-focused daily newspaper.",
-    "wikipediaSlug": "The_Economic_Times",
-    "image": "The_Economic_Times_front_cover,_9_July_2021.png",
-    "imageRepo": "enwiki",
-    "pageViews": 17346
+    "pageViews": 17264
   },
   {
     "qid": "Q217623",
@@ -572,59 +484,26 @@
     "pageViews": 17067
   },
   {
-    "qid": "Q41595",
-    "title": "‘Hindustan Times’ launches",
-    "subtitle": "Newspaper",
-    "year": 1924,
-    "fact": "Hindustan Times is an Indian English-language daily newspaper based in Delhi.",
-    "wikipediaSlug": "Hindustan_Times",
-    "image": "Hindustan_Times_cover_03-28-10.jpg",
+    "qid": "Q386813",
+    "title": "‘The Archers’ starts",
+    "subtitle": null,
+    "year": 1951,
+    "fact": "The Archers is a British radio soap opera currently broadcast on BBC Radio 4, the corporation's main spoken-word station.",
+    "wikipediaSlug": "The_Archers",
+    "image": "TheArchersLogo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 16749
+    "pageViews": 16938
   },
   {
-    "qid": "Q96401395",
-    "title": "‘Red Scare’ starts",
-    "subtitle": "American cultural commentary and humor podcast",
-    "year": 2018,
-    "fact": "Red Scare is an American cultural commentary and humor podcast founded in March 2018 and hosted by Dasha Nekrasova and Anna Khachiyan.",
-    "wikipediaSlug": "Red_Scare_(podcast)",
-    "image": "RedScarePodcastLogo.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 16687
-  },
-  {
-    "qid": "Q47460738",
-    "title": "‘Paramount Network’ launches",
-    "subtitle": "TV channel",
-    "year": 2018,
-    "fact": "Paramount Network is an American cable television channel and the flagship property of the Paramount Media Networks division of Paramount Skydance Corporation, who operates it through the MTV Entertainment Group.",
-    "wikipediaSlug": "Paramount_Network",
-    "image": "Paramount_Network_2024.svg",
-    "imageRepo": "commons",
-    "pageViews": 16678
-  },
-  {
-    "qid": "Q6457273",
-    "title": "‘LBC’ launches",
+    "qid": "Q795598",
+    "title": "‘BBC Radio 4’ launches",
     "subtitle": "Radio station",
-    "year": 1973,
-    "fact": "LBC is a British phone-in and talk radio station owned and operated by Global and based in its headquarters in London.",
-    "wikipediaSlug": "LBC",
-    "image": "Leading_Britain's_Conversation_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 16241
-  },
-  {
-    "qid": "Q130866",
-    "title": "‘TLC’ launches",
-    "subtitle": "TV channel",
-    "year": 1980,
-    "fact": "TLC is an American premium multinational cable and satellite television network owned by the Networks division of Warner Bros.",
-    "wikipediaSlug": "TLC_(TV_network)",
-    "image": "TLC_Logo.svg",
+    "year": 1967,
+    "fact": "BBC Radio 4 is a British national radio station owned and operated by the BBC.",
+    "wikipediaSlug": "BBC_Radio_4",
+    "image": "BBC_Radio_4_2022.svg",
     "imageRepo": "commons",
-    "pageViews": 16167
+    "pageViews": 16643
   },
   {
     "qid": "Q935802",
@@ -635,40 +514,7 @@
     "wikipediaSlug": "CBBC",
     "image": "CBBC_(2023).svg",
     "imageRepo": "commons",
-    "pageViews": 16142
-  },
-  {
-    "qid": "Q208491",
-    "title": "‘BBC News’ launches",
-    "subtitle": "TV channel",
-    "year": 1991,
-    "fact": "BBC News is an international English-language pay television channel owned by BBC Global News Ltd. – a subsidiary of BBC Studios – and operated by the BBC News division of the BBC.",
-    "wikipediaSlug": "BBC_News_(international_TV_channel)",
-    "image": "BBC_News_2022_(Alt).svg",
-    "imageRepo": "commons",
-    "pageViews": 14570
-  },
-  {
-    "qid": "Q160167",
-    "title": "‘Der Stürmer’ launches",
-    "subtitle": "Newspaper",
-    "year": 1923,
-    "fact": "Der Stürmer was a weekly German tabloid newspaper published from 1923 to the end of World War II by Julius Streicher, the Gauleiter of Franconia, with brief suspensions in publication due to legal difficulties.",
-    "wikipediaSlug": "Der_St%C3%BCrmer",
-    "image": "Der_Stürmer_Christian_blood.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 14430
-  },
-  {
-    "qid": "Q795578",
-    "title": "‘BBC Radio 2’ launches",
-    "subtitle": "Radio station",
-    "year": 1967,
-    "fact": "BBC Radio 2 is a British national radio station owned and operated by the BBC.",
-    "wikipediaSlug": "BBC_Radio_2",
-    "image": "BBC_Radio_2_2022.svg",
-    "imageRepo": "commons",
-    "pageViews": 14373
+    "pageViews": 15896
   },
   {
     "qid": "Q47596",
@@ -679,7 +525,51 @@
     "wikipediaSlug": "Chicago_Tribune",
     "image": "Front_page_of_the_Chicago_Tribune,_March_27,_2024.png",
     "imageRepo": "enwiki",
-    "pageViews": 14186
+    "pageViews": 15512
+  },
+  {
+    "qid": "Q190534",
+    "title": "‘News of the World’ launches",
+    "subtitle": "Newspaper",
+    "year": 1843,
+    "fact": "The News of the World was a weekly national \"red top\" tabloid newspaper published every Sunday in the United Kingdom from 1843 to 2011.",
+    "wikipediaSlug": "News_of_the_World",
+    "image": "News_of_the_World_Logo_2009.svg",
+    "imageRepo": "commons",
+    "pageViews": 15442
+  },
+  {
+    "qid": "Q47460738",
+    "title": "‘Paramount Network’ launches",
+    "subtitle": "TV channel",
+    "year": 2018,
+    "fact": "Paramount Network is an American cable television channel and the flagship property of the Paramount Media Networks division of Paramount Skydance Corporation, who operates it through the MTV Entertainment Group.",
+    "wikipediaSlug": "Paramount_Network",
+    "image": "Paramount_Network_2024.svg",
+    "imageRepo": "commons",
+    "pageViews": 15214
+  },
+  {
+    "qid": "Q336197",
+    "title": "‘The Observer’ launches",
+    "subtitle": "Newspaper",
+    "year": 1791,
+    "fact": "The Observer is a British newspaper published on Sundays.",
+    "wikipediaSlug": "The_Observer",
+    "image": "The_Observer_30_November_2025.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 15032
+  },
+  {
+    "qid": "Q7739683",
+    "title": "‘The Hill’ launches",
+    "subtitle": "Newspaper",
+    "year": 1994,
+    "fact": "The Hill, formed in 1994, is an American newspaper and digital media company based in Washington, D.C.",
+    "wikipediaSlug": "The_Hill_(newspaper)",
+    "image": "The_Hill_(2020-01-15).svg",
+    "imageRepo": "commons",
+    "pageViews": 14773
   },
   {
     "qid": "Q2044826",
@@ -690,7 +580,18 @@
     "wikipediaSlug": "Zee_TV",
     "image": "Zee_TV_2025.svg",
     "imageRepo": "commons",
-    "pageViews": 13912
+    "pageViews": 14680
+  },
+  {
+    "qid": "Q1954757",
+    "title": "‘The Economic Times’ launches",
+    "subtitle": "Newspaper",
+    "year": 1961,
+    "fact": "The Economic Times is an Indian English-language business-focused daily newspaper.",
+    "wikipediaSlug": "The_Economic_Times",
+    "image": "The_Economic_Times_front_cover,_9_July_2021.png",
+    "imageRepo": "enwiki",
+    "pageViews": 13763
   },
   {
     "qid": "Q18357077",
@@ -704,81 +605,26 @@
     "pageViews": 13653
   },
   {
-    "qid": "Q1185824",
-    "title": "‘Democracy Now!’ starts",
-    "subtitle": "American TV, radio, and internet news program",
-    "year": 1996,
-    "fact": "Democracy Now!",
-    "wikipediaSlug": "Democracy_Now!",
-    "image": "Democracy_Now!_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 13465
-  },
-  {
-    "qid": "Q494170",
-    "title": "‘The Washington Times’ launches",
-    "subtitle": "Newspaper",
-    "year": 1982,
-    "fact": "The Washington Times is an American conservative daily newspaper published in Washington, D.C.",
-    "wikipediaSlug": "The_Washington_Times",
-    "image": "Washtimesfrontapril5.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 13442
-  },
-  {
-    "qid": "Q15995379",
-    "title": "‘On Cinema’ starts",
-    "subtitle": "Web series",
-    "year": 2011,
-    "fact": "On Cinema is an American comedy web series and podcast starring Tim Heidecker and Gregg Turkington as amateur film critics.",
-    "wikipediaSlug": "On_Cinema",
-    "image": "OnCinemaTitle.png",
-    "imageRepo": "enwiki",
-    "pageViews": 13398
-  },
-  {
-    "qid": "Q28136616",
-    "title": "‘Last Podcast on the Left’ starts",
-    "subtitle": "Horror and true crime podcast",
-    "year": 2015,
-    "fact": "The Last Podcast on the Left is a weekly podcast on the Last Podcast Network featuring podcast producer and researcher Marcus Parks, comedian and actor Henry Zebrowski, and comedian Ed Larson, three longtime friends.",
-    "wikipediaSlug": "The_Last_Podcast_on_the_Left",
-    "image": "Last_Podcast_on_the_Left_Logo,_May_2024.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 12592
-  },
-  {
-    "qid": "Q249892",
-    "title": "‘Cinemax’ launches",
+    "qid": "Q130866",
+    "title": "‘TLC’ launches",
     "subtitle": "TV channel",
     "year": 1980,
-    "fact": "Cinemax is an American premium television network and service owned by Home Box Office, Inc., a subsidiary of Warner Bros.",
-    "wikipediaSlug": "Cinemax",
-    "image": "Cinemax_2016.svg",
+    "fact": "TLC is an American premium multinational cable and satellite television network owned by the Networks division of Warner Bros.",
+    "wikipediaSlug": "TLC_(TV_network)",
+    "image": "TLC_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 12494
+    "pageViews": 13046
   },
   {
-    "qid": "Q390216",
-    "title": "‘The Sydney Morning Herald’ launches",
-    "subtitle": "Newspaper",
-    "year": 1831,
-    "fact": "The Sydney Morning Herald (SMH) is a daily newspaper owned by Nine Entertainment published in Sydney, Australia in tabloid format.",
-    "wikipediaSlug": "The_Sydney_Morning_Herald",
-    "image": "The_Sydney_Morning_Herald_front_page.jpg",
+    "qid": "Q6457273",
+    "title": "‘LBC’ launches",
+    "subtitle": "Radio station",
+    "year": 1973,
+    "fact": "LBC is a British phone-in and talk radio station owned and operated by Global and based in its headquarters in London.",
+    "wikipediaSlug": "LBC",
+    "image": "Leading_Britain's_Conversation_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 12417
-  },
-  {
-    "qid": "Q1621107",
-    "title": "‘History’ launches",
-    "subtitle": "TV channel",
-    "year": 1995,
-    "fact": "History is an American pay television network and the flagship channel of A+E Global Media, a joint venture between Hearst Communications and the Disney Entertainment Television division of the Walt Disney Company's Disney Entertainment segment.",
-    "wikipediaSlug": "History_Channel",
-    "image": "History_(2021).svg",
-    "imageRepo": "commons",
-    "pageViews": 12377
+    "pageViews": 12137
   },
   {
     "qid": "Q168718",
@@ -792,59 +638,81 @@
     "pageViews": 12126
   },
   {
-    "qid": "Q744800",
-    "title": "‘Fuji Television’ launches",
+    "qid": "Q494170",
+    "title": "‘The Washington Times’ launches",
+    "subtitle": "Newspaper",
+    "year": 1982,
+    "fact": "The Washington Times is an American conservative daily newspaper published in Washington, D.C.",
+    "wikipediaSlug": "The_Washington_Times",
+    "image": "Washtimesfrontapril5.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 11878
+  },
+  {
+    "qid": "Q249892",
+    "title": "‘Cinemax’ launches",
     "subtitle": "TV channel",
-    "year": 1957,
-    "fact": "JOCX-DTV, branded as Fuji Television or Fuji TV, is a Japanese conservative television station that serves the Kantō region as the flagship station of the Fuji News Network (FNN) and the Fuji Network System (FNS).",
-    "wikipediaSlug": "Fuji_Television",
-    "image": "2018_FCG_Headquarters_Building_2.jpg",
+    "year": 1980,
+    "fact": "Cinemax is an American premium television network and service owned by Home Box Office, Inc., a subsidiary of Warner Bros.",
+    "wikipediaSlug": "Cinemax",
+    "image": "Cinemax_2016.svg",
     "imageRepo": "commons",
-    "pageViews": 11716
+    "pageViews": 11855
   },
   {
-    "qid": "Q60788238",
-    "title": "‘Conan O'Brien Needs a Friend’ starts",
-    "subtitle": "Weekly podcast by Conan O'Brien",
-    "year": 2018,
-    "fact": "Conan O'Brien Needs a Friend is a weekly podcast hosted by American comedian, retired talk show host, and former Saturday Night Live and Simpsons writer Conan O'Brien.",
-    "wikipediaSlug": "Conan_O%27Brien_Needs_a_Friend",
-    "image": "Conan_O'Brien_Needs_a_Friend_podcast.jpg",
+    "qid": "Q1621107",
+    "title": "‘History’ launches",
+    "subtitle": "TV channel",
+    "year": 1995,
+    "fact": "History is an American pay television network and the flagship channel of A+E Global Media, a joint venture between Hearst Communications and the Disney Entertainment Television division of the Walt Disney Company's Disney Entertainment segment.",
+    "wikipediaSlug": "History_Channel",
+    "image": "History_(2021).svg",
+    "imageRepo": "commons",
+    "pageViews": 11834
+  },
+  {
+    "qid": "Q795578",
+    "title": "‘BBC Radio 2’ launches",
+    "subtitle": "Radio station",
+    "year": 1967,
+    "fact": "BBC Radio 2 is a British national radio station owned and operated by the BBC.",
+    "wikipediaSlug": "BBC_Radio_2",
+    "image": "BBC_Radio_2_2022.svg",
+    "imageRepo": "commons",
+    "pageViews": 11677
+  },
+  {
+    "qid": "Q28136616",
+    "title": "‘Last Podcast on the Left’ starts",
+    "subtitle": "Horror and true crime podcast",
+    "year": 2015,
+    "fact": "The Last Podcast on the Left is a weekly podcast on the Last Podcast Network featuring podcast producer and researcher Marcus Parks, comedian and actor Henry Zebrowski, and comedian Ed Larson, three longtime friends.",
+    "wikipediaSlug": "The_Last_Podcast_on_the_Left",
+    "image": "Last_Podcast_on_the_Left_Logo,_May_2024.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 11249
+    "pageViews": 11633
   },
   {
-    "qid": "Q627827",
-    "title": "‘New York Daily News’ launches",
+    "qid": "Q41595",
+    "title": "‘Hindustan Times’ launches",
     "subtitle": "Newspaper",
-    "year": 1919,
-    "fact": "The Daily News is an American newspaper based in Jersey City, New Jersey.",
-    "wikipediaSlug": "New_York_Daily_News",
-    "image": "New_York_Daily_News_June_24_2026_cover.jpg",
+    "year": 1924,
+    "fact": "Hindustan Times is an Indian English-language daily newspaper based in Delhi.",
+    "wikipediaSlug": "Hindustan_Times",
+    "image": "Hindustan_Times_cover_03-28-10.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 10812
+    "pageViews": 11490
   },
   {
-    "qid": "Q284947",
-    "title": "‘The Christian Science Monitor’ launches",
+    "qid": "Q390216",
+    "title": "‘The Sydney Morning Herald’ launches",
     "subtitle": "Newspaper",
-    "year": 1908,
-    "fact": "The Christian Science Monitor (CSM), commonly known as The Monitor, is a nonprofit news organization that publishes daily articles both in electronic format and a weekly print edition.",
-    "wikipediaSlug": "The_Christian_Science_Monitor",
-    "image": "Christian_Science_Monitor.jpg",
+    "year": 1831,
+    "fact": "The Sydney Morning Herald (SMH) is a daily newspaper owned by Nine Entertainment published in Sydney, Australia in tabloid format.",
+    "wikipediaSlug": "The_Sydney_Morning_Herald",
+    "image": "The_Sydney_Morning_Herald_front_page.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 10703
-  },
-  {
-    "qid": "Q1706651",
-    "title": "‘Miami Herald’ launches",
-    "subtitle": "Newspaper",
-    "year": 1903,
-    "fact": "The Miami Herald is an American daily newspaper owned by The McClatchy Company and headquartered in Miami-Dade County, Florida.",
-    "wikipediaSlug": "Miami_Herald",
-    "image": "The_Miami_Herald_front_page.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 10540
+    "pageViews": 11418
   },
   {
     "qid": "Q1081049",
@@ -855,7 +723,29 @@
     "wikipediaSlug": "Nick_Jr._Channel",
     "image": "Nick_Jr._logo_2023_(outline).svg",
     "imageRepo": "commons",
-    "pageViews": 10531
+    "pageViews": 11160
+  },
+  {
+    "qid": "Q160167",
+    "title": "‘Der Stürmer’ launches",
+    "subtitle": "Newspaper",
+    "year": 1923,
+    "fact": "Der Stürmer was a weekly German tabloid newspaper published from 1923 to the end of World War II by Julius Streicher, the Gauleiter of Franconia, with brief suspensions in publication due to legal difficulties.",
+    "wikipediaSlug": "Der_St%C3%BCrmer",
+    "image": "Der_Stürmer_Christian_blood.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 11119
+  },
+  {
+    "qid": "Q627827",
+    "title": "‘New York Daily News’ launches",
+    "subtitle": "Newspaper",
+    "year": 1919,
+    "fact": "The Daily News is an American newspaper based in Jersey City, New Jersey.",
+    "wikipediaSlug": "New_York_Daily_News",
+    "image": "New_York_Daily_News_June_24_2026_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 10946
   },
   {
     "qid": "Q1134208",
@@ -866,161 +756,18 @@
     "wikipediaSlug": "The_Irish_Times",
     "image": "Irish_Times_front_page_2024-04-09.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 10518
+    "pageViews": 10204
   },
   {
-    "qid": "Q28127039",
-    "title": "‘Apple Music 1’ launches",
-    "subtitle": "Radio station",
-    "year": 2015,
-    "fact": "Apple Music 1, previously branded as Beats 1, is a 24/7 music radio station owned and operated by Apple Inc.",
-    "wikipediaSlug": "Apple_Music_1",
-    "image": "Apple_Music_1_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 10467
-  },
-  {
-    "qid": "Q15987193",
-    "title": "‘Welcome to Night Vale’ starts",
-    "subtitle": "Fiction podcast by Joseph Fink and Jeffrey Cranor",
-    "year": 2012,
-    "fact": "Welcome to Night Vale is an absurdist supernatural fiction podcast created by Joseph Fink and Jeffrey Cranor.",
-    "wikipediaSlug": "Welcome_to_Night_Vale",
-    "image": "Welcome_to_Night_Vale.gif",
-    "imageRepo": "enwiki",
-    "pageViews": 10085
-  },
-  {
-    "qid": "Q687427",
-    "title": "‘BBC Three’ launches",
+    "qid": "Q744800",
+    "title": "‘Fuji Television’ launches",
     "subtitle": "TV channel",
-    "year": 2003,
-    "fact": "BBC Three is a British free-to-air public broadcast television channel owned and operated by the BBC.",
-    "wikipediaSlug": "BBC_Three",
-    "image": "BBC_Three_2022.svg",
+    "year": 1957,
+    "fact": "JOCX-DTV, branded as Fuji Television or Fuji TV, is a Japanese conservative television station that serves the Kantō region as the flagship station of the Fuji News Network (FNN) and the Fuji Network System (FNS).",
+    "wikipediaSlug": "Fuji_Television",
+    "image": "2018_FCG_Headquarters_Building_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 9821
-  },
-  {
-    "qid": "Q139103",
-    "title": "‘San Francisco Chronicle’ launches",
-    "subtitle": "Newspaper",
-    "year": 1865,
-    "fact": "The San Francisco Chronicle is a newspaper serving primarily the San Francisco Bay Area of Northern California.",
-    "wikipediaSlug": "San_Francisco_Chronicle",
-    "image": "Chronicle-Cover-22April1906.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9752
-  },
-  {
-    "qid": "Q876158",
-    "title": "‘The Village Voice’ launches",
-    "subtitle": "Newspaper",
-    "year": 1955,
-    "fact": "The Village Voice is an American news and culture publication based in Greenwich Village, New York City, known for being the country's first alternative newsweekly.",
-    "wikipediaSlug": "The_Village_Voice",
-    "image": "Village_Voice_(48072654421).jpg",
-    "imageRepo": "commons",
-    "pageViews": 9558
-  },
-  {
-    "qid": "Q152564",
-    "title": "‘Völkischer Beobachter’ launches",
-    "subtitle": "Newspaper",
-    "year": 1919,
-    "fact": "The Völkischer Beobachter was the newspaper of the Nazi Party (NSDAP) from 25 December 1920.",
-    "wikipediaSlug": "V%C3%B6lkischer_Beobachter",
-    "image": "242-HF-0763_001_Völkischer_Beobachter_Dezember_16_1932_SS_Mann_Schutzstaffel_Uniform_Arbeitswechsel_statt_Steuergutscheine_NSDAP_Nazi_propaganda_NARA_id_162123112_Unrestricted_No_known_copyright.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9308
-  },
-  {
-    "qid": "Q761627",
-    "title": "‘KEXP’ launches",
-    "subtitle": "Radio station",
-    "year": 1972,
-    "fact": "KEXP is a non-commercial radio station in Seattle, Washington, United States, specializing in indie music programmed by its disc jockeys.",
-    "wikipediaSlug": "KEXP",
-    "image": "KEXP_logo_2022_(one-color).svg",
-    "imageRepo": "commons",
-    "pageViews": 9275
-  },
-  {
-    "qid": "Q1178770",
-    "title": "‘Dawn’ launches",
-    "subtitle": "Newspaper",
-    "year": 1941,
-    "fact": "Dawn is a Pakistani English-language newspaper that was launched in British India by Muhammad Ali Jinnah in 1941.",
-    "wikipediaSlug": "Dawn_(newspaper)",
-    "image": "DAWN_newspaper.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 9266
-  },
-  {
-    "qid": "Q216047",
-    "title": "‘Le Figaro’ launches",
-    "subtitle": "Newspaper",
-    "year": 1826,
-    "fact": "Le Figaro is a French daily morning newspaper founded in 1826.",
-    "wikipediaSlug": "Le_Figaro",
-    "image": "Le_Figaro_front_page.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 9213
-  },
-  {
-    "qid": "Q631893",
-    "title": "‘The Age’ launches",
-    "subtitle": "Newspaper",
-    "year": 1854,
-    "fact": "The Age is a daily newspaper in Melbourne, Australia, that has been published since 1854.",
-    "wikipediaSlug": "The_Age",
-    "image": "The_Age,_front_cover,_May_11_2020.png",
-    "imageRepo": "enwiki",
-    "pageViews": 8706
-  },
-  {
-    "qid": "Q43429",
-    "title": "‘Animal Planet’ launches",
-    "subtitle": "TV channel",
-    "year": 1996,
-    "fact": "Animal Planet is an American multinational pay television channel focusing on the animal kingdom owned by the Warner Bros.",
-    "wikipediaSlug": "Animal_Planet",
-    "image": "2018_Animal_Planet_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 8568
-  },
-  {
-    "qid": "Q2421465",
-    "title": "‘This American Life’ starts",
-    "subtitle": null,
-    "year": 1995,
-    "fact": "This American Life is a weekly hour-long American radio program produced in collaboration with Chicago Public Media and hosted by Ira Glass.",
-    "wikipediaSlug": "This_American_Life",
-    "image": "This_American_Life.svg",
-    "imageRepo": "commons",
-    "pageViews": 8346
-  },
-  {
-    "qid": "Q1132126",
-    "title": "‘Yedioth Ahronoth’ launches",
-    "subtitle": "Newspaper",
-    "year": 1939,
-    "fact": "Yedioth Ahronoth is an Israeli daily mass market newspaper published in Tel Aviv.",
-    "wikipediaSlug": "Yedioth_Ahronoth",
-    "image": "Yedioth_Ahronoth_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 8252
-  },
-  {
-    "qid": "Q577417",
-    "title": "‘Chicago Sun-Times’ launches",
-    "subtitle": "Newspaper",
-    "year": 1948,
-    "fact": "The Chicago Sun-Times is a daily nonprofit newspaper published in Chicago, Illinois, United States.",
-    "wikipediaSlug": "Chicago_Sun-Times",
-    "image": "Chicago_Sun-Times_(2007-08-08).svg",
-    "imageRepo": "commons",
-    "pageViews": 8245
+    "pageViews": 10118
   },
   {
     "qid": "Q7043956",
@@ -1031,62 +778,106 @@
     "wikipediaSlug": "No_Agenda",
     "image": "No_Agenda_cover_placeholder.jpg",
     "imageRepo": "commons",
-    "pageViews": 7979
+    "pageViews": 9751
   },
   {
-    "qid": "Q29872",
-    "title": "‘Die Welt’ launches",
+    "qid": "Q876158",
+    "title": "‘The Village Voice’ launches",
     "subtitle": "Newspaper",
-    "year": 1946,
-    "fact": "Die Welt is a German national daily newspaper, published as a broadsheet by Axel Springer SE.",
-    "wikipediaSlug": "Die_Welt",
-    "image": "Die_Welt_front_page.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 7929
+    "year": 1955,
+    "fact": "The Village Voice is an American news and culture publication based in Greenwich Village, New York City, known for being the country's first alternative newsweekly.",
+    "wikipediaSlug": "The_Village_Voice",
+    "image": "Village_Voice_(48072654421).jpg",
+    "imageRepo": "commons",
+    "pageViews": 9739
   },
   {
-    "qid": "Q1199207",
-    "title": "‘The New Zealand Herald’ launches",
+    "qid": "Q687427",
+    "title": "‘BBC Three’ launches",
+    "subtitle": "TV channel",
+    "year": 2003,
+    "fact": "BBC Three is a British free-to-air public broadcast television channel owned and operated by the BBC.",
+    "wikipediaSlug": "BBC_Three",
+    "image": "BBC_Three_2022.svg",
+    "imageRepo": "commons",
+    "pageViews": 9680
+  },
+  {
+    "qid": "Q139103",
+    "title": "‘San Francisco Chronicle’ launches",
     "subtitle": "Newspaper",
-    "year": 1863,
-    "fact": "The New Zealand Herald is a daily newspaper published in Auckland, New Zealand, owned by New Zealand Media and Entertainment, and considered a newspaper of record for New Zealand.",
-    "wikipediaSlug": "The_New_Zealand_Herald",
-    "image": "The_New_Zealand_Herald_newspaper.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 7753
+    "year": 1865,
+    "fact": "The San Francisco Chronicle is a newspaper serving primarily the San Francisco Bay Area of Northern California.",
+    "wikipediaSlug": "San_Francisco_Chronicle",
+    "image": "Chronicle-Cover-22April1906.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9534
   },
   {
-    "qid": "Q309135",
-    "title": "‘Corriere della Sera’ launches",
+    "qid": "Q60788238",
+    "title": "‘Conan O'Brien Needs a Friend’ starts",
+    "subtitle": "Weekly podcast by Conan O'Brien",
+    "year": 2018,
+    "fact": "Conan O'Brien Needs a Friend is a weekly podcast hosted by American comedian, retired talk show host, and former Saturday Night Live and Simpsons writer Conan O'Brien.",
+    "wikipediaSlug": "Conan_O%27Brien_Needs_a_Friend",
+    "image": "Conan_O'Brien_Needs_a_Friend_podcast.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 9440
+  },
+  {
+    "qid": "Q284947",
+    "title": "‘The Christian Science Monitor’ launches",
     "subtitle": "Newspaper",
-    "year": 1876,
-    "fact": "Corriere della Sera is an Italian daily newspaper published in Milan with an average circulation of 246,278 copies in May 2023.",
-    "wikipediaSlug": "Corriere_della_Sera",
-    "image": "20090715_corsera_frontpage.jpg",
+    "year": 1908,
+    "fact": "The Christian Science Monitor (CSM), commonly known as The Monitor, is a nonprofit news organization that publishes daily articles both in electronic format and a weekly print edition.",
+    "wikipediaSlug": "The_Christian_Science_Monitor",
+    "image": "Christian_Science_Monitor.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 7751
+    "pageViews": 9309
   },
   {
-    "qid": "Q787216",
+    "qid": "Q15987193",
+    "title": "‘Welcome to Night Vale’ starts",
+    "subtitle": "Fiction podcast by Joseph Fink and Jeffrey Cranor",
+    "year": 2012,
+    "fact": "Welcome to Night Vale is an absurdist supernatural fiction podcast created by Joseph Fink and Jeffrey Cranor.",
+    "wikipediaSlug": "Welcome_to_Night_Vale",
+    "image": "Welcome_to_Night_Vale.gif",
+    "imageRepo": "enwiki",
+    "pageViews": 9262
+  },
+  {
+    "qid": "Q1178770",
+    "title": "‘Dawn’ launches",
+    "subtitle": "Newspaper",
+    "year": 1941,
+    "fact": "Dawn is a Pakistani English-language newspaper that was launched in British India by Muhammad Ali Jinnah in 1941.",
+    "wikipediaSlug": "Dawn_(newspaper)",
+    "image": "DAWN_newspaper.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 9089
+  },
+  {
+    "qid": "Q216047",
+    "title": "‘Le Figaro’ launches",
+    "subtitle": "Newspaper",
+    "year": 1826,
+    "fact": "Le Figaro is a French daily morning newspaper founded in 1826.",
+    "wikipediaSlug": "Le_Figaro",
+    "image": "Le_Figaro_front_page.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 9068
+  },
+  {
+    "qid": "Q208491",
     "title": "‘BBC News’ launches",
     "subtitle": "TV channel",
-    "year": 1997,
-    "fact": "The BBC News channel is a British free-to-air public broadcast television news channel owned and operated by the BBC.",
-    "wikipediaSlug": "BBC_News_(British_TV_channel)",
+    "year": 1991,
+    "fact": "BBC News is an international English-language pay television channel owned by BBC Global News Ltd. – a subsidiary of BBC Studios – and operated by the BBC News division of the BBC.",
+    "wikipediaSlug": "BBC_News_(international_TV_channel)",
     "image": "BBC_News_2022_(Alt).svg",
     "imageRepo": "commons",
-    "pageViews": 7535
-  },
-  {
-    "qid": "Q1812075",
-    "title": "‘National Post’ launches",
-    "subtitle": "Newspaper",
-    "year": 1998,
-    "fact": "The National Post is a Canadian English-language broadsheet newspaper and the flagship publication of the American-owned Postmedia Network.",
-    "wikipediaSlug": "National_Post",
-    "image": "National_Post_9-28-2007_Redesign.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 7069
+    "pageViews": 9017
   },
   {
     "qid": "Q1808977",
@@ -1097,29 +888,95 @@
     "wikipediaSlug": "Hockey_Night_in_Canada",
     "image": "HNIC_Logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 7050
+    "pageViews": 8767
   },
   {
-    "qid": "Q917580",
-    "title": "‘Marca’ launches",
-    "subtitle": "Newspaper",
-    "year": 1938,
-    "fact": "Marca is a Spanish national daily tabloid sport newspaper owned by Unidad Editorial.",
-    "wikipediaSlug": "Marca_(newspaper)",
-    "image": "Marca.svg",
-    "imageRepo": "commons",
-    "pageViews": 6989
+    "qid": "Q15995379",
+    "title": "‘On Cinema’ starts",
+    "subtitle": "Web series",
+    "year": 2011,
+    "fact": "On Cinema is an American comedy web series and podcast starring Tim Heidecker and Gregg Turkington as amateur film critics.",
+    "wikipediaSlug": "On_Cinema",
+    "image": "OnCinemaTitle.png",
+    "imageRepo": "enwiki",
+    "pageViews": 8693
   },
   {
-    "qid": "Q697648",
-    "title": "‘Korean Central Television’ launches",
+    "qid": "Q688333",
+    "title": "‘TNT’ launches",
     "subtitle": "TV channel",
-    "year": 1963,
-    "fact": "Korean Central Television is the oldest television channel in North Korea, operated by the Korean Central Broadcasting Committee, the country's sole broadcaster, which is state-owned.",
-    "wikipediaSlug": "Korean_Central_Television",
-    "image": "KCTV_logo_2012_now.png",
+    "year": 1988,
+    "fact": "TNT is an American basic cable television channel owned by the Global Linear Networks unit of Warner Bros.",
+    "wikipediaSlug": "TNT_(American_TV_network)",
+    "image": "TNT_(TV_Channel).svg",
     "imageRepo": "commons",
-    "pageViews": 6854
+    "pageViews": 8572
+  },
+  {
+    "qid": "Q1185824",
+    "title": "‘Democracy Now!’ starts",
+    "subtitle": "American TV, radio, and internet news program",
+    "year": 1996,
+    "fact": "Democracy Now!",
+    "wikipediaSlug": "Democracy_Now!",
+    "image": "Democracy_Now!_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 8551
+  },
+  {
+    "qid": "Q577417",
+    "title": "‘Chicago Sun-Times’ launches",
+    "subtitle": "Newspaper",
+    "year": 1948,
+    "fact": "The Chicago Sun-Times is a daily nonprofit newspaper published in Chicago, Illinois, United States.",
+    "wikipediaSlug": "Chicago_Sun-Times",
+    "image": "Chicago_Sun-Times_(2007-08-08).svg",
+    "imageRepo": "commons",
+    "pageViews": 8495
+  },
+  {
+    "qid": "Q43429",
+    "title": "‘Animal Planet’ launches",
+    "subtitle": "TV channel",
+    "year": 1996,
+    "fact": "Animal Planet is an American multinational pay television channel focusing on the animal kingdom owned by the Warner Bros.",
+    "wikipediaSlug": "Animal_Planet",
+    "image": "2018_Animal_Planet_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 8243
+  },
+  {
+    "qid": "Q631893",
+    "title": "‘The Age’ launches",
+    "subtitle": "Newspaper",
+    "year": 1854,
+    "fact": "The Age is a daily newspaper in Melbourne, Australia, that has been published since 1854.",
+    "wikipediaSlug": "The_Age",
+    "image": "The_Age,_front_cover,_May_11_2020.png",
+    "imageRepo": "enwiki",
+    "pageViews": 8141
+  },
+  {
+    "qid": "Q2421465",
+    "title": "‘This American Life’ starts",
+    "subtitle": null,
+    "year": 1995,
+    "fact": "This American Life is a weekly hour-long American radio program produced in collaboration with Chicago Public Media and hosted by Ira Glass.",
+    "wikipediaSlug": "This_American_Life",
+    "image": "This_American_Life.svg",
+    "imageRepo": "commons",
+    "pageViews": 7646
+  },
+  {
+    "qid": "Q152564",
+    "title": "‘Völkischer Beobachter’ launches",
+    "subtitle": "Newspaper",
+    "year": 1919,
+    "fact": "The Völkischer Beobachter was the newspaper of the Nazi Party (NSDAP) from 25 December 1920.",
+    "wikipediaSlug": "V%C3%B6lkischer_Beobachter",
+    "image": "242-HF-0763_001_Völkischer_Beobachter_Dezember_16_1932_SS_Mann_Schutzstaffel_Uniform_Arbeitswechsel_statt_Steuergutscheine_NSDAP_Nazi_propaganda_NARA_id_162123112_Unrestricted_No_known_copyright.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7050
   },
   {
     "qid": "Q54340",
@@ -1130,29 +987,51 @@
     "wikipediaSlug": "People%27s_Daily",
     "image": "People's_daily_1_Oct_1949.jpg",
     "imageRepo": "commons",
-    "pageViews": 6667
+    "pageViews": 6906
   },
   {
-    "qid": "Q19905",
-    "title": "‘France Inter’ launches",
-    "subtitle": "Radio station",
-    "year": 1947,
-    "fact": "France Inter is a French public radio channel and part of Radio France.",
-    "wikipediaSlug": "France_Inter",
-    "image": "France_Inter_logo_2021.svg",
-    "imageRepo": "commons",
-    "pageViews": 6516
-  },
-  {
-    "qid": "Q1248138",
-    "title": "‘Truth or Consequences’ starts",
-    "subtitle": null,
-    "year": 1940,
-    "fact": "Truth or Consequences is an American game show originally hosted on NBC radio by Ralph Edwards (1940–57) and later on television by Edwards (1950–54), Jack Bailey (1954–56), Bob Barker (1956–75), Steve Dunne (1957–58), Bob Hilton (1977–78) and Larry Anderson (1987–88).",
-    "wikipediaSlug": "Truth_or_Consequences",
-    "image": "Truth_or_Consequences.jpg",
+    "qid": "Q1199207",
+    "title": "‘The New Zealand Herald’ launches",
+    "subtitle": "Newspaper",
+    "year": 1863,
+    "fact": "The New Zealand Herald is a daily newspaper published in Auckland, New Zealand, owned by New Zealand Media and Entertainment, and considered a newspaper of record for New Zealand.",
+    "wikipediaSlug": "The_New_Zealand_Herald",
+    "image": "The_New_Zealand_Herald_newspaper.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 6459
+    "pageViews": 6819
+  },
+  {
+    "qid": "Q1318465",
+    "title": "‘Dainik Jagran’ launches",
+    "subtitle": "Newspaper",
+    "year": 1942,
+    "fact": "Dainik Jagran is an Indian Hindi-language daily newspaper.",
+    "wikipediaSlug": "Dainik_Jagran",
+    "image": "Dainik_Jagran_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 6801
+  },
+  {
+    "qid": "Q1812075",
+    "title": "‘National Post’ launches",
+    "subtitle": "Newspaper",
+    "year": 1998,
+    "fact": "The National Post is a Canadian English-language broadsheet newspaper and the flagship publication of the American-owned Postmedia Network.",
+    "wikipediaSlug": "National_Post",
+    "image": "National_Post_9-28-2007_Redesign.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 6762
+  },
+  {
+    "qid": "Q309135",
+    "title": "‘Corriere della Sera’ launches",
+    "subtitle": "Newspaper",
+    "year": 1876,
+    "fact": "Corriere della Sera is an Italian daily newspaper published in Milan with an average circulation of 246,278 copies in May 2023.",
+    "wikipediaSlug": "Corriere_della_Sera",
+    "image": "20090715_corsera_frontpage.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 6453
   },
   {
     "qid": "Q600111",
@@ -1166,26 +1045,59 @@
     "pageViews": 6395
   },
   {
-    "qid": "Q107980629",
-    "title": "‘Blowback’ starts",
-    "subtitle": "American political podcast",
-    "year": 2020,
-    "fact": "Blowback is a podcast about American empire and U.S. interventions hosted by journalist and activist Noah Kulwin and Brendan James, a former producer and frequent guest of Chapo Trap House.",
-    "wikipediaSlug": "Blowback_(podcast)",
-    "image": "Blowback_Season_1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 5932
+    "qid": "Q697648",
+    "title": "‘Korean Central Television’ launches",
+    "subtitle": "TV channel",
+    "year": 1963,
+    "fact": "Korean Central Television is the oldest television channel in North Korea, operated by the Korean Central Broadcasting Committee, the country's sole broadcaster, which is state-owned.",
+    "wikipediaSlug": "Korean_Central_Television",
+    "image": "KCTV_logo_2012_now.png",
+    "imageRepo": "commons",
+    "pageViews": 6336
   },
   {
-    "qid": "Q1318465",
-    "title": "‘Dainik Jagran’ launches",
-    "subtitle": "Newspaper",
-    "year": 1942,
-    "fact": "Dainik Jagran is an Indian Hindi-language daily newspaper.",
-    "wikipediaSlug": "Dainik_Jagran",
-    "image": "Dainik_Jagran_logo.png",
+    "qid": "Q761627",
+    "title": "‘KEXP’ launches",
+    "subtitle": "Radio station",
+    "year": 1972,
+    "fact": "KEXP is a non-commercial radio station in Seattle, Washington, United States, specializing in indie music programmed by its disc jockeys.",
+    "wikipediaSlug": "KEXP",
+    "image": "KEXP_logo_2022_(one-color).svg",
+    "imageRepo": "commons",
+    "pageViews": 6212
+  },
+  {
+    "qid": "Q213097",
+    "title": "‘JTBC’ launches",
+    "subtitle": "TV channel",
+    "year": 2011,
+    "fact": "JTBC is a South Korean nationwide pay television network.",
+    "wikipediaSlug": "JTBC",
+    "image": "JTBC_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5926
+  },
+  {
+    "qid": "Q787216",
+    "title": "‘BBC News’ launches",
+    "subtitle": "TV channel",
+    "year": 1997,
+    "fact": "The BBC News channel is a British free-to-air public broadcast television news channel owned and operated by the BBC.",
+    "wikipediaSlug": "BBC_News_(British_TV_channel)",
+    "image": "BBC_News_2022_(Alt).svg",
+    "imageRepo": "commons",
+    "pageViews": 5873
+  },
+  {
+    "qid": "Q466776",
+    "title": "‘You Bet Your Life’ starts",
+    "subtitle": null,
+    "year": 1947,
+    "fact": "You Bet Your Life is an American comedy quiz series that has aired on both radio and television.",
+    "wikipediaSlug": "You_Bet_Your_Life",
+    "image": "You_Bet_Your_Life_(2021).svg",
     "imageRepo": "enwiki",
-    "pageViews": 5913
+    "pageViews": 5777
   },
   {
     "qid": "Q5151422",
@@ -1196,7 +1108,7 @@
     "wikipediaSlug": "Comedy_Bang!_Bang!",
     "image": "Comedy_Death-Ray_Radio.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 5691
+    "pageViews": 5592
   },
   {
     "qid": "Q1202611",
@@ -1218,18 +1130,18 @@
     "wikipediaSlug": "S-Town",
     "image": "S-Town_cover_art.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 5403
+    "pageViews": 5455
   },
   {
-    "qid": "Q856192",
-    "title": "‘The Illustrated London News’ launches",
-    "subtitle": "Newspaper",
-    "year": 1842,
-    "fact": "The Illustrated London News, founded by Herbert Ingram and first published on Saturday 14 May 1842, was the world's first illustrated weekly news magazine.",
-    "wikipediaSlug": "The_Illustrated_London_News",
-    "image": "Illustrated_London_News_-_front_page_-_first_edition.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5392
+    "qid": "Q1248138",
+    "title": "‘Truth or Consequences’ starts",
+    "subtitle": null,
+    "year": 1940,
+    "fact": "Truth or Consequences is an American game show originally hosted on NBC radio by Ralph Edwards (1940–57) and later on television by Edwards (1950–54), Jack Bailey (1954–56), Bob Barker (1956–75), Steve Dunne (1957–58), Bob Hilton (1977–78) and Larry Anderson (1987–88).",
+    "wikipediaSlug": "Truth_or_Consequences",
+    "image": "Truth_or_Consequences.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 5426
   },
   {
     "qid": "Q221718",
@@ -1240,73 +1152,18 @@
     "wikipediaSlug": "The_Seattle_Times",
     "image": "Seattletimes-frontpage.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 5387
+    "pageViews": 5404
   },
   {
-    "qid": "Q85329",
-    "title": "‘La Repubblica’ launches",
+    "qid": "Q29872",
+    "title": "‘Die Welt’ launches",
     "subtitle": "Newspaper",
-    "year": 1976,
-    "fact": "la Repubblica is an Italian daily general-interest newspaper with an average circulation of 151,309 copies in May 2023.",
-    "wikipediaSlug": "La_Repubblica",
-    "image": "La_repubblica_frontpage_2007_11_07.jpg",
+    "year": 1946,
+    "fact": "Die Welt is a German national daily newspaper, published as a broadsheet by Axel Springer SE.",
+    "wikipediaSlug": "Die_Welt",
+    "image": "Die_Welt_front_page.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 5337
-  },
-  {
-    "qid": "Q1191043",
-    "title": "‘KROQ-FM’ launches",
-    "subtitle": "Radio station",
-    "year": 1962,
-    "fact": "KROQ-FM is a commercial radio station licensed to Pasadena, California, serving Greater Los Angeles.",
-    "wikipediaSlug": "KROQ-FM",
-    "image": "106.7_KROQ_logo_(2022).png",
-    "imageRepo": "enwiki",
-    "pageViews": 5323
-  },
-  {
-    "qid": "Q97188672",
-    "title": "‘Triggernometry’ starts",
-    "subtitle": "Podcast",
-    "year": 2018,
-    "fact": "Konstantin Vadimovich Kisin is a political commentator, author and co-host of the Triggernometry podcast.",
-    "wikipediaSlug": "Triggernometry_(podcast)",
-    "image": "Konstantin_Kisin_2025.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5301
-  },
-  {
-    "qid": "Q213097",
-    "title": "‘JTBC’ launches",
-    "subtitle": "TV channel",
-    "year": 2011,
-    "fact": "JTBC is a South Korean nationwide pay television network.",
-    "wikipediaSlug": "JTBC",
-    "image": "JTBC_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 5258
-  },
-  {
-    "qid": "Q466776",
-    "title": "‘You Bet Your Life’ starts",
-    "subtitle": null,
-    "year": 1947,
-    "fact": "You Bet Your Life is an American comedy quiz series that has aired on both radio and television.",
-    "wikipediaSlug": "You_Bet_Your_Life",
-    "image": "You_Bet_Your_Life_(2021).svg",
-    "imageRepo": "enwiki",
-    "pageViews": 5252
-  },
-  {
-    "qid": "Q110574818",
-    "title": "‘Boomtown’ starts",
-    "subtitle": "Podcast",
-    "year": 2019,
-    "fact": "Boomtown is a podcast about the activities of major oil companies in the Permian Basin region mostly located in Texas in the United States.",
-    "wikipediaSlug": "Boomtown_(podcast)",
-    "image": "Boomtown_podcast.png",
-    "imageRepo": "enwiki",
-    "pageViews": 5236
+    "pageViews": 5391
   },
   {
     "qid": "Q120241903",
@@ -1320,59 +1177,26 @@
     "pageViews": 5206
   },
   {
-    "qid": "Q3544839",
-    "title": "‘DZMM-AM’ launches",
-    "subtitle": "Radio station",
-    "year": 1953,
-    "fact": "DZMM Radyo Patrol was a commercial news/talk radio station broadcasting from Quezon City, Philippines, serving the Mega Manila market.",
-    "wikipediaSlug": "DZMM",
-    "image": "DZMM_Radyo_Patrol_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 5158
-  },
-  {
-    "qid": "Q2072562",
-    "title": "‘Radio X’ launches",
+    "qid": "Q28127039",
+    "title": "‘Apple Music 1’ launches",
     "subtitle": "Radio station",
     "year": 2015,
-    "fact": "Radio X is a British national commercial radio station focused on alternative music, primarily indie rock, and owned by Global.",
-    "wikipediaSlug": "Radio_X_(United_Kingdom)",
-    "image": "Radio_X_UK_logo.png",
-    "imageRepo": "enwiki",
+    "fact": "Apple Music 1, previously branded as Beats 1, is a 24/7 music radio station owned and operated by Apple Inc.",
+    "wikipediaSlug": "Apple_Music_1",
+    "image": "Apple_Music_1_Logo.svg",
+    "imageRepo": "commons",
     "pageViews": 5147
   },
   {
-    "qid": "Q80478",
-    "title": "‘Las Estrellas’ launches",
-    "subtitle": "TV channel",
-    "year": 1951,
-    "fact": "Las Estrellas is a Mexican commercial broadcast television network owned by TelevisaUnivision.",
-    "wikipediaSlug": "Las_Estrellas",
-    "image": "Las_Estrellas_logo_(2016).svg",
-    "imageRepo": "commons",
-    "pageViews": 5137
-  },
-  {
-    "qid": "Q3564690",
-    "title": "‘WINS’ launches",
-    "subtitle": "Radio station",
-    "year": 1924,
-    "fact": "WINS (1010 kHz) is a commercial, all-news AM radio station licensed to New York, New York owned by Audacy, Inc.",
-    "wikipediaSlug": "WINS_(AM)",
-    "image": "1010_WINS_92-3_New_York_2022.png",
+    "qid": "Q85329",
+    "title": "‘La Repubblica’ launches",
+    "subtitle": "Newspaper",
+    "year": 1976,
+    "fact": "la Repubblica is an Italian daily general-interest newspaper with an average circulation of 151,309 copies in May 2023.",
+    "wikipediaSlug": "La_Repubblica",
+    "image": "La_repubblica_frontpage_2007_11_07.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 5062
-  },
-  {
-    "qid": "Q4353208",
-    "title": "‘Today’ starts",
-    "subtitle": null,
-    "year": 1957,
-    "fact": "Today, colloquially known as the Today programme, is BBC Radio 4's long-running morning news and current-affairs radio programme.",
-    "wikipediaSlug": "Today_(BBC_Radio_4)",
-    "image": "Today_programme_(BBC_Radio_4).jpeg",
-    "imageRepo": "enwiki",
-    "pageViews": 4991
+    "pageViews": 5122
   },
   {
     "qid": "Q18207875",
@@ -1383,18 +1207,40 @@
     "wikipediaSlug": "How_Did_This_Get_Made%3F",
     "image": "How_Did_This_Get_Made_New_Logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 4951
+    "pageViews": 5114
   },
   {
-    "qid": "Q65070442",
-    "title": "‘Armchair Expert Umbrella’ starts",
-    "subtitle": "Weekly audio podcast hosted by Dax Shepard and Monica Padman",
-    "year": 2018,
-    "fact": "Armchair Expert is a weekly podcast hosted by American actors Dax Shepard and Monica Padman.",
-    "wikipediaSlug": "Armchair_Expert",
-    "image": "Armchair_Expert_with_Dax_Shepard.jpg",
+    "qid": "Q1191043",
+    "title": "‘KROQ-FM’ launches",
+    "subtitle": "Radio station",
+    "year": 1962,
+    "fact": "KROQ-FM is a commercial radio station licensed to Pasadena, California, serving Greater Los Angeles.",
+    "wikipediaSlug": "KROQ-FM",
+    "image": "106.7_KROQ_logo_(2022).png",
     "imageRepo": "enwiki",
-    "pageViews": 4916
+    "pageViews": 5074
+  },
+  {
+    "qid": "Q4590187",
+    "title": "‘Absolute Radio’ launches",
+    "subtitle": "Radio station",
+    "year": 1993,
+    "fact": "Absolute Radio is a British digital radio station owned and operated by Bauer Media Audio UK as part of the Absolute Radio Network.",
+    "wikipediaSlug": "Absolute_Radio",
+    "image": "AbsoluteLogo.svg",
+    "imageRepo": "commons",
+    "pageViews": 4842
+  },
+  {
+    "qid": "Q912429",
+    "title": "‘Press TV’ launches",
+    "subtitle": "TV channel",
+    "year": 2007,
+    "fact": "PressED TV is an Iranian state-owned news media organisation, owned by Islamic Republic of Iran Broadcasting (IRIB), that broadcasts in the English and French languages.",
+    "wikipediaSlug": "Press_TV",
+    "image": "Press_TV_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 4832
   },
   {
     "qid": "Q749608",
@@ -1405,117 +1251,40 @@
     "wikipediaSlug": "BBC_Radio_3",
     "image": "BBC_Radio_3_2022.svg",
     "imageRepo": "commons",
-    "pageViews": 4721
+    "pageViews": 4813
   },
   {
-    "qid": "Q65064932",
-    "title": "‘Off Menu with Ed Gamble and James Acaster’ starts",
-    "subtitle": "British comedic culinary podcast",
+    "qid": "Q65070442",
+    "title": "‘Armchair Expert Umbrella’ starts",
+    "subtitle": "Weekly audio podcast hosted by Dax Shepard and Monica Padman",
     "year": 2018,
-    "fact": "Off Menu with Ed Gamble and James Acaster is a food and comedy podcast featuring Ed Gamble and James Acaster, in which guests are invited to select their dream menu by both comedians.",
-    "wikipediaSlug": "Off_Menu_with_Ed_Gamble_and_James_Acaster",
-    "image": "Off_Menu_Podcast_Cover_Art.jpg",
+    "fact": "Armchair Expert is a weekly podcast hosted by American actors Dax Shepard and Monica Padman.",
+    "wikipediaSlug": "Armchair_Expert",
+    "image": "Armchair_Expert_with_Dax_Shepard.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 4706
+    "pageViews": 4811
   },
   {
-    "qid": "Q851422",
-    "title": "‘China Daily’ launches",
-    "subtitle": "Newspaper",
-    "year": 1981,
-    "fact": "China Daily is an English-language daily newspaper owned by the Central Propaganda Department of the Chinese Communist Party.",
-    "wikipediaSlug": "China_Daily",
-    "image": "China_Daily_headquarters_(20251115112846).jpg",
-    "imageRepo": "commons",
-    "pageViews": 4646
-  },
-  {
-    "qid": "Q2331688",
-    "title": "‘Just a Minute’ starts",
+    "qid": "Q4353208",
+    "title": "‘Today’ starts",
     "subtitle": null,
-    "year": 1967,
-    "fact": "Just a Minute is a BBC Radio 4 radio comedy panel game.",
-    "wikipediaSlug": "Just_a_Minute",
-    "image": "Just_a_Minute_ident_card_NP.jpg",
+    "year": 1957,
+    "fact": "Today, colloquially known as the Today programme, is BBC Radio 4's long-running morning news and current-affairs radio programme.",
+    "wikipediaSlug": "Today_(BBC_Radio_4)",
+    "image": "Today_programme_(BBC_Radio_4).jpeg",
     "imageRepo": "enwiki",
-    "pageViews": 4643
+    "pageViews": 4765
   },
   {
-    "qid": "Q977633",
-    "title": "‘Radio Farda’ launches",
-    "subtitle": "Radio station",
-    "year": 2002,
-    "fact": "Radio Farda is the Iranian branch of the U.S. government-funded Radio Free Europe/Radio Liberty (RFE/RL) external broadcast service for providing \"factual, objective and professional journalism\" to its audiences.",
-    "wikipediaSlug": "Radio_Farda",
-    "image": "Radio_Farda_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 4557
-  },
-  {
-    "qid": "Q124484965",
-    "title": "‘Worlds Beyond Number’ starts",
-    "subtitle": "Actual play fantasy podcast",
-    "year": 2023,
-    "fact": "Worlds Beyond Number is an actual play audio drama podcast created by Erika Ishii, Aabria Iyengar, Taylor Moore, Brennan Lee Mulligan, Lou Wilson and narrated by the same group.",
-    "wikipediaSlug": "Worlds_Beyond_Number",
-    "image": "Worlds_Beyond_Number_Logo.jpg",
+    "qid": "Q107980629",
+    "title": "‘Blowback’ starts",
+    "subtitle": "American political podcast",
+    "year": 2020,
+    "fact": "Blowback is a podcast about American empire and U.S. interventions hosted by journalist and activist Noah Kulwin and Brendan James, a former producer and frequent guest of Chapo Trap House.",
+    "wikipediaSlug": "Blowback_(podcast)",
+    "image": "Blowback_Season_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 4496
-  },
-  {
-    "qid": "Q483924",
-    "title": "‘The Chosun Ilbo’ launches",
-    "subtitle": "Newspaper",
-    "year": 1920,
-    "fact": "The Chosun Ilbo, also known as The Chosun Daily, is a Korean-language newspaper of record for South Korea and among the oldest active newspapers in the country.",
-    "wikipediaSlug": "The_Chosun_Ilbo",
-    "image": "Chosun_Ilbo_Building.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 4486
-  },
-  {
-    "qid": "Q20022710",
-    "title": "‘Reply All’ starts",
-    "subtitle": "American podcast",
-    "year": 2014,
-    "fact": "Reply All is an American podcast from Gimlet Media that ran from 2014 to 2022, featuring stories about how people shape the internet, and how the internet shapes people.",
-    "wikipediaSlug": "Reply_All_(podcast)",
-    "image": "Reply_All_(Podcast)_Logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 4463
-  },
-  {
-    "qid": "Q815527",
-    "title": "‘Jyllands-Posten’ launches",
-    "subtitle": "Newspaper",
-    "year": 1871,
-    "fact": "Morgenavisen Jyllands-Posten, commonly shortened to Jyllands-Posten or JP, is a Danish daily broadsheet newspaper.",
-    "wikipediaSlug": "Jyllands-Posten",
-    "image": "Jyllands-Posten-30-July-2011.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 4448
-  },
-  {
-    "qid": "Q7956150",
-    "title": "‘WTF with Marc Maron’ starts",
-    "subtitle": "American interview podcast",
-    "year": 2009,
-    "fact": "WTF with Marc Maron is a podcast and syndicated radio show that was hosted by the American stand-up comedian and actor Marc Maron.",
-    "wikipediaSlug": "WTF_with_Marc_Maron",
-    "image": "WTF_with_Marc_Maron.png",
-    "imageRepo": "enwiki",
-    "pageViews": 4391
-  },
-  {
-    "qid": "Q3149655",
-    "title": "‘In Our Time’ starts",
-    "subtitle": null,
-    "year": 1998,
-    "fact": "In Our Time is a BBC Radio 4 discussion series and podcast exploring a wide variety of historical, scientific and philosophical topics.",
-    "wikipediaSlug": "In_Our_Time_(radio_series)",
-    "image": "In_Our_Time_BBC4_Program.png",
-    "imageRepo": "enwiki",
-    "pageViews": 4312
+    "pageViews": 4692
   },
   {
     "qid": "Q25036005",
@@ -1526,18 +1295,172 @@
     "wikipediaSlug": "The_Adventure_Zone",
     "image": "The_Adventure_Zone_Podcast_Cover.jpeg",
     "imageRepo": "enwiki",
-    "pageViews": 4312
+    "pageViews": 4690
   },
   {
-    "qid": "Q111973199",
-    "title": "‘Batman Unburied’ starts",
-    "subtitle": "Scripted podcast from DC Comics",
-    "year": 2022,
-    "fact": "Batman Unburied is an American superhero audio drama podcast series created by David S.",
-    "wikipediaSlug": "Batman_Unburied",
-    "image": "Batman_Unburied.png",
+    "qid": "Q851422",
+    "title": "‘China Daily’ launches",
+    "subtitle": "Newspaper",
+    "year": 1981,
+    "fact": "China Daily is an English-language daily newspaper owned by the Central Propaganda Department of the Chinese Communist Party.",
+    "wikipediaSlug": "China_Daily",
+    "image": "China_Daily_headquarters_(20251115112846).jpg",
+    "imageRepo": "commons",
+    "pageViews": 4664
+  },
+  {
+    "qid": "Q170135",
+    "title": "‘Novaya Gazeta’ launches",
+    "subtitle": "Newspaper",
+    "year": 1993,
+    "fact": "Novaya Gazeta is an independent Russian newspaper.",
+    "wikipediaSlug": "Novaya_Gazeta",
+    "image": "Novaya_gazeta_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 4643
+  },
+  {
+    "qid": "Q3544839",
+    "title": "‘DZMM-AM’ launches",
+    "subtitle": "Radio station",
+    "year": 1953,
+    "fact": "DZMM Radyo Patrol was a commercial news/talk radio station broadcasting from Quezon City, Philippines, serving the Mega Manila market.",
+    "wikipediaSlug": "DZMM",
+    "image": "DZMM_Radyo_Patrol_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 4522
+  },
+  {
+    "qid": "Q2072562",
+    "title": "‘Radio X’ launches",
+    "subtitle": "Radio station",
+    "year": 2015,
+    "fact": "Radio X is a British national commercial radio station focused on alternative music, primarily indie rock, and owned by Global.",
+    "wikipediaSlug": "Radio_X_(United_Kingdom)",
+    "image": "Radio_X_UK_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 4511
+  },
+  {
+    "qid": "Q65064932",
+    "title": "‘Off Menu with Ed Gamble and James Acaster’ starts",
+    "subtitle": "British comedic culinary podcast",
+    "year": 2018,
+    "fact": "Off Menu with Ed Gamble and James Acaster is a food and comedy podcast featuring Ed Gamble and James Acaster, in which guests are invited to select their dream menu by both comedians.",
+    "wikipediaSlug": "Off_Menu_with_Ed_Gamble_and_James_Acaster",
+    "image": "Off_Menu_Podcast_Cover_Art.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4488
+  },
+  {
+    "qid": "Q80478",
+    "title": "‘Las Estrellas’ launches",
+    "subtitle": "TV channel",
+    "year": 1951,
+    "fact": "Las Estrellas is a Mexican commercial broadcast television network owned by TelevisaUnivision.",
+    "wikipediaSlug": "Las_Estrellas",
+    "image": "Las_Estrellas_logo_(2016).svg",
+    "imageRepo": "commons",
+    "pageViews": 4465
+  },
+  {
+    "qid": "Q1706651",
+    "title": "‘Miami Herald’ launches",
+    "subtitle": "Newspaper",
+    "year": 1903,
+    "fact": "The Miami Herald is an American daily newspaper owned by The McClatchy Company and headquartered in Miami-Dade County, Florida.",
+    "wikipediaSlug": "Miami_Herald",
+    "image": "The_Miami_Herald_front_page.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4399
+  },
+  {
+    "qid": "Q3227050",
+    "title": "‘The Lord of the Rings’ starts",
+    "subtitle": null,
+    "year": 1981,
+    "fact": "The Lord of the Rings 1981 radio series is an epic fantasy adventure for BBC Radio 4, adapted from J.",
+    "wikipediaSlug": "The_Lord_of_the_Rings_(1981_radio_series)",
+    "image": "LordOfTheRingsBBCRadioAdaptation1981Cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4377
+  },
+  {
+    "qid": "Q69919881",
+    "title": "‘The Anthropocene Reviewed’ starts",
+    "subtitle": "Podcast hosted by author John Green",
+    "year": 2018,
+    "fact": "The Anthropocene Reviewed is the shared name of a podcast and 2021 nonfiction book by John Green.",
+    "wikipediaSlug": "The_Anthropocene_Reviewed",
+    "image": "The_Anthropocene_Reviewed_Podcast_Logo.png",
+    "imageRepo": "commons",
+    "pageViews": 4308
+  },
+  {
+    "qid": "Q483924",
+    "title": "‘The Chosun Ilbo’ launches",
+    "subtitle": "Newspaper",
+    "year": 1920,
+    "fact": "The Chosun Ilbo, also known as The Chosun Daily, is a Korean-language newspaper of record for South Korea and among the oldest active newspapers in the country.",
+    "wikipediaSlug": "The_Chosun_Ilbo",
+    "image": "Chosun_Ilbo_Building.jpg",
     "imageRepo": "enwiki",
     "pageViews": 4253
+  },
+  {
+    "qid": "Q124484965",
+    "title": "‘Worlds Beyond Number’ starts",
+    "subtitle": "Actual play fantasy podcast",
+    "year": 2023,
+    "fact": "Worlds Beyond Number is an actual play audio drama podcast created by Erika Ishii, Aabria Iyengar, Taylor Moore, Brennan Lee Mulligan, Lou Wilson and narrated by the same group.",
+    "wikipediaSlug": "Worlds_Beyond_Number",
+    "image": "Worlds_Beyond_Number_Logo.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4242
+  },
+  {
+    "qid": "Q1066835",
+    "title": "‘New York World’ launches",
+    "subtitle": "Newspaper",
+    "year": 1860,
+    "fact": "The New York World was a newspaper published in New York City from 1860 to 1931.",
+    "wikipediaSlug": "New_York_World",
+    "image": "New-York-World-cover.jpeg",
+    "imageRepo": "commons",
+    "pageViews": 4230
+  },
+  {
+    "qid": "Q18390462",
+    "title": "‘Your Mom's House’ starts",
+    "subtitle": "Comedy podcast by Tom Segura and Christina Pazsitzky",
+    "year": 2010,
+    "fact": "Your Mom's House is a comedy podcast hosted by married comedians Tom Segura and Christina Pazsitzky.",
+    "wikipediaSlug": "Your_Mom%27s_House",
+    "image": "Your_Mom's_House_iTunes_Artwork.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4225
+  },
+  {
+    "qid": "Q917580",
+    "title": "‘Marca’ launches",
+    "subtitle": "Newspaper",
+    "year": 1938,
+    "fact": "Marca is a Spanish national daily tabloid sport newspaper owned by Unidad Editorial.",
+    "wikipediaSlug": "Marca_(newspaper)",
+    "image": "Marca.svg",
+    "imageRepo": "commons",
+    "pageViews": 4185
+  },
+  {
+    "qid": "Q666494",
+    "title": "‘Evening Standard’ launches",
+    "subtitle": "Newspaper",
+    "year": 1827,
+    "fact": "The London Standard, formerly the Evening Standard (1904–2024) and originally The Standard (1827–1904), is a long-established regional newspaper published weekly and distributed free of charge in London, England.",
+    "wikipediaSlug": "The_Standard_(London_newspaper)",
+    "image": "Headlines_london_bombing_7_july_2005_Waterloo_station.JPG",
+    "imageRepo": "commons",
+    "pageViews": 4152
   },
   {
     "qid": "Q257913",
@@ -1551,48 +1474,59 @@
     "pageViews": 4148
   },
   {
-    "qid": "Q753932",
-    "title": "‘Izvestia’ launches",
-    "subtitle": "Newspaper",
-    "year": 1917,
-    "fact": "Izvestia is a daily broadsheet newspaper in Russia.",
-    "wikipediaSlug": "Izvestia",
-    "image": "Izvestia-frontpage.jpg",
+    "qid": "Q7956150",
+    "title": "‘WTF with Marc Maron’ starts",
+    "subtitle": "American interview podcast",
+    "year": 2009,
+    "fact": "WTF with Marc Maron is a podcast and syndicated radio show that was hosted by the American stand-up comedian and actor Marc Maron.",
+    "wikipediaSlug": "WTF_with_Marc_Maron",
+    "image": "WTF_with_Marc_Maron.png",
     "imageRepo": "enwiki",
-    "pageViews": 4090
+    "pageViews": 4072
   },
   {
-    "qid": "Q69919881",
-    "title": "‘The Anthropocene Reviewed’ starts",
-    "subtitle": "Podcast hosted by author John Green",
-    "year": 2018,
-    "fact": "The Anthropocene Reviewed is the shared name of a podcast and 2021 nonfiction book by John Green.",
-    "wikipediaSlug": "The_Anthropocene_Reviewed",
-    "image": "The_Anthropocene_Reviewed_Podcast_Logo.png",
+    "qid": "Q85790312",
+    "title": "‘Office Ladies’ starts",
+    "subtitle": "Podcast hosted by Jenna Fischer and Angela Kinsey",
+    "year": 2019,
+    "fact": "Office Ladies is a rewatch podcast hosted by Jenna Fischer and Angela Kinsey which premiered on the Earwolf platform on October 16, 2019.",
+    "wikipediaSlug": "Office_Ladies",
+    "image": "Office_Ladies_logo.png",
     "imageRepo": "commons",
-    "pageViews": 4050
+    "pageViews": 4041
   },
   {
-    "qid": "Q1630673",
-    "title": "‘WQHT’ launches",
-    "subtitle": "Radio station",
-    "year": 1940,
-    "fact": "WQHT is a commercial radio station, licensed to New York, New York, which broadcasts an urban contemporary music format.",
-    "wikipediaSlug": "WQHT",
-    "image": "HOT97_WQHT_logo.png",
+    "qid": "Q1132126",
+    "title": "‘Yedioth Ahronoth’ launches",
+    "subtitle": "Newspaper",
+    "year": 1939,
+    "fact": "Yedioth Ahronoth is an Israeli daily mass market newspaper published in Tel Aviv.",
+    "wikipediaSlug": "Yedioth_Ahronoth",
+    "image": "Yedioth_Ahronoth_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4036
+  },
+  {
+    "qid": "Q20022710",
+    "title": "‘Reply All’ starts",
+    "subtitle": "American podcast",
+    "year": 2014,
+    "fact": "Reply All is an American podcast from Gimlet Media that ran from 2014 to 2022, featuring stories about how people shape the internet, and how the internet shapes people.",
+    "wikipediaSlug": "Reply_All_(podcast)",
+    "image": "Reply_All_(Podcast)_Logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 4029
+  },
+  {
+    "qid": "Q2331688",
+    "title": "‘Just a Minute’ starts",
+    "subtitle": null,
+    "year": 1967,
+    "fact": "Just a Minute is a BBC Radio 4 radio comedy panel game.",
+    "wikipediaSlug": "Just_a_Minute",
+    "image": "Just_a_Minute_ident_card_NP.jpg",
     "imageRepo": "enwiki",
     "pageViews": 3999
-  },
-  {
-    "qid": "Q1066835",
-    "title": "‘New York World’ launches",
-    "subtitle": "Newspaper",
-    "year": 1860,
-    "fact": "The New York World was a newspaper published in New York City from 1860 to 1931.",
-    "wikipediaSlug": "New_York_World",
-    "image": "New-York-World-cover.jpeg",
-    "imageRepo": "commons",
-    "pageViews": 3992
   },
   {
     "qid": "Q1718482",
@@ -1606,48 +1540,59 @@
     "pageViews": 3961
   },
   {
-    "qid": "Q110581438",
-    "title": "‘Drama Queens’ starts",
-    "subtitle": "Podcast, One Tree Hill Rewatch Podcast",
-    "year": 2021,
-    "fact": "Drama Queens is a rewatch podcast of the popular teen drama of the 2000s, One Tree Hill, hosted by the show's three female leads Sophia Bush, Hilarie Burton Morgan and Bethany Joy Lenz.",
-    "wikipediaSlug": "Drama_Queens_(podcast)",
-    "image": "Drama_Queens_Podcast_Cover_Art.jpeg",
+    "qid": "Q1630673",
+    "title": "‘WQHT’ launches",
+    "subtitle": "Radio station",
+    "year": 1940,
+    "fact": "WQHT is a commercial radio station, licensed to New York, New York, which broadcasts an urban contemporary music format.",
+    "wikipediaSlug": "WQHT",
+    "image": "HOT97_WQHT_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 3941
+    "pageViews": 3958
   },
   {
-    "qid": "Q85790312",
-    "title": "‘Office Ladies’ starts",
-    "subtitle": "Podcast hosted by Jenna Fischer and Angela Kinsey",
-    "year": 2019,
-    "fact": "Office Ladies is a rewatch podcast hosted by Jenna Fischer and Angela Kinsey which premiered on the Earwolf platform on October 16, 2019.",
-    "wikipediaSlug": "Office_Ladies",
-    "image": "Office_Ladies_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 3926
-  },
-  {
-    "qid": "Q741296",
-    "title": "‘Gazeta Wyborcza’ launches",
+    "qid": "Q856192",
+    "title": "‘The Illustrated London News’ launches",
     "subtitle": "Newspaper",
-    "year": 1989,
-    "fact": "Gazeta Wyborcza is a Polish nationwide daily newspaper based in Warsaw, Poland.",
-    "wikipediaSlug": "Gazeta_Wyborcza",
-    "image": "Gazeta_Wyborcza_9_September_2025.png",
+    "year": 1842,
+    "fact": "The Illustrated London News, founded by Herbert Ingram and first published on Saturday 14 May 1842, was the world's first illustrated weekly news magazine.",
+    "wikipediaSlug": "The_Illustrated_London_News",
+    "image": "Illustrated_London_News_-_front_page_-_first_edition.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3947
+  },
+  {
+    "qid": "Q97188672",
+    "title": "‘Triggernometry’ starts",
+    "subtitle": "Podcast",
+    "year": 2018,
+    "fact": "Konstantin Vadimovich Kisin is a political commentator, author and co-host of the Triggernometry podcast.",
+    "wikipediaSlug": "Triggernometry_(podcast)",
+    "image": "Konstantin_Kisin_2025.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3900
+  },
+  {
+    "qid": "Q48741148",
+    "title": "‘The Daily’ starts",
+    "subtitle": "American daily news podcast",
+    "year": 2017,
+    "fact": "The Daily is a daily news podcast produced by the American newspaper The New York Times, hosted by Michael Barbaro, Rachel Abrams, and Natalie Kitroeff.",
+    "wikipediaSlug": "The_Daily_(podcast)",
+    "image": "The_Daily_logo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 3867
+    "pageViews": 3898
   },
   {
-    "qid": "Q170135",
-    "title": "‘Novaya Gazeta’ launches",
-    "subtitle": "Newspaper",
-    "year": 1993,
-    "fact": "Novaya Gazeta is an independent Russian newspaper.",
-    "wikipediaSlug": "Novaya_Gazeta",
-    "image": "Novaya_gazeta_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 3817
+    "qid": "Q3149655",
+    "title": "‘In Our Time’ starts",
+    "subtitle": null,
+    "year": 1998,
+    "fact": "In Our Time is a BBC Radio 4 discussion series and podcast exploring a wide variety of historical, scientific and philosophical topics.",
+    "wikipediaSlug": "In_Our_Time_(radio_series)",
+    "image": "In_Our_Time_BBC4_Program.png",
+    "imageRepo": "enwiki",
+    "pageViews": 3887
   },
   {
     "qid": "Q17015971",
@@ -1661,92 +1606,37 @@
     "pageViews": 3790
   },
   {
-    "qid": "Q18390462",
-    "title": "‘Your Mom's House’ starts",
-    "subtitle": "Comedy podcast by Tom Segura and Christina Pazsitzky",
-    "year": 2010,
-    "fact": "Your Mom's House is a comedy podcast hosted by married comedians Tom Segura and Christina Pazsitzky.",
-    "wikipediaSlug": "Your_Mom%27s_House",
-    "image": "Your_Mom's_House_iTunes_Artwork.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3779
-  },
-  {
-    "qid": "Q3227050",
-    "title": "‘The Lord of the Rings’ starts",
-    "subtitle": null,
-    "year": 1981,
-    "fact": "The Lord of the Rings 1981 radio series is an epic fantasy adventure for BBC Radio 4, adapted from J.",
-    "wikipediaSlug": "The_Lord_of_the_Rings_(1981_radio_series)",
-    "image": "LordOfTheRingsBBCRadioAdaptation1981Cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 3766
-  },
-  {
-    "qid": "Q666494",
-    "title": "‘Evening Standard’ launches",
+    "qid": "Q753932",
+    "title": "‘Izvestia’ launches",
     "subtitle": "Newspaper",
-    "year": 1827,
-    "fact": "The London Standard, formerly the Evening Standard (1904–2024) and originally The Standard (1827–1904), is a long-established regional newspaper published weekly and distributed free of charge in London, England.",
-    "wikipediaSlug": "The_Standard_(London_newspaper)",
-    "image": "Headlines_london_bombing_7_july_2005_Waterloo_station.JPG",
-    "imageRepo": "commons",
-    "pageViews": 3764
-  },
-  {
-    "qid": "Q3042083",
-    "title": "‘Shade 45’ launches",
-    "subtitle": "Radio station",
-    "year": 2004,
-    "fact": "Shade 45 is American rapper Eminem's hip-hop station on Sirius XM Radio channel 45 and Dish Network channel 6045.",
-    "wikipediaSlug": "Shade_45",
-    "image": "Shade-45.png",
-    "imageRepo": "commons",
-    "pageViews": 3716
-  },
-  {
-    "qid": "Q135209751",
-    "title": "‘Lemonade Stand’ starts",
-    "subtitle": "American comedy podcast about news and business",
-    "year": 2025,
-    "fact": "Lemonade Stand is a business podcast that launched on March 6, 2025, hosted by content creators Brandon Ewing (Atrioc), Aiden McCaig (Calvin), and Doug Wreden (DougDoug).",
-    "wikipediaSlug": "Lemonade_Stand_(podcast)",
-    "image": "Lemonade_Stand_Podcast.webp",
+    "year": 1917,
+    "fact": "Izvestia is a daily broadsheet newspaper in Russia.",
+    "wikipediaSlug": "Izvestia",
+    "image": "Izvestia-frontpage.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 3692
+    "pageViews": 3775
   },
   {
-    "qid": "Q96409430",
-    "title": "‘The Left Right Game’ starts",
+    "qid": "Q110574818",
+    "title": "‘Boomtown’ starts",
     "subtitle": "Podcast",
-    "year": 2020,
-    "fact": "The Left Right Game is a 2020 science fiction horror podcast written by Jack Anderson, based on his series \"Has anyone heard of the Left/Right Game?\"",
-    "wikipediaSlug": "The_Left_Right_Game",
-    "image": "The_Left_Right_Game.jpg",
+    "year": 2019,
+    "fact": "Boomtown is a podcast about the activities of major oil companies in the Permian Basin region mostly located in Texas in the United States.",
+    "wikipediaSlug": "Boomtown_(podcast)",
+    "image": "Boomtown_podcast.png",
+    "imageRepo": "enwiki",
+    "pageViews": 3725
+  },
+  {
+    "qid": "Q110772791",
+    "title": "‘Archive 81’ starts",
+    "subtitle": "Horror podcast",
+    "year": 2016,
+    "fact": "Archive 81 is a horror podcast created by Daniel Powell and Marc Sollinger.",
+    "wikipediaSlug": "Archive_81_(podcast)",
+    "image": "Archive_81_podcast.png",
     "imageRepo": "enwiki",
     "pageViews": 3689
-  },
-  {
-    "qid": "Q923353",
-    "title": "‘La Stampa’ launches",
-    "subtitle": "Newspaper",
-    "year": 1867,
-    "fact": "La Stampa is an Italian daily newspaper.",
-    "wikipediaSlug": "La_Stampa",
-    "image": "La_Stampa_front_page_2006-12-10.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 3668
-  },
-  {
-    "qid": "Q4590187",
-    "title": "‘Absolute Radio’ launches",
-    "subtitle": "Radio station",
-    "year": 1993,
-    "fact": "Absolute Radio is a British digital radio station owned and operated by Bauer Media Audio UK as part of the Absolute Radio Network.",
-    "wikipediaSlug": "Absolute_Radio",
-    "image": "AbsoluteLogo.svg",
-    "imageRepo": "commons",
-    "pageViews": 3666
   },
   {
     "qid": "Q490182",
@@ -1757,7 +1647,29 @@
     "wikipediaSlug": "Mnet_(TV_channel)",
     "image": "Mnet.png",
     "imageRepo": "commons",
-    "pageViews": 3600
+    "pageViews": 3651
+  },
+  {
+    "qid": "Q96409430",
+    "title": "‘The Left Right Game’ starts",
+    "subtitle": "Podcast",
+    "year": 2020,
+    "fact": "The Left Right Game is a 2020 science fiction horror podcast written by Jack Anderson, based on his series \"Has anyone heard of the Left/Right Game?\"",
+    "wikipediaSlug": "The_Left_Right_Game",
+    "image": "The_Left_Right_Game.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 3630
+  },
+  {
+    "qid": "Q110580446",
+    "title": "‘The Lovecraft Investigations’ starts",
+    "subtitle": "Podcast",
+    "year": 2019,
+    "fact": "The Lovecraft Investigations is a mystery thriller/horror fiction podcast created, written and directed by Julian Simpson, based on several works of H.",
+    "wikipediaSlug": "The_Lovecraft_Investigations",
+    "image": "The_Lovecraft_Investigations_podcast.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 3574
   },
   {
     "qid": "Q65090946",
@@ -1768,95 +1680,18 @@
     "wikipediaSlug": "The_Joe_Budden_Podcast",
     "image": "The_Joe_Budden_Podcast.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 3600
-  },
-  {
-    "qid": "Q24910543",
-    "title": "‘2 Dope Queens’ starts",
-    "subtitle": "Comedy podcast",
-    "year": 2016,
-    "fact": "2 Dope Queens was a podcast hosted by Jessica Williams and Phoebe Robinson that aired between April 4, 2016, and November 14, 2018.",
-    "wikipediaSlug": "2_Dope_Queens",
-    "image": "2_Dope_Queens.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 3584
-  },
-  {
-    "qid": "Q1450606",
-    "title": "‘WHSQ’ launches",
-    "subtitle": "Radio station",
-    "year": 1924,
-    "fact": "WHSQ is an AM radio station in New York City, owned by Audacy, Inc.",
-    "wikipediaSlug": "WHSQ",
-    "image": "ESPN_New_York_880_logo.png",
-    "imageRepo": "commons",
     "pageViews": 3551
   },
   {
-    "qid": "Q22079695",
-    "title": "‘Limetown’ starts",
-    "subtitle": "Horror Thriller Sci-fi Podcast",
-    "year": 2015,
-    "fact": "Limetown is a scripted podcast fiction series, created by Two-Up Productions, that debuted on July 29, 2015, and became the number one US podcast on iTunes less than two months later.",
-    "wikipediaSlug": "Limetown",
-    "image": "Limetown_logo.jpg",
+    "qid": "Q135209751",
+    "title": "‘Lemonade Stand’ starts",
+    "subtitle": "American comedy podcast about news and business",
+    "year": 2025,
+    "fact": "Lemonade Stand is a business podcast that launched on March 6, 2025, hosted by content creators Brandon Ewing (Atrioc), Aiden McCaig (Calvin), and Doug Wreden (DougDoug).",
+    "wikipediaSlug": "Lemonade_Stand_(podcast)",
+    "image": "Lemonade_Stand_Podcast.webp",
     "imageRepo": "enwiki",
-    "pageViews": 3483
-  },
-  {
-    "qid": "Q372096",
-    "title": "‘The Statesman’ launches",
-    "subtitle": "Newspaper",
-    "year": 1818,
-    "fact": "The Statesman is an Indian English-language broadsheet daily newspaper founded in 1818 and published simultaneously in Kolkata, New Delhi, Siliguri and Bhubaneswar.",
-    "wikipediaSlug": "The_Statesman_(India)",
-    "image": "Statesman_cover_09-08-22.png",
-    "imageRepo": "enwiki",
-    "pageViews": 3444
-  },
-  {
-    "qid": "Q48741148",
-    "title": "‘The Daily’ starts",
-    "subtitle": "American daily news podcast",
-    "year": 2017,
-    "fact": "The Daily is a daily news podcast produced by the American newspaper The New York Times, hosted by Michael Barbaro, Rachel Abrams, and Natalie Kitroeff.",
-    "wikipediaSlug": "The_Daily_(podcast)",
-    "image": "The_Daily_logo.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 3439
-  },
-  {
-    "qid": "Q18354430",
-    "title": "‘Norm Macdonald Live’ starts",
-    "subtitle": "Comedy podcast",
-    "year": 2013,
-    "fact": "Norm Macdonald Live is a discontinued weekly audio and video podcast hosted by Canadian stand-up comedian, writer and actor Norm Macdonald.",
-    "wikipediaSlug": "Norm_Macdonald_Live",
-    "image": "Norm_Macdonald_Live.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 3431
-  },
-  {
-    "qid": "Q28135042",
-    "title": "‘The Fighter and the Kid’ starts",
-    "subtitle": "Comedy mixed martial arts podcast",
-    "year": 2015,
-    "fact": "The Fighter and the Kid is a weekly podcast hosted by comedian Bryan Callen and former comedian and former professional UFC fighter Brendan Schaub.",
-    "wikipediaSlug": "The_Fighter_and_the_Kid",
-    "image": "The_Fighter_and_the_Kid_Logo.jpeg",
-    "imageRepo": "enwiki",
-    "pageViews": 3406
-  },
-  {
-    "qid": "Q65120935",
-    "title": "‘Mueller, She Wrote’ starts",
-    "subtitle": "American comedy and political audio podcast",
-    "year": 2017,
-    "fact": "Mueller, She Wrote is a political podcast hosted by Allison Gill, a military veteran who worked at the United States Department of Veterans Affairs.",
-    "wikipediaSlug": "Mueller,_She_Wrote",
-    "image": "Mueller,_She_Wrote_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 3341
+    "pageViews": 3412
   },
   {
     "qid": "Q574625",
@@ -1870,15 +1705,48 @@
     "pageViews": 3339
   },
   {
-    "qid": "Q110772791",
-    "title": "‘Archive 81’ starts",
-    "subtitle": "Horror podcast",
-    "year": 2016,
-    "fact": "Archive 81 is a horror podcast created by Daniel Powell and Marc Sollinger.",
-    "wikipediaSlug": "Archive_81_(podcast)",
-    "image": "Archive_81_podcast.png",
+    "qid": "Q19905",
+    "title": "‘France Inter’ launches",
+    "subtitle": "Radio station",
+    "year": 1947,
+    "fact": "France Inter is a French public radio channel and part of Radio France.",
+    "wikipediaSlug": "France_Inter",
+    "image": "France_Inter_logo_2021.svg",
+    "imageRepo": "commons",
+    "pageViews": 3332
+  },
+  {
+    "qid": "Q3564690",
+    "title": "‘WINS’ launches",
+    "subtitle": "Radio station",
+    "year": 1924,
+    "fact": "WINS (1010 kHz) is a commercial, all-news AM radio station licensed to New York, New York owned by Audacy, Inc.",
+    "wikipediaSlug": "WINS_(AM)",
+    "image": "1010_WINS_92-3_New_York_2022.png",
     "imageRepo": "enwiki",
-    "pageViews": 3319
+    "pageViews": 3308
+  },
+  {
+    "qid": "Q110581438",
+    "title": "‘Drama Queens’ starts",
+    "subtitle": "Podcast, One Tree Hill Rewatch Podcast",
+    "year": 2021,
+    "fact": "Drama Queens is a rewatch podcast of the popular teen drama of the 2000s, One Tree Hill, hosted by the show's three female leads Sophia Bush, Hilarie Burton Morgan and Bethany Joy Lenz.",
+    "wikipediaSlug": "Drama_Queens_(podcast)",
+    "image": "Drama_Queens_Podcast_Cover_Art.jpeg",
+    "imageRepo": "enwiki",
+    "pageViews": 3246
+  },
+  {
+    "qid": "Q773802",
+    "title": "‘Boston Herald’ launches",
+    "subtitle": "Newspaper",
+    "year": 1846,
+    "fact": "The Boston Herald is an American conservative daily newspaper whose primary market is Boston, Massachusetts, and its surrounding area.",
+    "wikipediaSlug": "Boston_Herald",
+    "image": "Boston-herald.svg",
+    "imageRepo": "commons",
+    "pageViews": 3215
   },
   {
     "qid": "Q124307959",
@@ -1892,48 +1760,15 @@
     "pageViews": 3195
   },
   {
-    "qid": "Q3564763",
-    "title": "‘WOR’ launches",
-    "subtitle": "Radio station",
-    "year": 1922,
-    "fact": "WOR is a 50,000-watt class A clear-channel AM radio station owned by iHeartMedia and licensed to New York, New York.",
-    "wikipediaSlug": "WOR_(AM)",
-    "image": "New_WOR_Radio_logo_December_2013.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3163
-  },
-  {
-    "qid": "Q773802",
-    "title": "‘Boston Herald’ launches",
-    "subtitle": "Newspaper",
-    "year": 1846,
-    "fact": "The Boston Herald is an American conservative daily newspaper whose primary market is Boston, Massachusetts, and its surrounding area.",
-    "wikipediaSlug": "Boston_Herald",
-    "image": "Boston-herald.svg",
-    "imageRepo": "commons",
-    "pageViews": 3111
-  },
-  {
-    "qid": "Q588294",
-    "title": "‘KCRW’ launches",
-    "subtitle": "Radio station",
-    "year": 1945,
-    "fact": "KCRW is an NPR member station broadcasting from the KCRW Media Center on the Center for Media and Design campus of Santa Monica College on Stewart Street in Santa Monica, California, where the station is licensed.",
-    "wikipediaSlug": "KCRW",
-    "image": "KCRW_2025_BLACK_LOGO_FILLED.png",
+    "qid": "Q18354430",
+    "title": "‘Norm Macdonald Live’ starts",
+    "subtitle": "Comedy podcast",
+    "year": 2013,
+    "fact": "Norm Macdonald Live is a discontinued weekly audio and video podcast hosted by Canadian stand-up comedian, writer and actor Norm Macdonald.",
+    "wikipediaSlug": "Norm_Macdonald_Live",
+    "image": "Norm_Macdonald_Live.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 3108
-  },
-  {
-    "qid": "Q1582014",
-    "title": "‘KIIS-FM’ launches",
-    "subtitle": "Radio station",
-    "year": 1948,
-    "fact": "KIIS-FM is a commercial radio station licensed to Los Angeles, California, United States, and broadcasts to the Greater Los Angeles area.",
-    "wikipediaSlug": "KIIS-FM",
-    "image": "102.7_KIIS_Fm_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 2977
+    "pageViews": 3172
   },
   {
     "qid": "Q113576325",
@@ -1944,18 +1779,29 @@
     "wikipediaSlug": "Pod_Meets_World",
     "image": "Pod_Meets_World.png",
     "imageRepo": "enwiki",
-    "pageViews": 2949
+    "pageViews": 3115
   },
   {
-    "qid": "Q678095",
-    "title": "‘Paris Match’ launches",
-    "subtitle": "Newspaper",
-    "year": 1949,
-    "fact": "Paris Match is a French-language weekly magazine that features a mix of news and pop culture.",
-    "wikipediaSlug": "Paris_Match",
-    "image": "Paris_Match_1981_logo.svg",
+    "qid": "Q588294",
+    "title": "‘KCRW’ launches",
+    "subtitle": "Radio station",
+    "year": 1945,
+    "fact": "KCRW is an NPR member station broadcasting from the KCRW Media Center on the Center for Media and Design campus of Santa Monica College on Stewart Street in Santa Monica, California, where the station is licensed.",
+    "wikipediaSlug": "KCRW",
+    "image": "KCRW_2025_BLACK_LOGO_FILLED.png",
+    "imageRepo": "enwiki",
+    "pageViews": 3065
+  },
+  {
+    "qid": "Q3564763",
+    "title": "‘WOR’ launches",
+    "subtitle": "Radio station",
+    "year": 1922,
+    "fact": "WOR is a 50,000-watt class A clear-channel AM radio station owned by iHeartMedia and licensed to New York, New York.",
+    "wikipediaSlug": "WOR_(AM)",
+    "image": "New_WOR_Radio_logo_December_2013.jpg",
     "imageRepo": "commons",
-    "pageViews": 2930
+    "pageViews": 3029
   },
   {
     "qid": "Q2355524",
@@ -1966,18 +1812,29 @@
     "wikipediaSlug": "WHTZ",
     "image": "WHTZ_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 2922
+    "pageViews": 2992
   },
   {
-    "qid": "Q110580446",
-    "title": "‘The Lovecraft Investigations’ starts",
-    "subtitle": "Podcast",
-    "year": 2019,
-    "fact": "The Lovecraft Investigations is a mystery thriller/horror fiction podcast created, written and directed by Julian Simpson, based on several works of H.",
-    "wikipediaSlug": "The_Lovecraft_Investigations",
-    "image": "The_Lovecraft_Investigations_podcast.jpg",
+    "qid": "Q65080459",
+    "title": "‘Crime Junkie Podcast’ starts",
+    "subtitle": "True crime podcast",
+    "year": 2017,
+    "fact": "Crime Junkie is a true crime podcast hosted by Ashley Flowers and Brit Prawat, based in Indianapolis, Indiana.",
+    "wikipediaSlug": "Crime_Junkie",
+    "image": "Crime_Junkie.png",
     "imageRepo": "enwiki",
-    "pageViews": 2916
+    "pageViews": 2943
+  },
+  {
+    "qid": "Q483903",
+    "title": "‘The Joong-ang Ilbo’ launches",
+    "subtitle": "Newspaper",
+    "year": 1965,
+    "fact": "The JoongAng, formerly known as JoongAng Ilbo, is a South Korean daily newspaper published in Seoul, South Korea.",
+    "wikipediaSlug": "JoongAng_Ilbo",
+    "image": "Joong-Ang-Ilbo-cover-31-03-2015.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 2927
   },
   {
     "qid": "Q983247",
@@ -1988,7 +1845,29 @@
     "wikipediaSlug": "New-York_Tribune",
     "image": "Nytrib1864.jpg",
     "imageRepo": "commons",
-    "pageViews": 2863
+    "pageViews": 2920
+  },
+  {
+    "qid": "Q678095",
+    "title": "‘Paris Match’ launches",
+    "subtitle": "Newspaper",
+    "year": 1949,
+    "fact": "Paris Match is a French-language weekly magazine that features a mix of news and pop culture.",
+    "wikipediaSlug": "Paris_Match",
+    "image": "Paris_Match_1981_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2887
+  },
+  {
+    "qid": "Q372096",
+    "title": "‘The Statesman’ launches",
+    "subtitle": "Newspaper",
+    "year": 1818,
+    "fact": "The Statesman is an Indian English-language broadsheet daily newspaper founded in 1818 and published simultaneously in Kolkata, New Delhi, Siliguri and Bhubaneswar.",
+    "wikipediaSlug": "The_Statesman_(India)",
+    "image": "Statesman_cover_09-08-22.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2877
   },
   {
     "qid": "Q16001716",
@@ -2002,70 +1881,70 @@
     "pageViews": 2829
   },
   {
-    "qid": "Q7947580",
-    "title": "‘WBZ’ launches",
-    "subtitle": "Radio station",
-    "year": 1921,
-    "fact": "WBZ is a commercial AM radio station, licensed to Boston, Massachusetts, and owned and operated by iHeartMedia.",
-    "wikipediaSlug": "WBZ_(AM)",
-    "image": "WBZ_(AM)_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2789
+    "qid": "Q11897194",
+    "title": "‘The Great Gildersleeve’ starts",
+    "subtitle": null,
+    "year": 1941,
+    "fact": "The Great Gildersleeve is a radio situation comedy broadcast in the United States from August 31, 1941 to 1958.",
+    "wikipediaSlug": "The_Great_Gildersleeve",
+    "image": "Harold_peary.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2819
   },
   {
-    "qid": "Q133139706",
-    "title": "‘This is Gavin Newsom’ starts",
-    "subtitle": "Podcast",
-    "year": 2025,
-    "fact": "This Is Gavin Newsom is a political podcast hosted by American politician and businessman Gavin Newsom, the 40th governor of California.",
-    "wikipediaSlug": "This_Is_Gavin_Newsom",
-    "image": "This_is_Gavin_Newsom,_podcast_logo.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 2746
-  },
-  {
-    "qid": "Q65080459",
-    "title": "‘Crime Junkie Podcast’ starts",
-    "subtitle": "True crime podcast",
-    "year": 2017,
-    "fact": "Crime Junkie is a true crime podcast hosted by Ashley Flowers and Brit Prawat, based in Indianapolis, Indiana.",
-    "wikipediaSlug": "Crime_Junkie",
-    "image": "Crime_Junkie.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2731
-  },
-  {
-    "qid": "Q3547785",
-    "title": "‘DWLS’ launches",
-    "subtitle": "Radio station",
-    "year": 1976,
-    "fact": "DWLS, broadcasting as Barangay LS 97.1, is a radio station owned and operated by GMA Network.",
-    "wikipediaSlug": "DWLS",
-    "image": "Barangay_LS_97.1_logo_2023.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2728
-  },
-  {
-    "qid": "Q286468",
-    "title": "‘Al-Ahram’ launches",
+    "qid": "Q923353",
+    "title": "‘La Stampa’ launches",
     "subtitle": "Newspaper",
-    "year": 1876,
-    "fact": "Al-Ahram, is an Egyptian daily morning newspaper founded on 5 August 1876, it is the most widely circulating Egyptian daily newspaper, and the second-oldest after Al-Waqa'i' al-Misriyya.",
-    "wikipediaSlug": "Al-Ahram",
-    "image": "Al_Ahram_cover_page.jpg",
+    "year": 1867,
+    "fact": "La Stampa is an Italian daily newspaper.",
+    "wikipediaSlug": "La_Stampa",
+    "image": "La_Stampa_front_page_2006-12-10.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2726
+    "pageViews": 2809
   },
   {
-    "qid": "Q60761976",
-    "title": "‘The White Vault’ starts",
-    "subtitle": "Found footage horror fiction podcast",
-    "year": 2017,
-    "fact": "The White Vault is a horror fiction podcast created by K.A.",
-    "wikipediaSlug": "The_White_Vault",
-    "image": "The_White_Vault_Image.png",
+    "qid": "Q2377229",
+    "title": "‘Test Match Special’ starts",
+    "subtitle": null,
+    "year": 1957,
+    "fact": "Test Match Special is a British cricket radio programme, originally covering exclusively Test cricket matches, but currently covering any professional cricket.",
+    "wikipediaSlug": "Test_Match_Special",
+    "image": "Tmslogo_170x170.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2666
+    "pageViews": 2794
+  },
+  {
+    "qid": "Q111973199",
+    "title": "‘Batman Unburied’ starts",
+    "subtitle": "Scripted podcast from DC Comics",
+    "year": 2022,
+    "fact": "Batman Unburied is an American superhero audio drama podcast series created by David S.",
+    "wikipediaSlug": "Batman_Unburied",
+    "image": "Batman_Unburied.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2777
+  },
+  {
+    "qid": "Q48814621",
+    "title": "‘In the Dark’ starts",
+    "subtitle": "Podcast from American Public Media",
+    "year": 2016,
+    "fact": "In the Dark is an investigative journalism podcast hosted by Madeleine Baran, and produced by Samara Freemark, The New Yorker, and Condé Nast Entertainment.",
+    "wikipediaSlug": "In_the_Dark_(podcast)",
+    "image": "In_The_Dark_S3_TNY_Cover.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2725
+  },
+  {
+    "qid": "Q1582014",
+    "title": "‘KIIS-FM’ launches",
+    "subtitle": "Radio station",
+    "year": 1948,
+    "fact": "KIIS-FM is a commercial radio station licensed to Los Angeles, California, United States, and broadcasts to the Greater Los Angeles area.",
+    "wikipediaSlug": "KIIS-FM",
+    "image": "102.7_KIIS_Fm_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2718
   },
   {
     "qid": "Q3551630",
@@ -2079,59 +1958,48 @@
     "pageViews": 2640
   },
   {
-    "qid": "Q222029",
-    "title": "‘2GB’ launches",
+    "qid": "Q3482202",
+    "title": "‘Reith Lectures’ starts",
+    "subtitle": null,
+    "year": 1948,
+    "fact": "The Reith Lectures is a series of annual BBC radio lectures given by leading figures of the day.",
+    "wikipediaSlug": "Reith_Lectures",
+    "image": "Lord_reith.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2618
+  },
+  {
+    "qid": "Q1450606",
+    "title": "‘WHSQ’ launches",
     "subtitle": "Radio station",
-    "year": 1926,
-    "fact": "2GB is a commercial radio station in Sydney, Australia, owned by Nine Entertainment, that also owns 2UE.",
-    "wikipediaSlug": "2GB",
-    "image": "2GB_Sydney_Logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2599
+    "year": 1924,
+    "fact": "WHSQ is an AM radio station in New York City, owned by Audacy, Inc.",
+    "wikipediaSlug": "WHSQ",
+    "image": "ESPN_New_York_880_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 2603
   },
   {
-    "qid": "Q483903",
-    "title": "‘The Joong-ang Ilbo’ launches",
-    "subtitle": "Newspaper",
-    "year": 1965,
-    "fact": "The JoongAng, formerly known as JoongAng Ilbo, is a South Korean daily newspaper published in Seoul, South Korea.",
-    "wikipediaSlug": "JoongAng_Ilbo",
-    "image": "Joong-Ang-Ilbo-cover-31-03-2015.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 2598
+    "qid": "Q957396",
+    "title": "‘Radio calisthenics’ starts",
+    "subtitle": null,
+    "year": 1928,
+    "fact": "Radio calisthenics are warm-up calisthenics performed to music and guidance from radio broadcasts.",
+    "wikipediaSlug": "Radio_calisthenics",
+    "image": "Rajiotaiso2013park.ogv",
+    "imageRepo": "commons",
+    "pageViews": 2601
   },
   {
-    "qid": "Q7972523",
-    "title": "‘Washington Week with The Atlantic’ starts",
-    "subtitle": "American public affairs television program",
-    "year": 1967,
-    "fact": "Washington Week, originally titled as Washington Week in Review and billed as Washington Week with the Atlantic since 2023, is an American public affairs television program, which has aired on PBS and its predecessor, National Educational Television, since 1967.",
-    "wikipediaSlug": "Washington_Week",
-    "image": "Washington_Week_with_the_Atlantic_logo.svg",
+    "qid": "Q28135042",
+    "title": "‘The Fighter and the Kid’ starts",
+    "subtitle": "Comedy mixed martial arts podcast",
+    "year": 2015,
+    "fact": "The Fighter and the Kid is a weekly podcast hosted by comedian Bryan Callen and former comedian and former professional UFC fighter Brendan Schaub.",
+    "wikipediaSlug": "The_Fighter_and_the_Kid",
+    "image": "The_Fighter_and_the_Kid_Logo.jpeg",
     "imageRepo": "enwiki",
     "pageViews": 2592
-  },
-  {
-    "qid": "Q1667948",
-    "title": "‘Old Harry's Game’ starts",
-    "subtitle": null,
-    "year": 1995,
-    "fact": "Old Harry's Game is a British radio comedy written and directed by Andy Hamilton, who stars as the cynical, world-weary Satan.",
-    "wikipediaSlug": "Old_Harry%27s_Game",
-    "image": "Old_Harry's_Game.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 2582
-  },
-  {
-    "qid": "Q7947667",
-    "title": "‘WCCO’ launches",
-    "subtitle": "Radio station",
-    "year": 1922,
-    "fact": "WCCO is a commercial radio station in Minneapolis, Minnesota, owned by Audacy, Inc.",
-    "wikipediaSlug": "WCCO_(AM)",
-    "image": "WCCO_(AM)_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2579
   },
   {
     "qid": "Q3550152",
@@ -2145,70 +2013,59 @@
     "pageViews": 2560
   },
   {
-    "qid": "Q3482202",
-    "title": "‘Reith Lectures’ starts",
-    "subtitle": null,
-    "year": 1948,
-    "fact": "The Reith Lectures is a series of annual BBC radio lectures given by leading figures of the day.",
-    "wikipediaSlug": "Reith_Lectures",
-    "image": "Lord_reith.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2537
-  },
-  {
-    "qid": "Q11897194",
-    "title": "‘The Great Gildersleeve’ starts",
-    "subtitle": null,
-    "year": 1941,
-    "fact": "The Great Gildersleeve is a radio situation comedy broadcast in the United States from August 31, 1941 to 1958.",
-    "wikipediaSlug": "The_Great_Gildersleeve",
-    "image": "Harold_peary.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2460
-  },
-  {
-    "qid": "Q3564859",
-    "title": "‘WWJ’ launches",
-    "subtitle": "Radio station",
-    "year": 1920,
-    "fact": "WWJ is a commercial AM radio station licensed to serve Detroit, Michigan, featuring an all-news radio format known as WWJ Newsradio 950.",
-    "wikipediaSlug": "WWJ_(AM)",
-    "image": "WWJ_950newsradio_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 2447
-  },
-  {
-    "qid": "Q6945421",
-    "title": "‘My Favorite Husband’ starts",
-    "subtitle": null,
-    "year": 1947,
-    "fact": "My Favorite Husband is an American radio program and network television show.",
-    "wikipediaSlug": "My_Favorite_Husband",
-    "image": "Denninglucycolor.jpg",
+    "qid": "Q741296",
+    "title": "‘Gazeta Wyborcza’ launches",
+    "subtitle": "Newspaper",
+    "year": 1989,
+    "fact": "Gazeta Wyborcza is a Polish nationwide daily newspaper based in Warsaw, Poland.",
+    "wikipediaSlug": "Gazeta_Wyborcza",
+    "image": "Gazeta_Wyborcza_9_September_2025.png",
     "imageRepo": "enwiki",
-    "pageViews": 2434
+    "pageViews": 2530
   },
   {
-    "qid": "Q48814621",
-    "title": "‘In the Dark’ starts",
-    "subtitle": "Podcast from American Public Media",
-    "year": 2016,
-    "fact": "In the Dark is an investigative journalism podcast hosted by Madeleine Baran, and produced by Samara Freemark, The New Yorker, and Condé Nast Entertainment.",
-    "wikipediaSlug": "In_the_Dark_(podcast)",
-    "image": "In_The_Dark_S3_TNY_Cover.png",
+    "qid": "Q815527",
+    "title": "‘Jyllands-Posten’ launches",
+    "subtitle": "Newspaper",
+    "year": 1871,
+    "fact": "Morgenavisen Jyllands-Posten, commonly shortened to Jyllands-Posten or JP, is a Danish daily broadsheet newspaper.",
+    "wikipediaSlug": "Jyllands-Posten",
+    "image": "Jyllands-Posten-30-July-2011.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2430
+    "pageViews": 2493
   },
   {
-    "qid": "Q2377229",
-    "title": "‘Test Match Special’ starts",
-    "subtitle": null,
-    "year": 1957,
-    "fact": "Test Match Special is a British cricket radio programme, originally covering exclusively Test cricket matches, but currently covering any professional cricket.",
-    "wikipediaSlug": "Test_Match_Special",
-    "image": "Tmslogo_170x170.jpg",
+    "qid": "Q1983260",
+    "title": "‘The Sun’ launches",
+    "subtitle": "Newspaper",
+    "year": 1833,
+    "fact": "The Sun was a New York newspaper published from 1833 until 1950.",
+    "wikipediaSlug": "The_Sun_(New_York_City)",
+    "image": "NewYorkSun1834LR.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2474
+  },
+  {
+    "qid": "Q511533",
+    "title": "‘La Vanguardia’ launches",
+    "subtitle": "Newspaper",
+    "year": 1881,
+    "fact": "La Vanguardia is a Spanish daily newspaper founded in 1881.",
+    "wikipediaSlug": "La_Vanguardia",
+    "image": "Front_page_of_La_Vanguardia,_June_21,_2024.png",
     "imageRepo": "enwiki",
-    "pageViews": 2399
+    "pageViews": 2417
+  },
+  {
+    "qid": "Q65120935",
+    "title": "‘Mueller, She Wrote’ starts",
+    "subtitle": "American comedy and political audio podcast",
+    "year": 2017,
+    "fact": "Mueller, She Wrote is a political podcast hosted by Allison Gill, a military veteran who worked at the United States Department of Veterans Affairs.",
+    "wikipediaSlug": "Mueller,_She_Wrote",
+    "image": "Mueller,_She_Wrote_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2417
   },
   {
     "qid": "Q746112",
@@ -2222,15 +2079,15 @@
     "pageViews": 2390
   },
   {
-    "qid": "Q1023065",
-    "title": "‘CCTV-1 General’ launches",
-    "subtitle": "TV channel",
-    "year": 1958,
-    "fact": "CCTV-1 is the primary channel of CCTV, the national flagship terrestrial television network of the People's Republic of China.",
-    "wikipediaSlug": "CCTV-1",
-    "image": "CCTV-1_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 2389
+    "qid": "Q7972523",
+    "title": "‘Washington Week with The Atlantic’ starts",
+    "subtitle": "American public affairs television program",
+    "year": 1967,
+    "fact": "Washington Week, originally titled as Washington Week in Review and billed as Washington Week with the Atlantic since 2023, is an American public affairs television program, which has aired on PBS and its predecessor, National Educational Television, since 1967.",
+    "wikipediaSlug": "Washington_Week",
+    "image": "Washington_Week_with_the_Atlantic_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 2353
   },
   {
     "qid": "Q105038259",
@@ -2241,7 +2098,29 @@
     "wikipediaSlug": "You%27re_Wrong_About",
     "image": "Logo_for_the_podcast_You're_Wrong_About.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2369
+    "pageViews": 2352
+  },
+  {
+    "qid": "Q24910543",
+    "title": "‘2 Dope Queens’ starts",
+    "subtitle": "Comedy podcast",
+    "year": 2016,
+    "fact": "2 Dope Queens was a podcast hosted by Jessica Williams and Phoebe Robinson that aired between April 4, 2016, and November 14, 2018.",
+    "wikipediaSlug": "2_Dope_Queens",
+    "image": "2_Dope_Queens.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 2351
+  },
+  {
+    "qid": "Q222029",
+    "title": "‘2GB’ launches",
+    "subtitle": "Radio station",
+    "year": 1926,
+    "fact": "2GB is a commercial radio station in Sydney, Australia, owned by Nine Entertainment, that also owns 2UE.",
+    "wikipediaSlug": "2GB",
+    "image": "2GB_Sydney_Logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2345
   },
   {
     "qid": "Q108325802",
@@ -2252,128 +2131,51 @@
     "wikipediaSlug": "Talking_Sopranos",
     "image": "Talking_Sopranos.png",
     "imageRepo": "enwiki",
-    "pageViews": 2354
+    "pageViews": 2311
   },
   {
-    "qid": "Q957396",
-    "title": "‘Radio calisthenics’ starts",
-    "subtitle": null,
-    "year": 1928,
-    "fact": "Radio calisthenics are warm-up calisthenics performed to music and guidance from radio broadcasts.",
-    "wikipediaSlug": "Radio_calisthenics",
-    "image": "Rajiotaiso2013park.ogv",
-    "imageRepo": "commons",
-    "pageViews": 2279
-  },
-  {
-    "qid": "Q511533",
-    "title": "‘La Vanguardia’ launches",
-    "subtitle": "Newspaper",
-    "year": 1881,
-    "fact": "La Vanguardia is a Spanish daily newspaper founded in 1881.",
-    "wikipediaSlug": "La_Vanguardia",
-    "image": "Front_page_of_La_Vanguardia,_June_21,_2024.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2242
-  },
-  {
-    "qid": "Q19908",
-    "title": "‘France Culture’ launches",
-    "subtitle": "Radio station",
-    "year": 1945,
-    "fact": "France Culture is a French public radio channel and part of Radio France.",
-    "wikipediaSlug": "France_Culture",
-    "image": "France_Culture_logo_2021.svg",
-    "imageRepo": "commons",
-    "pageViews": 2218
-  },
-  {
-    "qid": "Q1504847",
-    "title": "‘Svenska Dagbladet’ launches",
-    "subtitle": "Newspaper",
-    "year": 1884,
-    "fact": "Svenska Dagbladet, abbreviated SvD, is a daily newspaper published in Stockholm, Sweden.",
-    "wikipediaSlug": "Svenska_Dagbladet",
-    "image": "Svenska_Dagbladet_wordmark.svg",
-    "imageRepo": "commons",
-    "pageViews": 2217
-  },
-  {
-    "qid": "Q678086",
-    "title": "‘The New York Times International Edition’ launches",
-    "subtitle": "Newspaper",
-    "year": 2013,
-    "fact": "The New York Times International Edition is an English-language daily newspaper distributed internationally by the New York Times Company.",
-    "wikipediaSlug": "The_New_York_Times_International_Edition",
-    "image": "The-New-York-Times-International-Edition-8-August-2017.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 2183
-  },
-  {
-    "qid": "Q30321418",
-    "title": "‘Revisionist History’ starts",
-    "subtitle": "Podcast by Malcolm Gladwell",
-    "year": 2016,
-    "fact": "Revisionist History is a podcast by Canadian journalist Malcolm Gladwell, produced by Gladwell's company Pushkin Industries.",
-    "wikipediaSlug": "Revisionist_History_(podcast)",
-    "image": "Revisionist-History-Website-300x300--600.webp",
-    "imageRepo": "commons",
-    "pageViews": 2177
-  },
-  {
-    "qid": "Q4347264",
-    "title": "‘BBC Light Programme’ launches",
-    "subtitle": "Radio station",
-    "year": 1945,
-    "fact": "The BBC Light Programme was a national radio station which broadcast chiefly mainstream light entertainment and light music from 1945 until 1967, when it was replaced by BBC Radio 1 and BBC Radio 2.",
-    "wikipediaSlug": "BBC_Light_Programme",
-    "image": "BBC_Broadcasting_House_532073098.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2172
-  },
-  {
-    "qid": "Q66141312",
-    "title": "‘The Ben Shapiro Show’ starts",
-    "subtitle": "Daily political podcast and live radio show",
+    "qid": "Q22079695",
+    "title": "‘Limetown’ starts",
+    "subtitle": "Horror Thriller Sci-fi Podcast",
     "year": 2015,
-    "fact": "The Ben Shapiro Show is a daily conservative political podcast and former live radio show produced by The Daily Wire and hosted by Ben Shapiro.",
-    "wikipediaSlug": "The_Ben_Shapiro_Show",
-    "image": "The_Ben_Shapiro_Show_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 2140
-  },
-  {
-    "qid": "Q858121",
-    "title": "‘Le Monde diplomatique’ launches",
-    "subtitle": "Newspaper",
-    "year": 1954,
-    "fact": "Le Monde diplomatique is a French monthly newspaper founded in 1954, offering mostly analysis and opinion on international politics, culture, and current affairs.",
-    "wikipediaSlug": "Le_Monde_diplomatique",
-    "image": "Le_Monde_diplomatique_front_page.jpg",
+    "fact": "Limetown is a scripted podcast fiction series, created by Two-Up Productions, that debuted on July 29, 2015, and became the number one US podcast on iTunes less than two months later.",
+    "wikipediaSlug": "Limetown",
+    "image": "Limetown_logo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2124
+    "pageViews": 2306
   },
   {
-    "qid": "Q3564732",
-    "title": "‘WMVP’ launches",
+    "qid": "Q3547785",
+    "title": "‘DWLS’ launches",
     "subtitle": "Radio station",
-    "year": 1926,
-    "fact": "WMVP is a commercial AM radio station licensed to Chicago, Illinois, carrying a sports radio format.",
-    "wikipediaSlug": "WMVP",
-    "image": "ESPNRadio_1000_2012.png",
-    "imageRepo": "commons",
-    "pageViews": 2077
+    "year": 1976,
+    "fact": "DWLS, broadcasting as Barangay LS 97.1, is a radio station owned and operated by GMA Network.",
+    "wikipediaSlug": "DWLS",
+    "image": "Barangay_LS_97.1_logo_2023.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2299
   },
   {
-    "qid": "Q61565788",
-    "title": "‘Heavyweight’ starts",
-    "subtitle": "Podcast",
-    "year": 2016,
-    "fact": "Heavyweight is a podcast created and hosted by American-Canadian humorist Jonathan Goldstein where he helps people try to resolve a moment from their past that they wish they could change.",
-    "wikipediaSlug": "Heavyweight_(podcast)",
-    "image": "Heavyweight_podcast_cover.jpeg",
+    "qid": "Q7947580",
+    "title": "‘WBZ’ launches",
+    "subtitle": "Radio station",
+    "year": 1921,
+    "fact": "WBZ is a commercial AM radio station, licensed to Boston, Massachusetts, and owned and operated by iHeartMedia.",
+    "wikipediaSlug": "WBZ_(AM)",
+    "image": "WBZ_(AM)_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 2040
+    "pageViews": 2297
+  },
+  {
+    "qid": "Q7753924",
+    "title": "‘The News Quiz’ starts",
+    "subtitle": null,
+    "year": 1977,
+    "fact": "The News Quiz is a British topical panel game broadcast on BBC Radio 4.",
+    "wikipediaSlug": "The_News_Quiz",
+    "image": "The_News_Quiz_BBC_Radio_4.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2277
   },
   {
     "qid": "Q3046168",
@@ -2384,7 +2186,106 @@
     "wikipediaSlug": "ESPN_Radio",
     "image": "ESPN_Radio_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 2036
+    "pageViews": 2231
+  },
+  {
+    "qid": "Q60761976",
+    "title": "‘The White Vault’ starts",
+    "subtitle": "Found footage horror fiction podcast",
+    "year": 2017,
+    "fact": "The White Vault is a horror fiction podcast created by K.A.",
+    "wikipediaSlug": "The_White_Vault",
+    "image": "The_White_Vault_Image.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2229
+  },
+  {
+    "qid": "Q1062623",
+    "title": "‘Moskovskij Komsomolets’ launches",
+    "subtitle": "Newspaper",
+    "year": 1919,
+    "fact": "Moskovskij Komsomolets is a Moscow-based daily newspaper with a circulation approaching one million, covering general news.",
+    "wikipediaSlug": "Moskovskij_Komsomolets",
+    "image": "Vladimir_Putin_22_March_2001-1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2227
+  },
+  {
+    "qid": "Q4347264",
+    "title": "‘BBC Light Programme’ launches",
+    "subtitle": "Radio station",
+    "year": 1945,
+    "fact": "The BBC Light Programme was a national radio station which broadcast chiefly mainstream light entertainment and light music from 1945 until 1967, when it was replaced by BBC Radio 1 and BBC Radio 2.",
+    "wikipediaSlug": "BBC_Light_Programme",
+    "image": "BBC_Broadcasting_House_532073098.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2216
+  },
+  {
+    "qid": "Q6945421",
+    "title": "‘My Favorite Husband’ starts",
+    "subtitle": null,
+    "year": 1947,
+    "fact": "My Favorite Husband is an American radio program and network television show.",
+    "wikipediaSlug": "My_Favorite_Husband",
+    "image": "Denninglucycolor.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 2194
+  },
+  {
+    "qid": "Q286468",
+    "title": "‘Al-Ahram’ launches",
+    "subtitle": "Newspaper",
+    "year": 1876,
+    "fact": "Al-Ahram, is an Egyptian daily morning newspaper founded on 5 August 1876, it is the most widely circulating Egyptian daily newspaper, and the second-oldest after Al-Waqa'i' al-Misriyya.",
+    "wikipediaSlug": "Al-Ahram",
+    "image": "Al_Ahram_cover_page.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 2161
+  },
+  {
+    "qid": "Q1023065",
+    "title": "‘CCTV-1 General’ launches",
+    "subtitle": "TV channel",
+    "year": 1958,
+    "fact": "CCTV-1 is the primary channel of CCTV, the national flagship terrestrial television network of the People's Republic of China.",
+    "wikipediaSlug": "CCTV-1",
+    "image": "CCTV-1_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2157
+  },
+  {
+    "qid": "Q3564732",
+    "title": "‘WMVP’ launches",
+    "subtitle": "Radio station",
+    "year": 1926,
+    "fact": "WMVP is a commercial AM radio station licensed to Chicago, Illinois, carrying a sports radio format.",
+    "wikipediaSlug": "WMVP",
+    "image": "ESPNRadio_1000_2012.png",
+    "imageRepo": "commons",
+    "pageViews": 2119
+  },
+  {
+    "qid": "Q3564859",
+    "title": "‘WWJ’ launches",
+    "subtitle": "Radio station",
+    "year": 1920,
+    "fact": "WWJ is a commercial AM radio station licensed to serve Detroit, Michigan, featuring an all-news radio format known as WWJ Newsradio 950.",
+    "wikipediaSlug": "WWJ_(AM)",
+    "image": "WWJ_950newsradio_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 2115
+  },
+  {
+    "qid": "Q3042083",
+    "title": "‘Shade 45’ launches",
+    "subtitle": "Radio station",
+    "year": 2004,
+    "fact": "Shade 45 is American rapper Eminem's hip-hop station on Sirius XM Radio channel 45 and Dish Network channel 6045.",
+    "wikipediaSlug": "Shade_45",
+    "image": "Shade-45.png",
+    "imageRepo": "commons",
+    "pageViews": 2105
   },
   {
     "qid": "Q17085703",
@@ -2395,40 +2296,7 @@
     "wikipediaSlug": "The_History_of_Rome_(podcast)",
     "image": "The_History_of_Rome.png",
     "imageRepo": "enwiki",
-    "pageViews": 2004
-  },
-  {
-    "qid": "Q7201129",
-    "title": "‘Planet Money’ starts",
-    "subtitle": "Finance podcast",
-    "year": 2008,
-    "fact": "Planet Money is an American podcast and blog produced by NPR.",
-    "wikipediaSlug": "Planet_Money",
-    "image": "NPR_Planet_Money_cover_art.webp",
-    "imageRepo": "enwiki",
-    "pageViews": 1997
-  },
-  {
-    "qid": "Q60745357",
-    "title": "‘Hollywood Handbook’ starts",
-    "subtitle": "Podcast",
-    "year": 2013,
-    "fact": "Hollywood Handbook is a weekly comedy podcast hosted by Hayes Davenport and Sean Clements.",
-    "wikipediaSlug": "Hollywood_Handbook",
-    "image": "Hollywood_Handbook.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1992
-  },
-  {
-    "qid": "Q750140",
-    "title": "‘RMF FM’ launches",
-    "subtitle": "Radio station",
-    "year": 1990,
-    "fact": "RMF FM is the first commercial radio station in Poland, currently broadcasting in AC radio format.",
-    "wikipediaSlug": "RMF_FM",
-    "image": "RMF_FM_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 1982
+    "pageViews": 2057
   },
   {
     "qid": "Q1548940",
@@ -2439,29 +2307,73 @@
     "wikipediaSlug": "Suspense_(radio_drama)",
     "image": "Suspens1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1951
+    "pageViews": 2044
   },
   {
-    "qid": "Q1983260",
-    "title": "‘The Sun’ launches",
+    "qid": "Q858121",
+    "title": "‘Le Monde diplomatique’ launches",
     "subtitle": "Newspaper",
-    "year": 1833,
-    "fact": "The Sun was a New York newspaper published from 1833 until 1950.",
-    "wikipediaSlug": "The_Sun_(New_York_City)",
-    "image": "NewYorkSun1834LR.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1949
+    "year": 1954,
+    "fact": "Le Monde diplomatique is a French monthly newspaper founded in 1954, offering mostly analysis and opinion on international politics, culture, and current affairs.",
+    "wikipediaSlug": "Le_Monde_diplomatique",
+    "image": "Le_Monde_diplomatique_front_page.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 2031
   },
   {
-    "qid": "Q96402621",
-    "title": "‘Root of Evil: The True Story of the Hodel Family and the Black Dahlia’ starts",
-    "subtitle": "Podcast",
-    "year": 2024,
-    "fact": "The Root of Evil: The True Story of the Hodel Family and the Black Dahlia or simply, Root of Evil, is an American investigative crime podcast covering the Black Dahlia murder and suspect George Hodel.",
-    "wikipediaSlug": "Root_of_Evil:_The_True_Story_of_the_Hodel_Family_and_the_Black_Dahlia",
-    "image": "Root_of_evil.jpg",
+    "qid": "Q7947667",
+    "title": "‘WCCO’ launches",
+    "subtitle": "Radio station",
+    "year": 1922,
+    "fact": "WCCO is a commercial radio station in Minneapolis, Minnesota, owned by Audacy, Inc.",
+    "wikipediaSlug": "WCCO_(AM)",
+    "image": "WCCO_(AM)_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 1947
+    "pageViews": 2015
+  },
+  {
+    "qid": "Q19908",
+    "title": "‘France Culture’ launches",
+    "subtitle": "Radio station",
+    "year": 1945,
+    "fact": "France Culture is a French public radio channel and part of Radio France.",
+    "wikipediaSlug": "France_Culture",
+    "image": "France_Culture_logo_2021.svg",
+    "imageRepo": "commons",
+    "pageViews": 2012
+  },
+  {
+    "qid": "Q1248132",
+    "title": "‘Your Hit Parade’ starts",
+    "subtitle": null,
+    "year": 1950,
+    "fact": "Your Hit Parade is an American radio and television music program that was broadcast from 1935 to 1953 on radio, and seen from 1950 to 1959 on television.",
+    "wikipediaSlug": "Your_Hit_Parade",
+    "image": "Luckystrike.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1984
+  },
+  {
+    "qid": "Q806491",
+    "title": "‘Bangkok Post’ launches",
+    "subtitle": "Newspaper",
+    "year": 1946,
+    "fact": "The Bangkok Post is an English-language daily newspaper published in Bangkok, Thailand.",
+    "wikipediaSlug": "Bangkok_Post",
+    "image": "Bangkok_Post_paper.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1959
+  },
+  {
+    "qid": "Q3631716",
+    "title": "‘BBC Home Service’ launches",
+    "subtitle": "Radio station",
+    "year": 1939,
+    "fact": "The BBC Home Service was a national and regional radio station that broadcast from 1939 until 1967, when it was replaced by BBC Radio 4.",
+    "wikipediaSlug": "BBC_Home_Service",
+    "image": "BBC_Broadcasting_House_532073098.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1946
   },
   {
     "qid": "Q16960244",
@@ -2475,6 +2387,50 @@
     "pageViews": 1945
   },
   {
+    "qid": "Q284183",
+    "title": "‘De Volkskrant’ launches",
+    "subtitle": "Newspaper",
+    "year": 1919,
+    "fact": "De Volkskrant, stylized as de Volkskrant, is a Dutch daily morning newspaper.",
+    "wikipediaSlug": "De_Volkskrant",
+    "image": "De_Volkskrant_front_page_2010-03-29.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1941
+  },
+  {
+    "qid": "Q30321418",
+    "title": "‘Revisionist History’ starts",
+    "subtitle": "Podcast by Malcolm Gladwell",
+    "year": 2016,
+    "fact": "Revisionist History is a podcast by Canadian journalist Malcolm Gladwell, produced by Gladwell's company Pushkin Industries.",
+    "wikipediaSlug": "Revisionist_History_(podcast)",
+    "image": "Revisionist-History-Website-300x300--600.webp",
+    "imageRepo": "commons",
+    "pageViews": 1934
+  },
+  {
+    "qid": "Q678086",
+    "title": "‘The New York Times International Edition’ launches",
+    "subtitle": "Newspaper",
+    "year": 2013,
+    "fact": "The New York Times International Edition is an English-language daily newspaper distributed internationally by the New York Times Company.",
+    "wikipediaSlug": "The_New_York_Times_International_Edition",
+    "image": "The-New-York-Times-International-Edition-8-August-2017.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1917
+  },
+  {
+    "qid": "Q96402621",
+    "title": "‘Root of Evil: The True Story of the Hodel Family and the Black Dahlia’ starts",
+    "subtitle": "Podcast",
+    "year": 2024,
+    "fact": "The Root of Evil: The True Story of the Hodel Family and the Black Dahlia or simply, Root of Evil, is an American investigative crime podcast covering the Black Dahlia murder and suspect George Hodel.",
+    "wikipediaSlug": "Root_of_Evil:_The_True_Story_of_the_Hodel_Family_and_the_Black_Dahlia",
+    "image": "Root_of_evil.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1907
+  },
+  {
     "qid": "Q1853433",
     "title": "‘Rossiyskaya Gazeta’ launches",
     "subtitle": "Newspaper",
@@ -2483,29 +2439,18 @@
     "wikipediaSlug": "Rossiyskaya_Gazeta",
     "image": "Rossiyskaya_Gazeta_25_Febuary_2022.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1925
+    "pageViews": 1902
   },
   {
-    "qid": "Q975380",
-    "title": "‘BBC Radio Wales’ launches",
+    "qid": "Q314407",
+    "title": "‘Europe 1’ launches",
     "subtitle": "Radio station",
-    "year": 1978,
-    "fact": "BBC Radio Wales is a Welsh national radio station owned and operated by BBC Cymru Wales, a division of the BBC.",
-    "wikipediaSlug": "BBC_Radio_Wales",
-    "image": "BBC_Cymru_Wales_(geograph_6226511)_(cropped).jpg",
+    "year": 1955,
+    "fact": "Europe 1, formerly known as Europe nº 1, is a privately owned radio station created in 1955.",
+    "wikipediaSlug": "Europe_1",
+    "image": "Europe1_FLAT.png",
     "imageRepo": "commons",
-    "pageViews": 1923
-  },
-  {
-    "qid": "Q5238458",
-    "title": "‘The Skeptics' Guide to the Universe’ starts",
-    "subtitle": "English podcast",
-    "year": 2005,
-    "fact": "The Skeptics' Guide to the Universe (SGU) is an American weekly skeptical podcast hosted by Steven Novella along with a panel of contributors.",
-    "wikipediaSlug": "The_Skeptics%27_Guide_to_the_Universe",
-    "image": "Skepticsguideweb.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1896
+    "pageViews": 1897
   },
   {
     "qid": "Q60763766",
@@ -2519,37 +2464,15 @@
     "pageViews": 1891
   },
   {
-    "qid": "Q7753924",
-    "title": "‘The News Quiz’ starts",
-    "subtitle": null,
-    "year": 1977,
-    "fact": "The News Quiz is a British topical panel game broadcast on BBC Radio 4.",
-    "wikipediaSlug": "The_News_Quiz",
-    "image": "The_News_Quiz_BBC_Radio_4.png",
+    "qid": "Q7201129",
+    "title": "‘Planet Money’ starts",
+    "subtitle": "Finance podcast",
+    "year": 2008,
+    "fact": "Planet Money is an American podcast and blog produced by NPR.",
+    "wikipediaSlug": "Planet_Money",
+    "image": "NPR_Planet_Money_cover_art.webp",
     "imageRepo": "enwiki",
-    "pageViews": 1886
-  },
-  {
-    "qid": "Q314407",
-    "title": "‘Europe 1’ launches",
-    "subtitle": "Radio station",
-    "year": 1955,
-    "fact": "Europe 1, formerly known as Europe nº 1, is a privately owned radio station created in 1955.",
-    "wikipediaSlug": "Europe_1",
-    "image": "Europe1_FLAT.png",
-    "imageRepo": "commons",
-    "pageViews": 1870
-  },
-  {
-    "qid": "Q1248132",
-    "title": "‘Your Hit Parade’ starts",
-    "subtitle": null,
-    "year": 1950,
-    "fact": "Your Hit Parade is an American radio and television music program that was broadcast from 1935 to 1953 on radio, and seen from 1950 to 1959 on television.",
-    "wikipediaSlug": "Your_Hit_Parade",
-    "image": "Luckystrike.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1859
+    "pageViews": 1869
   },
   {
     "qid": "Q2003205",
@@ -2560,7 +2483,7 @@
     "wikipediaSlug": "Wonderful_Radio_London",
     "image": "Radio_London_Ship_-_MV_Galaxy.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1855
+    "pageViews": 1843
   },
   {
     "qid": "Q486086",
@@ -2571,51 +2494,29 @@
     "wikipediaSlug": "The_Dong-A_Ilbo",
     "image": "동아일보_창간호.jpg",
     "imageRepo": "commons",
-    "pageViews": 1829
+    "pageViews": 1826
   },
   {
-    "qid": "Q3631716",
-    "title": "‘BBC Home Service’ launches",
-    "subtitle": "Radio station",
-    "year": 1939,
-    "fact": "The BBC Home Service was a national and regional radio station that broadcast from 1939 until 1967, when it was replaced by BBC Radio 4.",
-    "wikipediaSlug": "BBC_Home_Service",
-    "image": "BBC_Broadcasting_House_532073098.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1823
-  },
-  {
-    "qid": "Q8139754",
-    "title": "‘NHK Radio 2’ launches",
-    "subtitle": "Radio station",
-    "year": 1931,
-    "fact": "NHK Radio 2 was a Japanese radio station operated by the public broadcaster, NHK.",
-    "wikipediaSlug": "NHK_Radio_2",
-    "image": "NHK_Radio_2_2024.svg",
-    "imageRepo": "commons",
-    "pageViews": 1788
-  },
-  {
-    "qid": "Q806491",
-    "title": "‘Bangkok Post’ launches",
+    "qid": "Q660769",
+    "title": "‘Ouest-France’ launches",
     "subtitle": "Newspaper",
-    "year": 1946,
-    "fact": "The Bangkok Post is an English-language daily newspaper published in Bangkok, Thailand.",
-    "wikipediaSlug": "Bangkok_Post",
-    "image": "Bangkok_Post_paper.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1781
+    "year": 1944,
+    "fact": "Ouest-France is a daily French newspaper known for its emphasis on both local and national news.",
+    "wikipediaSlug": "Ouest-France",
+    "image": "Ouest-France_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 1802
   },
   {
-    "qid": "Q923193",
-    "title": "‘Les Échos’ launches",
-    "subtitle": "Newspaper",
-    "year": 1908,
-    "fact": "Les Echos is the first daily French financial newspaper, founded in 1908 by brothers Robert and Émile Servan-Schreiber.",
-    "wikipediaSlug": "Les_Echos_(France)",
-    "image": "Les_Échos_frontpage.JPG",
+    "qid": "Q61565788",
+    "title": "‘Heavyweight’ starts",
+    "subtitle": "Podcast",
+    "year": 2016,
+    "fact": "Heavyweight is a podcast created and hosted by American-Canadian humorist Jonathan Goldstein where he helps people try to resolve a moment from their past that they wish they could change.",
+    "wikipediaSlug": "Heavyweight_(podcast)",
+    "image": "Heavyweight_podcast_cover.jpeg",
     "imageRepo": "enwiki",
-    "pageViews": 1752
+    "pageViews": 1802
   },
   {
     "qid": "Q961891",
@@ -2626,18 +2527,62 @@
     "wikipediaSlug": "FIP_(radio_station)",
     "image": "FIP_logo_2021.svg",
     "imageRepo": "commons",
-    "pageViews": 1720
+    "pageViews": 1794
   },
   {
-    "qid": "Q284183",
-    "title": "‘De Volkskrant’ launches",
-    "subtitle": "Newspaper",
-    "year": 1919,
-    "fact": "De Volkskrant, stylized as de Volkskrant, is a Dutch daily morning newspaper.",
-    "wikipediaSlug": "De_Volkskrant",
-    "image": "De_Volkskrant_front_page_2010-03-29.png",
+    "qid": "Q60745357",
+    "title": "‘Hollywood Handbook’ starts",
+    "subtitle": "Podcast",
+    "year": 2013,
+    "fact": "Hollywood Handbook is a weekly comedy podcast hosted by Hayes Davenport and Sean Clements.",
+    "wikipediaSlug": "Hollywood_Handbook",
+    "image": "Hollywood_Handbook.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1716
+    "pageViews": 1786
+  },
+  {
+    "qid": "Q66141312",
+    "title": "‘The Ben Shapiro Show’ starts",
+    "subtitle": "Daily political podcast and live radio show",
+    "year": 2015,
+    "fact": "The Ben Shapiro Show is a daily conservative political podcast and former live radio show produced by The Daily Wire and hosted by Ben Shapiro.",
+    "wikipediaSlug": "The_Ben_Shapiro_Show",
+    "image": "The_Ben_Shapiro_Show_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 1757
+  },
+  {
+    "qid": "Q133139706",
+    "title": "‘This is Gavin Newsom’ starts",
+    "subtitle": "Podcast",
+    "year": 2025,
+    "fact": "This Is Gavin Newsom is a political podcast hosted by American politician and businessman Gavin Newsom, the 40th governor of California.",
+    "wikipediaSlug": "This_Is_Gavin_Newsom",
+    "image": "This_is_Gavin_Newsom,_podcast_logo.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1757
+  },
+  {
+    "qid": "Q923193",
+    "title": "‘Les Échos’ launches",
+    "subtitle": "Newspaper",
+    "year": 1908,
+    "fact": "Les Echos is the first daily French financial newspaper, founded in 1908 by brothers Robert and Émile Servan-Schreiber.",
+    "wikipediaSlug": "Les_Echos_(France)",
+    "image": "Les_Échos_frontpage.JPG",
+    "imageRepo": "enwiki",
+    "pageViews": 1754
+  },
+  {
+    "qid": "Q690672",
+    "title": "‘Le Soir’ launches",
+    "subtitle": "Newspaper",
+    "year": 1887,
+    "fact": "Le Soir is a French-language Belgian daily newspaper.",
+    "wikipediaSlug": "Le_Soir",
+    "image": "Le_Soir.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1746
   },
   {
     "qid": "Q4358004",
@@ -2651,37 +2596,26 @@
     "pageViews": 1713
   },
   {
-    "qid": "Q690672",
-    "title": "‘Le Soir’ launches",
-    "subtitle": "Newspaper",
-    "year": 1887,
-    "fact": "Le Soir is a French-language Belgian daily newspaper.",
-    "wikipediaSlug": "Le_Soir",
-    "image": "Le_Soir.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1689
+    "qid": "Q977633",
+    "title": "‘Radio Farda’ launches",
+    "subtitle": "Radio station",
+    "year": 2002,
+    "fact": "Radio Farda is the Iranian branch of the U.S. government-funded Radio Free Europe/Radio Liberty (RFE/RL) external broadcast service for providing \"factual, objective and professional journalism\" to its audiences.",
+    "wikipediaSlug": "Radio_Farda",
+    "image": "Radio_Farda_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 1678
   },
   {
-    "qid": "Q1180325",
-    "title": "‘De Standaard’ launches",
-    "subtitle": "Newspaper",
-    "year": 1918,
-    "fact": "De Standaard is a Flemish daily newspaper published in Belgium by Mediahuis.",
-    "wikipediaSlug": "De_Standaard",
-    "image": "De_Standaard_7_May_2025.jpg",
+    "qid": "Q1589584",
+    "title": "‘Europa Plus’ launches",
+    "subtitle": "Radio station",
+    "year": 1990,
+    "fact": "Europa Plus is a Russian commercial radio station.",
+    "wikipediaSlug": "Europa_Plus",
+    "image": "Europaplus-logo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1658
-  },
-  {
-    "qid": "Q55634098",
-    "title": "‘Street Fight Radio’ starts",
-    "subtitle": "Podcast",
-    "year": 2011,
-    "fact": "Street Fight Radio, or Street Fight was an American politics and humor radio show and podcast founded in June 2011 and hosted by Bryan Quinby and Brett Payne.",
-    "wikipediaSlug": "Street_Fight_Radio",
-    "image": "Street_Fight_Radio.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1651
+    "pageViews": 1668
   },
   {
     "qid": "Q76639382",
@@ -2695,15 +2629,15 @@
     "pageViews": 1638
   },
   {
-    "qid": "Q660769",
-    "title": "‘Ouest-France’ launches",
+    "qid": "Q1504847",
+    "title": "‘Svenska Dagbladet’ launches",
     "subtitle": "Newspaper",
-    "year": 1944,
-    "fact": "Ouest-France is a daily French newspaper known for its emphasis on both local and national news.",
-    "wikipediaSlug": "Ouest-France",
-    "image": "Ouest-France_logo.svg",
+    "year": 1884,
+    "fact": "Svenska Dagbladet, abbreviated SvD, is a daily newspaper published in Stockholm, Sweden.",
+    "wikipediaSlug": "Svenska_Dagbladet",
+    "image": "Svenska_Dagbladet_wordmark.svg",
     "imageRepo": "commons",
-    "pageViews": 1574
+    "pageViews": 1637
   },
   {
     "qid": "Q73585561",
@@ -2714,73 +2648,40 @@
     "wikipediaSlug": "Darknet_Diaries",
     "image": "DarknetDiaries_legacy.jpg",
     "imageRepo": "commons",
+    "pageViews": 1624
+  },
+  {
+    "qid": "Q5238458",
+    "title": "‘The Skeptics' Guide to the Universe’ starts",
+    "subtitle": "English podcast",
+    "year": 2005,
+    "fact": "The Skeptics' Guide to the Universe (SGU) is an American weekly skeptical podcast hosted by Steven Novella along with a panel of contributors.",
+    "wikipediaSlug": "The_Skeptics%27_Guide_to_the_Universe",
+    "image": "Skepticsguideweb.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1619
+  },
+  {
+    "qid": "Q1180325",
+    "title": "‘De Standaard’ launches",
+    "subtitle": "Newspaper",
+    "year": 1918,
+    "fact": "De Standaard is a Flemish daily newspaper published in Belgium by Mediahuis.",
+    "wikipediaSlug": "De_Standaard",
+    "image": "De_Standaard_7_May_2025.jpg",
+    "imageRepo": "enwiki",
     "pageViews": 1566
   },
   {
-    "qid": "Q125371905",
-    "title": "‘Mind the Game with LeBron James and JJ Redick’ starts",
-    "subtitle": "Sports podcast",
-    "year": 2024,
-    "fact": "Mind the Game is a basketball podcast hosted by American basketball player LeBron James and former player and coach Steve Nash.",
-    "wikipediaSlug": "Mind_the_Game",
-    "image": "Mind_the_Game_logo.jpg",
+    "qid": "Q1667948",
+    "title": "‘Old Harry's Game’ starts",
+    "subtitle": null,
+    "year": 1995,
+    "fact": "Old Harry's Game is a British radio comedy written and directed by Andy Hamilton, who stars as the cynical, world-weary Satan.",
+    "wikipediaSlug": "Old_Harry%27s_Game",
+    "image": "Old_Harry's_Game.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1549
-  },
-  {
-    "qid": "Q7949568",
-    "title": "‘WFUV’ launches",
-    "subtitle": "Radio station",
-    "year": 1947,
-    "fact": "WFUV is a non–commercial radio station licensed to New York, New York.",
-    "wikipediaSlug": "WFUV",
-    "image": "WFUV_radio_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1527
-  },
-  {
-    "qid": "Q50718684",
-    "title": "‘Slow Burn’ starts",
-    "subtitle": "Podcast",
-    "year": 2017,
-    "fact": "Slow Burn is a narrative podcast produced by Slate Plus, a division of Slate.",
-    "wikipediaSlug": "Slow_Burn_(podcast)",
-    "image": "Slow_Burn_podcast.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1519
-  },
-  {
-    "qid": "Q109892235",
-    "title": "‘The Rise and Fall of Mars Hill’ starts",
-    "subtitle": "Podcast produced by Christianity Today",
-    "year": 2021,
-    "fact": "The Rise and Fall of Mars Hill is a podcast that discusses the popularity, and later scandal associated with Mars Hill Church and Mark Driscoll.",
-    "wikipediaSlug": "The_Rise_and_Fall_of_Mars_Hill",
-    "image": "The_Rise_and_Fall_of_Mars_Hill_podcast.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1491
-  },
-  {
-    "qid": "Q5378418",
-    "title": "‘English as a Second Language Podcast’ starts",
-    "subtitle": "Audio podcast",
-    "year": 2006,
-    "fact": "English as a Second Language (ESL) Podcast is a web-based English language-learning podcast.",
-    "wikipediaSlug": "English_as_a_Second_Language_Podcast",
-    "image": "ESL_Podcast.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1475
-  },
-  {
-    "qid": "Q1478920",
-    "title": "‘Radio Maryja’ launches",
-    "subtitle": "Radio station",
-    "year": 1991,
-    "fact": "Radio Maryja is a religious and political socially conservative Polish non-profit radio station.",
-    "wikipediaSlug": "Radio_Maryja",
-    "image": "Radio-Maryja1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1454
+    "pageViews": 1478
   },
   {
     "qid": "Q12859942",
@@ -2791,51 +2692,7 @@
     "wikipediaSlug": "The_Political_Cesspool",
     "image": "Politicalcesspoollogo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1447
-  },
-  {
-    "qid": "Q1072025",
-    "title": "‘China National Radio’ launches",
-    "subtitle": "Radio station",
-    "year": 1949,
-    "fact": "China National Radio is the national radio network of China, headquartered in Beijing.",
-    "wikipediaSlug": "China_National_Radio",
-    "image": "China_National_Radio_headquarters_(20221023154035).jpg",
-    "imageRepo": "commons",
-    "pageViews": 1434
-  },
-  {
-    "qid": "Q924673",
-    "title": "‘New York Herald’ launches",
-    "subtitle": "Newspaper",
-    "year": 1835,
-    "fact": "The New York Herald was a large-distribution newspaper based in New York City that existed from 1835 to 1924.",
-    "wikipediaSlug": "The_New_York_Herald",
-    "image": "New-York-Herald-June-20-1861.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1428
-  },
-  {
-    "qid": "Q1062623",
-    "title": "‘Moskovskij Komsomolets’ launches",
-    "subtitle": "Newspaper",
-    "year": 1919,
-    "fact": "Moskovskij Komsomolets is a Moscow-based daily newspaper with a circulation approaching one million, covering general news.",
-    "wikipediaSlug": "Moskovskij_Komsomolets",
-    "image": "Vladimir_Putin_22_March_2001-1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1417
-  },
-  {
-    "qid": "Q909032",
-    "title": "‘Nippon Broadcasting System’ launches",
-    "subtitle": "Radio station",
-    "year": 2006,
-    "fact": "Nippon Broadcasting System, Inc., or JOLF, is a Japanese radio station based in Yurakucho, Chiyoda ward, Tokyo, headquartered near the Tokyo Imperial Palace.",
-    "wikipediaSlug": "Nippon_Broadcasting_System",
-    "image": "ニッポン放送_有楽町本社.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1412
+    "pageViews": 1475
   },
   {
     "qid": "Q19001478",
@@ -2846,161 +2703,18 @@
     "wikipediaSlug": "Hello_Internet",
     "image": "Hello_Internet_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 1363
+    "pageViews": 1464
   },
   {
-    "qid": "Q2164678",
-    "title": "‘Rzeczpospolita’ launches",
-    "subtitle": "Newspaper",
-    "year": 1982,
-    "fact": "Rzeczpospolita is a Polish nationwide daily economic and legal newspaper, published by Gremi Media.",
-    "wikipediaSlug": "Rzeczpospolita_(newspaper)",
-    "image": "Rzeczpospolita_(newspaper_cover).png",
-    "imageRepo": "enwiki",
-    "pageViews": 1359
-  },
-  {
-    "qid": "Q106968885",
-    "title": "‘Ologies with Alie Ward’ starts",
-    "subtitle": "Science podcast",
-    "year": 2017,
-    "fact": "Ologies with Alie Ward, also known as Ologies, is a weekly science podcast hosted by Alie Ward.",
-    "wikipediaSlug": "Ologies_(podcast)",
-    "image": "Ologies.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1344
-  },
-  {
-    "qid": "Q1567359",
-    "title": "‘Radio Deejay’ launches",
+    "qid": "Q1072025",
+    "title": "‘China National Radio’ launches",
     "subtitle": "Radio station",
-    "year": 1982,
-    "fact": "Radio DeeJay is an Italian radio station.",
-    "wikipediaSlug": "Radio_DeeJay",
-    "image": "Logo_Deejay.svg",
+    "year": 1949,
+    "fact": "China National Radio is the national radio network of China, headquartered in Beijing.",
+    "wikipediaSlug": "China_National_Radio",
+    "image": "China_National_Radio_headquarters_(20221023154035).jpg",
     "imageRepo": "commons",
-    "pageViews": 1341
-  },
-  {
-    "qid": "Q23762960",
-    "title": "‘Someone Knows Something’ starts",
-    "subtitle": "Canadian podcast and radio program",
-    "year": 2016,
-    "fact": "Someone Knows Something is a podcast by Canadian award-winning filmmaker and writer David Ridgen, first released in March 2016.",
-    "wikipediaSlug": "Someone_Knows_Something",
-    "image": "Someone_Knows_Something_logo.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1319
-  },
-  {
-    "qid": "Q110555797",
-    "title": "‘Bubble’ starts",
-    "subtitle": "Podcast",
-    "year": 2018,
-    "fact": "Bubble is a scripted science fiction podcast produced by Maximum Fun and created by Jordan Morris and Jesse Thorn.",
-    "wikipediaSlug": "Bubble_(podcast)",
-    "image": "Bubble_Podcast.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1316
-  },
-  {
-    "qid": "Q28154756",
-    "title": "‘The NoSleep Podcast’ starts",
-    "subtitle": "Horror podcast",
-    "year": 2011,
-    "fact": "The NoSleep Podcast is an anthology horror fiction podcast hosted by David Cummings.",
-    "wikipediaSlug": "The_NoSleep_Podcast",
-    "image": "The_NoSleep_Podcast.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1315
-  },
-  {
-    "qid": "Q107656544",
-    "title": "‘Blocked and Reported’ starts",
-    "subtitle": "Podcast",
-    "year": 2020,
-    "fact": "Blocked and Reported is an American podcast created by journalists Jesse Singal and Katie Herzog.",
-    "wikipediaSlug": "Blocked_and_Reported",
-    "image": "Blocked_and_Reported_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1312
-  },
-  {
-    "qid": "Q96408571",
-    "title": "‘The Dale Jr. Download’ starts",
-    "subtitle": "Video podcast featuring driver Dale Earnhardt Jr",
-    "year": 2013,
-    "fact": "The Dale Jr.",
-    "wikipediaSlug": "The_Dale_Jr._Download",
-    "image": "DaleJrDownload_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 1277
-  },
-  {
-    "qid": "Q105834428",
-    "title": "‘QAnon Anonymous’ starts",
-    "subtitle": "Political podcast",
-    "year": 2018,
-    "fact": "The QAA Podcast is an investigative journalism podcast that analyzes and debunks conspiracy theories.",
-    "wikipediaSlug": "QAA_Podcast",
-    "image": "QAA_Podcast_logo.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1276
-  },
-  {
-    "qid": "Q1714952",
-    "title": "‘Kol Yisrael’ launches",
-    "subtitle": "Radio station",
-    "year": 1948,
-    "fact": "Kol Yisrael or Kol Israel was Israel's public domestic and international radio service.",
-    "wikipediaSlug": "Kol_Yisrael",
-    "image": "IBA_Radio_Kol_Israel_Romema_Jerusalem_2016_01.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1264
-  },
-  {
-    "qid": "Q64800316",
-    "title": "‘Newscast’ starts",
-    "subtitle": "BBC audio podcast",
-    "year": 2017,
-    "fact": "Brexitcast is a British political talk show and television programme produced by BBC Radio 5 Live and BBC News.",
-    "wikipediaSlug": "Brexitcast",
-    "image": "Brexitcast_Titles.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1250
-  },
-  {
-    "qid": "Q1873600",
-    "title": "‘The Now Show’ starts",
-    "subtitle": null,
-    "year": 1998,
-    "fact": "The Now Show is a British radio comedy programme on BBC Radio 4 which satirises the weekly news.",
-    "wikipediaSlug": "The_Now_Show",
-    "image": "Now_Show_2005.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1247
-  },
-  {
-    "qid": "Q1433035",
-    "title": "‘Radio Veronica’ launches",
-    "subtitle": "Radio station",
-    "year": 1960,
-    "fact": "Radio Veronica was an offshore radio station that began broadcasting in 1960, and was on air for over fourteen years.",
-    "wikipediaSlug": "Radio_Veronica",
-    "image": "Veronica_stopt_met_radiouitzending._Het_zendschip_van_Radio_Veronica,_Norderney,_Bestanddeelnr_927-4206.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1235
-  },
-  {
-    "qid": "Q3050542",
-    "title": "‘BBC Radio Cymru’ launches",
-    "subtitle": "Radio station",
-    "year": 1977,
-    "fact": "BBC Radio Cymru is a Welsh language radio station owned and operated by BBC Cymru Wales, a division of the BBC.",
-    "wikipediaSlug": "BBC_Radio_Cymru",
-    "image": "BBC_Cymru_Wales_(geograph_6226511)_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 1228
+    "pageViews": 1460
   },
   {
     "qid": "Q3545486",
@@ -3011,106 +2725,73 @@
     "wikipediaSlug": "BBC_Radio_Ulster",
     "image": "BBC_Radio_Ulster_2022.svg",
     "imageRepo": "commons",
-    "pageViews": 1227
+    "pageViews": 1442
   },
   {
-    "qid": "Q116205398",
-    "title": "‘Case 63’ starts",
-    "subtitle": "Scifi thriller podcast",
-    "year": 2022,
-    "fact": "Case 63 is a science fiction podcast produced by Gimlet Media and FortySix with Julianne Moore and Oscar Isaac starring as the protagonists.",
-    "wikipediaSlug": "Case_63",
-    "image": "Case63_coverart.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1215
-  },
-  {
-    "qid": "Q702641",
-    "title": "‘Trans World Radio’ launches",
-    "subtitle": "Radio station",
-    "year": 1954,
-    "fact": "TWR is a multinational, evangelical Christian media distributor.",
-    "wikipediaSlug": "Trans_World_Radio",
-    "image": "Trans_World_Radio_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1204
-  },
-  {
-    "qid": "Q113541270",
-    "title": "‘5-4’ Starts",
-    "subtitle": "Progressive podcast covering the Supreme Court of the United States",
-    "year": 2020,
-    "fact": "5-4 is a podcast that covers the U.S.",
-    "wikipediaSlug": "5-4",
-    "image": "EqualJusticeUnderLaw.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1200
-  },
-  {
-    "qid": "Q60754574",
-    "title": "‘Swindled’ starts",
-    "subtitle": "American true crime podcast",
+    "qid": "Q105834428",
+    "title": "‘QAnon Anonymous’ starts",
+    "subtitle": "Political podcast",
     "year": 2018,
-    "fact": "Swindled is an American true crime podcast written and hosted by an anonymous man who uses the pseudonym \"A Concerned Citizen\".",
-    "wikipediaSlug": "Swindled",
-    "image": "Swindled_logo.jpg",
+    "fact": "The QAA Podcast is an investigative journalism podcast that analyzes and debunks conspiracy theories.",
+    "wikipediaSlug": "QAA_Podcast",
+    "image": "QAA_Podcast_logo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1190
+    "pageViews": 1425
   },
   {
-    "qid": "Q85767514",
-    "title": "‘How Did This Get Played?’ starts",
-    "subtitle": "Comedy and video game podcast",
-    "year": 2019,
-    "fact": "Get Played is an audio podcast that follows Heather Anne Campbell, Nick Wiger and Matt Apodaca as they discuss and review video games, with early episodes focusing on weird or bad games.",
-    "wikipediaSlug": "Get_Played",
-    "image": "HowDidThisGetPlayed_Logo.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1179
-  },
-  {
-    "qid": "Q65091796",
-    "title": "‘Beef And Dairy Network’ starts",
-    "subtitle": "British podcast",
-    "year": 2015,
-    "fact": "Beef and Dairy Network Podcast is a monthly comedy podcast, which began in July 2015.",
-    "wikipediaSlug": "Beef_and_Dairy_Network_Podcast",
-    "image": "Beef_And_Dairy_Network_Podcast.jpeg",
-    "imageRepo": "enwiki",
-    "pageViews": 1168
-  },
-  {
-    "qid": "Q2233600",
-    "title": "‘Tales of the Texas Rangers’ starts",
-    "subtitle": null,
-    "year": 1955,
-    "fact": "Tales of the Texas Rangers is a 20th century Western old-time radio and television police procedural drama which originally aired on NBC Radio from 1950 to 1952 and later on CBS Television from 1955 to 1958.",
-    "wikipediaSlug": "Tales_of_the_Texas_Rangers",
-    "image": "Willard_Parker_Harry_Lauter_Tale_of_the_Texas_Rangers_1957.JPG",
-    "imageRepo": "commons",
-    "pageViews": 1152
-  },
-  {
-    "qid": "Q326068",
-    "title": "‘Frankfurter Rundschau’ launches",
+    "qid": "Q924673",
+    "title": "‘New York Herald’ launches",
     "subtitle": "Newspaper",
-    "year": 1945,
-    "fact": "The Frankfurter Rundschau (FR) is a German daily newspaper, based in Frankfurt am Main.",
-    "wikipediaSlug": "Frankfurter_Rundschau",
-    "image": "Fr-depot-ffm002.jpg",
+    "year": 1835,
+    "fact": "The New York Herald was a large-distribution newspaper based in New York City that existed from 1835 to 1924.",
+    "wikipediaSlug": "The_New_York_Herald",
+    "image": "New-York-Herald-June-20-1861.jpg",
     "imageRepo": "commons",
-    "pageViews": 1148
+    "pageViews": 1410
   },
   {
-    "qid": "Q2856113",
-    "title": "‘Science Friday’ starts",
-    "subtitle": "American radio program",
-    "year": 2016,
-    "fact": "Science Friday is a weekly call-in talk show that broadcasts each Friday on public radio stations, distributed by WNYC Studios, and carried on over 500 public radio stations.",
-    "wikipediaSlug": "Science_Friday",
-    "image": "Science_Friday_logo.svg",
+    "qid": "Q125371905",
+    "title": "‘Mind the Game with LeBron James and JJ Redick’ starts",
+    "subtitle": "Sports podcast",
+    "year": 2024,
+    "fact": "Mind the Game is a basketball podcast hosted by American basketball player LeBron James and former player and coach Steve Nash.",
+    "wikipediaSlug": "Mind_the_Game",
+    "image": "Mind_the_Game_logo.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1401
+  },
+  {
+    "qid": "Q975380",
+    "title": "‘BBC Radio Wales’ launches",
+    "subtitle": "Radio station",
+    "year": 1978,
+    "fact": "BBC Radio Wales is a Welsh national radio station owned and operated by BBC Cymru Wales, a division of the BBC.",
+    "wikipediaSlug": "BBC_Radio_Wales",
+    "image": "BBC_Cymru_Wales_(geograph_6226511)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 1148
+    "pageViews": 1389
+  },
+  {
+    "qid": "Q28154756",
+    "title": "‘The NoSleep Podcast’ starts",
+    "subtitle": "Horror podcast",
+    "year": 2011,
+    "fact": "The NoSleep Podcast is an anthology horror fiction podcast hosted by David Cummings.",
+    "wikipediaSlug": "The_NoSleep_Podcast",
+    "image": "The_NoSleep_Podcast.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1383
+  },
+  {
+    "qid": "Q2164678",
+    "title": "‘Rzeczpospolita’ launches",
+    "subtitle": "Newspaper",
+    "year": 1982,
+    "fact": "Rzeczpospolita is a Polish nationwide daily economic and legal newspaper, published by Gremi Media.",
+    "wikipediaSlug": "Rzeczpospolita_(newspaper)",
+    "image": "Rzeczpospolita_(newspaper_cover).png",
+    "imageRepo": "enwiki",
+    "pageViews": 1361
   },
   {
     "qid": "Q110568734",
@@ -3121,106 +2802,51 @@
     "wikipediaSlug": "Dead_Eyes",
     "image": "Dead_Eyes.png",
     "imageRepo": "commons",
-    "pageViews": 1145
+    "pageViews": 1361
   },
   {
-    "qid": "Q164921",
-    "title": "‘Radio Australia’ launches",
+    "qid": "Q7949568",
+    "title": "‘WFUV’ launches",
     "subtitle": "Radio station",
-    "year": 1939,
-    "fact": "ABC Radio Australia, also known as Radio Australia, is the international broadcasting and online service operated by the Australian Broadcasting Corporation (ABC), Australia's public broadcaster.",
-    "wikipediaSlug": "Radio_Australia",
-    "image": "ABC_Radio_Australia_logo.svg",
+    "year": 1947,
+    "fact": "WFUV is a non–commercial radio station licensed to New York, New York.",
+    "wikipediaSlug": "WFUV",
+    "image": "WFUV_radio_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 1142
+    "pageViews": 1355
   },
   {
-    "qid": "Q6867948",
-    "title": "‘Minnal FM’ launches",
+    "qid": "Q50718684",
+    "title": "‘Slow Burn’ starts",
+    "subtitle": "Podcast",
+    "year": 2017,
+    "fact": "Slow Burn is a narrative podcast produced by Slate Plus, a division of Slate.",
+    "wikipediaSlug": "Slow_Burn_(podcast)",
+    "image": "Slow_Burn_podcast.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1344
+  },
+  {
+    "qid": "Q106968885",
+    "title": "‘Ologies with Alie Ward’ starts",
+    "subtitle": "Science podcast",
+    "year": 2017,
+    "fact": "Ologies with Alie Ward, also known as Ologies, is a weekly science podcast hosted by Alie Ward.",
+    "wikipediaSlug": "Ologies_(podcast)",
+    "image": "Ologies.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1334
+  },
+  {
+    "qid": "Q1433035",
+    "title": "‘Radio Veronica’ launches",
     "subtitle": "Radio station",
-    "year": 2005,
-    "fact": "Minnal FM is a Malaysian state owned Indian language radio station, owned and operated by Radio Televisyen Malaysia.",
-    "wikipediaSlug": "Minnal_FM",
-    "image": "Minnal_FM_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1128
-  },
-  {
-    "qid": "Q105318807",
-    "title": "‘Throughline’ starts",
-    "subtitle": "Podcast produced by NPR",
-    "year": 2019,
-    "fact": "Throughline is a historical podcast and radio program from American public radio network NPR.",
-    "wikipediaSlug": "Throughline",
-    "image": "Throughline_Logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1119
-  },
-  {
-    "qid": "Q1971979",
-    "title": "‘Radio Mayak’ launches",
-    "subtitle": "Radio station",
-    "year": 1964,
-    "fact": "Radio Mayak is a radio broadcasting company in Russia, owned by VGTRK.",
-    "wikipediaSlug": "Radio_Mayak",
-    "image": "Radio_Mayak_logo.svg",
+    "year": 1960,
+    "fact": "Radio Veronica was an offshore radio station that began broadcasting in 1960, and was on air for over fourteen years.",
+    "wikipediaSlug": "Radio_Veronica",
+    "image": "Veronica_stopt_met_radiouitzending._Het_zendschip_van_Radio_Veronica,_Norderney,_Bestanddeelnr_927-4206.jpg",
     "imageRepo": "commons",
-    "pageViews": 1115
-  },
-  {
-    "qid": "Q2876772",
-    "title": "‘BBC Radio nan Gàidheal’ launches",
-    "subtitle": "Radio station",
-    "year": 1985,
-    "fact": "BBC Radio nan Gàidheal is a Scottish Gaelic language radio station owned and operated by BBC Scotland, a division of the BBC.",
-    "wikipediaSlug": "BBC_Radio_nan_G%C3%A0idheal",
-    "image": "BBC_Radio_nan_Gàidheal_2022.svg",
-    "imageRepo": "commons",
-    "pageViews": 1113
-  },
-  {
-    "qid": "Q4355674",
-    "title": "‘Dimension X’ starts",
-    "subtitle": null,
-    "year": 1950,
-    "fact": "Dimension X was an NBC radio program broadcast mostly on an unsponsored, sustaining basis from April 8, 1950, to September 29, 1951.",
-    "wikipediaSlug": "Dimension_X_(radio_program)",
-    "image": "Dimenx.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1101
-  },
-  {
-    "qid": "Q119684099",
-    "title": "‘Leading’ starts",
-    "subtitle": null,
-    "year": 2023,
-    "fact": "Leading is a British podcast launched in January 2023.",
-    "wikipediaSlug": "Leading_(podcast)",
-    "image": "The_logo_for_the_podcast_Leading,_hosted_by_British_political_figures_Alastair_Campbell_and_Rory_Stewart.webp",
-    "imageRepo": "enwiki",
-    "pageViews": 1091
-  },
-  {
-    "qid": "Q145400",
-    "title": "‘Zaman’ launches",
-    "subtitle": "Newspaper",
-    "year": 1986,
-    "fact": "Zaman, sometimes stylized as ZAMAN, was a daily newspaper in Turkey.",
-    "wikipediaSlug": "Zaman_(newspaper)",
-    "image": "Zaman_Front_Page.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1084
-  },
-  {
-    "qid": "Q7091415",
-    "title": "‘On the Media’ starts",
-    "subtitle": "American podcast",
-    "year": 2012,
-    "fact": "On the Media (OTM) is a public radio show and podcast from WNYC Studios that primarily covers the media.",
-    "wikipediaSlug": "On_the_Media",
-    "image": "On_the_Media_(logo).png",
-    "imageRepo": "commons",
-    "pageViews": 1069
+    "pageViews": 1325
   },
   {
     "qid": "Q97933039",
@@ -3231,18 +2857,293 @@
     "wikipediaSlug": "Bear_Brook_(podcast)",
     "image": "Bear_Brook_Podcast_Cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1069
+    "pageViews": 1311
   },
   {
-    "qid": "Q28127644",
-    "title": "‘Code Switch’ starts",
-    "subtitle": "NPR outlet and podcast",
+    "qid": "Q113541270",
+    "title": "‘5-4’ Starts",
+    "subtitle": "Progressive podcast covering the Supreme Court of the United States",
+    "year": 2020,
+    "fact": "5-4 is a podcast that covers the U.S.",
+    "wikipediaSlug": "5-4",
+    "image": "EqualJusticeUnderLaw.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1299
+  },
+  {
+    "qid": "Q23762960",
+    "title": "‘Someone Knows Something’ starts",
+    "subtitle": "Canadian podcast and radio program",
     "year": 2016,
-    "fact": "Code Switch is a podcast from National Public Radio (NPR), and an online outlet covering race and culture.",
-    "wikipediaSlug": "Code_Switch",
-    "image": "NPR_Code_Switch_cover_art.png",
+    "fact": "Someone Knows Something is a podcast by Canadian award-winning filmmaker and writer David Ridgen, first released in March 2016.",
+    "wikipediaSlug": "Someone_Knows_Something",
+    "image": "Someone_Knows_Something_logo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1066
+    "pageViews": 1281
+  },
+  {
+    "qid": "Q60754574",
+    "title": "‘Swindled’ starts",
+    "subtitle": "American true crime podcast",
+    "year": 2018,
+    "fact": "Swindled is an American true crime podcast written and hosted by an anonymous man who uses the pseudonym \"A Concerned Citizen\".",
+    "wikipediaSlug": "Swindled",
+    "image": "Swindled_logo.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1272
+  },
+  {
+    "qid": "Q4650210",
+    "title": "‘ABC News Radio’ launches",
+    "subtitle": "Radio station",
+    "year": 1968,
+    "fact": "ABC News Radio is the news radio service of ABC Audio, a division of ABC News in the United States.",
+    "wikipediaSlug": "ABC_News_Radio_(United_States)",
+    "image": "ABC_News_Radio_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 1267
+  },
+  {
+    "qid": "Q55634098",
+    "title": "‘Street Fight Radio’ starts",
+    "subtitle": "Podcast",
+    "year": 2011,
+    "fact": "Street Fight Radio, or Street Fight was an American politics and humor radio show and podcast founded in June 2011 and hosted by Bryan Quinby and Brett Payne.",
+    "wikipediaSlug": "Street_Fight_Radio",
+    "image": "Street_Fight_Radio.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1226
+  },
+  {
+    "qid": "Q110555797",
+    "title": "‘Bubble’ starts",
+    "subtitle": "Podcast",
+    "year": 2018,
+    "fact": "Bubble is a scripted science fiction podcast produced by Maximum Fun and created by Jordan Morris and Jesse Thorn.",
+    "wikipediaSlug": "Bubble_(podcast)",
+    "image": "Bubble_Podcast.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1211
+  },
+  {
+    "qid": "Q909032",
+    "title": "‘Nippon Broadcasting System’ launches",
+    "subtitle": "Radio station",
+    "year": 2006,
+    "fact": "Nippon Broadcasting System, Inc., or JOLF, is a Japanese radio station based in Yurakucho, Chiyoda ward, Tokyo, headquartered near the Tokyo Imperial Palace.",
+    "wikipediaSlug": "Nippon_Broadcasting_System",
+    "image": "ニッポン放送_有楽町本社.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1206
+  },
+  {
+    "qid": "Q326068",
+    "title": "‘Frankfurter Rundschau’ launches",
+    "subtitle": "Newspaper",
+    "year": 1945,
+    "fact": "The Frankfurter Rundschau (FR) is a German daily newspaper, based in Frankfurt am Main.",
+    "wikipediaSlug": "Frankfurter_Rundschau",
+    "image": "Fr-depot-ffm002.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1201
+  },
+  {
+    "qid": "Q702641",
+    "title": "‘Trans World Radio’ launches",
+    "subtitle": "Radio station",
+    "year": 1954,
+    "fact": "TWR is a multinational, evangelical Christian media distributor.",
+    "wikipediaSlug": "Trans_World_Radio",
+    "image": "Trans_World_Radio_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1195
+  },
+  {
+    "qid": "Q2876772",
+    "title": "‘BBC Radio nan Gàidheal’ launches",
+    "subtitle": "Radio station",
+    "year": 1985,
+    "fact": "BBC Radio nan Gàidheal is a Scottish Gaelic language radio station owned and operated by BBC Scotland, a division of the BBC.",
+    "wikipediaSlug": "BBC_Radio_nan_G%C3%A0idheal",
+    "image": "BBC_Radio_nan_Gàidheal_2022.svg",
+    "imageRepo": "commons",
+    "pageViews": 1185
+  },
+  {
+    "qid": "Q2856113",
+    "title": "‘Science Friday’ starts",
+    "subtitle": "American radio program",
+    "year": 2016,
+    "fact": "Science Friday is a weekly call-in talk show that broadcasts each Friday on public radio stations, distributed by WNYC Studios, and carried on over 500 public radio stations.",
+    "wikipediaSlug": "Science_Friday",
+    "image": "Science_Friday_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 1184
+  },
+  {
+    "qid": "Q3050542",
+    "title": "‘BBC Radio Cymru’ launches",
+    "subtitle": "Radio station",
+    "year": 1977,
+    "fact": "BBC Radio Cymru is a Welsh language radio station owned and operated by BBC Cymru Wales, a division of the BBC.",
+    "wikipediaSlug": "BBC_Radio_Cymru",
+    "image": "BBC_Cymru_Wales_(geograph_6226511)_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 1177
+  },
+  {
+    "qid": "Q164921",
+    "title": "‘Radio Australia’ launches",
+    "subtitle": "Radio station",
+    "year": 1939,
+    "fact": "ABC Radio Australia, also known as Radio Australia, is the international broadcasting and online service operated by the Australian Broadcasting Corporation (ABC), Australia's public broadcaster.",
+    "wikipediaSlug": "Radio_Australia",
+    "image": "ABC_Radio_Australia_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 1172
+  },
+  {
+    "qid": "Q2652191",
+    "title": "‘Bleak Expectations’ starts",
+    "subtitle": null,
+    "year": 2007,
+    "fact": "Bleak Expectations is a BBC Radio 4 comedy series that premiered in August 2007.",
+    "wikipediaSlug": "Bleak_Expectations",
+    "image": "BleakExpectations.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1154
+  },
+  {
+    "qid": "Q568226",
+    "title": "‘Milliyet’ launches",
+    "subtitle": "Newspaper",
+    "year": 1950,
+    "fact": "Milliyet is a daily newspaper published in Istanbul, Turkey.",
+    "wikipediaSlug": "Milliyet",
+    "image": "Milliyet_Front_Page.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1146
+  },
+  {
+    "qid": "Q2233600",
+    "title": "‘Tales of the Texas Rangers’ starts",
+    "subtitle": null,
+    "year": 1955,
+    "fact": "Tales of the Texas Rangers is a 20th century Western old-time radio and television police procedural drama which originally aired on NBC Radio from 1950 to 1952 and later on CBS Television from 1955 to 1958.",
+    "wikipediaSlug": "Tales_of_the_Texas_Rangers",
+    "image": "Willard_Parker_Harry_Lauter_Tale_of_the_Texas_Rangers_1957.JPG",
+    "imageRepo": "commons",
+    "pageViews": 1139
+  },
+  {
+    "qid": "Q1971979",
+    "title": "‘Radio Mayak’ launches",
+    "subtitle": "Radio station",
+    "year": 1964,
+    "fact": "Radio Mayak is a radio broadcasting company in Russia, owned by VGTRK.",
+    "wikipediaSlug": "Radio_Mayak",
+    "image": "Radio_Mayak_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 1126
+  },
+  {
+    "qid": "Q8041936",
+    "title": "‘XEW-AM’ launches",
+    "subtitle": "Radio station",
+    "year": 1930,
+    "fact": "XEW-AM and XEW-FM are commercial radio stations in Mexico City, Mexico, simulcasting a news/talk radio format branded as W Radio.",
+    "wikipediaSlug": "XEW-AM",
+    "image": "W_Radio_900_96.9_logo.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1122
+  },
+  {
+    "qid": "Q686375",
+    "title": "‘RMC’ launches",
+    "subtitle": "Radio station",
+    "year": 1943,
+    "fact": "RMC is a private French-Monégasque radio station created in 1943, broadcasting from France with studios in Paris and Monte-Carlo.",
+    "wikipediaSlug": "RMC_(France)",
+    "image": "RMC_2025.svg",
+    "imageRepo": "commons",
+    "pageViews": 1117
+  },
+  {
+    "qid": "Q1714952",
+    "title": "‘Kol Yisrael’ launches",
+    "subtitle": "Radio station",
+    "year": 1948,
+    "fact": "Kol Yisrael or Kol Israel was Israel's public domestic and international radio service.",
+    "wikipediaSlug": "Kol_Yisrael",
+    "image": "IBA_Radio_Kol_Israel_Romema_Jerusalem_2016_01.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1108
+  },
+  {
+    "qid": "Q96408571",
+    "title": "‘The Dale Jr. Download’ starts",
+    "subtitle": "Video podcast featuring driver Dale Earnhardt Jr",
+    "year": 2013,
+    "fact": "The Dale Jr.",
+    "wikipediaSlug": "The_Dale_Jr._Download",
+    "image": "DaleJrDownload_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 1102
+  },
+  {
+    "qid": "Q107656544",
+    "title": "‘Blocked and Reported’ starts",
+    "subtitle": "Podcast",
+    "year": 2020,
+    "fact": "Blocked and Reported is an American podcast created by journalists Jesse Singal and Katie Herzog.",
+    "wikipediaSlug": "Blocked_and_Reported",
+    "image": "Blocked_and_Reported_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1102
+  },
+  {
+    "qid": "Q1873600",
+    "title": "‘The Now Show’ starts",
+    "subtitle": null,
+    "year": 1998,
+    "fact": "The Now Show is a British radio comedy programme on BBC Radio 4 which satirises the weekly news.",
+    "wikipediaSlug": "The_Now_Show",
+    "image": "Now_Show_2005.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1083
+  },
+  {
+    "qid": "Q109892235",
+    "title": "‘The Rise and Fall of Mars Hill’ starts",
+    "subtitle": "Podcast produced by Christianity Today",
+    "year": 2021,
+    "fact": "The Rise and Fall of Mars Hill is a podcast that discusses the popularity, and later scandal associated with Mars Hill Church and Mark Driscoll.",
+    "wikipediaSlug": "The_Rise_and_Fall_of_Mars_Hill",
+    "image": "The_Rise_and_Fall_of_Mars_Hill_podcast.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1081
+  },
+  {
+    "qid": "Q119684099",
+    "title": "‘Leading’ starts",
+    "subtitle": null,
+    "year": 2023,
+    "fact": "Leading is a British podcast launched in January 2023.",
+    "wikipediaSlug": "Leading_(podcast)",
+    "image": "The_logo_for_the_podcast_Leading,_hosted_by_British_political_figures_Alastair_Campbell_and_Rory_Stewart.webp",
+    "imageRepo": "enwiki",
+    "pageViews": 1076
+  },
+  {
+    "qid": "Q55394486",
+    "title": "‘Up and Vanished’ starts",
+    "subtitle": "Investigative podcast",
+    "year": 2016,
+    "fact": "Up and Vanished is an investigative documentary-style podcast hosted by Payne Lindsey.",
+    "wikipediaSlug": "Up_and_Vanished",
+    "image": "Up_and_Vanished.jpeg",
+    "imageRepo": "enwiki",
+    "pageViews": 1074
   },
   {
     "qid": "Q104845983",
@@ -3256,48 +3157,26 @@
     "pageViews": 1065
   },
   {
-    "qid": "Q115642015",
-    "title": "‘Archetypes’ starts",
-    "subtitle": "Podcast",
+    "qid": "Q116205398",
+    "title": "‘Case 63’ starts",
+    "subtitle": "Scifi thriller podcast",
     "year": 2022,
-    "fact": "Archetypes is a podcast produced by Archewell Audio Productions and hosted by Meghan, Duchess of Sussex.",
-    "wikipediaSlug": "Archetypes_(podcast)",
-    "image": "Archetypes_podcast.jpg",
+    "fact": "Case 63 is a science fiction podcast produced by Gimlet Media and FortySix with Julianne Moore and Oscar Isaac starring as the protagonists.",
+    "wikipediaSlug": "Case_63",
+    "image": "Case63_coverart.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1058
+    "pageViews": 1063
   },
   {
-    "qid": "Q85800642",
-    "title": "‘Shameless’ starts",
-    "subtitle": "Australian podcast",
-    "year": 2018,
-    "fact": "Shameless is a celebrity and pop culture podcast hosted by Melbourne journalists Zara McDonald and Michelle Andrews.",
-    "wikipediaSlug": "Shameless_(podcast)",
-    "image": "Shameless.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1055
-  },
-  {
-    "qid": "Q2652191",
-    "title": "‘Bleak Expectations’ starts",
-    "subtitle": null,
-    "year": 2007,
-    "fact": "Bleak Expectations is a BBC Radio 4 comedy series that premiered in August 2007.",
-    "wikipediaSlug": "Bleak_Expectations",
-    "image": "BleakExpectations.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1049
-  },
-  {
-    "qid": "Q28456273",
-    "title": "‘The Adam Buxton Podcast’ starts",
-    "subtitle": "Podcast",
-    "year": 2015,
-    "fact": "The Adam Buxton Podcast is a podcast in which the English comedian Adam Buxton interviews guests.",
-    "wikipediaSlug": "The_Adam_Buxton_Podcast",
-    "image": "Adam_Buxton_Podcast_logo.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1042
+    "qid": "Q750140",
+    "title": "‘RMF FM’ launches",
+    "subtitle": "Radio station",
+    "year": 1990,
+    "fact": "RMF FM is the first commercial radio station in Poland, currently broadcasting in AC radio format.",
+    "wikipediaSlug": "RMF_FM",
+    "image": "RMF_FM_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 1060
   },
   {
     "qid": "Q1261176",
@@ -3322,47 +3201,47 @@
     "pageViews": 1036
   },
   {
-    "qid": "Q55394486",
-    "title": "‘Up and Vanished’ starts",
-    "subtitle": "Investigative podcast",
-    "year": 2016,
-    "fact": "Up and Vanished is an investigative documentary-style podcast hosted by Payne Lindsey.",
-    "wikipediaSlug": "Up_and_Vanished",
-    "image": "Up_and_Vanished.jpeg",
-    "imageRepo": "enwiki",
-    "pageViews": 1027
-  },
-  {
-    "qid": "Q17014312",
-    "title": "‘A Folk Song A Day’ starts",
-    "subtitle": "Project by folk musician Jon Boden",
-    "year": 2010,
-    "fact": "A Folk Song a Day was a project by the English folk singer and musician and Bellowhead member Jon Boden where he recorded and released a folk song each day for one year.",
-    "wikipediaSlug": "A_Folk_Song_A_Day",
-    "image": "Album_Cover_-_Folk_Song_A_Day.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1021
-  },
-  {
-    "qid": "Q686375",
-    "title": "‘RMC’ launches",
+    "qid": "Q502613",
+    "title": "‘Kossuth Rádió’ launches",
     "subtitle": "Radio station",
-    "year": 1943,
-    "fact": "RMC is a private French-Monégasque radio station created in 1943, broadcasting from France with studios in Paris and Monte-Carlo.",
-    "wikipediaSlug": "RMC_(France)",
-    "image": "RMC_2025.svg",
+    "year": 1924,
+    "fact": "Kossuth Rádió is a public-broadcasting radio station in Hungary, concentrating on news and current affairs.",
+    "wikipediaSlug": "Kossuth_R%C3%A1di%C3%B3",
+    "image": "Kossuth_Rádió_logo_(2012).png",
     "imageRepo": "commons",
-    "pageViews": 1008
+    "pageViews": 1035
   },
   {
-    "qid": "Q2218771",
-    "title": "‘Radio Zamaneh’ launches",
+    "qid": "Q65091796",
+    "title": "‘Beef And Dairy Network’ starts",
+    "subtitle": "British podcast",
+    "year": 2015,
+    "fact": "Beef and Dairy Network Podcast is a monthly comedy podcast, which began in July 2015.",
+    "wikipediaSlug": "Beef_and_Dairy_Network_Podcast",
+    "image": "Beef_And_Dairy_Network_Podcast.jpeg",
+    "imageRepo": "enwiki",
+    "pageViews": 1024
+  },
+  {
+    "qid": "Q115857758",
+    "title": "‘The Battersea Poltergeist’ starts",
+    "subtitle": "Horror podcast by BBC Radio 4",
+    "year": 2021,
+    "fact": "The Battersea Poltergeist is a horror podcast and audio drama produced by Bafflegab Productions and presented by Danny Robins.",
+    "wikipediaSlug": "The_Battersea_Poltergeist",
+    "image": "The_Battersea_Poltergeist_Podcast.png",
+    "imageRepo": "enwiki",
+    "pageViews": 1024
+  },
+  {
+    "qid": "Q765515",
+    "title": "‘Magyar Rádió’ launches",
     "subtitle": "Radio station",
-    "year": 2005,
-    "fact": "Radio Zamaneh is an Amsterdam-based Persian language exile news platform and former radio broadcaster with a leftist approach.",
-    "wikipediaSlug": "Radio_Zamaneh",
-    "image": "Radio-zamaneh-logo-persian-english.jpg",
+    "year": 1925,
+    "fact": "Magyar Rádió was Hungary's publicly funded radio broadcasting organisation until 2015.",
+    "wikipediaSlug": "Magyar_R%C3%A1di%C3%B3",
+    "image": "Magyar_Rádió_Logo.png",
     "imageRepo": "commons",
-    "pageViews": 1000
+    "pageViews": 1012
   }
 ]

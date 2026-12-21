@@ -8,7 +8,7 @@
     "wikipediaSlug": "Emmanuel_Macron",
     "image": "Emmanuel_Macron_2025_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 219556
+    "pageViews": 232877
   },
   {
     "qid": "Q2042",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Charles_de_Gaulle",
     "image": "De_Gaulle-OWI.jpg",
     "imageRepo": "commons",
-    "pageViews": 131694
+    "pageViews": 130627
   },
   {
     "qid": "Q7721",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Napoleon_III",
     "image": "Alexandre_Cabanel_002.jpg",
     "imageRepo": "commons",
-    "pageViews": 107356
+    "pageViews": 114016
   },
   {
     "qid": "Q329",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Nicolas_Sarkozy",
     "image": "Nicolas_Sarkozy_in_2010.jpg",
     "imageRepo": "commons",
-    "pageViews": 59991
+    "pageViews": 54432
   },
   {
     "qid": "Q2038",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Fran%C3%A7ois_Mitterrand",
     "image": "President_François_Mitterrand_in_1983_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 43983
+    "pageViews": 36563
   },
   {
     "qid": "Q2105",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Jacques_Chirac",
     "image": "Jacques_Chirac_(1997)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 41557
+    "pageViews": 33314
   },
   {
     "qid": "Q157",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Fran%C3%A7ois_Hollande",
     "image": "François_Hollande_-_2017_(27869823159)_(cropped_2)(b).jpg",
     "imageRepo": "commons",
-    "pageViews": 33093
+    "pageViews": 32999
   },
   {
     "qid": "Q2124",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Val%C3%A9ry_Giscard_d%27Estaing",
     "image": "Valéry_Giscard_d'Estaing_(1975).jpg",
     "imageRepo": "commons",
-    "pageViews": 21358
+    "pageViews": 18698
   },
   {
     "qid": "Q2185",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Georges_Pompidou",
     "image": "Georges_Pompidou_and_Antoine_Pinay_1969_(cropped)_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 16122
+    "pageViews": 16321
   },
   {
     "qid": "Q5738",
@@ -107,18 +107,7 @@
     "wikipediaSlug": "Adolphe_Thiers",
     "image": "Adolphe_Thiers_Nadar_2.JPG",
     "imageRepo": "commons",
-    "pageViews": 11188
-  },
-  {
-    "qid": "Q191974",
-    "title": "Raymond Poincaré becomes president of France",
-    "subtitle": null,
-    "year": 1913,
-    "fact": "Raymond Nicolas Landry Poincaré was a French statesman who served as President of France from 1913 to 1920, and three times as Prime Minister of France.",
-    "wikipediaSlug": "Raymond_Poincar%C3%A9",
-    "image": "Raymond_Poincaré_official_(3x4_cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 8389
+    "pageViews": 14552
   },
   {
     "qid": "Q158838",
@@ -129,18 +118,18 @@
     "wikipediaSlug": "Patrice_de_MacMahon",
     "image": "Patrice_de_MacMahon_Photograph.jpg",
     "imageRepo": "commons",
-    "pageViews": 8083
+    "pageViews": 9185
   },
   {
-    "qid": "Q158768",
-    "title": "René Coty becomes president of France",
+    "qid": "Q191974",
+    "title": "Raymond Poincaré becomes president of France",
     "subtitle": null,
-    "year": 1954,
-    "fact": "Gustave Jules René Coty was President of France from 1954 to 1959.",
-    "wikipediaSlug": "Ren%C3%A9_Coty",
-    "image": "René_Coty_-_1954.jpg",
+    "year": 1913,
+    "fact": "Raymond Nicolas Landry Poincaré was a French statesman who served as President of France from 1913 to 1920, and three times as Prime Minister of France.",
+    "wikipediaSlug": "Raymond_Poincar%C3%A9",
+    "image": "Raymond_Poincaré_official_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 7793
+    "pageViews": 8663
   },
   {
     "qid": "Q158749",
@@ -151,7 +140,18 @@
     "wikipediaSlug": "Albert_Lebrun",
     "image": "Albert_Lebrun_1932_(2)_(cropped_2).jpg",
     "imageRepo": "commons",
-    "pageViews": 7492
+    "pageViews": 7864
+  },
+  {
+    "qid": "Q158768",
+    "title": "René Coty becomes president of France",
+    "subtitle": null,
+    "year": 1954,
+    "fact": "Gustave Jules René Coty was President of France from 1954 to 1959.",
+    "wikipediaSlug": "Ren%C3%A9_Coty",
+    "image": "René_Coty_-_1954.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7504
   },
   {
     "qid": "Q296076",
@@ -162,51 +162,7 @@
     "wikipediaSlug": "F%C3%A9lix_Faure",
     "image": "President_Félix_Faure_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 7109
-  },
-  {
-    "qid": "Q158772",
-    "title": "Vincent Auriol becomes president of France",
-    "subtitle": null,
-    "year": 1947,
-    "fact": "Vincent Jules Auriol was a French politician who served as President of France from 1947 to 1954.",
-    "wikipediaSlug": "Vincent_Auriol",
-    "image": "Portrait_officiel_Vincent_Auriol.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4938
-  },
-  {
-    "qid": "Q12680",
-    "title": "Paul Doumer becomes president of France",
-    "subtitle": null,
-    "year": 1931,
-    "fact": "Joseph Athanase Doumer, commonly known as Paul Doumer, was a French politician who served as the President of France from June 1931 until his assassination in May 1932.",
-    "wikipediaSlug": "Paul_Doumer",
-    "image": "Paul-Doumer_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 4454
-  },
-  {
-    "qid": "Q296083",
-    "title": "Jules Grévy becomes president of France",
-    "subtitle": null,
-    "year": 1879,
-    "fact": "François Judith Paul Grévy, known as Jules Grévy, was a French lawyer and politician who served as President of France from 1879 to 1887.",
-    "wikipediaSlug": "Jules_Gr%C3%A9vy",
-    "image": "Portrait_Jules_Grévy_(cropped)(3).jpg",
-    "imageRepo": "commons",
-    "pageViews": 4121
-  },
-  {
-    "qid": "Q274540",
-    "title": "Alexandre Millerand becomes president of France",
-    "subtitle": null,
-    "year": 1920,
-    "fact": "Alexandre Millerand was a French politician who served as President of France from 1920 to 1924, having previously served as Prime Minister of France earlier in 1920.",
-    "wikipediaSlug": "Alexandre_Millerand",
-    "image": "Alexandre_Millerand_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 3973
+    "pageViews": 7362
   },
   {
     "qid": "Q215778",
@@ -217,18 +173,51 @@
     "wikipediaSlug": "Sadi_Carnot_(statesman)",
     "image": "Portrait_officiel_de_Sadi_Carnot.jpg",
     "imageRepo": "commons",
-    "pageViews": 3960
+    "pageViews": 5213
   },
   {
-    "qid": "Q12950",
-    "title": "Alain Poher becomes president of France",
+    "qid": "Q158772",
+    "title": "Vincent Auriol becomes president of France",
     "subtitle": null,
-    "year": 1969,
-    "fact": "Alain Émile Louis Marie Poher was a French politician who served as President of the Senate from 1968 to 1992.",
-    "wikipediaSlug": "Alain_Poher",
-    "image": "Poher_1980s_(cropped).jpg",
+    "year": 1947,
+    "fact": "Vincent Jules Auriol was a French politician who served as President of France from 1947 to 1954.",
+    "wikipediaSlug": "Vincent_Auriol",
+    "image": "Portrait_officiel_Vincent_Auriol.jpg",
     "imageRepo": "commons",
-    "pageViews": 3689
+    "pageViews": 5060
+  },
+  {
+    "qid": "Q12680",
+    "title": "Paul Doumer becomes president of France",
+    "subtitle": null,
+    "year": 1931,
+    "fact": "Joseph Athanase Doumer, commonly known as Paul Doumer, was a French politician who served as the President of France from June 1931 until his assassination in May 1932.",
+    "wikipediaSlug": "Paul_Doumer",
+    "image": "Paul-Doumer_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 4908
+  },
+  {
+    "qid": "Q296083",
+    "title": "Jules Grévy becomes president of France",
+    "subtitle": null,
+    "year": 1879,
+    "fact": "François Judith Paul Grévy, known as Jules Grévy, was a French lawyer and politician who served as President of France from 1879 to 1887.",
+    "wikipediaSlug": "Jules_Gr%C3%A9vy",
+    "image": "Portrait_Jules_Grévy_(cropped)(3).jpg",
+    "imageRepo": "commons",
+    "pageViews": 4640
+  },
+  {
+    "qid": "Q274540",
+    "title": "Alexandre Millerand becomes president of France",
+    "subtitle": null,
+    "year": 1920,
+    "fact": "Alexandre Millerand was a French politician who served as President of France from 1920 to 1924, having previously served as Prime Minister of France earlier in 1920.",
+    "wikipediaSlug": "Alexandre_Millerand",
+    "image": "Alexandre_Millerand_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 4524
   },
   {
     "qid": "Q296064",
@@ -239,7 +228,7 @@
     "wikipediaSlug": "Gaston_Doumergue",
     "image": "Gaston_Doumergue_1924_crop.jpg",
     "imageRepo": "commons",
-    "pageViews": 3448
+    "pageViews": 4193
   },
   {
     "qid": "Q169502",
@@ -250,18 +239,7 @@
     "wikipediaSlug": "%C3%89mile_Loubet",
     "image": "Émile_Loubet_by_Paul_Nadar_c1900_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 3124
-  },
-  {
-    "qid": "Q315656",
-    "title": "Jean Casimir-Perier becomes president of France",
-    "subtitle": null,
-    "year": 1894,
-    "fact": "Jean Paul Pierre Casimir-Perier was a French politician who served as President of France from June 1894 to January 1895.",
-    "wikipediaSlug": "Jean_Casimir-Perier",
-    "image": "Jean_Casimir-Perier(1847-1907)_(cropped)_(b).jpg",
-    "imageRepo": "commons",
-    "pageViews": 2856
+    "pageViews": 3776
   },
   {
     "qid": "Q309995",
@@ -272,18 +250,18 @@
     "wikipediaSlug": "Paul_Deschanel",
     "image": "Portrait_officiel_P._Deschanel.jpg",
     "imageRepo": "commons",
-    "pageViews": 2656
+    "pageViews": 3612
   },
   {
-    "qid": "Q379702",
-    "title": "Louis-Eugène Cavaignac becomes president of France",
+    "qid": "Q315656",
+    "title": "Jean Casimir-Perier becomes president of France",
     "subtitle": null,
-    "year": 1848,
-    "fact": "Louis-Eugène Cavaignac was a French general and politician who served as head of the executive power of France from June to December 1848, during the French Second Republic.",
-    "wikipediaSlug": "Louis-Eug%C3%A8ne_Cavaignac",
-    "image": "Général_Cavaignac_-_photo_Pierre_Petit.jpg",
+    "year": 1894,
+    "fact": "Jean Paul Pierre Casimir-Perier was a French politician who served as President of France from June 1894 to January 1895.",
+    "wikipediaSlug": "Jean_Casimir-Perier",
+    "image": "Jean_Casimir-Perier(1847-1907)_(cropped)_(b).jpg",
     "imageRepo": "commons",
-    "pageViews": 2646
+    "pageViews": 3195
   },
   {
     "qid": "Q296673",
@@ -294,7 +272,18 @@
     "wikipediaSlug": "Armand_Falli%C3%A8res",
     "image": "Armand_Fallières_Paris.jpg",
     "imageRepo": "commons",
-    "pageViews": 2529
+    "pageViews": 3132
+  },
+  {
+    "qid": "Q379702",
+    "title": "Louis-Eugène Cavaignac becomes president of France",
+    "subtitle": null,
+    "year": 1848,
+    "fact": "Louis-Eugène Cavaignac was a French general and politician who served as head of the executive power of France from June to December 1848, during the French Second Republic.",
+    "wikipediaSlug": "Louis-Eug%C3%A8ne_Cavaignac",
+    "image": "Général_Cavaignac_-_photo_Pierre_Petit.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2640
   },
   {
     "qid": "Q312026",
@@ -305,7 +294,18 @@
     "wikipediaSlug": "Georges_Bidault",
     "image": "Georges_Bidault.jpg",
     "imageRepo": "commons",
-    "pageViews": 1757
+    "pageViews": 1970
+  },
+  {
+    "qid": "Q12950",
+    "title": "Alain Poher becomes president of France",
+    "subtitle": null,
+    "year": 1969,
+    "fact": "Alain Émile Louis Marie Poher was a French politician who served as President of the Senate from 1968 to 1992.",
+    "wikipediaSlug": "Alain_Poher",
+    "image": "Poher_1980s_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 1897
   },
   {
     "qid": "Q441235",
@@ -316,6 +316,6 @@
     "wikipediaSlug": "Louis-Jules_Trochu",
     "image": "Louis_Jules_Trochu.jpg",
     "imageRepo": "commons",
-    "pageViews": 1692
+    "pageViews": 1581
   }
 ]

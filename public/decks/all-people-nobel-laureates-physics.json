@@ -8,7 +8,7 @@
     "wikipediaSlug": "Albert_Einstein",
     "image": "Albert_Einstein_Head_cleaned.jpg",
     "imageRepo": "commons",
-    "pageViews": 536822
+    "pageViews": 383912
   },
   {
     "qid": "Q7186",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Marie_Curie",
     "image": "Marie_Curie_c._1920s.jpg",
     "imageRepo": "commons",
-    "pageViews": 254345
+    "pageViews": 194969
   },
   {
     "qid": "Q39246",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Richard_Feynman",
     "image": "Richard_Feynman_Nobel.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 144292
+    "pageViews": 124183
   },
   {
     "qid": "Q40904",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Werner_Heisenberg",
     "image": "Werner_Heisenberg_Portrait_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 62283
-  },
-  {
-    "qid": "Q8753",
-    "title": "Enrico Fermi wins the Nobel Prize in Physics",
-    "subtitle": null,
-    "year": 1938,
-    "fact": "Enrico Fermi was an Italian–American physicist, renowned for being the creator of the world's first artificial nuclear reactor, the Chicago Pile-1, and a member of the Manhattan Project.",
-    "wikipediaSlug": "Enrico_Fermi",
-    "image": "Enrico_Fermi_1943-49.jpg",
-    "imageRepo": "commons",
-    "pageViews": 42234
+    "pageViews": 63571
   },
   {
     "qid": "Q9130",
@@ -64,6 +53,17 @@
     "image": "Erwin_Schrödinger_-_Narodowe_Archiwum_Cyfrowe_(1-E-939).jpg",
     "imageRepo": "commons",
     "pageViews": 41837
+  },
+  {
+    "qid": "Q8753",
+    "title": "Enrico Fermi wins the Nobel Prize in Physics",
+    "subtitle": null,
+    "year": 1938,
+    "fact": "Enrico Fermi was an Italian–American physicist, renowned for being the creator of the world's first artificial nuclear reactor, the Chicago Pile-1, and a member of the Manhattan Project.",
+    "wikipediaSlug": "Enrico_Fermi",
+    "image": "Enrico_Fermi_1943-49.jpg",
+    "imageRepo": "commons",
+    "pageViews": 39993
   },
   {
     "qid": "Q9021",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Paul_Dirac",
     "image": "Paul_Dirac,_1933.jpg",
     "imageRepo": "commons",
-    "pageViews": 30873
+    "pageViews": 32126
   },
   {
     "qid": "Q36488",
@@ -96,18 +96,7 @@
     "wikipediaSlug": "Guglielmo_Marconi",
     "image": "Guglielmo_Marconi.jpg",
     "imageRepo": "commons",
-    "pageViews": 29947
-  },
-  {
-    "qid": "Q37463",
-    "title": "Pierre Curie wins the Nobel Prize in Physics",
-    "subtitle": null,
-    "year": 1903,
-    "fact": "Pierre Curie was a French physicist and chemist, and a pioneer in crystallography and magnetism.",
-    "wikipediaSlug": "Pierre_Curie",
-    "image": "Pierre_Curie_by_Dujardin_c1906.jpg",
-    "imageRepo": "commons",
-    "pageViews": 27788
+    "pageViews": 30040
   },
   {
     "qid": "Q58978",
@@ -121,6 +110,17 @@
     "pageViews": 25661
   },
   {
+    "qid": "Q37463",
+    "title": "Pierre Curie wins the Nobel Prize in Physics",
+    "subtitle": null,
+    "year": 1903,
+    "fact": "Pierre Curie was a French physicist and chemist, and a pioneer in crystallography and magnetism.",
+    "wikipediaSlug": "Pierre_Curie",
+    "image": "Pierre_Curie_by_Dujardin_c1906.jpg",
+    "imageRepo": "commons",
+    "pageViews": 24409
+  },
+  {
     "qid": "Q35149",
     "title": "Wilhelm Röntgen wins the Nobel Prize in Physics",
     "subtitle": null,
@@ -129,6 +129,6 @@
     "wikipediaSlug": "Wilhelm_R%C3%B6ntgen",
     "image": "Wilhelm_Conrad_Röntgen_(1888-1900),_88374_p.jpg",
     "imageRepo": "commons",
-    "pageViews": 20068
+    "pageViews": 20890
   }
 ]

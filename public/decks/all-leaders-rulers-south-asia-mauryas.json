@@ -8,7 +8,7 @@
     "wikipediaSlug": "Ashoka",
     "image": "Ashoka's_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg",
     "imageRepo": "commons",
-    "pageViews": 77348
+    "pageViews": 65079
   },
   {
     "qid": "Q188541",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Chandragupta_Maurya",
     "image": "Lomas_Rishi_entrance.jpg",
     "imageRepo": "commons",
-    "pageViews": 45203
+    "pageViews": 42061
   },
   {
     "qid": "Q315526",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Bindusara",
     "image": "Lomas_Rishi_entrance.jpg",
     "imageRepo": "commons",
-    "pageViews": 13935
+    "pageViews": 12027
   },
   {
     "qid": "Q24405",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Brihadratha_Maurya",
     "image": "Lomas_Rishi_entrance.jpg",
     "imageRepo": "commons",
-    "pageViews": 4957
+    "pageViews": 4580
   },
   {
     "qid": "Q538082",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Dasharatha_Maurya",
     "image": "Lomas_Rishi_entrance.jpg",
     "imageRepo": "commons",
-    "pageViews": 4334
+    "pageViews": 4047
   },
   {
     "qid": "Q12455672",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Samprati",
     "image": "Emperor_Samprati_Maurya.jpg",
     "imageRepo": "commons",
-    "pageViews": 4064
+    "pageViews": 3387
   },
   {
     "qid": "Q911425",
@@ -74,18 +74,7 @@
     "wikipediaSlug": "Shalishuka",
     "image": "Mauryan_Empire._temp._Salisuka_or_later._Circa_207-194_BC.jpg",
     "imageRepo": "commons",
-    "pageViews": 2093
-  },
-  {
-    "qid": "Q1563766",
-    "title": "Devavarman becomes Mauryan Emperor",
-    "subtitle": null,
-    "year": -201,
-    "fact": "Devavarman was the 7th Emperor of the Maurya Empire.",
-    "wikipediaSlug": "Devavarman_(Maurya)",
-    "image": "Lomas_Rishi_entrance.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1849
+    "pageViews": 1994
   },
   {
     "qid": "Q1563790",
@@ -96,6 +85,17 @@
     "wikipediaSlug": "Shatadhanvan",
     "image": "Lomas_Rishi_entrance.jpg",
     "imageRepo": "commons",
-    "pageViews": 1818
+    "pageViews": 1786
+  },
+  {
+    "qid": "Q1563766",
+    "title": "Devavarman becomes Mauryan Emperor",
+    "subtitle": null,
+    "year": -201,
+    "fact": "Devavarman was the 7th Emperor of the Maurya Empire.",
+    "wikipediaSlug": "Devavarman_(Maurya)",
+    "image": "Lomas_Rishi_entrance.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1778
   }
 ]

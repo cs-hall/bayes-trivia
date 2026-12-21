@@ -8,7 +8,7 @@
     "wikipediaSlug": "Atahualpa",
     "image": "Atahuallpa,_Inca_XIIII_From_Berlin_Ethnologisches_Museum,_Staatliche_Museen,_Berlin,_Germany.png",
     "imageRepo": "commons",
-    "pageViews": 29231
+    "pageViews": 16500
   },
   {
     "qid": "Q213758",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Pachacuti",
     "image": "Brooklyn_Museum_-_Pachacuti,_Tenth_Inca,_1_of_14_Portraits_of_Inca_Kings_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 13270
+    "pageViews": 11174
   },
   {
     "qid": "Q311433",
@@ -30,18 +30,7 @@
     "wikipediaSlug": "Huayna_Capac",
     "image": "Hp_inka11.jpg",
     "imageRepo": "commons",
-    "pageViews": 6992
-  },
-  {
-    "qid": "Q213749",
-    "title": "Huascar becomes Sapa Inca",
-    "subtitle": null,
-    "year": 1527,
-    "fact": "Huáscar also Guazcar was Sapa Inca of the Inca Empire from 1527 to 1532.",
-    "wikipediaSlug": "Hu%C3%A1scar",
-    "image": "Waskhar_portrait.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6101
+    "pageViews": 4761
   },
   {
     "qid": "Q165968",
@@ -52,7 +41,18 @@
     "wikipediaSlug": "Manco_C%C3%A1pac",
     "image": "Brooklyn_Museum_-_Manco_Capac,_First_Inca,_1_of_14_Portraits_of_Inca_Kings.jpg",
     "imageRepo": "commons",
-    "pageViews": 4398
+    "pageViews": 3658
+  },
+  {
+    "qid": "Q213749",
+    "title": "Huascar becomes Sapa Inca",
+    "subtitle": null,
+    "year": 1527,
+    "fact": "Huáscar also Guazcar was Sapa Inca of the Inca Empire from 1527 to 1532.",
+    "wikipediaSlug": "Hu%C3%A1scar",
+    "image": "Waskhar_portrait.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3251
   },
   {
     "qid": "Q311415",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Topa_Inca_Yupanqui",
     "image": "Tupac-inca-yupanqui-small.png",
     "imageRepo": "commons",
-    "pageViews": 3595
+    "pageViews": 2623
   },
   {
     "qid": "Q377964",
@@ -74,6 +74,6 @@
     "wikipediaSlug": "Viracocha_Inca",
     "image": "Brooklyn_Museum_-_Viracocha,_Eighth_Inca,_1_of_14_Portraits_of_Inca_Kings_-_overall.jpg",
     "imageRepo": "commons",
-    "pageViews": 1240
+    "pageViews": 1084
   }
 ]

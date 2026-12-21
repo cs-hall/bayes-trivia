@@ -8,7 +8,7 @@
     "wikipediaSlug": "Mohammed_V_of_Morocco",
     "image": "Mohammed_V_(1953).jpg",
     "imageRepo": "commons",
-    "pageViews": 13841
+    "pageViews": 15303
   },
   {
     "qid": "Q276938",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Yusef_of_Morocco",
     "image": "24-7-26,_Sa_Majesté_le_sultan_Moulai_Youssef_-_btv1b53166526t_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 4703
+    "pageViews": 5251
   },
   {
     "qid": "Q276936",
@@ -55,6 +55,17 @@
     "pageViews": 3373
   },
   {
+    "qid": "Q307132",
+    "title": "Abdelaziz of Morocco becomes sultan of Morocco",
+    "subtitle": null,
+    "year": 1894,
+    "fact": "Moulay Abd al-Aziz bin Hassan was sultan of Morocco from 9 June 1894 to 21 August 1908, as a ruler of the 'Alawi dynasty.",
+    "wikipediaSlug": "Abdelaziz_of_Morocco",
+    "image": "Sultan_Abd_el-Aziz_Le_Petit_Journal.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3228
+  },
+  {
     "qid": "Q496845",
     "title": "Hassan I of Morocco becomes sultan of Morocco",
     "subtitle": null,
@@ -64,17 +75,6 @@
     "image": "Hassan_I_of_Morocco.jpg",
     "imageRepo": "commons",
     "pageViews": 3177
-  },
-  {
-    "qid": "Q307132",
-    "title": "Abdelaziz of Morocco becomes sultan of Morocco",
-    "subtitle": null,
-    "year": 1894,
-    "fact": "Moulay Abd al-Aziz bin Hassan was sultan of Morocco from 9 June 1894 to 21 August 1908, as a ruler of the 'Alawi dynasty.",
-    "wikipediaSlug": "Abdelaziz_of_Morocco",
-    "image": "Sultan_Abd_el-Aziz_Le_Petit_Journal.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2930
   },
   {
     "qid": "Q604530",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Muhammad_IV_of_Morocco",
     "image": "السلطان_محمد_الرابع_يستقبل_السفير_البريطاني_عام_1868.jpg",
     "imageRepo": "commons",
-    "pageViews": 2454
+    "pageViews": 2530
   },
   {
     "qid": "Q508848",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Abd_al-Rahman_of_Morocco",
     "image": "Abderrahman_Ben_Hicham.jpg",
     "imageRepo": "commons",
-    "pageViews": 2420
+    "pageViews": 2506
   },
   {
     "qid": "Q303729",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Al-Rashid_of_Morocco",
     "image": "Cherif_Muley-Arxid.png",
     "imageRepo": "commons",
-    "pageViews": 2206
+    "pageViews": 2124
   },
   {
     "qid": "Q1355038",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Slimane_of_Morocco",
     "image": "Slimane_of_Morocco_-_Al-Alam,_V_3,_P_228.jpg",
     "imageRepo": "commons",
-    "pageViews": 1647
+    "pageViews": 1548
   },
   {
     "qid": "Q2746037",

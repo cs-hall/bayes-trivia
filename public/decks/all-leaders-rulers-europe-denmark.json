@@ -1,16 +1,5 @@
 [
   {
-    "qid": "Q1004037",
-    "title": "Frederik X of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 2024,
-    "fact": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
-    "wikipediaSlug": "Frederik_X",
-    "image": "King_Frederik_X_in_2025.jpg",
-    "imageRepo": "commons",
-    "pageViews": 68769
-  },
-  {
     "qid": "Q134128",
     "title": "Cnut the Great becomes king of Denmark",
     "subtitle": null,
@@ -19,7 +8,18 @@
     "wikipediaSlug": "Cnut",
     "image": "Canute_and_Ælfgifu_cropped_(Canute).jpg",
     "imageRepo": "commons",
-    "pageViews": 60432
+    "pageViews": 69875
+  },
+  {
+    "qid": "Q1004037",
+    "title": "Frederik X of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 2024,
+    "fact": "Frederik X is King of Denmark, reigning since the abdication of his mother, Margrethe II, in January 2024.",
+    "wikipediaSlug": "Frederik_X",
+    "image": "King_Frederik_X_in_2025.jpg",
+    "imageRepo": "commons",
+    "pageViews": 62349
   },
   {
     "qid": "Q102139",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Margrethe_II",
     "image": "Drottning_Margrethe_av_Danmark.jpg",
     "imageRepo": "commons",
-    "pageViews": 39439
+    "pageViews": 42101
   },
   {
     "qid": "Q201041",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Harald_Bluetooth",
     "image": "1200_Harald_Blåtand_anagoria.jpg",
     "imageRepo": "commons",
-    "pageViews": 28227
+    "pageViews": 30872
   },
   {
     "qid": "Q190091",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Harthacnut",
     "image": "Harthacnut_-_MS_Royal_14_B_VI.jpg",
     "imageRepo": "commons",
-    "pageViews": 27514
+    "pageViews": 29836
   },
   {
     "qid": "Q181896",
@@ -63,7 +63,29 @@
     "wikipediaSlug": "Swein_Forkbeard",
     "image": "Sweyn_Forkbeard.jpg",
     "imageRepo": "commons",
-    "pageViews": 16215
+    "pageViews": 20273
+  },
+  {
+    "qid": "Q151305",
+    "title": "Christian IX of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1863,
+    "fact": "Christian IX was King of Denmark from 15 November 1863 until his death in 1906.",
+    "wikipediaSlug": "Christian_IX",
+    "image": "Christian_IX_of_Denmark_color_altered.jpg",
+    "imageRepo": "commons",
+    "pageViews": 19382
+  },
+  {
+    "qid": "Q152756",
+    "title": "Frederik VIII of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1906,
+    "fact": "Frederik VIII was King of Denmark from 29 January 1906 until his death in 1912.",
+    "wikipediaSlug": "Frederick_VIII_of_Denmark",
+    "image": "Frederik_VIII_of_Denmark_1909.jpg",
+    "imageRepo": "commons",
+    "pageViews": 16729
   },
   {
     "qid": "Q151312",
@@ -74,7 +96,18 @@
     "wikipediaSlug": "Frederik_IX",
     "image": "Frederik_IX_(cropped)_-_Det_Kongelige_Bibliotek_(KE069531).jpg",
     "imageRepo": "commons",
-    "pageViews": 14828
+    "pageViews": 15964
+  },
+  {
+    "qid": "Q156617",
+    "title": "Christian X of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1912,
+    "fact": "Christian X was King of Denmark from 1912 until his death in 1947, and the only King of Iceland as Kristján X, holding the title as a result of the personal union between Denmark and independent Iceland between 1918 and 1944.",
+    "wikipediaSlug": "Christian_X",
+    "image": "Christian_X_of_Denmark_circa_1915.jpg",
+    "imageRepo": "commons",
+    "pageViews": 14002
   },
   {
     "qid": "Q202266",
@@ -88,50 +121,6 @@
     "pageViews": 13621
   },
   {
-    "qid": "Q152756",
-    "title": "Frederik VIII of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1906,
-    "fact": "Frederik VIII was King of Denmark from 29 January 1906 until his death in 1912.",
-    "wikipediaSlug": "Frederick_VIII_of_Denmark",
-    "image": "Frederik_VIII_of_Denmark_1909.jpg",
-    "imageRepo": "commons",
-    "pageViews": 13046
-  },
-  {
-    "qid": "Q156617",
-    "title": "Christian X of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1912,
-    "fact": "Christian X was King of Denmark from 1912 until his death in 1947, and the only King of Iceland as Kristján X, holding the title as a result of the personal union between Denmark and independent Iceland between 1918 and 1944.",
-    "wikipediaSlug": "Christian_X",
-    "image": "Christian_X_of_Denmark_circa_1915.jpg",
-    "imageRepo": "commons",
-    "pageViews": 12881
-  },
-  {
-    "qid": "Q151305",
-    "title": "Christian IX of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1863,
-    "fact": "Christian IX was King of Denmark from 15 November 1863 until his death in 1906.",
-    "wikipediaSlug": "Christian_IX",
-    "image": "Christian_IX_of_Denmark_color_altered.jpg",
-    "imageRepo": "commons",
-    "pageViews": 12605
-  },
-  {
-    "qid": "Q156572",
-    "title": "Christian VII of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1766,
-    "fact": "Christian VII was King of Denmark and Norway and Duke of Schleswig and Holstein from 1766 until his death in 1808.",
-    "wikipediaSlug": "Christian_VII",
-    "image": "Christian_VII_1772_by_Roslin.jpg",
-    "imageRepo": "commons",
-    "pageViews": 12605
-  },
-  {
     "qid": "Q155002",
     "title": "Frederick VI of Denmark becomes king of Denmark",
     "subtitle": null,
@@ -143,6 +132,28 @@
     "pageViews": 12134
   },
   {
+    "qid": "Q156572",
+    "title": "Christian VII of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1766,
+    "fact": "Christian VII was King of Denmark and Norway and Duke of Schleswig and Holstein from 1766 until his death in 1808.",
+    "wikipediaSlug": "Christian_VII",
+    "image": "Christian_VII_1772_by_Roslin.jpg",
+    "imageRepo": "commons",
+    "pageViews": 10900
+  },
+  {
+    "qid": "Q153586",
+    "title": "Christian IV of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1588,
+    "fact": "Christian IV was King of Denmark and Norway and Duke of Holstein and Schleswig from 1588 until his death in 1648.",
+    "wikipediaSlug": "Christian_IV_of_Denmark",
+    "image": "Christian_IV_Pieter_Isaacsz_1612.jpg",
+    "imageRepo": "commons",
+    "pageViews": 10795
+  },
+  {
     "qid": "Q310999",
     "title": "Magnus the Good becomes king of Denmark",
     "subtitle": null,
@@ -151,7 +162,7 @@
     "wikipediaSlug": "Magnus_the_Good",
     "image": "Obverse_of_Magnus_the_Good_coin_from_Lund.png",
     "imageRepo": "enwiki",
-    "pageViews": 10577
+    "pageViews": 10770
   },
   {
     "qid": "Q154460",
@@ -165,15 +176,15 @@
     "pageViews": 9894
   },
   {
-    "qid": "Q153586",
-    "title": "Christian IV of Denmark becomes king of Denmark",
+    "qid": "Q94941",
+    "title": "Frederick VII of Denmark becomes king of Denmark",
     "subtitle": null,
-    "year": 1588,
-    "fact": "Christian IV was King of Denmark and Norway and Duke of Holstein and Schleswig from 1588 until his death in 1648.",
-    "wikipediaSlug": "Christian_IV_of_Denmark",
-    "image": "Christian_IV_Pieter_Isaacsz_1612.jpg",
+    "year": 1848,
+    "fact": "Frederick VII was King of Denmark from 1848 to 1863.",
+    "wikipediaSlug": "Frederick_VII_of_Denmark",
+    "image": "Frederik_VII_af_August_Schiøtt.jpg",
     "imageRepo": "commons",
-    "pageViews": 9576
+    "pageViews": 8985
   },
   {
     "qid": "Q153940",
@@ -187,17 +198,6 @@
     "pageViews": 8559
   },
   {
-    "qid": "Q94941",
-    "title": "Frederick VII of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1848,
-    "fact": "Frederick VII was King of Denmark from 1848 to 1863.",
-    "wikipediaSlug": "Frederick_VII_of_Denmark",
-    "image": "Frederik_VII_af_August_Schiøtt.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8513
-  },
-  {
     "qid": "Q154998",
     "title": "Christian III of Denmark becomes king of Denmark",
     "subtitle": null,
@@ -206,7 +206,7 @@
     "wikipediaSlug": "Christian_III_of_Denmark",
     "image": "Christian_III_of_Denmark.jpg",
     "imageRepo": "commons",
-    "pageViews": 7545
+    "pageViews": 7923
   },
   {
     "qid": "Q157789",
@@ -217,7 +217,7 @@
     "wikipediaSlug": "Frederick_I_of_Denmark",
     "image": "Frederik1dk.jpg",
     "imageRepo": "commons",
-    "pageViews": 7366
+    "pageViews": 7798
   },
   {
     "qid": "Q314490",
@@ -228,7 +228,7 @@
     "wikipediaSlug": "Gorm_the_Old",
     "image": "August_Thomsen_-_Thyra_Dannebod_meddeler_Kong_Gorm_den_Gamle_Underretning_om_hans_Søn_Knuds_Død.png",
     "imageRepo": "commons",
-    "pageViews": 7352
+    "pageViews": 7778
   },
   {
     "qid": "Q156187",
@@ -239,7 +239,7 @@
     "wikipediaSlug": "Frederick_V_of_Denmark",
     "image": "C.G._Pilo_-_Portrait_of_Frederik_V_in_Anointment_Robe_-_Google_Art_Project.jpg",
     "imageRepo": "commons",
-    "pageViews": 7306
+    "pageViews": 7520
   },
   {
     "qid": "Q154041",
@@ -250,7 +250,7 @@
     "wikipediaSlug": "Frederick_II_of_Denmark",
     "image": "1581_Frederik_2..jpg",
     "imageRepo": "commons",
-    "pageViews": 7208
+    "pageViews": 7417
   },
   {
     "qid": "Q157812",
@@ -261,7 +261,7 @@
     "wikipediaSlug": "Frederick_III_of_Denmark",
     "image": "Frederik_III,_1663.jpg",
     "imageRepo": "commons",
-    "pageViews": 6981
+    "pageViews": 6822
   },
   {
     "qid": "Q161059",
@@ -272,7 +272,18 @@
     "wikipediaSlug": "Frederick_IV_of_Denmark",
     "image": "Balthasar_Denner_-_Portrait_of_King_Frederik_IV_of_Denmark-Norway_-_NG.M.00176_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
     "imageRepo": "commons",
-    "pageViews": 5325
+    "pageViews": 5903
+  },
+  {
+    "qid": "Q157781",
+    "title": "Christian VIII of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1839,
+    "fact": "Christian VIII was King of Denmark from 1839 to 1848 and, as Christian Frederick, King of Norway in 1814.",
+    "wikipediaSlug": "Christian_VIII",
+    "image": "Kong_Christian_d._8..jpg",
+    "imageRepo": "commons",
+    "pageViews": 5210
   },
   {
     "qid": "Q246812",
@@ -283,7 +294,7 @@
     "wikipediaSlug": "Sweyn_II_of_Denmark",
     "image": "Svend_Estridsen_-_1911_portrait_bust.jpg",
     "imageRepo": "commons",
-    "pageViews": 4668
+    "pageViews": 5019
   },
   {
     "qid": "Q318912",
@@ -294,7 +305,18 @@
     "wikipediaSlug": "Eric_the_Victorious",
     "image": "Eric_the_victorious.jpg",
     "imageRepo": "commons",
-    "pageViews": 4411
+    "pageViews": 4741
+  },
+  {
+    "qid": "Q157793",
+    "title": "Christian V of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1670,
+    "fact": "Christian V was King of Denmark and Norway from 1670 until his death in 1699.",
+    "wikipediaSlug": "Christian_V_of_Denmark",
+    "image": "Christian_V_of_Denmark.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4371
   },
   {
     "qid": "Q313879",
@@ -308,17 +330,6 @@
     "pageViews": 4181
   },
   {
-    "qid": "Q157793",
-    "title": "Christian V of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1670,
-    "fact": "Christian V was King of Denmark and Norway from 1670 until his death in 1699.",
-    "wikipediaSlug": "Christian_V_of_Denmark",
-    "image": "Christian_V_of_Denmark.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3981
-  },
-  {
     "qid": "Q58056",
     "title": "Christopher of Bavaria becomes king of Denmark",
     "subtitle": null,
@@ -327,7 +338,7 @@
     "wikipediaSlug": "Christopher_of_Bavaria",
     "image": "Christopher_of_Bavaria_crop.jpg",
     "imageRepo": "commons",
-    "pageViews": 3882
+    "pageViews": 4109
   },
   {
     "qid": "Q212284",
@@ -338,18 +349,7 @@
     "wikipediaSlug": "Canute_IV_of_Denmark",
     "image": "Christian-albrecht-von-benzon,_the_death_of_Canute_the_Holy.jpg",
     "imageRepo": "commons",
-    "pageViews": 3728
-  },
-  {
-    "qid": "Q157781",
-    "title": "Christian VIII of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1839,
-    "fact": "Christian VIII was King of Denmark from 1839 to 1848 and, as Christian Frederick, King of Norway in 1814.",
-    "wikipediaSlug": "Christian_VIII",
-    "image": "Kong_Christian_d._8..jpg",
-    "imageRepo": "commons",
-    "pageViews": 3594
+    "pageViews": 4087
   },
   {
     "qid": "Q297194",
@@ -360,40 +360,7 @@
     "wikipediaSlug": "Valdemar_I_of_Denmark",
     "image": "Bracteate,_1157,_comemorating_wedding_of_king_Valdemar_(the_Great)_&_queen_Sophia_(of_Minsk)_of_Denmark.jpg",
     "imageRepo": "commons",
-    "pageViews": 3374
-  },
-  {
-    "qid": "Q216630",
-    "title": "Valdemar IV of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1340,
-    "fact": "Valdemar IV Atterdag (the Restorer), Valdemar Christoffersen or Waldemar (c.",
-    "wikipediaSlug": "Valdemar_IV_of_Denmark",
-    "image": "Waldemar_IV_Otherday_of_Denmark_c_1375_crop.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3369
-  },
-  {
-    "qid": "Q442876",
-    "title": "Harthacnut I of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 917,
-    "fact": "Harthacnut I or Cnut I was a semi-legendary King of Denmark.",
-    "wikipediaSlug": "Harthacnut_I_of_Denmark",
-    "image": "Canut_I_(of_Denmark).jpg",
-    "imageRepo": "commons",
-    "pageViews": 3157
-  },
-  {
-    "qid": "Q157799",
-    "title": "Valdemar II of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1202,
-    "fact": "Valdemar II Valdemarsen, later remembered as Valdemar the Victorious and Valdemar the Conqueror, was King of Denmark from 1202 until his death in 1241.",
-    "wikipediaSlug": "Valdemar_II_of_Denmark",
-    "image": "Coin_minted_for_king_Valdemar_II_of_Denmark,_Valdemar_II_Sejr.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3088
+    "pageViews": 3642
   },
   {
     "qid": "Q154993",
@@ -404,7 +371,40 @@
     "wikipediaSlug": "Christian_VI",
     "image": "Portrættet_af_Konge_Christian_VI_af_Danmark.png",
     "imageRepo": "commons",
-    "pageViews": 2544
+    "pageViews": 3440
+  },
+  {
+    "qid": "Q157799",
+    "title": "Valdemar II of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1202,
+    "fact": "Valdemar II Valdemarsen, later remembered as Valdemar the Victorious and Valdemar the Conqueror, was King of Denmark from 1202 until his death in 1241.",
+    "wikipediaSlug": "Valdemar_II_of_Denmark",
+    "image": "Coin_minted_for_king_Valdemar_II_of_Denmark,_Valdemar_II_Sejr.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3351
+  },
+  {
+    "qid": "Q216630",
+    "title": "Valdemar IV of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1340,
+    "fact": "Valdemar IV Atterdag (the Restorer), Valdemar Christoffersen or Waldemar (c.",
+    "wikipediaSlug": "Valdemar_IV_of_Denmark",
+    "image": "Waldemar_IV_Otherday_of_Denmark_c_1375_crop.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3276
+  },
+  {
+    "qid": "Q442876",
+    "title": "Harthacnut I of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 917,
+    "fact": "Harthacnut I or Cnut I was a semi-legendary King of Denmark.",
+    "wikipediaSlug": "Harthacnut_I_of_Denmark",
+    "image": "Canut_I_(of_Denmark).jpg",
+    "imageRepo": "commons",
+    "pageViews": 3107
   },
   {
     "qid": "Q157776",
@@ -415,7 +415,7 @@
     "wikipediaSlug": "Hans,_King_of_Denmark",
     "image": "John_II_of_Sweden_sculpture_c_1530_(photo_2009).jpg",
     "imageRepo": "commons",
-    "pageViews": 2473
+    "pageViews": 2742
   },
   {
     "qid": "Q350186",
@@ -426,18 +426,7 @@
     "wikipediaSlug": "Christopher_II_of_Denmark",
     "image": "Krzysztof2_sorø.JPG",
     "imageRepo": "commons",
-    "pageViews": 2104
-  },
-  {
-    "qid": "Q461614",
-    "title": "Gudfred becomes king of Denmark",
-    "subtitle": null,
-    "year": 800,
-    "fact": "Gudfred was a ninth century Danish king who reigned from at least 804 to 810.",
-    "wikipediaSlug": "Gudfred",
-    "image": "Kong_Gøtrik_den_Gavmilde.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2046
+    "pageViews": 2260
   },
   {
     "qid": "Q318478",
@@ -448,7 +437,7 @@
     "wikipediaSlug": "Eric_I_of_Denmark",
     "image": "Erik_1._Ejegods_coin.jpg",
     "imageRepo": "commons",
-    "pageViews": 1953
+    "pageViews": 2125
   },
   {
     "qid": "Q350226",
@@ -459,29 +448,18 @@
     "wikipediaSlug": "Eric_IV_of_Denmark",
     "image": "Erik_d4_Plovpenning.jpg",
     "imageRepo": "commons",
-    "pageViews": 1949
+    "pageViews": 1938
   },
   {
-    "qid": "Q2078430",
-    "title": "Sigfred becomes king of Denmark",
+    "qid": "Q461614",
+    "title": "Gudfred becomes king of Denmark",
     "subtitle": null,
-    "year": 770,
-    "fact": "Sigfred was an eighth century Danish king who is known to have reigned from before 777 to after 798.",
-    "wikipediaSlug": "Sigfred",
-    "image": "Sigfred_-_Sigurd_-_Sigifridus_-_Sigfridus_(dansk_konge,_?_-_777-798_-_?_).jpg",
+    "year": 800,
+    "fact": "Gudfred was a ninth century Danish king who reigned from at least 804 to 810.",
+    "wikipediaSlug": "Gudfred",
+    "image": "Kong_Gøtrik_den_Gavmilde.jpg",
     "imageRepo": "commons",
-    "pageViews": 1913
-  },
-  {
-    "qid": "Q714874",
-    "title": "Harald Klak becomes king of Denmark",
-    "subtitle": null,
-    "year": 812,
-    "fact": "Harald 'Klak' Halfdansson was a king in Jutland around 812–814 and again from 819 to 827.",
-    "wikipediaSlug": "Harald_Klak",
-    "image": "Ubekendt,_Harald_Klak,_,_KKSgb11690-60,_Statens_Museum_for_Kunst.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1836
+    "pageViews": 1858
   },
   {
     "qid": "Q359588",
@@ -492,7 +470,29 @@
     "wikipediaSlug": "Eric_V_of_Denmark",
     "image": "Erik_Glipping.jpg",
     "imageRepo": "commons",
-    "pageViews": 1724
+    "pageViews": 1790
+  },
+  {
+    "qid": "Q2078430",
+    "title": "Sigfred becomes king of Denmark",
+    "subtitle": null,
+    "year": 770,
+    "fact": "Sigfred was an eighth century Danish king who is known to have reigned from before 777 to after 798.",
+    "wikipediaSlug": "Sigfred",
+    "image": "Sigfred_-_Sigurd_-_Sigifridus_-_Sigfridus_(dansk_konge,_?_-_777-798_-_?_).jpg",
+    "imageRepo": "commons",
+    "pageViews": 1789
+  },
+  {
+    "qid": "Q714874",
+    "title": "Harald Klak becomes king of Denmark",
+    "subtitle": null,
+    "year": 812,
+    "fact": "Harald 'Klak' Halfdansson was a king in Jutland around 812–814 and again from 819 to 827.",
+    "wikipediaSlug": "Harald_Klak",
+    "image": "Ubekendt,_Harald_Klak,_,_KKSgb11690-60,_Statens_Museum_for_Kunst.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1768
   },
   {
     "qid": "Q266495",
@@ -503,29 +503,7 @@
     "wikipediaSlug": "Olaf_I_of_Denmark",
     "image": "Coin_of_king_Olaf_I_of_Denmark_Olof_hunger.jpg",
     "imageRepo": "commons",
-    "pageViews": 1445
-  },
-  {
-    "qid": "Q359596",
-    "title": "Canute VI of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1182,
-    "fact": "Canute VI was King of Denmark from 1182 to 1202.",
-    "wikipediaSlug": "Canute_VI_of_Denmark",
-    "image": "Nordenskirker_Stehag(57).jpg",
-    "imageRepo": "commons",
-    "pageViews": 1408
-  },
-  {
-    "qid": "Q365085",
-    "title": "Eric II of Denmark becomes king of Denmark",
-    "subtitle": null,
-    "year": 1134,
-    "fact": "Eric II the Memorable was king of Denmark between 1134 and 1137.",
-    "wikipediaSlug": "Eric_II_of_Denmark",
-    "image": "Erik_emune.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1381
+    "pageViews": 1708
   },
   {
     "qid": "Q206315",
@@ -536,7 +514,29 @@
     "wikipediaSlug": "Christopher_I_of_Denmark",
     "image": "Christoffer_I_Ribe.JPG",
     "imageRepo": "commons",
-    "pageViews": 1374
+    "pageViews": 1642
+  },
+  {
+    "qid": "Q359596",
+    "title": "Canute VI of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1182,
+    "fact": "Canute VI was King of Denmark from 1182 to 1202.",
+    "wikipediaSlug": "Canute_VI_of_Denmark",
+    "image": "Nordenskirker_Stehag(57).jpg",
+    "imageRepo": "commons",
+    "pageViews": 1614
+  },
+  {
+    "qid": "Q365085",
+    "title": "Eric II of Denmark becomes king of Denmark",
+    "subtitle": null,
+    "year": 1134,
+    "fact": "Eric II the Memorable was king of Denmark between 1134 and 1137.",
+    "wikipediaSlug": "Eric_II_of_Denmark",
+    "image": "Erik_emune.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1461
   },
   {
     "qid": "Q2667498",

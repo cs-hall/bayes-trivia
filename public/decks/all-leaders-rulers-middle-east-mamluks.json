@@ -8,7 +8,7 @@
     "wikipediaSlug": "Baybars",
     "image": "Baybars,_Medallion_IV,_Baptistère_de_Saint-Louis.jpg",
     "imageRepo": "commons",
-    "pageViews": 14819
+    "pageViews": 13679
   },
   {
     "qid": "Q464920",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Shajar_al-Durr",
     "image": "Dinar_sheger_ed_durr.jpg",
     "imageRepo": "commons",
-    "pageViews": 6846
+    "pageViews": 6474
   },
   {
     "qid": "Q336471",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Qutuz",
     "image": "صورة_تمثال_سيف_الدين_قطز_crop.jpg",
     "imageRepo": "commons",
-    "pageViews": 6476
+    "pageViews": 5329
   },
   {
     "qid": "Q327441",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Aybak",
     "image": "Silver_dirham_of_Aybak.jpg",
     "imageRepo": "commons",
-    "pageViews": 3387
+    "pageViews": 2906
   },
   {
     "qid": "Q293505",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Al-Nasir_Muhammad",
     "image": "Maqamat_of_al-Hariri._Enthroned_Prince._Probably_Egypt_1334.jpg",
     "imageRepo": "commons",
-    "pageViews": 3197
+    "pageViews": 2801
   },
   {
     "qid": "Q249121",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Qalawun",
     "image": "قبة_ضريح_السلطان_المملوكي_قلاوون.JPG",
     "imageRepo": "commons",
-    "pageViews": 1910
+    "pageViews": 1965
   },
   {
     "qid": "Q392815",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Al-Ashraf_Khalil",
     "image": "Al-Ashraf_Jalil_denario.jpg",
     "imageRepo": "commons",
-    "pageViews": 1895
+    "pageViews": 1774
   },
   {
     "qid": "Q290392",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Al-Mansur_Ali",
     "image": "Gold_dinar_of_al-Mansur_Nur_ad-Din_Ali.jpg",
     "imageRepo": "commons",
-    "pageViews": 1399
+    "pageViews": 1272
   },
   {
     "qid": "Q558359",
@@ -96,17 +96,6 @@
     "wikipediaSlug": "Al-Adil_Kitbugha",
     "image": "Bahri_Dynasty_1250_-_1382_(AD).PNG",
     "imageRepo": "commons",
-    "pageViews": 1137
-  },
-  {
-    "qid": "Q249074",
-    "title": "Solamish becomes Mamluk sultan",
-    "subtitle": null,
-    "year": 1279,
-    "fact": "Badr al-Din Solamish was a Turkic Sultan of Egypt in 1279.",
-    "wikipediaSlug": "Solamish",
-    "image": "Gold_dinar_of_al-ʿĀdil_Salamish,_Alexandria,_678_AH.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1035
+    "pageViews": 1027
   }
 ]

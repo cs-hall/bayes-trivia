@@ -8,7 +8,7 @@
     "wikipediaSlug": "Google_Chrome",
     "image": "Google_Chrome_icon_(February_2022).svg",
     "imageRepo": "commons",
-    "pageViews": 2222451
+    "pageViews": 912313
   },
   {
     "qid": "Q1575",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Internet_Explorer",
     "image": "Internet_Explorer_11_screenshot.png",
     "imageRepo": "enwiki",
-    "pageViews": 39065
+    "pageViews": 35307
   },
   {
     "qid": "Q18913176",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Vivaldi_(web_browser)",
     "image": "Vivaldi_web_browser_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 20050
+    "pageViews": 16277
   },
   {
     "qid": "Q819079",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Opera_Mini",
     "image": "Opera_Mini_2015_icon.svg",
     "imageRepo": "commons",
-    "pageViews": 13356
+    "pageViews": 14810
   },
   {
     "qid": "Q235419",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Netscape_Navigator",
     "image": "Netscape_icon.svg",
     "imageRepo": "commons",
-    "pageViews": 12212
+    "pageViews": 13394
   },
   {
     "qid": "Q1662015",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Yandex_Browser",
     "image": "Yandex_Browser_macOS_2025-06-14.png",
     "imageRepo": "enwiki",
-    "pageViews": 8824
+    "pageViews": 8900
   },
   {
     "qid": "Q381047",
@@ -74,7 +74,18 @@
     "wikipediaSlug": "NCSA_Mosaic",
     "image": "NCSA_Mosaic_Browser_Screenshot.png",
     "imageRepo": "commons",
-    "pageViews": 7948
+    "pageViews": 6555
+  },
+  {
+    "qid": "Q30589050",
+    "title": "Samsung Browser is released",
+    "subtitle": "Web browser",
+    "year": 2013,
+    "fact": "Samsung Browser is a web browser developed by Samsung Electronics.",
+    "wikipediaSlug": "Samsung_Browser",
+    "image": "Samsung_Internet_logo_2025.svg",
+    "imageRepo": "commons",
+    "pageViews": 5681
   },
   {
     "qid": "Q156197",
@@ -85,7 +96,7 @@
     "wikipediaSlug": "SeaMonkey",
     "image": "Seamonkey_2.53.17.1_screenshot.png",
     "imageRepo": "commons",
-    "pageViews": 6104
+    "pageViews": 5395
   },
   {
     "qid": "Q178565",
@@ -96,7 +107,7 @@
     "wikipediaSlug": "Konqueror",
     "image": "Breezeicons-apps-48-konqueror.svg",
     "imageRepo": "commons",
-    "pageViews": 4818
+    "pageViews": 4823
   },
   {
     "qid": "Q550315",
@@ -107,6 +118,6 @@
     "wikipediaSlug": "Firefox_for_Android",
     "image": "Firefox_logo,_2019.svg",
     "imageRepo": "commons",
-    "pageViews": 4473
+    "pageViews": 4456
   }
 ]

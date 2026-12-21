@@ -8,7 +8,7 @@
     "wikipediaSlug": "Nicholas_II",
     "image": "Mikola_II_(cropped)-2.jpg",
     "imageRepo": "commons",
-    "pageViews": 136397
+    "pageViews": 139468
   },
   {
     "qid": "Q53448",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Henry_III_of_France",
     "image": "Quesnel_Henry_III_of_France_in_Polish_hat.jpg",
     "imageRepo": "commons",
-    "pageViews": 37495
+    "pageViews": 37091
   },
   {
     "qid": "Q53454",
@@ -30,18 +30,7 @@
     "wikipediaSlug": "John_III_Sobieski",
     "image": "Schultz_John_III_Sobieski.jpg",
     "imageRepo": "commons",
-    "pageViews": 21363
-  },
-  {
-    "qid": "Q54049",
-    "title": "Władysław II Jagiełło becomes King of Poland",
-    "subtitle": null,
-    "year": 1386,
-    "fact": "Jogaila, later Władysław II Jagiełło, was Grand Duke of Lithuania beginning in 1377 and King of Poland from 1386 until his death.",
-    "wikipediaSlug": "W%C5%82adys%C5%82aw_II_Jagie%C5%82%C5%82o",
-    "image": "Jogaila_(Władysław_II).jpg",
-    "imageRepo": "commons",
-    "pageViews": 17508
+    "pageViews": 20294
   },
   {
     "qid": "Q53449",
@@ -52,7 +41,7 @@
     "wikipediaSlug": "Jadwiga_of_Poland",
     "image": "Jadwiga_Andegaweńska_seal_1386.PNG",
     "imageRepo": "commons",
-    "pageViews": 16875
+    "pageViews": 14840
   },
   {
     "qid": "Q54019",
@@ -63,7 +52,7 @@
     "wikipediaSlug": "Stanis%C5%82aw_August_Poniatowski",
     "image": "Stanisław_II_August_Poniatowski_in_coronation_clothes.PNG",
     "imageRepo": "commons",
-    "pageViews": 15102
+    "pageViews": 14462
   },
   {
     "qid": "Q52940",
@@ -74,18 +63,7 @@
     "wikipediaSlug": "Sigismund_III_Vasa",
     "image": "Soutman_Sigismund_III_Vasa_in_coronation_robes.jpg",
     "imageRepo": "commons",
-    "pageViews": 13240
-  },
-  {
-    "qid": "Q53457",
-    "title": "Casimir III the Great becomes King of Poland",
-    "subtitle": null,
-    "year": 1333,
-    "fact": "Casimir III the Great reigned as the King of Poland from 1333 to 1370.",
-    "wikipediaSlug": "Casimir_III_the_Great",
-    "image": "King_Casmir_the_Great_tombstone2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 12570
+    "pageViews": 13040
   },
   {
     "qid": "Q53437",
@@ -96,7 +74,29 @@
     "wikipediaSlug": "Augustus_II_the_Strong",
     "image": "Louis_de_Silvestre-August_II.jpg",
     "imageRepo": "commons",
-    "pageViews": 12508
+    "pageViews": 12897
+  },
+  {
+    "qid": "Q53457",
+    "title": "Casimir III the Great becomes King of Poland",
+    "subtitle": null,
+    "year": 1333,
+    "fact": "Casimir III the Great reigned as the King of Poland from 1333 to 1370.",
+    "wikipediaSlug": "Casimir_III_the_Great",
+    "image": "King_Casmir_the_Great_tombstone2.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11433
+  },
+  {
+    "qid": "Q54049",
+    "title": "Władysław II Jagiełło becomes King of Poland",
+    "subtitle": null,
+    "year": 1386,
+    "fact": "Jogaila, later Władysław II Jagiełło, was Grand Duke of Lithuania beginning in 1377 and King of Poland from 1386 until his death.",
+    "wikipediaSlug": "W%C5%82adys%C5%82aw_II_Jagie%C5%82%C5%82o",
+    "image": "Jogaila_(Władysław_II).jpg",
+    "imageRepo": "commons",
+    "pageViews": 10663
   },
   {
     "qid": "Q53998",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Louis_I_of_Hungary",
     "image": "Louis_I_(Chronicon_Pictum).jpg",
     "imageRepo": "commons",
-    "pageViews": 10069
+    "pageViews": 9866
   },
   {
     "qid": "Q54053",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "W%C5%82adys%C5%82aw_III_of_Poland",
     "image": "Władysław_Warneńczyk_seal_1438_(cropped).PNG",
     "imageRepo": "commons",
-    "pageViews": 9469
+    "pageViews": 9410
   },
   {
     "qid": "Q155167",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "John_of_Bohemia",
     "image": "Bust_of_John_the_Blind_(died_1346),_Count_of_Luxembourg,_King_of_Bohemia,_St_Vitus_Cathedral,_Prague.jpg",
     "imageRepo": "commons",
-    "pageViews": 9068
+    "pageViews": 9236
   },
   {
     "qid": "Q53438",
@@ -140,18 +140,7 @@
     "wikipediaSlug": "Augustus_III_of_Poland",
     "image": "Louis_de_Silvestre_-_Portrait_of_Augustus_III_of_Poland_(after_1733)_-_Google_Art_Project.jpg",
     "imageRepo": "commons",
-    "pageViews": 8526
-  },
-  {
-    "qid": "Q54058",
-    "title": "Sigismund II Augustus becomes King of Poland",
-    "subtitle": null,
-    "year": 1530,
-    "fact": "Sigismund II Augustus was King of Poland and Grand Duke of Lithuania, the son of Sigismund I the Old, whom Sigismund II succeeded in 1548.",
-    "wikipediaSlug": "Sigismund_II_Augustus",
-    "image": "Cranach_the_Younger_Sigismund_II_Augustus.jpg",
-    "imageRepo": "commons",
-    "pageViews": 7976
+    "pageViews": 8824
   },
   {
     "qid": "Q54054",
@@ -162,7 +151,18 @@
     "wikipediaSlug": "W%C5%82adys%C5%82aw_IV_Vasa",
     "image": "Rubens_Wladyslaw_Vasa.jpg",
     "imageRepo": "commons",
-    "pageViews": 7907
+    "pageViews": 8585
+  },
+  {
+    "qid": "Q54058",
+    "title": "Sigismund II Augustus becomes King of Poland",
+    "subtitle": null,
+    "year": 1530,
+    "fact": "Sigismund II Augustus was King of Poland and Grand Duke of Lithuania, the son of Sigismund I the Old, whom Sigismund II succeeded in 1548.",
+    "wikipediaSlug": "Sigismund_II_Augustus",
+    "image": "Cranach_the_Younger_Sigismund_II_Augustus.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8214
   },
   {
     "qid": "Q54030",
@@ -176,17 +176,6 @@
     "pageViews": 7750
   },
   {
-    "qid": "Q53459",
-    "title": "Casimir IV Jagiellon becomes King of Poland",
-    "subtitle": null,
-    "year": 1447,
-    "fact": "Casimir IV was Grand Duke of Lithuania from 1440 and King of Poland from 1447 until his death in 1492.",
-    "wikipediaSlug": "Casimir_IV_Jagiellon",
-    "image": "Kazimier_Jagajłavič._Казімер_Ягайлавіч_(1645).jpg",
-    "imageRepo": "commons",
-    "pageViews": 7145
-  },
-  {
     "qid": "Q53436",
     "title": "Bolesław I the Brave becomes King of Poland",
     "subtitle": null,
@@ -195,18 +184,7 @@
     "wikipediaSlug": "Boles%C5%82aw_I_the_Brave",
     "image": "Bolesław_I_the_Brave_buys_the_corpse_of_Saint_Adalbert_of_Prague_from_the_Prussians,_Gniezno_Door_ca._1170.png",
     "imageRepo": "commons",
-    "pageViews": 6741
-  },
-  {
-    "qid": "Q54056",
-    "title": "Sigismund I the Old becomes King of Poland",
-    "subtitle": null,
-    "year": 1507,
-    "fact": "Sigismund I the Old was King of Poland and Grand Duke of Lithuania from 1506 until his death in 1548.",
-    "wikipediaSlug": "Sigismund_I_the_Old",
-    "image": "Kulmbach_Sigismund_I_the_Old.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6726
+    "pageViews": 7354
   },
   {
     "qid": "Q54022",
@@ -217,7 +195,29 @@
     "wikipediaSlug": "Stanis%C5%82aw_Leszczy%C5%84ski",
     "image": "Stanislaw_Leszczynski1.jpg",
     "imageRepo": "commons",
-    "pageViews": 6671
+    "pageViews": 7261
+  },
+  {
+    "qid": "Q54056",
+    "title": "Sigismund I the Old becomes King of Poland",
+    "subtitle": null,
+    "year": 1507,
+    "fact": "Sigismund I the Old was King of Poland and Grand Duke of Lithuania from 1506 until his death in 1548.",
+    "wikipediaSlug": "Sigismund_I_the_Old",
+    "image": "Kulmbach_Sigismund_I_the_Old.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6613
+  },
+  {
+    "qid": "Q53459",
+    "title": "Casimir IV Jagiellon becomes King of Poland",
+    "subtitle": null,
+    "year": 1447,
+    "fact": "Casimir IV was Grand Duke of Lithuania from 1440 and King of Poland from 1447 until his death in 1492.",
+    "wikipediaSlug": "Casimir_IV_Jagiellon",
+    "image": "Kazimier_Jagajłavič._Казімер_Ягайлавіч_(1645).jpg",
+    "imageRepo": "commons",
+    "pageViews": 6441
   },
   {
     "qid": "Q53452",
@@ -228,7 +228,7 @@
     "wikipediaSlug": "John_II_Casimir_Vasa",
     "image": "Schultz_John_II_Casimir_Vasa.jpg",
     "imageRepo": "commons",
-    "pageViews": 5822
+    "pageViews": 5807
   },
   {
     "qid": "Q233989",
@@ -239,7 +239,7 @@
     "wikipediaSlug": "Anna_Jagiellon",
     "image": "Kober_Anna_Jagiellon_in_coronation_robes.jpg",
     "imageRepo": "commons",
-    "pageViews": 4994
+    "pageViews": 5294
   },
   {
     "qid": "Q54040",
@@ -250,7 +250,7 @@
     "wikipediaSlug": "Wenceslaus_III_of_Bohemia",
     "image": "Vaclav3_pecet.jpg",
     "imageRepo": "commons",
-    "pageViews": 4970
+    "pageViews": 5036
   },
   {
     "qid": "Q155581",
@@ -261,7 +261,7 @@
     "wikipediaSlug": "Wenceslaus_II_of_Bohemia",
     "image": "Vaclav2_trun.jpg",
     "imageRepo": "commons",
-    "pageViews": 4160
+    "pageViews": 4134
   },
   {
     "qid": "Q28468",
@@ -272,40 +272,7 @@
     "wikipediaSlug": "Mieszko_II_Lambert",
     "image": "Darstellung_Mieszkos_und_Mathildes_von_Schwaben.jpg",
     "imageRepo": "commons",
-    "pageViews": 3118
-  },
-  {
-    "qid": "Q53451",
-    "title": "John I Albert becomes King of Poland",
-    "subtitle": null,
-    "year": 1492,
-    "fact": "John I Albert was King of Poland from 1492 to his death and Duke of Głogów from 1491 to 1498.",
-    "wikipediaSlug": "John_I_Albert",
-    "image": "PL_Gloger-Encyklopedja_staropolska_ilustrowana_T.4_454a.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2174
-  },
-  {
-    "qid": "Q275408",
-    "title": "Henry of Bohemia becomes King of Poland",
-    "subtitle": null,
-    "year": 1306,
-    "fact": "Henry of Gorizia, a member of the House of Gorizia, was Duke of Carinthia and Landgrave of Carniola and Count of Tyrol from 1295 until his death, as well as King of Bohemia, Margrave of Moravia and titular King of Poland in 1306 and again from 1307 until 1310.",
-    "wikipediaSlug": "Henry_of_Bohemia",
-    "image": "Henry_VI,_Duke_of_Carinthia.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2159
-  },
-  {
-    "qid": "Q53450",
-    "title": "Alexander Jagiellon becomes King of Poland",
-    "subtitle": null,
-    "year": 1501,
-    "fact": "Alexander Jagiellon was Grand Duke of Lithuania from 1492 and King of Poland from 1501 until his death in 1506.",
-    "wikipediaSlug": "Alexander_Jagiellon",
-    "image": "Goraj_Miracle_of_Saint_Simeon_Stylites_(detail).jpg",
-    "imageRepo": "commons",
-    "pageViews": 2091
+    "pageViews": 2854
   },
   {
     "qid": "Q54041",
@@ -316,18 +283,18 @@
     "wikipediaSlug": "Micha%C5%82_Korybut_Wi%C5%9Bniowiecki",
     "image": "King_Michael_Korybut_Wisniowiecki.jpg",
     "imageRepo": "commons",
-    "pageViews": 2020
+    "pageViews": 2626
   },
   {
-    "qid": "Q54017",
-    "title": "Przemysł II becomes King of Poland",
+    "qid": "Q53450",
+    "title": "Alexander Jagiellon becomes King of Poland",
     "subtitle": null,
-    "year": 1295,
-    "fact": "Przemysł II was the Duke of Poznań from 1257–1279, of Greater Poland from 1279 to 1296, of Kraków from 1290 to 1291, and Gdańsk Pomerania (Pomerelia) from 1294 to 1296, and then King of Poland from 1295 until his death.",
-    "wikipediaSlug": "Przemys%C5%82_II",
-    "image": "Seal_of_Przemysł_II_King_of_Poland_from_1296.PNG",
+    "year": 1501,
+    "fact": "Alexander Jagiellon was Grand Duke of Lithuania from 1492 and King of Poland from 1501 until his death in 1506.",
+    "wikipediaSlug": "Alexander_Jagiellon",
+    "image": "Goraj_Miracle_of_Saint_Simeon_Stylites_(detail).jpg",
     "imageRepo": "commons",
-    "pageViews": 1882
+    "pageViews": 2344
   },
   {
     "qid": "Q54048",
@@ -338,7 +305,29 @@
     "wikipediaSlug": "W%C5%82adys%C5%82aw_I_%C5%81okietek",
     "image": "Król_Władysław_Łokietek_nagrobek.jpg",
     "imageRepo": "commons",
-    "pageViews": 1846
+    "pageViews": 2287
+  },
+  {
+    "qid": "Q275408",
+    "title": "Henry of Bohemia becomes King of Poland",
+    "subtitle": null,
+    "year": 1306,
+    "fact": "Henry of Gorizia, a member of the House of Gorizia, was Duke of Carinthia and Landgrave of Carniola and Count of Tyrol from 1295 until his death, as well as King of Bohemia, Margrave of Moravia and titular King of Poland in 1306 and again from 1307 until 1310.",
+    "wikipediaSlug": "Henry_of_Bohemia",
+    "image": "Henry_VI,_Duke_of_Carinthia.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2171
+  },
+  {
+    "qid": "Q53451",
+    "title": "John I Albert becomes King of Poland",
+    "subtitle": null,
+    "year": 1492,
+    "fact": "John I Albert was King of Poland from 1492 to his death and Duke of Głogów from 1491 to 1498.",
+    "wikipediaSlug": "John_I_Albert",
+    "image": "PL_Gloger-Encyklopedja_staropolska_ilustrowana_T.4_454a.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2103
   },
   {
     "qid": "Q53440",
@@ -349,7 +338,18 @@
     "wikipediaSlug": "Boles%C5%82aw_II_the_Bold",
     "image": "01079_coin_(m_krak).jpg",
     "imageRepo": "commons",
-    "pageViews": 1790
+    "pageViews": 1834
+  },
+  {
+    "qid": "Q54017",
+    "title": "Przemysł II becomes King of Poland",
+    "subtitle": null,
+    "year": 1295,
+    "fact": "Przemysł II was the Duke of Poznań from 1257–1279, of Greater Poland from 1279 to 1296, of Kraków from 1290 to 1291, and Gdańsk Pomerania (Pomerelia) from 1294 to 1296, and then King of Poland from 1295 until his death.",
+    "wikipediaSlug": "Przemys%C5%82_II",
+    "image": "Seal_of_Przemysł_II_King_of_Poland_from_1296.PNG",
+    "imageRepo": "commons",
+    "pageViews": 1718
   },
   {
     "qid": "Q168254",
@@ -360,7 +360,7 @@
     "wikipediaSlug": "Rudolf_I_of_Bohemia",
     "image": "Kase.jpg",
     "imageRepo": "commons",
-    "pageViews": 1345
+    "pageViews": 1264
   },
   {
     "qid": "Q53445",
@@ -371,6 +371,6 @@
     "wikipediaSlug": "Henry_the_Bearded",
     "image": "Henry_I_of_Poland.jpg",
     "imageRepo": "commons",
-    "pageViews": 1001
+    "pageViews": 1068
   }
 ]

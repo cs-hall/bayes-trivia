@@ -8,18 +8,7 @@
     "wikipediaSlug": "Ismail_I",
     "image": "Shah_Ismail_I_Safavid,_Behzad.jpg",
     "imageRepo": "commons",
-    "pageViews": 48158
-  },
-  {
-    "qid": "Q298410",
-    "title": "Tahmasp I becomes Safavid shah",
-    "subtitle": null,
-    "year": 1524,
-    "fact": "Tahmasp I was the second shah of Safavid Iran from 1524 until his death in 1576.",
-    "wikipediaSlug": "Tahmasp_I",
-    "image": "Shah_Tahmasp_I_(1514-1576)_in_a_landscape_(painted_circa_1575).jpg",
-    "imageRepo": "commons",
-    "pageViews": 20707
+    "pageViews": 20029
   },
   {
     "qid": "Q171349",
@@ -30,29 +19,18 @@
     "wikipediaSlug": "Abbas_the_Great",
     "image": "12_Abu'l_Hasan_Jahangir_Welcoming_Shah_'Abbas,_ca._1618,_Freer_Gallery_of_Art,_Washington_DC_(portrait).jpg",
     "imageRepo": "commons",
-    "pageViews": 20298
+    "pageViews": 11169
   },
   {
-    "qid": "Q374516",
-    "title": "Tahmasp II becomes Safavid shah",
+    "qid": "Q298410",
+    "title": "Tahmasp I becomes Safavid shah",
     "subtitle": null,
-    "year": 1729,
-    "fact": "Tahmasp II was the penultimate Safavid shah of Iran, ruling from 1722 to 1732.",
-    "wikipediaSlug": "Tahmasp_II",
-    "image": "Nadir_at_the_court_of_Shah_Tahmasp_II.jpg",
+    "year": 1524,
+    "fact": "Tahmasp I was the second shah of Safavid Iran from 1524 until his death in 1576.",
+    "wikipediaSlug": "Tahmasp_I",
+    "image": "Shah_Tahmasp_I_(1514-1576)_in_a_landscape_(painted_circa_1575).jpg",
     "imageRepo": "commons",
-    "pageViews": 13392
-  },
-  {
-    "qid": "Q446965",
-    "title": "Sultan Husayn becomes Safavid shah",
-    "subtitle": null,
-    "year": 1694,
-    "fact": "Soltan Hoseyn was the Safavid shah of Iran from 1694 to 1722.",
-    "wikipediaSlug": "Soltan_Hoseyn",
-    "image": "Sultan_Husayn_of_Persia.jpg",
-    "imageRepo": "commons",
-    "pageViews": 13240
+    "pageViews": 8596
   },
   {
     "qid": "Q287081",
@@ -63,7 +41,7 @@
     "wikipediaSlug": "Abbas_II_of_Persia",
     "image": "Abbas_II_of_Persia,_Palace_of_Chehel_Sotoun._Painted_circa_1647.jpg",
     "imageRepo": "commons",
-    "pageViews": 11129
+    "pageViews": 3542
   },
   {
     "qid": "Q353091",
@@ -74,18 +52,7 @@
     "wikipediaSlug": "Mohammad_Khodabanda",
     "image": "Illustration_of_the_Safavid_shah_Mohammad_Khodabandeh.jpg",
     "imageRepo": "commons",
-    "pageViews": 11018
-  },
-  {
-    "qid": "Q355327",
-    "title": "Safi of Persia becomes Safavid shah",
-    "subtitle": null,
-    "year": 1629,
-    "fact": "Sam Mirza, known by his dynastic name of Shah Safi, was the sixth shah of Safavid Iran, ruling from 1629 to 1642.",
-    "wikipediaSlug": "Safi_of_Persia",
-    "image": "Shah_Safi_I_of_Persia_on_Horseback_Carrying_a_Mace._North_India,_18-19th_century.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10345
+    "pageViews": 3357
   },
   {
     "qid": "Q123088",
@@ -96,7 +63,40 @@
     "wikipediaSlug": "Ismail_II",
     "image": "Berlin_Manuscripta_orientalia_Folianten_2022_fol_256r.jpg",
     "imageRepo": "commons",
-    "pageViews": 10129
+    "pageViews": 3292
+  },
+  {
+    "qid": "Q446965",
+    "title": "Sultan Husayn becomes Safavid shah",
+    "subtitle": null,
+    "year": 1694,
+    "fact": "Soltan Hoseyn was the Safavid shah of Iran from 1694 to 1722.",
+    "wikipediaSlug": "Soltan_Hoseyn",
+    "image": "Sultan_Husayn_of_Persia.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3272
+  },
+  {
+    "qid": "Q374516",
+    "title": "Tahmasp II becomes Safavid shah",
+    "subtitle": null,
+    "year": 1729,
+    "fact": "Tahmasp II was the penultimate Safavid shah of Iran, ruling from 1722 to 1732.",
+    "wikipediaSlug": "Tahmasp_II",
+    "image": "Nadir_at_the_court_of_Shah_Tahmasp_II.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3141
+  },
+  {
+    "qid": "Q355327",
+    "title": "Safi of Persia becomes Safavid shah",
+    "subtitle": null,
+    "year": 1629,
+    "fact": "Sam Mirza, known by his dynastic name of Shah Safi, was the sixth shah of Safavid Iran, ruling from 1629 to 1642.",
+    "wikipediaSlug": "Safi_of_Persia",
+    "image": "Shah_Safi_I_of_Persia_on_Horseback_Carrying_a_Mace._North_India,_18-19th_century.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3006
   },
   {
     "qid": "Q210704",
@@ -107,6 +107,6 @@
     "wikipediaSlug": "Suleiman_I_of_Persia",
     "image": "Suleiman_I_of_Persia,_by_Ali_Culi_Jabbadar_(1670).jpg",
     "imageRepo": "commons",
-    "pageViews": 5904
+    "pageViews": 2597
   }
 ]

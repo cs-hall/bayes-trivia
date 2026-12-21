@@ -19,7 +19,7 @@
     "wikipediaSlug": "Clovis_I",
     "image": "Saint_Remy_baptise_Clovis_détail.jpg",
     "imageRepo": "commons",
-    "pageViews": 31232
+    "pageViews": 30527
   },
   {
     "qid": "Q81212",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Louis_the_Pious",
     "image": "Ludwik_I_Pobożny.jpg",
     "imageRepo": "commons",
-    "pageViews": 23671
+    "pageViews": 23215
   },
   {
     "qid": "Q159575",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Hugh_Capet",
     "image": "SceauHuguesCapet_(cropped).PNG",
     "imageRepo": "commons",
-    "pageViews": 19927
+    "pageViews": 19947
   },
   {
     "qid": "Q134259",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Louis_VII_of_France",
     "image": "Louis_7.jpg",
     "imageRepo": "commons",
-    "pageViews": 18570
+    "pageViews": 17154
   },
   {
     "qid": "Q165883",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Louis_VI_of_France",
     "image": "Louis_VI_of_France.jpg",
     "imageRepo": "commons",
-    "pageViews": 12072
+    "pageViews": 12630
   },
   {
     "qid": "Q178918",
@@ -85,18 +85,7 @@
     "wikipediaSlug": "Robert_II_of_France",
     "image": "Sceau_de_Robert_II_le_pieux.jpg",
     "imageRepo": "commons",
-    "pageViews": 11201
-  },
-  {
-    "qid": "Q178908",
-    "title": "Henry I of France becomes king of Franks",
-    "subtitle": null,
-    "year": 1031,
-    "fact": "Henry I was King of the Franks from 1031 to 1060.",
-    "wikipediaSlug": "Henry_I_of_France",
-    "image": "Sceau_du_roi_Henri_Ier.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10409
+    "pageViews": 11057
   },
   {
     "qid": "Q58907",
@@ -110,6 +99,17 @@
     "pageViews": 10398
   },
   {
+    "qid": "Q178908",
+    "title": "Henry I of France becomes king of Franks",
+    "subtitle": null,
+    "year": 1031,
+    "fact": "Henry I was King of the Franks from 1031 to 1060.",
+    "wikipediaSlug": "Henry_I_of_France",
+    "image": "Sceau_du_roi_Henri_Ier.jpg",
+    "imageRepo": "commons",
+    "pageViews": 10265
+  },
+  {
     "qid": "Q193869",
     "title": "Childeric I becomes king of Franks",
     "subtitle": null,
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Childeric_I",
     "image": "CHILDERICI_REGIS.jpg",
     "imageRepo": "commons",
-    "pageViews": 7742
+    "pageViews": 8181
   },
   {
     "qid": "Q295157",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Childeric_III",
     "image": "Beaux-Arts_de_Carcassonne_-_Le_dernier_des_Mérovingiens_-_Evariste-Vital_Luminais_-Joconde_04400000403.jpg",
     "imageRepo": "commons",
-    "pageViews": 4955
+    "pageViews": 5076
   },
   {
     "qid": "Q191003",
@@ -151,7 +151,7 @@
     "wikipediaSlug": "Lothair_II",
     "image": "Lothar_II,_King_of_Lotharingie.PNG",
     "imageRepo": "commons",
-    "pageViews": 3928
+    "pageViews": 3085
   },
   {
     "qid": "Q295175",
@@ -162,7 +162,7 @@
     "wikipediaSlug": "Theuderic_III",
     "image": "Médaillon_Saint-Ouen15(1).jpg",
     "imageRepo": "commons",
-    "pageViews": 3072
+    "pageViews": 3028
   },
   {
     "qid": "Q109240",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "Chilperic_II",
     "image": "Chilperic_II,_seal.png",
     "imageRepo": "enwiki",
-    "pageViews": 2470
+    "pageViews": 2389
   },
   {
     "qid": "Q109223",
@@ -184,7 +184,7 @@
     "wikipediaSlug": "Childebert_III",
     "image": "Childebert_III_694_711.jpg",
     "imageRepo": "commons",
-    "pageViews": 2033
+    "pageViews": 2180
   },
   {
     "qid": "Q109248",
@@ -195,18 +195,7 @@
     "wikipediaSlug": "Dagobert_III",
     "image": "Portrait_Roi_de_france_Dagobert_II_(i.e_III).jpg",
     "imageRepo": "commons",
-    "pageViews": 1988
-  },
-  {
-    "qid": "Q309934",
-    "title": "Clovis IV becomes king of Franks",
-    "subtitle": null,
-    "year": 691,
-    "fact": "Clovis IV was the king of the Franks from 690 or 691 until his death.",
-    "wikipediaSlug": "Clovis_IV",
-    "image": "Jugement_du_roi_Clovis_III_1_-_Archives_Nationales_-_K-3-7.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1940
+    "pageViews": 2013
   },
   {
     "qid": "Q316874",
@@ -217,7 +206,18 @@
     "wikipediaSlug": "Dagobert_II",
     "image": "Tiers_de_sou_d'or_de_Dagobert_II.png",
     "imageRepo": "commons",
-    "pageViews": 1848
+    "pageViews": 1888
+  },
+  {
+    "qid": "Q309934",
+    "title": "Clovis IV becomes king of Franks",
+    "subtitle": null,
+    "year": 691,
+    "fact": "Clovis IV was the king of the Franks from 690 or 691 until his death.",
+    "wikipediaSlug": "Clovis_IV",
+    "image": "Jugement_du_roi_Clovis_III_1_-_Archives_Nationales_-_K-3-7.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1869
   },
   {
     "qid": "Q309909",
@@ -239,6 +239,6 @@
     "wikipediaSlug": "Philip_of_France_(1116%E2%80%931131)",
     "image": "Philip_of_France_(1131).jpg",
     "imageRepo": "commons",
-    "pageViews": 1411
+    "pageViews": 1511
   }
 ]

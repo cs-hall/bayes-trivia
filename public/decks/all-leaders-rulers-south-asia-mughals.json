@@ -8,18 +8,7 @@
     "wikipediaSlug": "Akbar",
     "image": "Govardhan._Akbar_With_Lion_and_Calf_ca._1630,_Metmuseum_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 77912
-  },
-  {
-    "qid": "Q797848",
-    "title": "Babur becomes Mughal emperor",
-    "subtitle": null,
-    "year": 1526,
-    "fact": "Babur was the founder of the Mughal Empire in the Indian subcontinent.",
-    "wikipediaSlug": "Babur",
-    "image": "Humayun_and_Babur_(Late_Shah_Jahan_Album)_Babur_detail.jpg",
-    "imageRepo": "commons",
-    "pageViews": 74462
+    "pageViews": 70409
   },
   {
     "qid": "Q485547",
@@ -30,7 +19,7 @@
     "wikipediaSlug": "Aurangzeb",
     "image": "Aurangzeb-portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 73029
+    "pageViews": 66008
   },
   {
     "qid": "Q83672",
@@ -41,7 +30,18 @@
     "wikipediaSlug": "Shah_Jahan",
     "image": "'Jujhar_Singh_Bundela_Kneels_in_Submission_to_Shah_Jahan',_painted_by_Bichitr,_c._1630,_Chester_Beatty_Library_(cropped2).jpg",
     "imageRepo": "commons",
-    "pageViews": 71058
+    "pageViews": 61939
+  },
+  {
+    "qid": "Q797848",
+    "title": "Babur becomes Mughal emperor",
+    "subtitle": null,
+    "year": 1526,
+    "fact": "Babur was the founder of the Mughal Empire in the Indian subcontinent.",
+    "wikipediaSlug": "Babur",
+    "image": "Humayun_and_Babur_(Late_Shah_Jahan_Album)_Babur_detail.jpg",
+    "imageRepo": "commons",
+    "pageViews": 58183
   },
   {
     "qid": "Q83653",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Jahangir",
     "image": "Jahangircrop.jpeg",
     "imageRepo": "commons",
-    "pageViews": 45624
+    "pageViews": 44082
   },
   {
     "qid": "Q486188",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Humayun",
     "image": "Contemporary_portrait_of_Humayun_seated_(made_in_Kabul_in_1550-1555).jpg",
     "imageRepo": "commons",
-    "pageViews": 33616
+    "pageViews": 27222
   },
   {
     "qid": "Q127369",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Bahadur_Shah_Zafar",
     "image": "Bahadur_Shah_II_of_India.jpg",
     "imageRepo": "commons",
-    "pageViews": 22227
+    "pageViews": 22977
   },
   {
     "qid": "Q544228",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Bahadur_Shah_I",
     "image": "Shah_Alam_Bahadur.jpg",
     "imageRepo": "commons",
-    "pageViews": 16014
+    "pageViews": 16082
   },
   {
     "qid": "Q719449",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Muhammad_Shah",
     "image": "Nidha_Mal_Jharokha_portrait_of_Muhammad_Shah_holding_an_emerald_and_the_mouthpiece_of_a_huqqa_ca._1730_The_San_Diego_Museum_of_Art.jpg",
     "imageRepo": "commons",
-    "pageViews": 15648
+    "pageViews": 14920
   },
   {
     "qid": "Q559490",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Farrukhsiyar",
     "image": "Muhhamad_Farukhsiyar.jpg",
     "imageRepo": "commons",
-    "pageViews": 11542
+    "pageViews": 11651
   },
   {
     "qid": "Q544182",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Jahandar_Shah",
     "image": "Jahandar-Shah2.png",
     "imageRepo": "commons",
-    "pageViews": 10151
+    "pageViews": 10623
   },
   {
     "qid": "Q2091579",
@@ -140,7 +140,7 @@
     "wikipediaSlug": "Akbar_II",
     "image": "Akbar_Shah_II_of_India.jpg",
     "imageRepo": "commons",
-    "pageViews": 8807
+    "pageViews": 9033
   },
   {
     "qid": "Q732026",
@@ -151,7 +151,18 @@
     "wikipediaSlug": "Alamgir_II",
     "image": "Brooklyn_Museum_-_Emperor_Alamgir_II_-_Sukha_Luhar.jpg",
     "imageRepo": "commons",
-    "pageViews": 7998
+    "pageViews": 8188
+  },
+  {
+    "qid": "Q6932430",
+    "title": "Azam Shah becomes Mughal emperor",
+    "subtitle": null,
+    "year": 1707,
+    "fact": "Mirza Abu al-Fayaz Qutb al-Din Muhammad Aazam, commonly known as Azam Shah, was briefly the seventh Mughal emperor from 14 March to 20 June 1707.",
+    "wikipediaSlug": "Muhammad_Azam_Shah",
+    "image": "Azam-Shah3.png",
+    "imageRepo": "commons",
+    "pageViews": 7005
   },
   {
     "qid": "Q400807",
@@ -165,17 +176,6 @@
     "pageViews": 6999
   },
   {
-    "qid": "Q6932430",
-    "title": "Azam Shah becomes Mughal emperor",
-    "subtitle": null,
-    "year": 1707,
-    "fact": "Mirza Abu al-Fayaz Qutb al-Din Muhammad Aazam, commonly known as Azam Shah, was briefly the seventh Mughal emperor from 14 March to 20 June 1707.",
-    "wikipediaSlug": "Muhammad_Azam_Shah",
-    "image": "Azam-Shah3.png",
-    "imageRepo": "commons",
-    "pageViews": 6853
-  },
-  {
     "qid": "Q3236324",
     "title": "Rafi ud-Darajat becomes Mughal emperor",
     "subtitle": null,
@@ -184,7 +184,7 @@
     "wikipediaSlug": "Rafi_ud-Darajat",
     "image": "Rafi-ud-darjat.jpg",
     "imageRepo": "commons",
-    "pageViews": 6530
+    "pageViews": 6516
   },
   {
     "qid": "Q3238719",
@@ -195,7 +195,7 @@
     "wikipediaSlug": "Shah_Jahan_II",
     "image": "Rafi-ud-daulah.png",
     "imageRepo": "commons",
-    "pageViews": 6492
+    "pageViews": 6478
   },
   {
     "qid": "Q2627138",
@@ -217,6 +217,6 @@
     "wikipediaSlug": "Jahan_Shah_(Mughal_Emperor)",
     "image": "Mughal_Emperor_Mahmud_Shah_Bahadur.jpg",
     "imageRepo": "commons",
-    "pageViews": 4269
+    "pageViews": 4224
   }
 ]

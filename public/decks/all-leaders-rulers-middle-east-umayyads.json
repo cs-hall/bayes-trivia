@@ -8,7 +8,7 @@
     "wikipediaSlug": "Mu%27awiya_I",
     "image": "Arab-Sasanian_coin_of_Muawiyah_I,_struck_at_the_Fasa_mint_in_Darabjird_(Fars).jpg",
     "imageRepo": "commons",
-    "pageViews": 54668
+    "pageViews": 26754
   },
   {
     "qid": "Q217442",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Yazid_I",
     "image": "Arab-Sasanian_coin_issued_by_Yazid_I_ibn_Mu'awiya_in_the_year_of_the_Battle_of_Karbala.jpg",
     "imageRepo": "commons",
-    "pageViews": 46468
+    "pageViews": 18434
   },
   {
     "qid": "Q36788",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Abd_al-Malik_ibn_Marwan",
     "image": "First_Umayyad_gold_dinar,_Caliph_Abd_al-Malik,_695_CE.jpg",
     "imageRepo": "commons",
-    "pageViews": 21708
+    "pageViews": 13564
   },
   {
     "qid": "Q298403",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Umar_ibn_Abd_al-Aziz",
     "image": "Gold_dinar_of_Umar_II.jpg",
     "imageRepo": "commons",
-    "pageViews": 14925
+    "pageViews": 10378
   },
   {
     "qid": "Q284003",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Al-Walid_I",
     "image": "Gold_dinar_of_al-Walid_707-708_CE.jpg",
     "imageRepo": "commons",
-    "pageViews": 11319
+    "pageViews": 7352
   },
   {
     "qid": "Q128371",
@@ -63,18 +63,7 @@
     "wikipediaSlug": "Marwan_II",
     "image": "Dirham_of_Marwan_II_ibn_Muhammad,_AH_127-132.jpg",
     "imageRepo": "commons",
-    "pageViews": 9295
-  },
-  {
-    "qid": "Q284233",
-    "title": "Sulayman ibn Abd al-Malik becomes Umayyad Caliph",
-    "subtitle": null,
-    "year": 715,
-    "fact": "Sulayman ibn Abd al-Malik ibn Marwan was the seventh Umayyad caliph, ruling from 715 until his death.",
-    "wikipediaSlug": "Sulayman_ibn_Abd_al-Malik",
-    "image": "Gold_dinar_of_Sulayman_ibn_Abd_al-Malik,_715-716.jpg",
-    "imageRepo": "commons",
-    "pageViews": 7188
+    "pageViews": 6027
   },
   {
     "qid": "Q128332",
@@ -85,18 +74,18 @@
     "wikipediaSlug": "Hisham_ibn_Abd_al-Malik",
     "image": "Dirham_de_Hisham_ibn_Abd_al-Málik_(52340080547).jpg",
     "imageRepo": "commons",
-    "pageViews": 6691
+    "pageViews": 5032
   },
   {
-    "qid": "Q314791",
-    "title": "Yazid II becomes Umayyad Caliph",
+    "qid": "Q284233",
+    "title": "Sulayman ibn Abd al-Malik becomes Umayyad Caliph",
     "subtitle": null,
-    "year": 720,
-    "fact": "Yazid ibn Abd al-Malik ibn Marwan, commonly known as Yazid II, was the ninth Umayyad caliph, ruling from 720 until his death in 724.",
-    "wikipediaSlug": "Yazid_II",
-    "image": "Yazid_II._Dinar.jpg",
+    "year": 715,
+    "fact": "Sulayman ibn Abd al-Malik ibn Marwan was the seventh Umayyad caliph, ruling from 715 until his death.",
+    "wikipediaSlug": "Sulayman_ibn_Abd_al-Malik",
+    "image": "Gold_dinar_of_Sulayman_ibn_Abd_al-Malik,_715-716.jpg",
     "imageRepo": "commons",
-    "pageViews": 6052
+    "pageViews": 4702
   },
   {
     "qid": "Q128307",
@@ -107,7 +96,18 @@
     "wikipediaSlug": "Al-Walid_II",
     "image": "Umayyad_fresco_of_Prince_(future_caliph)_Walid_bin_Yazid.jpg",
     "imageRepo": "commons",
-    "pageViews": 5469
+    "pageViews": 3545
+  },
+  {
+    "qid": "Q314791",
+    "title": "Yazid II becomes Umayyad Caliph",
+    "subtitle": null,
+    "year": 720,
+    "fact": "Yazid ibn Abd al-Malik ibn Marwan, commonly known as Yazid II, was the ninth Umayyad caliph, ruling from 720 until his death in 724.",
+    "wikipediaSlug": "Yazid_II",
+    "image": "Yazid_II._Dinar.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3463
   },
   {
     "qid": "Q128413",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Yazid_III",
     "image": "Dihrem_of_Yazid_III_ibn_al-Walid,_AH_126.jpg",
     "imageRepo": "commons",
-    "pageViews": 4194
+    "pageViews": 2713
   },
   {
     "qid": "Q128416",
@@ -129,6 +129,6 @@
     "wikipediaSlug": "Ibrahim_ibn_al-Walid",
     "image": "Dihrem_of_Ibrahim_ibn_al-Walid.jpg",
     "imageRepo": "commons",
-    "pageViews": 3499
+    "pageViews": 2144
   }
 ]

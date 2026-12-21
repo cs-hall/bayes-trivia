@@ -8,7 +8,7 @@
     "wikipediaSlug": "Cleopatra",
     "image": "Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
     "imageRepo": "commons",
-    "pageViews": 1073875
+    "pageViews": 899078
   },
   {
     "qid": "Q302",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Jesus",
     "image": "Spas_vsederzhitel_sinay_(cropped1).jpg",
     "imageRepo": "commons",
-    "pageViews": 394766
+    "pageViews": 321282
   },
   {
     "qid": "Q8409",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Alexander_the_Great",
     "image": "Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 372082
+    "pageViews": 306254
   },
   {
     "qid": "Q1048",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Julius_Caesar",
     "image": "Retrato_de_Julio_César_(26724093101)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 316721
-  },
-  {
-    "qid": "Q8423",
-    "title": "Cyrus the Great dies",
-    "subtitle": "Founder of the Achaemenid Empire",
-    "year": -529,
-    "fact": "Cyrus II of Persia, commonly known as Cyrus the Great, was the founder of the Achaemenid Empire.",
-    "wikipediaSlug": "Cyrus_the_Great",
-    "image": "Cyrus_II_(The_Great)_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 231408
+    "pageViews": 240482
   },
   {
     "qid": "Q1430",
@@ -63,29 +52,7 @@
     "wikipediaSlug": "Marcus_Aurelius",
     "image": "MSR-ra-61-b-1-DM.jpg",
     "imageRepo": "commons",
-    "pageViews": 207577
-  },
-  {
-    "qid": "Q913",
-    "title": "Socrates dies",
-    "subtitle": "Greek philosopher",
-    "year": -398,
-    "fact": "Socrates was an ancient Greek philosopher from Classical Athens, perhaps the first Western moral philosopher, and a major inspiration on his student Plato, who largely founded the tradition of Western philosophy.",
-    "wikipediaSlug": "Socrates",
-    "image": "Socrates_Louvre.jpg",
-    "imageRepo": "commons",
-    "pageViews": 199175
-  },
-  {
-    "qid": "Q9441",
-    "title": "The Buddha dies",
-    "subtitle": "Indian philosopher and the founder of Buddhism",
-    "year": -500,
-    "fact": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded Buddhism.",
-    "wikipediaSlug": "The_Buddha",
-    "image": "Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
-    "imageRepo": "commons",
-    "pageViews": 163406
+    "pageViews": 184767
   },
   {
     "qid": "Q9333",
@@ -96,29 +63,18 @@
     "wikipediaSlug": "Laozi",
     "image": "Laozi_(Chinese_characters).svg",
     "imageRepo": "commons",
-    "pageViews": 163101
+    "pageViews": 164351
   },
   {
-    "qid": "Q1413",
-    "title": "Nero dies",
-    "subtitle": "Fifth and last Roman Emperor of Julio-Claudian dynasty",
-    "year": 68,
-    "fact": "Nero Claudius Caesar Augustus Germanicus was a Roman emperor and the final emperor of the Julio-Claudian dynasty, reigning from AD 54 until his suicide in AD 68.",
-    "wikipediaSlug": "Nero",
-    "image": "Nero_Glyptothek_Munich_321.jpg",
+    "qid": "Q9441",
+    "title": "The Buddha dies",
+    "subtitle": "Indian philosopher and the founder of Buddhism",
+    "year": -500,
+    "fact": "Siddhartha Gautama, most commonly referred to as the Buddha, was a wandering ascetic and religious teacher who lived in the eastern Indo-Gangetic Plains during the 6th or 5th century BCE and founded Buddhism.",
+    "wikipediaSlug": "The_Buddha",
+    "image": "Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg",
     "imageRepo": "commons",
-    "pageViews": 146724
-  },
-  {
-    "qid": "Q9200",
-    "title": "Paul the Apostle dies",
-    "subtitle": "Early Christian apostle and missionary",
-    "year": 66,
-    "fact": "Paul, commonly known as Paul the Apostle or Saint Paul, was a Christian apostle who spread the teachings of Jesus in the first-century AD.",
-    "wikipediaSlug": "Paul_the_Apostle",
-    "image": "Fresco_of_Saint_Paul_at_Ephesus.jpg",
-    "imageRepo": "commons",
-    "pageViews": 142895
+    "pageViews": 153942
   },
   {
     "qid": "Q868",
@@ -129,7 +85,40 @@
     "wikipediaSlug": "Aristotle",
     "image": "Aristotle_Altemps_Inv8575.jpg",
     "imageRepo": "commons",
-    "pageViews": 140414
+    "pageViews": 142782
+  },
+  {
+    "qid": "Q1413",
+    "title": "Nero dies",
+    "subtitle": "Fifth and last Roman Emperor of Julio-Claudian dynasty",
+    "year": 68,
+    "fact": "Nero Claudius Caesar Augustus Germanicus was a Roman emperor and the final emperor of the Julio-Claudian dynasty, reigning from AD 54 until his suicide in AD 68.",
+    "wikipediaSlug": "Nero",
+    "image": "Nero_Glyptothek_Munich_321.jpg",
+    "imageRepo": "commons",
+    "pageViews": 137718
+  },
+  {
+    "qid": "Q9200",
+    "title": "Paul the Apostle dies",
+    "subtitle": "Early Christian apostle and missionary",
+    "year": 66,
+    "fact": "Paul, commonly known as Paul the Apostle or Saint Paul, was a Christian apostle who spread the teachings of Jesus in the first-century AD.",
+    "wikipediaSlug": "Paul_the_Apostle",
+    "image": "Fresco_of_Saint_Paul_at_Ephesus.jpg",
+    "imageRepo": "commons",
+    "pageViews": 129965
+  },
+  {
+    "qid": "Q913",
+    "title": "Socrates dies",
+    "subtitle": "Greek philosopher",
+    "year": -398,
+    "fact": "Socrates was an ancient Greek philosopher from Classical Athens, perhaps the first Western moral philosopher, and a major inspiration on his student Plato, who largely founded the tradition of Western philosophy.",
+    "wikipediaSlug": "Socrates",
+    "image": "Socrates_Louvre.jpg",
+    "imageRepo": "commons",
+    "pageViews": 129265
   },
   {
     "qid": "Q859",
@@ -143,17 +132,6 @@
     "pageViews": 119405
   },
   {
-    "qid": "Q1523",
-    "title": "Ramesses II dies",
-    "subtitle": "Egyptian third pharaoh of the Nineteenth Dynasty",
-    "year": -1212,
-    "fact": "Ramesses II, commonly known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt.",
-    "wikipediaSlug": "Ramesses_II",
-    "image": "Ramses_II_British_Museum.jpg",
-    "imageRepo": "commons",
-    "pageViews": 110364
-  },
-  {
     "qid": "Q8018",
     "title": "Augustine of Hippo dies",
     "subtitle": "Christian theologian, philosopher, and saint",
@@ -162,40 +140,29 @@
     "wikipediaSlug": "Augustine_of_Hippo",
     "image": "Saint_Augustine_by_Philippe_de_Champaigne.jpg",
     "imageRepo": "commons",
-    "pageViews": 109927
+    "pageViews": 114685
   },
   {
-    "qid": "Q7192",
-    "title": "Qin Shi Huang dies",
-    "subtitle": "First emperor of Qin Dynasty",
-    "year": -209,
-    "fact": "Qin Shi Huang was the founder of the Qin dynasty and the first emperor of China.",
-    "wikipediaSlug": "Qin_Shi_Huang",
-    "image": "Assassination_attempt_on_Qin_Shi_Huang_(Cropped).png",
+    "qid": "Q8423",
+    "title": "Cyrus the Great dies",
+    "subtitle": "Founder of the Achaemenid Empire",
+    "year": -529,
+    "fact": "Cyrus II of Persia, commonly known as Cyrus the Great, was the founder of the Achaemenid Empire.",
+    "wikipediaSlug": "Cyrus_the_Great",
+    "image": "Cyrus_II_(The_Great)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 99834
+    "pageViews": 92376
   },
   {
-    "qid": "Q129165",
-    "title": "Xerxes I dies",
-    "subtitle": "Fifth Achaemenid emperor",
-    "year": -464,
-    "fact": "Xerxes I was a Persian ruler who reigned as the fourth King of Kings of the Achaemenid Empire, reigning from 486 BC until his assassination in 465 BC.",
-    "wikipediaSlug": "Xerxes_I",
-    "image": "National_Museum_of_Iran_Darafsh_(785).JPG",
+    "qid": "Q1523",
+    "title": "Ramesses II dies",
+    "subtitle": "Egyptian third pharaoh of the Nineteenth Dynasty",
+    "year": -1212,
+    "fact": "Ramesses II, commonly known as Ramesses the Great, was the third pharaoh of the Nineteenth Dynasty of Egypt.",
+    "wikipediaSlug": "Ramesses_II",
+    "image": "Ramses_II_British_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 96955
-  },
-  {
-    "qid": "Q12591",
-    "title": "Nebuchadnezzar II dies",
-    "subtitle": "King of Babylon",
-    "year": -561,
-    "fact": "Nebuchadnezzar II, more correctly spelled Nebuchadrezzar II, meaning \"Nabu, watch over my heir\", was the second king of the Neo-Babylonian Empire, ruling from the death of his father Nabopolassar in 605 BC to his own death in 562 BC.",
-    "wikipediaSlug": "Nebuchadnezzar_II",
-    "image": "Nebuchadnezzar_II_crop.png",
-    "imageRepo": "commons",
-    "pageViews": 88714
+    "pageViews": 91839
   },
   {
     "qid": "Q4604",
@@ -209,6 +176,17 @@
     "pageViews": 85380
   },
   {
+    "qid": "Q7192",
+    "title": "Qin Shi Huang dies",
+    "subtitle": "First emperor of Qin Dynasty",
+    "year": -209,
+    "fact": "Qin Shi Huang was the founder of the Qin dynasty and the first emperor of China.",
+    "wikipediaSlug": "Qin_Shi_Huang",
+    "image": "Assassination_attempt_on_Qin_Shi_Huang_(Cropped).png",
+    "imageRepo": "commons",
+    "pageViews": 84605
+  },
+  {
     "qid": "Q1541",
     "title": "Cicero dies",
     "subtitle": "Roman statesman, lawyer, orator, and philosopher",
@@ -217,7 +195,29 @@
     "wikipediaSlug": "Cicero",
     "image": "Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg",
     "imageRepo": "commons",
-    "pageViews": 74651
+    "pageViews": 79937
+  },
+  {
+    "qid": "Q129165",
+    "title": "Xerxes I dies",
+    "subtitle": "Fifth Achaemenid emperor",
+    "year": -464,
+    "fact": "Xerxes I was a Persian ruler who reigned as the fourth King of Kings of the Achaemenid Empire, reigning from 486 BC until his assassination in 465 BC.",
+    "wikipediaSlug": "Xerxes_I",
+    "image": "National_Museum_of_Iran_Darafsh_(785).JPG",
+    "imageRepo": "commons",
+    "pageViews": 69138
+  },
+  {
+    "qid": "Q12591",
+    "title": "Nebuchadnezzar II dies",
+    "subtitle": "King of Babylon",
+    "year": -561,
+    "fact": "Nebuchadnezzar II, more correctly spelled Nebuchadrezzar II, meaning \"Nabu, watch over my heir\", was the second king of the Neo-Babylonian Empire, ruling from the death of his father Nabopolassar in 605 BC to his own death in 562 BC.",
+    "wikipediaSlug": "Nebuchadnezzar_II",
+    "image": "Nebuchadnezzar_II_crop.png",
+    "imageRepo": "commons",
+    "pageViews": 65475
   },
   {
     "qid": "Q8739",
@@ -228,29 +228,7 @@
     "wikipediaSlug": "Archimedes",
     "image": "Domenico-Fetti_Archimedes_1620.jpg",
     "imageRepo": "commons",
-    "pageViews": 72978
-  },
-  {
-    "qid": "Q44387",
-    "title": "Darius I dies",
-    "subtitle": "The fourth and greatest Achaemenid emperor",
-    "year": -485,
-    "fact": "Darius I, commonly known as Darius the Great, was the third King of Kings of the Achaemenid Empire, reigning from 522 BCE until his death in 486 BCE.",
-    "wikipediaSlug": "Darius_the_Great",
-    "image": "Darius_I.jpg",
-    "imageRepo": "commons",
-    "pageViews": 69459
-  },
-  {
-    "qid": "Q10261",
-    "title": "Pythagoras dies",
-    "subtitle": "Greek philosopher and mathematician",
-    "year": -490,
-    "fact": "Pythagoras of Samos was an ancient Ionian Greek philosopher, polymath, and the eponymous founder of Pythagoreanism.",
-    "wikipediaSlug": "Pythagoras",
-    "image": "Pythagoras_in_the_Roman_Forum,_Colosseum.jpg",
-    "imageRepo": "commons",
-    "pageViews": 58999
+    "pageViews": 59431
   },
   {
     "qid": "Q1425",
@@ -261,7 +239,18 @@
     "wikipediaSlug": "Trajan",
     "image": "Traianus_Glyptothek_Munich_336.jpg",
     "imageRepo": "commons",
-    "pageViews": 54618
+    "pageViews": 55969
+  },
+  {
+    "qid": "Q10261",
+    "title": "Pythagoras dies",
+    "subtitle": "Greek philosopher and mathematician",
+    "year": -490,
+    "fact": "Pythagoras of Samos was an ancient Ionian Greek philosopher, polymath, and the eponymous founder of Pythagoreanism.",
+    "wikipediaSlug": "Pythagoras",
+    "image": "Pythagoras_in_the_Roman_Forum,_Colosseum.jpg",
+    "imageRepo": "commons",
+    "pageViews": 52409
   },
   {
     "qid": "Q43107",
@@ -272,7 +261,7 @@
     "wikipediaSlug": "Diocletian",
     "image": "Istanbul_-_Museo_archeol._-_Diocleziano_(284-305_d.C.)_-_Foto_G._Dall'Orto_28-5-2006_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 51696
+    "pageViews": 51181
   },
   {
     "qid": "Q1446",
@@ -286,15 +275,15 @@
     "pageViews": 50934
   },
   {
-    "qid": "Q37151",
-    "title": "Sun Tzu dies",
-    "subtitle": "6Th century BCE Chinese general and military strategist",
-    "year": -495,
-    "fact": "Sun Tzu was a Chinese military general, strategist, philosopher, and writer who lived during the Eastern Zhou period.",
-    "wikipediaSlug": "Sun_Tzu",
-    "image": "吴司马孙武.jpg",
+    "qid": "Q1398",
+    "title": "Virgil dies",
+    "subtitle": "Roman poet",
+    "year": -18,
+    "fact": "Publius Vergilius Maro, usually called Virgil or Vergil in English, was an ancient Roman poet of the Augustan period.",
+    "wikipediaSlug": "Virgil",
+    "image": "Virgil_mosaic_in_the_Bardo_National_Museum_(Tunis)_(12241228546).jpg",
     "imageRepo": "commons",
-    "pageViews": 46714
+    "pageViews": 49979
   },
   {
     "qid": "Q2054",
@@ -305,40 +294,29 @@
     "wikipediaSlug": "Seneca_the_Younger",
     "image": "Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg",
     "imageRepo": "commons",
-    "pageViews": 45884
+    "pageViews": 46905
   },
   {
-    "qid": "Q129234",
-    "title": "Hatshepsut dies",
-    "subtitle": "5Th Pharaoh of the Eighteenth Dynasty of Egypt",
-    "year": -1457,
-    "fact": "Hatshepsut was the sixth pharaoh of the Eighteenth Dynasty of Egypt, ruling first as regent, then as queen regnant from c.",
-    "wikipediaSlug": "Hatshepsut",
-    "image": "Seated_Statue_of_Hatshepsut_MET_Hatshepsut2012.jpg",
+    "qid": "Q37151",
+    "title": "Sun Tzu dies",
+    "subtitle": "6Th century BCE Chinese general and military strategist",
+    "year": -495,
+    "fact": "Sun Tzu was a Chinese military general, strategist, philosopher, and writer who lived during the Eastern Zhou period.",
+    "wikipediaSlug": "Sun_Tzu",
+    "image": "吴司马孙武.jpg",
     "imageRepo": "commons",
-    "pageViews": 45568
+    "pageViews": 45886
   },
   {
-    "qid": "Q130650",
-    "title": "Philip II of Macedon dies",
-    "subtitle": null,
-    "year": -335,
-    "fact": "Philip II of Macedon was the king (basileus) of Macedon from 359 BC until his death in 336 BC.",
-    "wikipediaSlug": "Philip_II_of_Macedon",
-    "image": "Phillip_II,_king_of_Macedonia,_Roman_copy_of_Greek_original,_Ny_Carlsberg_Glyptotek,_Copenhagen_(36420294055).jpg",
+    "qid": "Q44387",
+    "title": "Darius I dies",
+    "subtitle": "The fourth and greatest Achaemenid emperor",
+    "year": -485,
+    "fact": "Darius I, commonly known as Darius the Great, was the third King of Kings of the Achaemenid Empire, reigning from 522 BCE until his death in 486 BCE.",
+    "wikipediaSlug": "Darius_the_Great",
+    "image": "Darius_I.jpg",
     "imageRepo": "commons",
-    "pageViews": 45172
-  },
-  {
-    "qid": "Q1398",
-    "title": "Virgil dies",
-    "subtitle": "Roman poet",
-    "year": -18,
-    "fact": "Publius Vergilius Maro, usually called Virgil or Vergil in English, was an ancient Roman poet of the Augustan period.",
-    "wikipediaSlug": "Virgil",
-    "image": "Virgil_mosaic_in_the_Bardo_National_Museum_(Tunis)_(12241228546).jpg",
-    "imageRepo": "commons",
-    "pageViews": 45110
+    "pageViews": 45525
   },
   {
     "qid": "Q17892",
@@ -349,18 +327,18 @@
     "wikipediaSlug": "Sappho",
     "image": "Malarz_Safony_-_Kalpis_wykonana_techniką_Six.jpg",
     "imageRepo": "commons",
-    "pageViews": 41129
+    "pageViews": 41099
   },
   {
-    "qid": "Q41155",
-    "title": "Heraclitus dies",
-    "subtitle": "Greek philosopher",
-    "year": -470,
-    "fact": "Heraclitus was an ancient Greek pre-Socratic philosopher from the city of Ephesus, which was then part of the Persian Empire.",
-    "wikipediaSlug": "Heraclitus",
-    "image": "Heraclitus_b_4_compressed.jpg",
+    "qid": "Q129234",
+    "title": "Hatshepsut dies",
+    "subtitle": "5Th Pharaoh of the Eighteenth Dynasty of Egypt",
+    "year": -1457,
+    "fact": "Hatshepsut was the sixth pharaoh of the Eighteenth Dynasty of Egypt, ruling first as regent, then as queen regnant from c.",
+    "wikipediaSlug": "Hatshepsut",
+    "image": "Seated_Statue_of_Hatshepsut_MET_Hatshepsut2012.jpg",
     "imageRepo": "commons",
-    "pageViews": 37359
+    "pageViews": 40409
   },
   {
     "qid": "Q34943",
@@ -371,7 +349,18 @@
     "wikipediaSlug": "Ptolemy",
     "image": "Ptolemy_1476_with_armillary_sphere_model.jpg",
     "imageRepo": "commons",
-    "pageViews": 36959
+    "pageViews": 37725
+  },
+  {
+    "qid": "Q130650",
+    "title": "Philip II of Macedon dies",
+    "subtitle": null,
+    "year": -335,
+    "fact": "Philip II of Macedon was the king (basileus) of Macedon from 359 BC until his death in 336 BC.",
+    "wikipediaSlug": "Philip_II_of_Macedon",
+    "image": "Phillip_II,_king_of_Macedonia,_Roman_copy_of_Greek_original,_Ny_Carlsberg_Glyptotek,_Copenhagen_(36420294055).jpg",
+    "imageRepo": "commons",
+    "pageViews": 37684
   },
   {
     "qid": "Q41523",
@@ -382,7 +371,40 @@
     "wikipediaSlug": "Plutarch",
     "image": "Portrait_of_a_philosopher,_maybe_Plutarch,_2nd_century_BC,_AM_Delphi,_0135.jpg",
     "imageRepo": "commons",
-    "pageViews": 36885
+    "pageViews": 37013
+  },
+  {
+    "qid": "Q41155",
+    "title": "Heraclitus dies",
+    "subtitle": "Greek philosopher",
+    "year": -470,
+    "fact": "Heraclitus was an ancient Greek pre-Socratic philosopher from the city of Ephesus, which was then part of the Persian Empire.",
+    "wikipediaSlug": "Heraclitus",
+    "image": "Heraclitus_b_4_compressed.jpg",
+    "imageRepo": "commons",
+    "pageViews": 34705
+  },
+  {
+    "qid": "Q48305",
+    "title": "Euripides dies",
+    "subtitle": "Classical Athenian playwright",
+    "year": -406,
+    "fact": "Euripides was a Greek tragedian of classical Athens.",
+    "wikipediaSlug": "Euripides",
+    "image": "Euripide_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 34015
+  },
+  {
+    "qid": "Q7235",
+    "title": "Sophocles dies",
+    "subtitle": "Ancient Greek playwright",
+    "year": -405,
+    "fact": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
+    "wikipediaSlug": "Sophocles",
+    "image": "Sophocles_pushkin.jpg",
+    "imageRepo": "commons",
+    "pageViews": 32891
   },
   {
     "qid": "Q5264",
@@ -393,51 +415,7 @@
     "wikipediaSlug": "Hippocrates",
     "image": "Hippocrates.jpg",
     "imageRepo": "commons",
-    "pageViews": 32705
-  },
-  {
-    "qid": "Q8747",
-    "title": "Euclid dies",
-    "subtitle": "Ancient Greek mathematician",
-    "year": -284,
-    "fact": "Euclid was an ancient Greek mathematician active as a geometer and logician.",
-    "wikipediaSlug": "Euclid",
-    "image": "Jusepe_de_Ribera_-_Euclid_-_2001.26_-_J._Paul_Getty_Museum.jpg",
-    "imageRepo": "commons",
-    "pageViews": 31482
-  },
-  {
-    "qid": "Q128538",
-    "title": "Luke the Evangelist dies",
-    "subtitle": "One of the four evangelists",
-    "year": 84,
-    "fact": "Luke the Evangelist was one of the Four Evangelists—the four traditionally ascribed authors of the canonical gospels.",
-    "wikipediaSlug": "Luke_the_Evangelist",
-    "image": "Luke_by_roslin.jpg",
-    "imageRepo": "commons",
-    "pageViews": 30972
-  },
-  {
-    "qid": "Q172353",
-    "title": "Pyrrhus dies",
-    "subtitle": null,
-    "year": -271,
-    "fact": "Pyrrhus was a Greek king and statesman of the Hellenistic period.",
-    "wikipediaSlug": "Pyrrhus_of_Epirus",
-    "image": "Pyrrhus_MAN_Napoli_Inv6150_n03.jpg",
-    "imageRepo": "commons",
-    "pageViews": 30554
-  },
-  {
-    "qid": "Q43216",
-    "title": "Epicurus dies",
-    "subtitle": "Ancient Greek philosopher",
-    "year": -269,
-    "fact": "Epicurus was an ancient Greek philosopher who founded Epicureanism, a highly influential school of philosophy; it asserted that philosophy's purpose is to attain as well as to help others attain tranquil lives, characterized by freedom from fear and the absence of pain.",
-    "wikipediaSlug": "Epicurus",
-    "image": "Epikouros_BM_1843.jpg",
-    "imageRepo": "commons",
-    "pageViews": 29304
+    "pageViews": 32268
   },
   {
     "qid": "Q43423",
@@ -448,18 +426,29 @@
     "wikipediaSlug": "Aesop",
     "image": "Aesop_pushkin01.jpg",
     "imageRepo": "commons",
-    "pageViews": 28642
+    "pageViews": 32143
   },
   {
-    "qid": "Q102865",
-    "title": "Darius III dies",
-    "subtitle": "Last king of the Achaemenid Empire",
-    "year": -329,
-    "fact": "Darius III was the thirteenth and last Achaemenid King of Kings of Persia, reigning from 336 BC to his death in 330 BC.",
-    "wikipediaSlug": "Darius_III",
-    "image": "Darius_III_mosaic.jpg",
+    "qid": "Q8747",
+    "title": "Euclid dies",
+    "subtitle": "Ancient Greek mathematician",
+    "year": -284,
+    "fact": "Euclid was an ancient Greek mathematician active as a geometer and logician.",
+    "wikipediaSlug": "Euclid",
+    "image": "Jusepe_de_Ribera_-_Euclid_-_2001.26_-_J._Paul_Getty_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 28392
+    "pageViews": 31060
+  },
+  {
+    "qid": "Q172353",
+    "title": "Pyrrhus dies",
+    "subtitle": null,
+    "year": -271,
+    "fact": "Pyrrhus was a Greek king and statesman of the Hellenistic period.",
+    "wikipediaSlug": "Pyrrhus_of_Epirus",
+    "image": "Pyrrhus_MAN_Napoli_Inv6150_n03.jpg",
+    "imageRepo": "commons",
+    "pageViews": 30804
   },
   {
     "qid": "Q9045",
@@ -470,18 +459,18 @@
     "wikipediaSlug": "Chanakya",
     "image": "Chanakya_artistic_depiction.jpg",
     "imageRepo": "commons",
-    "pageViews": 28335
+    "pageViews": 28098
   },
   {
-    "qid": "Q157899",
-    "title": "Thutmose III dies",
-    "subtitle": "Sixth Egyptian Pharaoh of the Eighteenth Dynasty",
-    "year": -1424,
-    "fact": "Thutmose III, sometimes called Thutmose the Great, was the fifth pharaoh of the 18th Dynasty of Egypt.",
-    "wikipediaSlug": "Thutmose_III",
-    "image": "Thutmosis_III-2_(cropped).jpg",
+    "qid": "Q128538",
+    "title": "Luke the Evangelist dies",
+    "subtitle": "One of the four evangelists",
+    "year": 84,
+    "fact": "Luke the Evangelist was one of the Four Evangelists—the four traditionally ascribed authors of the canonical gospels.",
+    "wikipediaSlug": "Luke_the_Evangelist",
+    "image": "Luke_by_roslin.jpg",
     "imageRepo": "commons",
-    "pageViews": 26912
+    "pageViews": 27922
   },
   {
     "qid": "Q80398",
@@ -492,18 +481,18 @@
     "wikipediaSlug": "Pericles",
     "image": "Pericles_Pio-Clementino_Inv269_n2.jpg",
     "imageRepo": "commons",
-    "pageViews": 26849
+    "pageViews": 27220
   },
   {
-    "qid": "Q189971",
-    "title": "Pytheas dies",
-    "subtitle": "Ancient Greek explorer",
-    "year": -288,
-    "fact": "Pytheas of Massalia was a Greek geographer, explorer and astronomer from the Greek colony of Massalia.",
-    "wikipediaSlug": "Pytheas",
-    "image": "Parisinus_gr_1397_f.162_pytheas_of_massalia_from_Strabo_7.3.1.jpg",
+    "qid": "Q43216",
+    "title": "Epicurus dies",
+    "subtitle": "Ancient Greek philosopher",
+    "year": -269,
+    "fact": "Epicurus was an ancient Greek philosopher who founded Epicureanism, a highly influential school of philosophy; it asserted that philosophy's purpose is to attain as well as to help others attain tranquil lives, characterized by freedom from fear and the absence of pain.",
+    "wikipediaSlug": "Epicurus",
+    "image": "Epikouros_BM_1843.jpg",
     "imageRepo": "commons",
-    "pageViews": 26773
+    "pageViews": 27037
   },
   {
     "qid": "Q36359",
@@ -514,18 +503,7 @@
     "wikipediaSlug": "Hammurabi",
     "image": "F0182_Louvre_Code_Hammourabi_Bas-relief_Sb8_rwk.jpg",
     "imageRepo": "commons",
-    "pageViews": 26321
-  },
-  {
-    "qid": "Q157918",
-    "title": "Seti I dies",
-    "subtitle": "Second pharaoh of Ancient Egypt's 19th dynasty",
-    "year": -1278,
-    "fact": "Menmaatre Seti I was the second pharaoh of the Nineteenth Dynasty of Egypt during the New Kingdom period, ruling c. 1294 or 1290 BC to 1279 BC.",
-    "wikipediaSlug": "Seti_I",
-    "image": "SetiI-KneelingStatueOfferingToOsiris-CloseUp_MetropolitanMuseum.png",
-    "imageRepo": "commons",
-    "pageViews": 26029
+    "pageViews": 26172
   },
   {
     "qid": "Q161904",
@@ -539,6 +517,28 @@
     "pageViews": 25765
   },
   {
+    "qid": "Q157899",
+    "title": "Thutmose III dies",
+    "subtitle": "Sixth Egyptian Pharaoh of the Eighteenth Dynasty",
+    "year": -1424,
+    "fact": "Thutmose III, sometimes called Thutmose the Great, was the fifth pharaoh of the 18th Dynasty of Egypt.",
+    "wikipediaSlug": "Thutmose_III",
+    "image": "Thutmosis_III-2_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 23614
+  },
+  {
+    "qid": "Q157918",
+    "title": "Seti I dies",
+    "subtitle": "Second pharaoh of Ancient Egypt's 19th dynasty",
+    "year": -1278,
+    "fact": "Menmaatre Seti I was the second pharaoh of the Nineteenth Dynasty of Egypt during the New Kingdom period, ruling c. 1294 or 1290 BC to 1279 BC.",
+    "wikipediaSlug": "Seti_I",
+    "image": "SetiI-KneelingStatueOfferingToOsiris-CloseUp_MetropolitanMuseum.png",
+    "imageRepo": "commons",
+    "pageViews": 22768
+  },
+  {
     "qid": "Q36303",
     "title": "Thales dies",
     "subtitle": "Ancient Greek philosopher and mathematician",
@@ -547,29 +547,7 @@
     "wikipediaSlug": "Thales_of_Miletus",
     "image": "Illustrerad_Verldshistoria_band_I_Ill_107.jpg",
     "imageRepo": "commons",
-    "pageViews": 25472
-  },
-  {
-    "qid": "Q48305",
-    "title": "Euripides dies",
-    "subtitle": "Classical Athenian playwright",
-    "year": -406,
-    "fact": "Euripides was a Greek tragedian of classical Athens.",
-    "wikipediaSlug": "Euripides",
-    "image": "Euripide_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 24868
-  },
-  {
-    "qid": "Q7235",
-    "title": "Sophocles dies",
-    "subtitle": "Ancient Greek playwright",
-    "year": -405,
-    "fact": "Sophocles was an ancient Greek tragedian, one of three from whom at least two plays have survived in full.",
-    "wikipediaSlug": "Sophocles",
-    "image": "Sophocles_pushkin.jpg",
-    "imageRepo": "commons",
-    "pageViews": 24546
+    "pageViews": 22716
   },
   {
     "qid": "Q8778",
@@ -580,7 +558,7 @@
     "wikipediaSlug": "Galen",
     "image": "Galenus.jpg",
     "imageRepo": "commons",
-    "pageViews": 21832
+    "pageViews": 21905
   },
   {
     "qid": "Q41980",
@@ -591,7 +569,18 @@
     "wikipediaSlug": "Democritus",
     "image": "Unknown_greek_pushkin.jpg",
     "imageRepo": "commons",
-    "pageViews": 19388
+    "pageViews": 19991
+  },
+  {
+    "qid": "Q102865",
+    "title": "Darius III dies",
+    "subtitle": "Last king of the Achaemenid Empire",
+    "year": -329,
+    "fact": "Darius III was the thirteenth and last Achaemenid King of Kings of Persia, reigning from 336 BC to his death in 330 BC.",
+    "wikipediaSlug": "Darius_III",
+    "image": "Darius_III_mosaic.jpg",
+    "imageRepo": "commons",
+    "pageViews": 19986
   },
   {
     "qid": "Q6197",
@@ -602,18 +591,7 @@
     "wikipediaSlug": "Horace",
     "image": "(contorniate_Médaillon_Horace_Rome_(...)Horace_(0065-0008_btv1b11343890r_1_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 17021
-  },
-  {
-    "qid": "Q203922",
-    "title": "Mani dies",
-    "subtitle": "3Rd century prophet and founder of Manichaeism",
-    "year": 274,
-    "fact": "Mani was an Iranian prophet and the founder of Manichaeism, a religion most prevalent in late antiquity.",
-    "wikipediaSlug": "Mani_(prophet)",
-    "image": "Seal_of_Mani_(cleaned_up)._Seal_with_figure_of_Mani,_possibly_3rd_century_CE,_possibly_Irak._Cabinet_des_Médailles,_Paris.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14818
+    "pageViews": 18927
   },
   {
     "qid": "Q2773345",
@@ -624,7 +602,18 @@
     "wikipediaSlug": "Vishvamitra",
     "image": "Varma_-_Vishvamitra_Meditation.jpg",
     "imageRepo": "commons",
-    "pageViews": 11857
+    "pageViews": 12820
+  },
+  {
+    "qid": "Q203922",
+    "title": "Mani dies",
+    "subtitle": "3Rd century prophet and founder of Manichaeism",
+    "year": 274,
+    "fact": "Mani was an Iranian prophet and the founder of Manichaeism, a religion most prevalent in late antiquity.",
+    "wikipediaSlug": "Mani_(prophet)",
+    "image": "Seal_of_Mani_(cleaned_up)._Seal_with_figure_of_Mani,_possibly_3rd_century_CE,_possibly_Irak._Cabinet_des_Médailles,_Paris.jpg",
+    "imageRepo": "commons",
+    "pageViews": 12369
   },
   {
     "qid": "Q174367",
@@ -638,17 +627,6 @@
     "pageViews": 11418
   },
   {
-    "qid": "Q172471",
-    "title": "Valens dies",
-    "subtitle": null,
-    "year": 378,
-    "fact": "Valens was Roman emperor from 364 to 378.",
-    "wikipediaSlug": "Valens",
-    "image": "INC-3015-a_Солид._Валент_II._Ок._364_г._(аверс).png",
-    "imageRepo": "commons",
-    "pageViews": 11361
-  },
-  {
     "qid": "Q9372",
     "title": "Sima Qian dies",
     "subtitle": "Chinese historian and writer",
@@ -657,7 +635,18 @@
     "wikipediaSlug": "Sima_Qian",
     "image": "Sima_Qian_(painted_portrait).jpg",
     "imageRepo": "commons",
-    "pageViews": 11239
+    "pageViews": 11259
+  },
+  {
+    "qid": "Q172471",
+    "title": "Valens dies",
+    "subtitle": null,
+    "year": 378,
+    "fact": "Valens was Roman emperor from 364 to 378.",
+    "wikipediaSlug": "Valens",
+    "image": "INC-3015-a_Солид._Валент_II._Ок._364_г._(аверс).png",
+    "imageRepo": "commons",
+    "pageViews": 11107
   },
   {
     "qid": "Q161853",
@@ -668,7 +657,18 @@
     "wikipediaSlug": "Hero_of_Alexandria",
     "image": "Heron_Alexandrie.jpg",
     "imageRepo": "commons",
-    "pageViews": 9668
+    "pageViews": 10417
+  },
+  {
+    "qid": "Q189971",
+    "title": "Pytheas dies",
+    "subtitle": "Ancient Greek explorer",
+    "year": -288,
+    "fact": "Pytheas of Massalia was a Greek geographer, explorer and astronomer from the Greek colony of Massalia.",
+    "wikipediaSlug": "Pytheas",
+    "image": "Parisinus_gr_1397_f.162_pytheas_of_massalia_from_Strabo_7.3.1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8306
   },
   {
     "qid": "Q189371",
@@ -679,7 +679,7 @@
     "wikipediaSlug": "Sneferu",
     "image": "Sneferu_portrait,_Cairo_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 8770
+    "pageViews": 8258
   },
   {
     "qid": "Q44011",
@@ -690,29 +690,7 @@
     "wikipediaSlug": "Gregory_of_Nazianzus",
     "image": "Gregor-Chora_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 8021
-  },
-  {
-    "qid": "Q309953",
-    "title": "Gregory the Illuminator dies",
-    "subtitle": "Patron saint of the Armenian Apostolic Church",
-    "year": 325,
-    "fact": "Gregory the Illuminator was the founder and first official head of the Armenian Apostolic Church.",
-    "wikipediaSlug": "Gregory_the_Illuminator",
-    "image": "Gregory_the_Illuminator_Aghtamar_bas_relief.jpg",
-    "imageRepo": "commons",
-    "pageViews": 7843
-  },
-  {
-    "qid": "Q312978",
-    "title": "Faxian dies",
-    "subtitle": null,
-    "year": 422,
-    "fact": "Faxian, formerly romanized as Fa-hien, Fa-hsien, and Hiuen Tsang was a Chinese Buddhist monk and translator who traveled on foot from Jin China to medieval India to acquire Buddhist scriptures.",
-    "wikipediaSlug": "Faxian",
-    "image": "Faxian_statue_in_Maritime_Experiential_Museum_&_Aquarium_Singapore.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6427
+    "pageViews": 7364
   },
   {
     "qid": "Q190436",
@@ -723,18 +701,18 @@
     "wikipediaSlug": "Epaminondas",
     "image": "Epaminondas_-_Temple_of_Ancient_Virtue,_Stowe_-_Buckinghamshire,_England_-_DSC07376_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 5758
+    "pageViews": 6597
   },
   {
-    "qid": "Q47149",
-    "title": "Sylvester I dies",
-    "subtitle": "33Rd pope and saint",
-    "year": 336,
-    "fact": "Pope Sylvester I was the bishop of Rome from 31 January 314 until his death on 31 December 335.",
-    "wikipediaSlug": "Pope_Sylvester_I",
-    "image": "Pape_St_Sylvestre_–_BnF,_ms_16251,_fol._87.jpg",
+    "qid": "Q309953",
+    "title": "Gregory the Illuminator dies",
+    "subtitle": "Patron saint of the Armenian Apostolic Church",
+    "year": 325,
+    "fact": "Gregory the Illuminator was the founder and first official head of the Armenian Apostolic Church.",
+    "wikipediaSlug": "Gregory_the_Illuminator",
+    "image": "Gregory_the_Illuminator_Aghtamar_bas_relief.jpg",
     "imageRepo": "commons",
-    "pageViews": 5712
+    "pageViews": 6463
   },
   {
     "qid": "Q229235",
@@ -745,7 +723,29 @@
     "wikipediaSlug": "Cai_Lun",
     "image": "Cai-lun.jpg",
     "imageRepo": "commons",
-    "pageViews": 5571
+    "pageViews": 6218
+  },
+  {
+    "qid": "Q312978",
+    "title": "Faxian dies",
+    "subtitle": null,
+    "year": 422,
+    "fact": "Faxian, formerly romanized as Fa-hien, Fa-hsien, and Hiuen Tsang was a Chinese Buddhist monk and translator who traveled on foot from Jin China to medieval India to acquire Buddhist scriptures.",
+    "wikipediaSlug": "Faxian",
+    "image": "Faxian_statue_in_Maritime_Experiential_Museum_&_Aquarium_Singapore.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6083
+  },
+  {
+    "qid": "Q47149",
+    "title": "Sylvester I dies",
+    "subtitle": "33Rd pope and saint",
+    "year": 336,
+    "fact": "Pope Sylvester I was the bishop of Rome from 31 January 314 until his death on 31 December 335.",
+    "wikipediaSlug": "Pope_Sylvester_I",
+    "image": "Pape_St_Sylvestre_–_BnF,_ms_16251,_fol._87.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5333
   },
   {
     "qid": "Q200986",
@@ -756,7 +756,7 @@
     "wikipediaSlug": "Menkaure",
     "image": "Menkaura_Bust_Closeup.jpg",
     "imageRepo": "commons",
-    "pageViews": 4947
+    "pageViews": 4802
   },
   {
     "qid": "Q132797",

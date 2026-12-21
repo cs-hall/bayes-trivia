@@ -8,18 +8,18 @@
     "wikipediaSlug": "Tampa_Bay_Buccaneers",
     "image": "Tampa_Bay_Buccaneers_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 24711949
+    "pageViews": 18709765
   },
   {
-    "qid": "Q18741",
-    "title": "Tottenham Hotspur F.C. is founded",
+    "qid": "Q18656",
+    "title": "Manchester United F.C. is founded",
     "subtitle": "Football club",
-    "year": 1882,
-    "fact": "Tottenham Hotspur Football Club, commonly referred to as simply Tottenham or Spurs, is a professional football club based in Tottenham, North London, England.",
-    "wikipediaSlug": "Tottenham_Hotspur_F.C.",
-    "image": "Tottenham_Hotspur.svg",
+    "year": 1878,
+    "fact": "Manchester United Football Club, commonly referred to as Man United or simply United, is a professional football club based in Old Trafford, Greater Manchester, England.",
+    "wikipediaSlug": "Manchester_United_F.C.",
+    "image": "Manchester_United_FC_crest.svg",
     "imageRepo": "enwiki",
-    "pageViews": 388278
+    "pageViews": 405197
   },
   {
     "qid": "Q9617",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Real_Madrid_CF",
     "image": "Real_Madrid_CF.svg",
     "imageRepo": "enwiki",
-    "pageViews": 374093
-  },
-  {
-    "qid": "Q18656",
-    "title": "Manchester United F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1878,
-    "fact": "Manchester United Football Club, commonly referred to as Man United or simply United, is a professional football club based in Old Trafford, Greater Manchester, England.",
-    "wikipediaSlug": "Manchester_United_F.C.",
-    "image": "Manchester_United_FC_crest.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 334596
+    "pageViews": 376270
   },
   {
     "qid": "Q50602",
@@ -63,7 +52,18 @@
     "wikipediaSlug": "Manchester_City_F.C.",
     "image": "Manchester_City_FC_badge.svg",
     "imageRepo": "enwiki",
-    "pageViews": 288138
+    "pageViews": 334545
+  },
+  {
+    "qid": "Q18741",
+    "title": "Tottenham Hotspur F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1882,
+    "fact": "Tottenham Hotspur Football Club, commonly referred to as simply Tottenham or Spurs, is a professional football club based in Tottenham, North London, England.",
+    "wikipediaSlug": "Tottenham_Hotspur_F.C.",
+    "image": "Tottenham_Hotspur.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 278965
   },
   {
     "qid": "Q1130849",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Liverpool_F.C.",
     "image": "Liverpool_FC.svg",
     "imageRepo": "enwiki",
-    "pageViews": 265842
+    "pageViews": 272651
   },
   {
     "qid": "Q15789",
@@ -85,51 +85,7 @@
     "wikipediaSlug": "FC_Bayern_Munich",
     "image": "FC_Bayern_München_logo_(2024).svg",
     "imageRepo": "commons",
-    "pageViews": 200964
-  },
-  {
-    "qid": "Q19453",
-    "title": "Brighton & Hove Albion F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1901,
-    "fact": "Brighton & Hove Albion Football Club, commonly referred to as Brighton, is a professional football club based in Brighton and Hove, East Sussex, England.",
-    "wikipediaSlug": "Brighton_%26_Hove_Albion_F.C.",
-    "image": "Brighton_and_Hove_Albion_FC_crest.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 175559
-  },
-  {
-    "qid": "Q8701",
-    "title": "Atlético Madrid is founded",
-    "subtitle": "Football club",
-    "year": 1903,
-    "fact": "Club Atlético de Madrid, S.A.D., commonly referred to as Atlético Madrid or simply Atlético and colloquially as Atleti, is a Spanish professional football club based in Madrid that plays in La Liga.",
-    "wikipediaSlug": "Atl%C3%A9tico_Madrid",
-    "image": "Atletico_Madrid_Logo_2024.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 161597
-  },
-  {
-    "qid": "Q18716",
-    "title": "Newcastle United F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1892,
-    "fact": "Newcastle United Football Club is a professional association football club based in Newcastle upon Tyne, Tyne and Wear, England.",
-    "wikipediaSlug": "Newcastle_United_F.C.",
-    "image": "Newcastle_United_Logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 159213
-  },
-  {
-    "qid": "Q495299",
-    "title": "Galatasaray S.K. is founded",
-    "subtitle": "Football club",
-    "year": 1905,
-    "fact": "Galatasaray Spor Kulübü, usually referred to as Galatasaray, is a Turkish professional football club representing Beyoğlu district, with its headquarters located in Sarıyer on the European side of Istanbul.",
-    "wikipediaSlug": "Galatasaray_S.K._(football)",
-    "image": "Galatasaray_S.K._Logo_2026_5-stars.svg",
-    "imageRepo": "commons",
-    "pageViews": 147128
+    "pageViews": 183595
   },
   {
     "qid": "Q483020",
@@ -140,18 +96,106 @@
     "wikipediaSlug": "Paris_Saint-Germain_FC",
     "image": "Paris_Saint-Germain_F.C..svg",
     "imageRepo": "enwiki",
-    "pageViews": 147079
+    "pageViews": 169958
   },
   {
-    "qid": "Q650829",
-    "title": "Toronto Blue Jays is founded",
-    "subtitle": "MLB franchise",
-    "year": 1977,
-    "fact": "The Toronto Blue Jays are a Canadian professional baseball team based in Toronto.",
-    "wikipediaSlug": "Toronto_Blue_Jays",
-    "image": "Toronto_Blue_Jay_Primary_Logo.svg",
+    "qid": "Q18711",
+    "title": "Aston Villa F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1874,
+    "fact": "Aston Villa Football Club is a professional football club based in Aston, Birmingham, England.",
+    "wikipediaSlug": "Aston_Villa_F.C.",
+    "image": "Aston_Villa_FC_new_crest.svg",
     "imageRepo": "enwiki",
-    "pageViews": 145283
+    "pageViews": 166571
+  },
+  {
+    "qid": "Q631",
+    "title": "Inter Milan is founded",
+    "subtitle": "Football club",
+    "year": 1908,
+    "fact": "Football Club Internazionale Milano, widely referred to as Internazionale or simply Inter, and commonly known as Inter Milan in English-speaking countries, is an Italian professional football club based in Milan, Lombardy.",
+    "wikipediaSlug": "Inter_Milan",
+    "image": "FC_Internazionale_Milano_2021.svg",
+    "imageRepo": "commons",
+    "pageViews": 164293
+  },
+  {
+    "qid": "Q8701",
+    "title": "Atlético Madrid is founded",
+    "subtitle": "Football club",
+    "year": 1903,
+    "fact": "Club Atlético de Madrid, S.A.D., commonly referred to as Atlético Madrid or simply Atlético and colloquially as Atleti, is a Spanish professional football club based in Madrid that plays in La Liga.",
+    "wikipediaSlug": "Atl%C3%A9tico_Madrid",
+    "image": "Atletico_Madrid_Logo_2024.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 160558
+  },
+  {
+    "qid": "Q1543",
+    "title": "AC Milan is founded",
+    "subtitle": "Football club",
+    "year": 1899,
+    "fact": "Associazione Calcio Milan, commonly referred to as Milan or AC Milan mainly outside of Italy, is an Italian professional football club based in Milan, Lombardy.",
+    "wikipediaSlug": "AC_Milan",
+    "image": "Logo_of_AC_Milan.svg",
+    "imageRepo": "commons",
+    "pageViews": 154029
+  },
+  {
+    "qid": "Q18747",
+    "title": "West Ham United F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1895,
+    "fact": "West Ham United Football Club is a professional football club based in Stratford, East London, England.",
+    "wikipediaSlug": "West_Ham_United_F.C.",
+    "image": "West_Ham_United_FC_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 153184
+  },
+  {
+    "qid": "Q1422",
+    "title": "Juventus FC is founded",
+    "subtitle": "Football club",
+    "year": 1897,
+    "fact": "Juventus Football Club, commonly known as Juventus or colloquially as Juve, is an Italian professional football club based in Turin, Piedmont, who compete in Serie A, the top tier of the Italian football league system.",
+    "wikipediaSlug": "Juventus_FC",
+    "image": "Juventus_FC_-_logo_black_(Italy,_2020).svg",
+    "imageRepo": "commons",
+    "pageViews": 151060
+  },
+  {
+    "qid": "Q19467",
+    "title": "Crystal Palace F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1905,
+    "fact": "Crystal Palace Football Club, often referred to simply as Palace, is a professional football club based in Selhurst, South London, England, which competes in the Premier League, the highest level of English football.",
+    "wikipediaSlug": "Crystal_Palace_F.C.",
+    "image": "Crystal_Palace_FC_logo_(2022).svg",
+    "imageRepo": "enwiki",
+    "pageViews": 146298
+  },
+  {
+    "qid": "Q1128631",
+    "title": "Leeds United F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1919,
+    "fact": "Leeds United Football Club is a professional football club based in Leeds, West Yorkshire, England.",
+    "wikipediaSlug": "Leeds_United_F.C.",
+    "image": "Leeds_United_F.C._logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 139833
+  },
+  {
+    "qid": "Q18716",
+    "title": "Newcastle United F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1892,
+    "fact": "Newcastle United Football Club is a professional association football club based in Newcastle upon Tyne, Tyne and Wear, England.",
+    "wikipediaSlug": "Newcastle_United_F.C.",
+    "image": "Newcastle_United_Logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 139726
   },
   {
     "qid": "Q19490",
@@ -165,81 +209,37 @@
     "pageViews": 136895
   },
   {
-    "qid": "Q18711",
-    "title": "Aston Villa F.C. is founded",
+    "qid": "Q19593",
+    "title": "Celtic F.C. is founded",
     "subtitle": "Football club",
-    "year": 1874,
-    "fact": "Aston Villa Football Club is a professional football club based in Aston, Birmingham, England.",
-    "wikipediaSlug": "Aston_Villa_F.C.",
-    "image": "Aston_Villa_FC_new_crest.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 136364
-  },
-  {
-    "qid": "Q18747",
-    "title": "West Ham United F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1895,
-    "fact": "West Ham United Football Club is a professional football club based in Stratford, East London, England.",
-    "wikipediaSlug": "West_Ham_United_F.C.",
-    "image": "West_Ham_United_FC_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 131623
-  },
-  {
-    "qid": "Q19444",
-    "title": "Birmingham City F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1875,
-    "fact": "Birmingham City Football Club is a professional football club based in Bordesley, Birmingham, England.",
-    "wikipediaSlug": "Birmingham_City_F.C.",
-    "image": "Birmingham_City_FC_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 130528
-  },
-  {
-    "qid": "Q1543",
-    "title": "AC Milan is founded",
-    "subtitle": "Football club",
-    "year": 1899,
-    "fact": "Associazione Calcio Milan, commonly referred to as Milan or AC Milan mainly outside of Italy, is an Italian professional football club based in Milan, Lombardy.",
-    "wikipediaSlug": "AC_Milan",
-    "image": "Logo_of_AC_Milan.svg",
+    "year": 1887,
+    "fact": "The Celtic Football Club, commonly known as Celtic, is a professional football club in Glasgow, Scotland.",
+    "wikipediaSlug": "Celtic_F.C.",
+    "image": "CelticFC_League_Performance.svg",
     "imageRepo": "commons",
-    "pageViews": 130121
+    "pageViews": 133338
   },
   {
-    "qid": "Q75729",
-    "title": "Sporting CP is founded",
+    "qid": "Q19481",
+    "title": "Leicester City F.C. is founded",
     "subtitle": "Football club",
-    "year": 1906,
-    "fact": "Sporting Clube de Portugal, otherwise referred to as Sporting CP or simply Sporting, or as Sporting Lisbon in other countries, is a Portuguese sports club based in Lisbon.",
-    "wikipediaSlug": "Sporting_CP",
-    "image": "Sporting_CP_crest.svg",
+    "year": 1884,
+    "fact": "Leicester City Football Club is a professional football club based in Leicester, East Midlands, England.",
+    "wikipediaSlug": "Leicester_City_F.C.",
+    "image": "Leicester_City_crest.svg",
     "imageRepo": "enwiki",
-    "pageViews": 129912
+    "pageViews": 131603
   },
   {
-    "qid": "Q631",
-    "title": "Inter Milan is founded",
+    "qid": "Q18739",
+    "title": "Sunderland A.F.C. is founded",
     "subtitle": "Football club",
-    "year": 1908,
-    "fact": "Football Club Internazionale Milano, widely referred to as Internazionale or simply Inter, and commonly known as Inter Milan in English-speaking countries, is an Italian professional football club based in Milan, Lombardy.",
-    "wikipediaSlug": "Inter_Milan",
-    "image": "FC_Internazionale_Milano_2021.svg",
-    "imageRepo": "commons",
-    "pageViews": 127697
-  },
-  {
-    "qid": "Q1422",
-    "title": "Juventus FC is founded",
-    "subtitle": "Football club",
-    "year": 1897,
-    "fact": "Juventus Football Club, commonly known as Juventus or colloquially as Juve, is an Italian professional football club based in Turin, Piedmont, who compete in Serie A, the top tier of the Italian football league system.",
-    "wikipediaSlug": "Juventus_FC",
-    "image": "Juventus_FC_-_logo_black_(Italy,_2020).svg",
-    "imageRepo": "commons",
-    "pageViews": 127237
+    "year": 1879,
+    "fact": "Sunderland Association Football Club is a professional football club based in Sunderland, Tyne and Wear, England.",
+    "wikipediaSlug": "Sunderland_A.F.C.",
+    "image": "Logo_Sunderland.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 129178
   },
   {
     "qid": "Q121783",
@@ -253,6 +253,17 @@
     "pageViews": 123669
   },
   {
+    "qid": "Q19453",
+    "title": "Brighton & Hove Albion F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1901,
+    "fact": "Brighton & Hove Albion Football Club, commonly referred to as Brighton, is a professional football club based in Brighton and Hove, East Sussex, England.",
+    "wikipediaSlug": "Brighton_%26_Hove_Albion_F.C.",
+    "image": "Brighton_and_Hove_Albion_FC_crest.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 122618
+  },
+  {
     "qid": "Q5794",
     "title": "Everton F.C. is founded",
     "subtitle": "Football club",
@@ -264,59 +275,15 @@
     "pageViews": 122353
   },
   {
-    "qid": "Q19593",
-    "title": "Celtic F.C. is founded",
+    "qid": "Q19500",
+    "title": "Wolverhampton Wanderers F.C. is founded",
     "subtitle": "Football club",
-    "year": 1887,
-    "fact": "The Celtic Football Club, commonly known as Celtic, is a professional football club in Glasgow, Scotland.",
-    "wikipediaSlug": "Celtic_F.C.",
-    "image": "CelticFC_League_Performance.svg",
+    "year": 1877,
+    "fact": "Wolverhampton Wanderers Football Club, commonly referred to as Wolves, is a professional football club based in Wolverhampton, England.",
+    "wikipediaSlug": "Wolverhampton_Wanderers_F.C.",
+    "image": "Wolves_vs_Man_City_kick_off.jpg",
     "imageRepo": "commons",
-    "pageViews": 118681
-  },
-  {
-    "qid": "Q652879",
-    "title": "Miami Marlins is founded",
-    "subtitle": "MLB franchise",
-    "year": 1993,
-    "fact": "The Miami Marlins are an American professional baseball team based in Miami.",
-    "wikipediaSlug": "Miami_Marlins",
-    "image": "Marlins_team_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 118124
-  },
-  {
-    "qid": "Q104761",
-    "title": "Bayer 04 Leverkusen is founded",
-    "subtitle": "Football club",
-    "year": 1904,
-    "fact": "Bayer 04 Leverkusen, officially known as Bayer 04 Leverkusen Fußball GmbH and commonly known as Bayer Leverkusen or simply Leverkusen, is a German professional football club based in Leverkusen, North Rhine-Westphalia.",
-    "wikipediaSlug": "Bayer_04_Leverkusen",
-    "image": "Bayer_04_Leverkusen_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 114486
-  },
-  {
-    "qid": "Q19481",
-    "title": "Leicester City F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1884,
-    "fact": "Leicester City Football Club is a professional football club based in Leicester, East Midlands, England.",
-    "wikipediaSlug": "Leicester_City_F.C.",
-    "image": "Leicester_City_crest.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 114113
-  },
-  {
-    "qid": "Q19467",
-    "title": "Crystal Palace F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1905,
-    "fact": "Crystal Palace Football Club, often referred to simply as Palace, is a professional football club based in Selhurst, South London, England, which competes in the Premier League, the highest level of English football.",
-    "wikipediaSlug": "Crystal_Palace_F.C.",
-    "image": "Crystal_Palace_FC_logo_(2022).svg",
-    "imageRepo": "enwiki",
-    "pageViews": 110724
+    "pageViews": 119029
   },
   {
     "qid": "Q19568",
@@ -327,51 +294,29 @@
     "wikipediaSlug": "AFC_Bournemouth",
     "image": "AFC_Bournemouth_(2013).svg",
     "imageRepo": "enwiki",
-    "pageViews": 109892
+    "pageViews": 116249
   },
   {
-    "qid": "Q172030",
-    "title": "McLaren is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1963,
-    "fact": "McLaren Racing Limited, currently competing in Formula One as McLaren Mastercard F1 Team, is a British motor racing team based at the McLaren Technology Centre in Woking, Surrey, England.",
-    "wikipediaSlug": "McLaren",
-    "image": "McLaren_Mastercard_F1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 109799
-  },
-  {
-    "qid": "Q169898",
-    "title": "Scuderia Ferrari is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1929,
-    "fact": "Ferrari S.p.A, currently competing as Scuderia Ferrari HP, is the racing division of luxury Italian auto manufacturer Ferrari and the racing team that competes in Formula One racing.",
-    "wikipediaSlug": "Scuderia_Ferrari",
-    "image": "Scuderia_Ferrari_HP_logo_24.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 108892
-  },
-  {
-    "qid": "Q19500",
-    "title": "Wolverhampton Wanderers F.C. is founded",
+    "qid": "Q41420",
+    "title": "Borussia Dortmund is founded",
     "subtitle": "Football club",
-    "year": 1877,
-    "fact": "Wolverhampton Wanderers Football Club, commonly referred to as Wolves, is a professional football club based in Wolverhampton, England.",
-    "wikipediaSlug": "Wolverhampton_Wanderers_F.C.",
-    "image": "Wolves_vs_Man_City_kick_off.jpg",
+    "year": 1909,
+    "fact": "Ballspielverein Borussia 09 e.",
+    "wikipediaSlug": "Borussia_Dortmund",
+    "image": "Borussia_Dortmund_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 107364
+    "pageViews": 108501
   },
   {
-    "qid": "Q18739",
-    "title": "Sunderland A.F.C. is founded",
+    "qid": "Q2641",
+    "title": "SSC Napoli is founded",
     "subtitle": "Football club",
-    "year": 1879,
-    "fact": "Sunderland Association Football Club is a professional football club based in Sunderland, Tyne and Wear, England.",
-    "wikipediaSlug": "Sunderland_A.F.C.",
-    "image": "Logo_Sunderland.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 107283
+    "year": 1926,
+    "fact": "Società Sportiva Calcio Napoli, commonly known as SSC Napoli or simply Napoli, is an Italian professional football club based in Naples, Campania that plays in the Serie A, the top league of Italian football.",
+    "wikipediaSlug": "SSC_Napoli",
+    "image": "SSC_Napoli_2025_(white_and_azure).svg",
+    "imageRepo": "commons",
+    "pageViews": 108495
   },
   {
     "qid": "Q19597",
@@ -385,37 +330,15 @@
     "pageViews": 105902
   },
   {
-    "qid": "Q1128631",
-    "title": "Leeds United F.C. is founded",
+    "qid": "Q6601875",
+    "title": "Fenerbahçe Istanbul is founded",
     "subtitle": "Football club",
-    "year": 1919,
-    "fact": "Leeds United Football Club is a professional football club based in Leeds, West Yorkshire, England.",
-    "wikipediaSlug": "Leeds_United_F.C.",
-    "image": "Leeds_United_F.C._logo.svg",
+    "year": 1907,
+    "fact": "Fenerbahçe Spor Kulübü, commonly known simply as Fenerbahçe, or colloquially as Fener is the football branch of Fenerbahçe Sports Club association, based in the Kadıköy district of Istanbul, Turkey.",
+    "wikipediaSlug": "Fenerbah%C3%A7e_S.K._(football)",
+    "image": "Fenerbahçe.svg",
     "imageRepo": "enwiki",
-    "pageViews": 105085
-  },
-  {
-    "qid": "Q504339",
-    "title": "Athletics is founded",
-    "subtitle": "MLB franchise",
-    "year": 1901,
-    "fact": "The Athletics are an American professional baseball team based in West Sacramento, California.",
-    "wikipediaSlug": "Athletics_(baseball)",
-    "image": "Athletics_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 95905
-  },
-  {
-    "qid": "Q692417",
-    "title": "New York Mets is founded",
-    "subtitle": "MLB franchise",
-    "year": 1962,
-    "fact": "The New York Mets are an American professional baseball team based in the New York City borough of Queens.",
-    "wikipediaSlug": "New_York_Mets",
-    "image": "New_York_Mets_Insignia.svg",
-    "imageRepo": "commons",
-    "pageViews": 95466
+    "pageViews": 103945
   },
   {
     "qid": "Q19446",
@@ -426,40 +349,51 @@
     "wikipediaSlug": "Blackburn_Rovers_F.C.",
     "image": "Blackburn_Rovers.svg",
     "imageRepo": "enwiki",
-    "pageViews": 93908
+    "pageViews": 102471
   },
   {
-    "qid": "Q334634",
-    "title": "Los Angeles Dodgers is founded",
-    "subtitle": "MLB franchise",
-    "year": 1884,
-    "fact": "The Los Angeles Dodgers are an American professional baseball team based in Los Angeles.",
-    "wikipediaSlug": "Los_Angeles_Dodgers",
-    "image": "Los_Angeles_Dodgers_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 93336
-  },
-  {
-    "qid": "Q131371",
-    "title": "Boston Celtics is founded",
-    "subtitle": "NBA franchise",
-    "year": 1946,
-    "fact": "The Boston Celtics are an American professional basketball team based in Boston.",
-    "wikipediaSlug": "Boston_Celtics",
-    "image": "Boston_Celtics.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 90821
-  },
-  {
-    "qid": "Q41420",
-    "title": "Borussia Dortmund is founded",
+    "qid": "Q2739",
+    "title": "AS Roma is founded",
     "subtitle": "Football club",
-    "year": 1909,
-    "fact": "Ballspielverein Borussia 09 e.",
-    "wikipediaSlug": "Borussia_Dortmund",
-    "image": "Borussia_Dortmund_logo.svg",
+    "year": 1927,
+    "fact": "Associazione Sportiva Roma is a professional football club based in Rome, Italy.",
+    "wikipediaSlug": "AS_Roma",
+    "image": "AS_Roma_logo_(2017).svg",
+    "imageRepo": "enwiki",
+    "pageViews": 99672
+  },
+  {
+    "qid": "Q81888",
+    "title": "AFC Ajax is founded",
+    "subtitle": "Football club",
+    "year": 1900,
+    "fact": "Amsterdamsche Football Club Ajax, also known as AFC Ajax, Ajax Amsterdam, or simply Ajax, is a Dutch professional football club based in Amsterdam, that plays in the Eredivisie, the top tier in Dutch football.",
+    "wikipediaSlug": "AFC_Ajax",
+    "image": "Logo_AFC_Ajax_(1928-1991,_2025-).png",
     "imageRepo": "commons",
-    "pageViews": 89974
+    "pageViews": 97542
+  },
+  {
+    "qid": "Q337758",
+    "title": "San Francisco 49ers is founded",
+    "subtitle": "NFL franchise",
+    "year": 1946,
+    "fact": "The San Francisco 49ers are a professional American football team based in the San Francisco Bay Area.",
+    "wikipediaSlug": "San_Francisco_49ers",
+    "image": "San_Francisco_49ers_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 97455
+  },
+  {
+    "qid": "Q190618",
+    "title": "New York Giants is founded",
+    "subtitle": "NFL franchise",
+    "year": 1925,
+    "fact": "The New York Giants are a professional American football team based in the New York metropolitan area.",
+    "wikipediaSlug": "New_York_Giants",
+    "image": "New_York_Giants_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 95709
   },
   {
     "qid": "Q213417",
@@ -470,7 +404,73 @@
     "wikipediaSlug": "New_York_Yankees",
     "image": "New_York_Yankees_Primary_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 89950
+    "pageViews": 95531
+  },
+  {
+    "qid": "Q75729",
+    "title": "Sporting CP is founded",
+    "subtitle": "Football club",
+    "year": 1906,
+    "fact": "Sporting Clube de Portugal, otherwise referred to as Sporting CP or simply Sporting, or as Sporting Lisbon in other countries, is a Portuguese sports club based in Lisbon.",
+    "wikipediaSlug": "Sporting_CP",
+    "image": "Sporting_CP_crest.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 95097
+  },
+  {
+    "qid": "Q495299",
+    "title": "Galatasaray S.K. is founded",
+    "subtitle": "Football club",
+    "year": 1905,
+    "fact": "Galatasaray Spor Kulübü, usually referred to as Galatasaray, is a Turkish professional football club representing Beyoğlu district, with its headquarters located in Sarıyer on the European side of Istanbul.",
+    "wikipediaSlug": "Galatasaray_S.K._(football)",
+    "image": "Galatasaray_S.K._Logo_2026_5-stars.svg",
+    "imageRepo": "commons",
+    "pageViews": 94437
+  },
+  {
+    "qid": "Q131499",
+    "title": "S.L. Benfica is founded",
+    "subtitle": "Football club",
+    "year": 1904,
+    "fact": "Sport Lisboa e Benfica, commonly known as Benfica, is a professional football club based in Lisbon, Portugal, that competes in the Primeira Liga, the top flight of Portuguese football.",
+    "wikipediaSlug": "S.L._Benfica",
+    "image": "SL_Benfica_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 91986
+  },
+  {
+    "qid": "Q204862",
+    "title": "Dallas Cowboys is founded",
+    "subtitle": "NFL franchise",
+    "year": 1960,
+    "fact": "The Dallas Cowboys are a professional American football team based in the Dallas–Fort Worth metroplex.",
+    "wikipediaSlug": "Dallas_Cowboys",
+    "image": "Dallas_Cowboys.svg",
+    "imageRepo": "commons",
+    "pageViews": 91485
+  },
+  {
+    "qid": "Q334634",
+    "title": "Los Angeles Dodgers is founded",
+    "subtitle": "MLB franchise",
+    "year": 1884,
+    "fact": "The Los Angeles Dodgers are an American professional baseball team based in Los Angeles.",
+    "wikipediaSlug": "Los_Angeles_Dodgers",
+    "image": "Los_Angeles_Dodgers_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 90508
+  },
+  {
+    "qid": "Q18708",
+    "title": "Fulham F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1879,
+    "fact": "Fulham Football Club is a professional football club based in Fulham, West London, England.",
+    "wikipediaSlug": "Fulham_F.C.",
+    "image": "Fulham_FC_(shield).svg",
+    "imageRepo": "enwiki",
+    "pageViews": 90490
   },
   {
     "qid": "Q157376",
@@ -484,26 +484,26 @@
     "pageViews": 88739
   },
   {
-    "qid": "Q163480",
-    "title": "Charlotte Hornets is founded",
-    "subtitle": "NBA franchise",
-    "year": 1988,
-    "fact": "The Charlotte Hornets are an American professional basketball team based in Charlotte, North Carolina.",
-    "wikipediaSlug": "Charlotte_Hornets",
-    "image": "Charlotte_Hornets_(2014).svg",
+    "qid": "Q128446",
+    "title": "FC Porto is founded",
+    "subtitle": "Football club",
+    "year": 1893,
+    "fact": "Futebol Clube do Porto, MHIH, OM, commonly known as FC Porto or simply Porto, is a Portuguese professional sports club based in Porto.",
+    "wikipediaSlug": "FC_Porto",
+    "image": "FC_Porto.svg",
     "imageRepo": "enwiki",
-    "pageViews": 85209
+    "pageViews": 86686
   },
   {
-    "qid": "Q171337",
-    "title": "Williams Racing is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1977,
-    "fact": "Williams Grand Prix Engineering Limited, competing in 2026 as Atlassian Williams F1 Team, is a British Formula One team and constructor.",
-    "wikipediaSlug": "Williams_Racing",
-    "image": "Atlassian_Williams_F1_Team_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 84427
+    "qid": "Q193390",
+    "title": "New England Patriots is founded",
+    "subtitle": "NFL franchise",
+    "year": 1959,
+    "fact": "The New England Patriots are a professional American football team based in the Greater Boston area.",
+    "wikipediaSlug": "New_England_Patriots",
+    "image": "New_England_Patriots_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 85094
   },
   {
     "qid": "Q132885",
@@ -517,81 +517,70 @@
     "pageViews": 84276
   },
   {
-    "qid": "Q2739",
-    "title": "AS Roma is founded",
+    "qid": "Q104761",
+    "title": "Bayer 04 Leverkusen is founded",
     "subtitle": "Football club",
-    "year": 1927,
-    "fact": "Associazione Sportiva Roma is a professional football club based in Rome, Italy.",
-    "wikipediaSlug": "AS_Roma",
-    "image": "AS_Roma_logo_(2017).svg",
+    "year": 1904,
+    "fact": "Bayer 04 Leverkusen, officially known as Bayer 04 Leverkusen Fußball GmbH and commonly known as Bayer Leverkusen or simply Leverkusen, is a German professional football club based in Leverkusen, North Rhine-Westphalia.",
+    "wikipediaSlug": "Bayer_04_Leverkusen",
+    "image": "Bayer_04_Leverkusen_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 83113
+    "pageViews": 83776
   },
   {
-    "qid": "Q2641",
-    "title": "SSC Napoli is founded",
+    "qid": "Q221878",
+    "title": "Seattle Seahawks is founded",
+    "subtitle": "NFL franchise",
+    "year": 1976,
+    "fact": "The Seattle Seahawks are a professional American football team based in Seattle.",
+    "wikipediaSlug": "Seattle_Seahawks",
+    "image": "Seattle_Seahawks_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 82127
+  },
+  {
+    "qid": "Q19458",
+    "title": "Burnley F.C. is founded",
     "subtitle": "Football club",
-    "year": 1926,
-    "fact": "Società Sportiva Calcio Napoli, commonly known as SSC Napoli or simply Napoli, is an Italian professional football club based in Naples, Campania that plays in the Serie A, the top league of Italian football.",
-    "wikipediaSlug": "SSC_Napoli",
-    "image": "SSC_Napoli_2025_(white_and_azure).svg",
-    "imageRepo": "commons",
-    "pageViews": 81631
+    "year": 1882,
+    "fact": "Burnley Football Club is a professional football club based in Burnley, Lancashire, England.",
+    "wikipediaSlug": "Burnley_F.C.",
+    "image": "Burnley_FC_Logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 81746
   },
   {
-    "qid": "Q16300222",
-    "title": "Haas F1 Team is founded",
-    "subtitle": "Formula 1 team",
-    "year": 2014,
-    "fact": "Haas Formula LLC, competing as TGR Haas F1 Team, is an American-licensed Formula One (F1) racing team established by NASCAR Cup Series team owner Gene Haas in April 2014.",
-    "wikipediaSlug": "Haas_F1_Team",
-    "image": "TGR_Haas_F1_Team_Logo_(2026).svg",
-    "imageRepo": "commons",
-    "pageViews": 79664
+    "qid": "Q337377",
+    "title": "Los Angeles Rams is founded",
+    "subtitle": "NFL franchise",
+    "year": 1936,
+    "fact": "The Los Angeles Rams are a professional American football team based in the Greater Los Angeles area.",
+    "wikipediaSlug": "Los_Angeles_Rams",
+    "image": "LA_Rams_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 81665
   },
   {
-    "qid": "Q17479",
-    "title": "Clube de Regatas do Flamengo is founded",
+    "qid": "Q180305",
+    "title": "AS Monaco FC is founded",
     "subtitle": "Football club",
-    "year": 1895,
-    "fact": "Clube de Regatas do Flamengo, more commonly referred to as simply Flamengo, is a Brazilian multi-sports club based in Rio de Janeiro, in the neighborhood of Gávea.",
-    "wikipediaSlug": "CR_Flamengo",
-    "image": "Clube_de_Regatas_do_Flamengo_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 79018
+    "year": 1924,
+    "fact": "Association Sportive de Monaco Football Club, commonly referred to as AS Monaco, is a professional football club based in Fontvieille, Monaco.",
+    "wikipediaSlug": "AS_Monaco_FC",
+    "image": "LogoASMonacoFC2021.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 79383
   },
   {
-    "qid": "Q159729",
-    "title": "San Antonio Spurs is founded",
+    "qid": "Q131371",
+    "title": "Boston Celtics is founded",
     "subtitle": "NBA franchise",
-    "year": 1967,
-    "fact": "The San Antonio Spurs are an American professional basketball team based in San Antonio.",
-    "wikipediaSlug": "San_Antonio_Spurs",
-    "image": "San_Antonio_Spurs.svg",
+    "year": 1946,
+    "fact": "The Boston Celtics are an American professional basketball team based in Boston.",
+    "wikipediaSlug": "Boston_Celtics",
+    "image": "Boston_Celtics.svg",
     "imageRepo": "enwiki",
-    "pageViews": 78914
-  },
-  {
-    "qid": "Q180950",
-    "title": "Oklahoma City Thunder is founded",
-    "subtitle": "NBA franchise",
-    "year": 1967,
-    "fact": "The Oklahoma City Thunder are an American professional basketball team based in Oklahoma City.",
-    "wikipediaSlug": "Oklahoma_City_Thunder",
-    "image": "Oklahoma_City_Thunder.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 78448
-  },
-  {
-    "qid": "Q18708",
-    "title": "Fulham F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1879,
-    "fact": "Fulham Football Club is a professional football club based in Fulham, West London, England.",
-    "wikipediaSlug": "Fulham_F.C.",
-    "image": "Fulham_FC_(shield).svg",
-    "imageRepo": "enwiki",
-    "pageViews": 77497
+    "pageViews": 78476
   },
   {
     "qid": "Q8723",
@@ -605,59 +594,48 @@
     "pageViews": 77404
   },
   {
-    "qid": "Q81888",
-    "title": "AFC Ajax is founded",
+    "qid": "Q8687",
+    "title": "Athletic Club is founded",
     "subtitle": "Football club",
-    "year": 1900,
-    "fact": "Amsterdamsche Football Club Ajax, also known as AFC Ajax, Ajax Amsterdam, or simply Ajax, is a Dutch professional football club based in Amsterdam, that plays in the Eredivisie, the top tier in Dutch football.",
-    "wikipediaSlug": "AFC_Ajax",
-    "image": "Logo_AFC_Ajax_(1928-1991,_2025-).png",
-    "imageRepo": "commons",
-    "pageViews": 77268
+    "year": 1898,
+    "fact": "Athletic Club, commonly known as Athletic Bilbao, or simply Athletic, is a professional football club based in the city of Bilbao, Spain.",
+    "wikipediaSlug": "Athletic_Bilbao",
+    "image": "Club_Athletic_Bilbao_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 77254
   },
   {
-    "qid": "Q131499",
-    "title": "S.L. Benfica is founded",
+    "qid": "Q704",
+    "title": "Olympique Lyonnais is founded",
     "subtitle": "Football club",
-    "year": 1904,
-    "fact": "Sport Lisboa e Benfica, commonly known as Benfica, is a professional football club based in Lisbon, Portugal, that competes in the Primeira Liga, the top flight of Portuguese football.",
-    "wikipediaSlug": "S.L._Benfica",
-    "image": "SL_Benfica_logo.svg",
+    "year": 1950,
+    "fact": "Olympique Lyonnais, commonly referred to as simply Lyon or OL, is a men's French professional football club based in Lyon, Auvergne-Rhône-Alpes, France.",
+    "wikipediaSlug": "Olympique_Lyonnais",
+    "image": "Olympique_Lyonnais_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 76521
+    "pageViews": 76722
   },
   {
-    "qid": "Q128446",
-    "title": "FC Porto is founded",
-    "subtitle": "Football club",
-    "year": 1893,
-    "fact": "Futebol Clube do Porto, MHIH, OM, commonly known as FC Porto or simply Porto, is a Portuguese professional sports club based in Porto.",
-    "wikipediaSlug": "FC_Porto",
-    "image": "FC_Porto.svg",
+    "qid": "Q131364",
+    "title": "New York Knicks is founded",
+    "subtitle": "NBA franchise",
+    "year": 1946,
+    "fact": "The New York Knickerbockers, shortened and more commonly referred to as the New York Knicks, are an American professional basketball team based in the New York City borough of Manhattan.",
+    "wikipediaSlug": "New_York_Knicks",
+    "image": "New_York_Knicks_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 75631
+    "pageViews": 76211
   },
   {
-    "qid": "Q125520712",
-    "title": "Utah Mammoth is founded",
-    "subtitle": "NHL franchise",
-    "year": 2024,
-    "fact": "The Utah Mammoth are a professional ice hockey team based in Salt Lake City.",
-    "wikipediaSlug": "Utah_Mammoth",
-    "image": "UtahMammoth.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 75140
-  },
-  {
-    "qid": "Q193390",
-    "title": "New England Patriots is founded",
+    "qid": "Q191477",
+    "title": "Pittsburgh Steelers is founded",
     "subtitle": "NFL franchise",
-    "year": 1959,
-    "fact": "The New England Patriots are a professional American football team based in the Greater Boston area.",
-    "wikipediaSlug": "New_England_Patriots",
-    "image": "New_England_Patriots_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 74246
+    "year": 1933,
+    "fact": "The Pittsburgh Steelers are a professional American football team based in Pittsburgh.",
+    "wikipediaSlug": "Pittsburgh_Steelers",
+    "image": "Pittsburgh_Steelers_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 76006
   },
   {
     "qid": "Q80955",
@@ -668,7 +646,95 @@
     "wikipediaSlug": "Santos_FC",
     "image": "Santos_Logo.png",
     "imageRepo": "commons",
-    "pageViews": 71222
+    "pageViews": 75693
+  },
+  {
+    "qid": "Q205033",
+    "title": "Chicago Bears is founded",
+    "subtitle": "NFL franchise",
+    "year": 1919,
+    "fact": "The Chicago Bears are a professional American football team based in Chicago.",
+    "wikipediaSlug": "Chicago_Bears",
+    "image": "Chicago_Bears_logo_primary.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 75629
+  },
+  {
+    "qid": "Q12297",
+    "title": "Villarreal CF is founded",
+    "subtitle": "Football club",
+    "year": 1923,
+    "fact": "Villarreal Club de Fútbol, S.A.D., usually abbreviated to Villarreal CF, is a Spanish professional football club based in Villarreal, in the Castellón province of eastern Spain, that plays in La Liga, the top flight of Spanish football.",
+    "wikipediaSlug": "Villarreal_CF",
+    "image": "Villarreal_CF_logo-en.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 75076
+  },
+  {
+    "qid": "Q212654",
+    "title": "Washington Commanders is founded",
+    "subtitle": "NFL franchise",
+    "year": 1932,
+    "fact": "The Washington Commanders are a professional American football team based in the Washington metropolitan area.",
+    "wikipediaSlug": "Washington_Commanders",
+    "image": "Washington_Commanders_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 74195
+  },
+  {
+    "qid": "Q324523",
+    "title": "Las Vegas Raiders is founded",
+    "subtitle": "NFL franchise",
+    "year": 1960,
+    "fact": "The Las Vegas Raiders are a professional American football team based in the Las Vegas metropolitan area.",
+    "wikipediaSlug": "Las_Vegas_Raiders",
+    "image": "Las_Vegas_Raiders_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 73716
+  },
+  {
+    "qid": "Q125520712",
+    "title": "Utah Mammoth is founded",
+    "subtitle": "NHL franchise",
+    "year": 2024,
+    "fact": "The Utah Mammoth are a professional ice hockey team based in Salt Lake City.",
+    "wikipediaSlug": "Utah_Mammoth",
+    "image": "UtahMammoth.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 73062
+  },
+  {
+    "qid": "Q221626",
+    "title": "Buffalo Bills is founded",
+    "subtitle": "NFL franchise",
+    "year": 1960,
+    "fact": "The Buffalo Bills are a professional American football team based in the Buffalo–Niagara Falls metropolitan area.",
+    "wikipediaSlug": "Buffalo_Bills",
+    "image": "Buffalo_Bills_logo_1974-present.svg",
+    "imageRepo": "commons",
+    "pageViews": 72223
+  },
+  {
+    "qid": "Q223527",
+    "title": "Cleveland Browns is founded",
+    "subtitle": "NFL franchise",
+    "year": 1946,
+    "fact": "The Cleveland Browns are a professional American football team based in Cleveland.",
+    "wikipediaSlug": "Cleveland_Browns",
+    "image": "Cleveland_Browns_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 72023
+  },
+  {
+    "qid": "Q213959",
+    "title": "Boston Red Sox is founded",
+    "subtitle": "MLB franchise",
+    "year": 1901,
+    "fact": "The Boston Red Sox are an American professional baseball team based in Boston.",
+    "wikipediaSlug": "Boston_Red_Sox",
+    "image": "Boston_Red_Sox_cap_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 71347
   },
   {
     "qid": "Q1886",
@@ -682,15 +748,81 @@
     "pageViews": 71134
   },
   {
-    "qid": "Q221878",
-    "title": "Seattle Seahawks is founded",
+    "qid": "Q219714",
+    "title": "Philadelphia Eagles is founded",
     "subtitle": "NFL franchise",
-    "year": 1976,
-    "fact": "The Seattle Seahawks are a professional American football team based in Seattle.",
-    "wikipediaSlug": "Seattle_Seahawks",
-    "image": "Seattle_Seahawks_logo.svg",
+    "year": 1933,
+    "fact": "The Philadelphia Eagles are a professional American football team based in Philadelphia.",
+    "wikipediaSlug": "Philadelphia_Eagles",
+    "image": "Philadelphia_Eagles_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 71087
+    "pageViews": 70839
+  },
+  {
+    "qid": "Q10329",
+    "title": "Sevilla FC is founded",
+    "subtitle": "Football club",
+    "year": 1905,
+    "fact": "Sevilla Fútbol Club is a Spanish professional football club based in Seville, Andalusia, that competes in La Liga, the top flight of Spanish football.",
+    "wikipediaSlug": "Sevilla_FC",
+    "image": "Sevilla_FC_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 70823
+  },
+  {
+    "qid": "Q11938",
+    "title": "PSV Eindhoven is founded",
+    "subtitle": "Football club",
+    "year": 1913,
+    "fact": "Philips Sport Vereniging, abbreviated as PSV and internationally known as PSV Eindhoven, is a Dutch sports club from Eindhoven, Netherlands.",
+    "wikipediaSlug": "PSV_Eindhoven",
+    "image": "PSV_Eindhoven.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 70619
+  },
+  {
+    "qid": "Q213837",
+    "title": "Green Bay Packers is founded",
+    "subtitle": "NFL franchise",
+    "year": 1919,
+    "fact": "The Green Bay Packers are a professional American football team based in Green Bay, Wisconsin.",
+    "wikipediaSlug": "Green_Bay_Packers",
+    "image": "Green_Bay_Packers_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 70609
+  },
+  {
+    "qid": "Q18732",
+    "title": "Southampton F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1885,
+    "fact": "Southampton Football Club is a professional football club based in Southampton, Hampshire, England.",
+    "wikipediaSlug": "Southampton_F.C.",
+    "image": "FC_Southampton.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 70503
+  },
+  {
+    "qid": "Q219602",
+    "title": "New York Jets is founded",
+    "subtitle": "NFL franchise",
+    "year": 1960,
+    "fact": "The New York Jets are a professional American football team based in the New York metropolitan area.",
+    "wikipediaSlug": "New_York_Jets",
+    "image": "New_York_Jets_2024.svg",
+    "imageRepo": "commons",
+    "pageViews": 70395
+  },
+  {
+    "qid": "Q10315",
+    "title": "Real Sociedad is founded",
+    "subtitle": "Football club",
+    "year": 1909,
+    "fact": "Real Sociedad de Fútbol, S.A.D., more commonly referred to as Real Sociedad in English, and Erreala or Reala in Basque, is a Spanish professional sports club in the city of Donostia / San Sebastián, Basque Country, founded on 7 September 1909.",
+    "wikipediaSlug": "Real_Sociedad",
+    "image": "Real_Sociedad_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 69077
   },
   {
     "qid": "Q188143",
@@ -704,26 +836,15 @@
     "pageViews": 69046
   },
   {
-    "qid": "Q18732",
-    "title": "Southampton F.C. is founded",
+    "qid": "Q2609",
+    "title": "SS Lazio is founded",
     "subtitle": "Football club",
-    "year": 1885,
-    "fact": "Southampton Football Club is a professional football club based in Southampton, Hampshire, England.",
-    "wikipediaSlug": "Southampton_F.C.",
-    "image": "FC_Southampton.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 68917
-  },
-  {
-    "qid": "Q704",
-    "title": "Olympique Lyonnais is founded",
-    "subtitle": "Football club",
-    "year": 1950,
-    "fact": "Olympique Lyonnais, commonly referred to as simply Lyon or OL, is a men's French professional football club based in Lyon, Auvergne-Rhône-Alpes, France.",
-    "wikipediaSlug": "Olympique_Lyonnais",
-    "image": "Olympique_Lyonnais_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 68917
+    "year": 1900,
+    "fact": "Società Sportiva Lazio is an Italian professional sports club based in Rome, most known for its football activity.",
+    "wikipediaSlug": "SS_Lazio",
+    "image": "Lazio_through_the_ages_2025.jpg",
+    "imageRepo": "commons",
+    "pageViews": 68980
   },
   {
     "qid": "Q2052",
@@ -737,6 +858,83 @@
     "pageViews": 68786
   },
   {
+    "qid": "Q17479",
+    "title": "Clube de Regatas do Flamengo is founded",
+    "subtitle": "Football club",
+    "year": 1895,
+    "fact": "Clube de Regatas do Flamengo, more commonly referred to as simply Flamengo, is a Brazilian multi-sports club based in Rio de Janeiro, in the neighborhood of Gávea.",
+    "wikipediaSlug": "CR_Flamengo",
+    "image": "Clube_de_Regatas_do_Flamengo_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 67276
+  },
+  {
+    "qid": "Q224164",
+    "title": "Arizona Cardinals is founded",
+    "subtitle": "NFL franchise",
+    "year": 1920,
+    "fact": "The Arizona Cardinals are a professional American football team based in the Phoenix metropolitan area.",
+    "wikipediaSlug": "Arizona_Cardinals",
+    "image": "Arizona_Cardinals_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 66712
+  },
+  {
+    "qid": "Q134241",
+    "title": "Feyenoord Rotterdam is founded",
+    "subtitle": "Football club",
+    "year": 1908,
+    "fact": "Feyenoord Rotterdam is a Dutch professional football club based in Rotterdam, which plays in the Eredivisie, the top tier in Dutch football.",
+    "wikipediaSlug": "Feyenoord",
+    "image": "Feyenoord_logo_since_2024.svg",
+    "imageRepo": "commons",
+    "pageViews": 66072
+  },
+  {
+    "qid": "Q10333",
+    "title": "Valencia CF is founded",
+    "subtitle": "Football club",
+    "year": 1919,
+    "fact": "Valencia Club de Fútbol, S.",
+    "wikipediaSlug": "Valencia_CF",
+    "image": "Valenciacf.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 65948
+  },
+  {
+    "qid": "Q163480",
+    "title": "Charlotte Hornets is founded",
+    "subtitle": "NBA franchise",
+    "year": 1988,
+    "fact": "The Charlotte Hornets are an American professional basketball team based in Charlotte, North Carolina.",
+    "wikipediaSlug": "Charlotte_Hornets",
+    "image": "Charlotte_Hornets_(2014).svg",
+    "imageRepo": "enwiki",
+    "pageViews": 63880
+  },
+  {
+    "qid": "Q180950",
+    "title": "Oklahoma City Thunder is founded",
+    "subtitle": "NBA franchise",
+    "year": 1967,
+    "fact": "The Oklahoma City Thunder are an American professional basketball team based in Oklahoma City.",
+    "wikipediaSlug": "Oklahoma_City_Thunder",
+    "image": "Oklahoma_City_Thunder.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 63693
+  },
+  {
+    "qid": "Q159729",
+    "title": "San Antonio Spurs is founded",
+    "subtitle": "NBA franchise",
+    "year": 1967,
+    "fact": "The San Antonio Spurs are an American professional basketball team based in San Antonio.",
+    "wikipediaSlug": "San_Antonio_Spurs",
+    "image": "San_Antonio_Spurs.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 63555
+  },
+  {
     "qid": "Q128109",
     "title": "Chicago Bulls is founded",
     "subtitle": "NBA franchise",
@@ -745,62 +943,7 @@
     "wikipediaSlug": "Chicago_Bulls",
     "image": "Chicago_Bulls_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 67404
-  },
-  {
-    "qid": "Q19458",
-    "title": "Burnley F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1882,
-    "fact": "Burnley Football Club is a professional football club based in Burnley, Lancashire, England.",
-    "wikipediaSlug": "Burnley_F.C.",
-    "image": "Burnley_FC_Logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 67096
-  },
-  {
-    "qid": "Q8687",
-    "title": "Athletic Club is founded",
-    "subtitle": "Football club",
-    "year": 1898,
-    "fact": "Athletic Club, commonly known as Athletic Bilbao, or simply Athletic, is a professional football club based in the city of Bilbao, Spain.",
-    "wikipediaSlug": "Athletic_Bilbao",
-    "image": "Club_Athletic_Bilbao_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 66678
-  },
-  {
-    "qid": "Q6601875",
-    "title": "Fenerbahçe Istanbul is founded",
-    "subtitle": "Football club",
-    "year": 1907,
-    "fact": "Fenerbahçe Spor Kulübü, commonly known simply as Fenerbahçe, or colloquially as Fener is the football branch of Fenerbahçe Sports Club association, based in the Kadıköy district of Istanbul, Turkey.",
-    "wikipediaSlug": "Fenerbah%C3%A7e_S.K._(football)",
-    "image": "Fenerbahçe.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 65856
-  },
-  {
-    "qid": "Q2714",
-    "title": "Watford F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1881,
-    "fact": "Watford Football Club is a professional football club based in Watford, Hertfordshire, England.",
-    "wikipediaSlug": "Watford_F.C.",
-    "image": "Watford.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 63768
-  },
-  {
-    "qid": "Q131364",
-    "title": "New York Knicks is founded",
-    "subtitle": "NBA franchise",
-    "year": 1946,
-    "fact": "The New York Knickerbockers, shortened and more commonly referred to as the New York Knicks, are an American professional basketball team based in the New York City borough of Manhattan.",
-    "wikipediaSlug": "New_York_Knicks",
-    "image": "New_York_Knicks_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 63671
+    "pageViews": 63441
   },
   {
     "qid": "Q32494",
@@ -814,37 +957,26 @@
     "pageViews": 63416
   },
   {
-    "qid": "Q10329",
-    "title": "Sevilla FC is founded",
-    "subtitle": "Football club",
-    "year": 1905,
-    "fact": "Sevilla Fútbol Club is a Spanish professional football club based in Seville, Andalusia, that competes in La Liga, the top flight of Spanish football.",
-    "wikipediaSlug": "Sevilla_FC",
-    "image": "Sevilla_FC_logo.svg",
+    "qid": "Q169898",
+    "title": "Scuderia Ferrari is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1929,
+    "fact": "Ferrari S.p.A, currently competing as Scuderia Ferrari HP, is the racing division of luxury Italian auto manufacturer Ferrari and the racing team that competes in Formula One racing.",
+    "wikipediaSlug": "Scuderia_Ferrari",
+    "image": "Scuderia_Ferrari_HP_logo_24.svg",
     "imageRepo": "enwiki",
-    "pageViews": 62168
+    "pageViews": 62985
   },
   {
-    "qid": "Q324523",
-    "title": "Las Vegas Raiders is founded",
-    "subtitle": "NFL franchise",
-    "year": 1960,
-    "fact": "The Las Vegas Raiders are a professional American football team based in the Las Vegas metropolitan area.",
-    "wikipediaSlug": "Las_Vegas_Raiders",
-    "image": "Las_Vegas_Raiders_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 62106
-  },
-  {
-    "qid": "Q131926583",
-    "title": "Oakland Athletics is founded",
+    "qid": "Q504339",
+    "title": "Athletics is founded",
     "subtitle": "MLB franchise",
-    "year": 1968,
-    "fact": "The Oakland Athletics were an American Major League Baseball (MLB) team based in Oakland, California, from 1968 to 2024.",
-    "wikipediaSlug": "Oakland_Athletics",
-    "image": "Oakland_A's_logo.svg",
+    "year": 1901,
+    "fact": "The Athletics are an American professional baseball team based in West Sacramento, California.",
+    "wikipediaSlug": "Athletics_(baseball)",
+    "image": "Athletics_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 62032
+    "pageViews": 62270
   },
   {
     "qid": "Q320484",
@@ -855,139 +987,95 @@
     "wikipediaSlug": "Tennessee_Titans",
     "image": "Tennessee_Titans_Logo_2026.svg",
     "imageRepo": "enwiki",
-    "pageViews": 61890
+    "pageViews": 61798
   },
   {
-    "qid": "Q124350606",
-    "title": "Racing Bulls is founded",
-    "subtitle": "Formula 1 team",
-    "year": 2024,
-    "fact": "Racing Bulls S.p.A., competing as Visa Cash App Racing Bulls Formula One Team, is an Italian Formula One racing team and constructor that has been competing since the 2024 season.",
-    "wikipediaSlug": "Racing_Bulls",
-    "image": "VCARB_F1_logo.svg",
+    "qid": "Q19444",
+    "title": "Birmingham City F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1875,
+    "fact": "Birmingham City Football Club is a professional football club based in Bordesley, Birmingham, England.",
+    "wikipediaSlug": "Birmingham_City_F.C.",
+    "image": "Birmingham_City_FC_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 61354
+    "pageViews": 61724
   },
   {
-    "qid": "Q190618",
-    "title": "New York Giants is founded",
-    "subtitle": "NFL franchise",
-    "year": 1925,
-    "fact": "The New York Giants are a professional American football team based in the New York metropolitan area.",
-    "wikipediaSlug": "New_York_Giants",
-    "image": "New_York_Giants_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 60606
-  },
-  {
-    "qid": "Q213959",
-    "title": "Boston Red Sox is founded",
+    "qid": "Q692417",
+    "title": "New York Mets is founded",
     "subtitle": "MLB franchise",
-    "year": 1901,
-    "fact": "The Boston Red Sox are an American professional baseball team based in Boston.",
-    "wikipediaSlug": "Boston_Red_Sox",
-    "image": "Boston_Red_Sox_cap_logo.svg",
+    "year": 1962,
+    "fact": "The New York Mets are an American professional baseball team based in the New York City borough of Queens.",
+    "wikipediaSlug": "New_York_Mets",
+    "image": "New_York_Mets_Insignia.svg",
     "imageRepo": "commons",
-    "pageViews": 60561
+    "pageViews": 61042
   },
   {
-    "qid": "Q180305",
-    "title": "AS Monaco FC is founded",
+    "qid": "Q172567",
+    "title": "Beşiktaş J.K. (Football) is founded",
     "subtitle": "Football club",
-    "year": 1924,
-    "fact": "Association Sportive de Monaco Football Club, commonly referred to as AS Monaco, is a professional football club based in Fontvieille, Monaco.",
-    "wikipediaSlug": "AS_Monaco_FC",
-    "image": "LogoASMonacoFC2021.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 60424
-  },
-  {
-    "qid": "Q192751",
-    "title": "Anaheim Ducks is founded",
-    "subtitle": "NHL franchise",
-    "year": 1993,
-    "fact": "The Anaheim Ducks are a professional ice hockey team based in Anaheim, California.",
-    "wikipediaSlug": "Anaheim_Ducks",
-    "image": "Anaheim_Ducks_logo_2024.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 59556
-  },
-  {
-    "qid": "Q2609",
-    "title": "SS Lazio is founded",
-    "subtitle": "Football club",
-    "year": 1900,
-    "fact": "Società Sportiva Lazio is an Italian professional sports club based in Rome, most known for its football activity.",
-    "wikipediaSlug": "SS_Lazio",
-    "image": "Lazio_through_the_ages_2025.jpg",
+    "year": 1903,
+    "fact": "Beşiktaş Jimnastik Kulübü, abbreviated as BJK, is a Turkish professional sports club founded in 1903 that is based in the Beşiktaş district of Istanbul.",
+    "wikipediaSlug": "Be%C5%9Fikta%C5%9F_J.K.",
+    "image": "BesiktasJK-Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 58883
+    "pageViews": 60902
   },
   {
-    "qid": "Q10315",
-    "title": "Real Sociedad is founded",
-    "subtitle": "Football club",
-    "year": 1909,
-    "fact": "Real Sociedad de Fútbol, S.A.D., more commonly referred to as Real Sociedad in English, and Erreala or Reala in Basque, is a Spanish professional sports club in the city of Donostia / San Sebastián, Basque Country, founded on 7 September 1909.",
-    "wikipediaSlug": "Real_Sociedad",
-    "image": "Real_Sociedad_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 58525
-  },
-  {
-    "qid": "Q171335",
-    "title": "Sauber Motorsport is founded",
+    "qid": "Q172030",
+    "title": "McLaren is founded",
     "subtitle": "Formula 1 team",
-    "year": 1970,
-    "fact": "Sauber Motorsport AG was a Swiss motorsport engineering company and race team.",
-    "wikipediaSlug": "Sauber_Motorsport",
-    "image": "Logo_sauber_2023.jpg",
+    "year": 1963,
+    "fact": "McLaren Racing Limited, currently competing in Formula One as McLaren Mastercard F1 Team, is a British motor racing team based at the McLaren Technology Centre in Woking, Surrey, England.",
+    "wikipediaSlug": "McLaren",
+    "image": "McLaren_Mastercard_F1.jpg",
     "imageRepo": "commons",
-    "pageViews": 57511
+    "pageViews": 60652
   },
   {
-    "qid": "Q11938",
-    "title": "PSV Eindhoven is founded",
-    "subtitle": "Football club",
-    "year": 1913,
-    "fact": "Philips Sport Vereniging, abbreviated as PSV and internationally known as PSV Eindhoven, is a Dutch sports club from Eindhoven, Netherlands.",
-    "wikipediaSlug": "PSV_Eindhoven",
-    "image": "PSV_Eindhoven.svg",
+    "qid": "Q138089",
+    "title": "Philadelphia 76ers is founded",
+    "subtitle": "NBA franchise",
+    "year": 1946,
+    "fact": "The Philadelphia 76ers, known colloquially as the Sixers, are an American professional basketball team based in the Philadelphia metropolitan area.",
+    "wikipediaSlug": "Philadelphia_76ers",
+    "image": "Philadelphia_76ers_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 56614
+    "pageViews": 60416
   },
   {
-    "qid": "Q204862",
-    "title": "Dallas Cowboys is founded",
+    "qid": "Q276539",
+    "title": "Baltimore Ravens is founded",
+    "subtitle": "NFL franchise",
+    "year": 1996,
+    "fact": "The Baltimore Ravens are a professional American football team based in Baltimore.",
+    "wikipediaSlug": "Baltimore_Ravens",
+    "image": "Baltimore_Ravens_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 58987
+  },
+  {
+    "qid": "Q223522",
+    "title": "Kansas City Chiefs is founded",
     "subtitle": "NFL franchise",
     "year": 1960,
-    "fact": "The Dallas Cowboys are a professional American football team based in the Dallas–Fort Worth metroplex.",
-    "wikipediaSlug": "Dallas_Cowboys",
-    "image": "Dallas_Cowboys.svg",
+    "fact": "The Kansas City Chiefs are a professional American football team based in Kansas City, Missouri.",
+    "wikipediaSlug": "Kansas_City_Chiefs",
+    "image": "Kansas_City_Chiefs_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 56393
+    "pageViews": 58879
   },
   {
-    "qid": "Q10333",
-    "title": "Valencia CF is founded",
-    "subtitle": "Football club",
-    "year": 1919,
-    "fact": "Valencia Club de Fútbol, S.",
-    "wikipediaSlug": "Valencia_CF",
-    "image": "Valenciacf.svg",
+    "qid": "Q976396",
+    "title": "Los Angeles Clippers is founded",
+    "subtitle": "NBA franchise",
+    "year": 1970,
+    "fact": "The Los Angeles Clippers are an American professional basketball team based in the Greater Los Angeles area.",
+    "wikipediaSlug": "Los_Angeles_Clippers",
+    "image": "Los_Angeles_Clippers_(2024).svg",
     "imageRepo": "enwiki",
-    "pageViews": 56351
-  },
-  {
-    "qid": "Q308966",
-    "title": "San Francisco Giants is founded",
-    "subtitle": "MLB franchise",
-    "year": 1883,
-    "fact": "The San Francisco Giants are an American professional baseball team based in San Francisco.",
-    "wikipediaSlug": "San_Francisco_Giants",
-    "image": "San_Francisco_Giants_Cap_Insignia.svg",
-    "imageRepo": "commons",
-    "pageViews": 56232
+    "pageViews": 57559
   },
   {
     "qid": "Q15799",
@@ -998,51 +1086,73 @@
     "wikipediaSlug": "Club_Atl%C3%A9tico_River_Plate",
     "image": "Club_Atlético_River_Plate_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 56137
+    "pageViews": 57135
   },
   {
-    "qid": "Q219714",
-    "title": "Philadelphia Eagles is founded",
+    "qid": "Q246782",
+    "title": "Chicago Cubs is founded",
+    "subtitle": "MLB franchise",
+    "year": 1870,
+    "fact": "The Chicago Cubs are an American professional baseball team based in Chicago.",
+    "wikipediaSlug": "Chicago_Cubs",
+    "image": "Chicago_Cubs_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 57026
+  },
+  {
+    "qid": "Q223243",
+    "title": "Miami Dolphins is founded",
     "subtitle": "NFL franchise",
-    "year": 1933,
-    "fact": "The Philadelphia Eagles are a professional American football team based in Philadelphia.",
-    "wikipediaSlug": "Philadelphia_Eagles",
-    "image": "Philadelphia_Eagles_logo.svg",
+    "year": 1966,
+    "fact": "The Miami Dolphins are a professional American football team based in the Miami metropolitan area.",
+    "wikipediaSlug": "Miami_Dolphins",
+    "image": "Miami_Dolphins_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 54956
+    "pageViews": 56831
   },
   {
-    "qid": "Q337758",
-    "title": "San Francisco 49ers is founded",
-    "subtitle": "NFL franchise",
-    "year": 1946,
-    "fact": "The San Francisco 49ers are a professional American football team based in the San Francisco Bay Area.",
-    "wikipediaSlug": "San_Francisco_49ers",
-    "image": "San_Francisco_49ers_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 53917
+    "qid": "Q650829",
+    "title": "Toronto Blue Jays is founded",
+    "subtitle": "MLB franchise",
+    "year": 1977,
+    "fact": "The Toronto Blue Jays are a Canadian professional baseball team based in Toronto.",
+    "wikipediaSlug": "Toronto_Blue_Jays",
+    "image": "Toronto_Blue_Jay_Primary_Logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 56316
   },
   {
-    "qid": "Q169661",
-    "title": "Detroit Pistons is founded",
-    "subtitle": "NBA franchise",
-    "year": 1937,
-    "fact": "The Detroit Pistons are an American professional basketball team based in Detroit.",
-    "wikipediaSlug": "Detroit_Pistons",
-    "image": "Logo_of_the_Detroit_Pistons.svg",
-    "imageRepo": "commons",
-    "pageViews": 53851
-  },
-  {
-    "qid": "Q134241",
-    "title": "Feyenoord Rotterdam is founded",
+    "qid": "Q18744",
+    "title": "West Bromwich Albion F.C. is founded",
     "subtitle": "Football club",
-    "year": 1908,
-    "fact": "Feyenoord Rotterdam is a Dutch professional football club based in Rotterdam, which plays in the Eredivisie, the top tier in Dutch football.",
-    "wikipediaSlug": "Feyenoord",
-    "image": "Feyenoord_logo_since_2024.svg",
+    "year": 1878,
+    "fact": "West Bromwich Albion Football Club, commonly known as West Brom, The Baggies or The Albion, is a professional association football club based in West Bromwich, West Midlands, England.",
+    "wikipediaSlug": "West_Bromwich_Albion_F.C.",
+    "image": "West_Bromwich_Albion.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 54977
+  },
+  {
+    "qid": "Q8780",
+    "title": "RCD Espanyol de Barcelona is founded",
+    "subtitle": "Football club",
+    "year": 1900,
+    "fact": "Reial Club Deportiu Espanyol de Barcelona, S.A.D., commonly known as RCD Espanyol, is a Spanish professional sports club based in Barcelona, Catalonia.",
+    "wikipediaSlug": "RCD_Espanyol",
+    "image": "RCD_Espanyol_crest.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 53722
+  },
+  {
+    "qid": "Q4512",
+    "title": "VfB Stuttgart is founded",
+    "subtitle": "Football club",
+    "year": 1893,
+    "fact": "Verein für Bewegungsspiele Stuttgart 1893 e.",
+    "wikipediaSlug": "VfB_Stuttgart",
+    "image": "VfB_Stuttgart_1893_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 53544
+    "pageViews": 53435
   },
   {
     "qid": "Q461595",
@@ -1056,92 +1166,81 @@
     "pageViews": 53371
   },
   {
-    "qid": "Q131206",
-    "title": "Buffalo Sabres is founded",
-    "subtitle": "NHL franchise",
-    "year": 1970,
-    "fact": "The Buffalo Sabres are a professional ice hockey team based in Buffalo, New York.",
-    "wikipediaSlug": "Buffalo_Sabres",
-    "image": "Buffalo_Sabres_Logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 53233
+    "qid": "Q335169",
+    "title": "Chicago White Sox is founded",
+    "subtitle": "MLB franchise",
+    "year": 1894,
+    "fact": "The Chicago White Sox are an American professional baseball team based in Chicago.",
+    "wikipediaSlug": "Chicago_White_Sox",
+    "image": "Chicago_White_Sox.svg",
+    "imageRepo": "commons",
+    "pageViews": 53290
   },
   {
-    "qid": "Q12297",
-    "title": "Villarreal CF is founded",
-    "subtitle": "Football club",
-    "year": 1923,
-    "fact": "Villarreal Club de Fútbol, S.A.D., usually abbreviated to Villarreal CF, is a Spanish professional football club based in Villarreal, in the Castellón province of eastern Spain, that plays in La Liga, the top flight of Spanish football.",
-    "wikipediaSlug": "Villarreal_CF",
-    "image": "Villarreal_CF_logo-en.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 53069
-  },
-  {
-    "qid": "Q169165",
-    "title": "Washington Wizards is founded",
-    "subtitle": "NBA franchise",
+    "qid": "Q221150",
+    "title": "Minnesota Vikings is founded",
+    "subtitle": "NFL franchise",
     "year": 1961,
-    "fact": "The Washington Wizards are an American professional basketball team based in Washington, D.C.",
-    "wikipediaSlug": "Washington_Wizards",
-    "image": "Washington_Wizards_logo.svg",
+    "fact": "The Minnesota Vikings are a professional American football team based in Minneapolis.",
+    "wikipediaSlug": "Minnesota_Vikings",
+    "image": "Minnesota_Vikings_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 53068
+    "pageViews": 53151
   },
   {
-    "qid": "Q976396",
-    "title": "Los Angeles Clippers is founded",
-    "subtitle": "NBA franchise",
-    "year": 1970,
-    "fact": "The Los Angeles Clippers are an American professional basketball team based in the Greater Los Angeles area.",
-    "wikipediaSlug": "Los_Angeles_Clippers",
-    "image": "Los_Angeles_Clippers_(2024).svg",
-    "imageRepo": "enwiki",
-    "pageViews": 52575
-  },
-  {
-    "qid": "Q18744",
-    "title": "West Bromwich Albion F.C. is founded",
+    "qid": "Q38245",
+    "title": "Eintracht Frankfurt is founded",
     "subtitle": "Football club",
-    "year": 1878,
-    "fact": "West Bromwich Albion Football Club, commonly known as West Brom, The Baggies or The Albion, is a professional association football club based in West Bromwich, West Midlands, England.",
-    "wikipediaSlug": "West_Bromwich_Albion_F.C.",
-    "image": "West_Bromwich_Albion.svg",
+    "year": 1899,
+    "fact": "Eintracht Frankfurt e.V. is a German professional sports club based in Frankfurt, Hesse.",
+    "wikipediaSlug": "Eintracht_Frankfurt",
+    "image": "Eintracht_Frankfurt_crest.svg",
     "imageRepo": "enwiki",
-    "pageViews": 52179
+    "pageViews": 53148
   },
   {
-    "qid": "Q205033",
-    "title": "Chicago Bears is founded",
-    "subtitle": "NFL franchise",
-    "year": 1919,
-    "fact": "The Chicago Bears are a professional American football team based in Chicago.",
-    "wikipediaSlug": "Chicago_Bears",
-    "image": "Chicago_Bears_logo_primary.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 52102
-  },
-  {
-    "qid": "Q221626",
-    "title": "Buffalo Bills is founded",
-    "subtitle": "NFL franchise",
-    "year": 1960,
-    "fact": "The Buffalo Bills are a professional American football team based in the Buffalo–Niagara Falls metropolitan area.",
-    "wikipediaSlug": "Buffalo_Bills",
-    "image": "Buffalo_Bills_logo_1974-present.svg",
+    "qid": "Q169661",
+    "title": "Detroit Pistons is founded",
+    "subtitle": "NBA franchise",
+    "year": 1937,
+    "fact": "The Detroit Pistons are an American professional basketball team based in Detroit.",
+    "wikipediaSlug": "Detroit_Pistons",
+    "image": "Logo_of_the_Detroit_Pistons.svg",
     "imageRepo": "commons",
-    "pageViews": 51714
+    "pageViews": 52882
   },
   {
-    "qid": "Q219602",
-    "title": "New York Jets is founded",
-    "subtitle": "NFL franchise",
-    "year": 1960,
-    "fact": "The New York Jets are a professional American football team based in the New York metropolitan area.",
-    "wikipediaSlug": "New_York_Jets",
-    "image": "New_York_Jets_2024.svg",
+    "qid": "Q131926583",
+    "title": "Oakland Athletics is founded",
+    "subtitle": "MLB franchise",
+    "year": 1968,
+    "fact": "The Oakland Athletics were an American Major League Baseball (MLB) team based in Oakland, California, from 1968 to 2024.",
+    "wikipediaSlug": "Oakland_Athletics",
+    "image": "Oakland_A's_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 51549
+    "pageViews": 52488
+  },
+  {
+    "qid": "Q101959",
+    "title": "Borussia Mönchengladbach is founded",
+    "subtitle": "Football club",
+    "year": 1900,
+    "fact": "Borussia Verein für Leibesübungen 1900 e.V.",
+    "wikipediaSlug": "Borussia_M%C3%B6nchengladbach",
+    "image": "Borussia_Mönchengladbach_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 52223
+  },
+  {
+    "qid": "Q51974",
+    "title": "Hamburger SV is founded",
+    "subtitle": "Football club",
+    "year": 1887,
+    "fact": "Hamburger Sport-Verein e.V., commonly known as Hamburger SV or Hamburg, or HSV, is a German sports club based in Hamburg, with its largest branch being its football department.",
+    "wikipediaSlug": "Hamburger_SV",
+    "image": "Hamburger_SV_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 52176
   },
   {
     "qid": "Q132893",
@@ -1155,26 +1254,15 @@
     "pageViews": 51269
   },
   {
-    "qid": "Q51974",
-    "title": "Hamburger SV is founded",
-    "subtitle": "Football club",
-    "year": 1887,
-    "fact": "Hamburger Sport-Verein e.V., commonly known as Hamburger SV or Hamburg, or HSV, is a German sports club based in Hamburg, with its largest branch being its football department.",
-    "wikipediaSlug": "Hamburger_SV",
-    "image": "Hamburger_SV_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 51224
-  },
-  {
-    "qid": "Q24725640",
-    "title": "Vegas Golden Knights is founded",
-    "subtitle": "NHL franchise",
-    "year": 2017,
-    "fact": "The Vegas Golden Knights are a professional ice hockey team based in the Las Vegas metropolitan area.",
-    "wikipediaSlug": "Vegas_Golden_Knights",
-    "image": "Vegas_Golden_Knights_logo.svg",
+    "qid": "Q169165",
+    "title": "Washington Wizards is founded",
+    "subtitle": "NBA franchise",
+    "year": 1961,
+    "fact": "The Washington Wizards are an American professional basketball team based in Washington, D.C.",
+    "wikipediaSlug": "Washington_Wizards",
+    "image": "Washington_Wizards_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 50749
+    "pageViews": 50757
   },
   {
     "qid": "Q203384",
@@ -1188,37 +1276,26 @@
     "pageViews": 50721
   },
   {
-    "qid": "Q223522",
-    "title": "Kansas City Chiefs is founded",
+    "qid": "Q80964",
+    "title": "Sociedade Esportiva Palmeiras is founded",
+    "subtitle": "Football club",
+    "year": 1914,
+    "fact": "The Sociedade Esportiva Palmeiras, commonly known as Palmeiras, is a Brazilian professional football club based in the city of São Paulo, in the district of Perdizes.",
+    "wikipediaSlug": "SE_Palmeiras",
+    "image": "SE_Palmeiras_2025_crest.png",
+    "imageRepo": "commons",
+    "pageViews": 50212
+  },
+  {
+    "qid": "Q223507",
+    "title": "Denver Broncos is founded",
     "subtitle": "NFL franchise",
     "year": 1960,
-    "fact": "The Kansas City Chiefs are a professional American football team based in Kansas City, Missouri.",
-    "wikipediaSlug": "Kansas_City_Chiefs",
-    "image": "Kansas_City_Chiefs_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 50710
-  },
-  {
-    "qid": "Q206381",
-    "title": "San Jose Sharks is founded",
-    "subtitle": "NHL franchise",
-    "year": 1991,
-    "fact": "The San Jose Sharks are a professional ice hockey team based in San Jose, California.",
-    "wikipediaSlug": "San_Jose_Sharks",
-    "image": "SanJoseSharksLogo.svg",
+    "fact": "The Denver Broncos are a professional American football team based in Denver.",
+    "wikipediaSlug": "Denver_Broncos",
+    "image": "Denver_Broncos_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 50705
-  },
-  {
-    "qid": "Q213837",
-    "title": "Green Bay Packers is founded",
-    "subtitle": "NFL franchise",
-    "year": 1919,
-    "fact": "The Green Bay Packers are a professional American football team based in Green Bay, Wisconsin.",
-    "wikipediaSlug": "Green_Bay_Packers",
-    "image": "Green_Bay_Packers_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 50415
+    "pageViews": 49940
   },
   {
     "qid": "Q169138",
@@ -1232,15 +1309,15 @@
     "pageViews": 49928
   },
   {
-    "qid": "Q80964",
-    "title": "Sociedade Esportiva Palmeiras is founded",
+    "qid": "Q2714",
+    "title": "Watford F.C. is founded",
     "subtitle": "Football club",
-    "year": 1914,
-    "fact": "The Sociedade Esportiva Palmeiras, commonly known as Palmeiras, is a Brazilian professional football club based in the city of São Paulo, in the district of Perdizes.",
-    "wikipediaSlug": "SE_Palmeiras",
-    "image": "SE_Palmeiras_2025_crest.png",
-    "imageRepo": "commons",
-    "pageViews": 49681
+    "year": 1881,
+    "fact": "Watford Football Club is a professional football club based in Watford, Hertfordshire, England.",
+    "wikipediaSlug": "Watford_F.C.",
+    "image": "Watford.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 49546
   },
   {
     "qid": "Q743309",
@@ -1251,139 +1328,51 @@
     "wikipediaSlug": "Los_Angeles_Angels",
     "image": "Los_Angeles_Angels_of_Anaheim.svg",
     "imageRepo": "commons",
-    "pageViews": 49352
+    "pageViews": 49294
   },
   {
-    "qid": "Q246782",
-    "title": "Chicago Cubs is founded",
+    "qid": "Q642553",
+    "title": "Cleveland Guardians is founded",
     "subtitle": "MLB franchise",
-    "year": 1870,
-    "fact": "The Chicago Cubs are an American professional baseball team based in Chicago.",
-    "wikipediaSlug": "Chicago_Cubs",
-    "image": "Chicago_Cubs_logo.svg",
+    "year": 1894,
+    "fact": "The Cleveland Guardians are an American professional baseball team based in Cleveland.",
+    "wikipediaSlug": "Cleveland_Guardians",
+    "image": "Cleveland_Guardians_cap_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 49172
+    "pageViews": 49108
   },
   {
-    "qid": "Q191477",
-    "title": "Pittsburgh Steelers is founded",
+    "qid": "Q271880",
+    "title": "Detroit Lions is founded",
     "subtitle": "NFL franchise",
-    "year": 1933,
-    "fact": "The Pittsburgh Steelers are a professional American football team based in Pittsburgh.",
-    "wikipediaSlug": "Pittsburgh_Steelers",
-    "image": "Pittsburgh_Steelers_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 49150
-  },
-  {
-    "qid": "Q172567",
-    "title": "Beşiktaş J.K. (Football) is founded",
-    "subtitle": "Football club",
-    "year": 1903,
-    "fact": "Beşiktaş Jimnastik Kulübü, abbreviated as BJK, is a Turkish professional sports club founded in 1903 that is based in the Beşiktaş district of Istanbul.",
-    "wikipediaSlug": "Be%C5%9Fikta%C5%9F_J.K.",
-    "image": "BesiktasJK-Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 48959
-  },
-  {
-    "qid": "Q212654",
-    "title": "Washington Commanders is founded",
-    "subtitle": "NFL franchise",
-    "year": 1932,
-    "fact": "The Washington Commanders are a professional American football team based in the Washington metropolitan area.",
-    "wikipediaSlug": "Washington_Commanders",
-    "image": "Washington_Commanders_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 48936
-  },
-  {
-    "qid": "Q206312",
-    "title": "Arizona Coyotes is founded",
-    "subtitle": "NHL franchise",
-    "year": 1972,
-    "fact": "The Arizona Coyotes are an inactive professional ice hockey team based in the Phoenix metropolitan area.",
-    "wikipediaSlug": "Arizona_Coyotes",
-    "image": "Arizona_Coyotes_logo_(2021).svg",
+    "year": 1929,
+    "fact": "The Detroit Lions are a professional American football team based in Detroit.",
+    "wikipediaSlug": "Detroit_Lions",
+    "image": "Detroit_Lions_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 48759
+    "pageViews": 48487
   },
   {
-    "qid": "Q194116",
-    "title": "Detroit Red Wings is founded",
-    "subtitle": "NHL franchise",
-    "year": 1926,
-    "fact": "The Detroit Red Wings are a professional ice hockey team based in Detroit.",
-    "wikipediaSlug": "Detroit_Red_Wings",
-    "image": "Detroit_Red_Wings_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 48602
-  },
-  {
-    "qid": "Q337377",
-    "title": "Los Angeles Rams is founded",
-    "subtitle": "NFL franchise",
-    "year": 1936,
-    "fact": "The Los Angeles Rams are a professional American football team based in the Greater Los Angeles area.",
-    "wikipediaSlug": "Los_Angeles_Rams",
-    "image": "LA_Rams_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 48447
-  },
-  {
-    "qid": "Q38568",
-    "title": "São Paulo FC is founded",
-    "subtitle": "Football club",
-    "year": 1930,
-    "fact": "São Paulo Futebol Clube is a Brazilian professional football club based in the Morumbi district of São Paulo.",
-    "wikipediaSlug": "S%C3%A3o_Paulo_FC",
-    "image": "Logo_of_São_Paulo_Futebol_Clube_(without_the_stars).svg",
-    "imageRepo": "commons",
-    "pageViews": 48323
-  },
-  {
-    "qid": "Q101959",
-    "title": "Borussia Mönchengladbach is founded",
-    "subtitle": "Football club",
-    "year": 1900,
-    "fact": "Borussia Verein für Leibesübungen 1900 e.V.",
-    "wikipediaSlug": "Borussia_M%C3%B6nchengladbach",
-    "image": "Borussia_Mönchengladbach_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 47989
-  },
-  {
-    "qid": "Q223243",
-    "title": "Miami Dolphins is founded",
-    "subtitle": "NFL franchise",
-    "year": 1966,
-    "fact": "The Miami Dolphins are a professional American football team based in the Miami metropolitan area.",
-    "wikipediaSlug": "Miami_Dolphins",
-    "image": "Miami_Dolphins_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 47927
-  },
-  {
-    "qid": "Q166105",
-    "title": "Sacramento Kings is founded",
-    "subtitle": "NBA franchise",
-    "year": 1945,
-    "fact": "The Sacramento Kings are an American professional basketball team based in Sacramento, California.",
-    "wikipediaSlug": "Sacramento_Kings",
-    "image": "SacramentoKings.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 47639
-  },
-  {
-    "qid": "Q466586",
-    "title": "Seattle Mariners is founded",
+    "qid": "Q650840",
+    "title": "Philadelphia Phillies is founded",
     "subtitle": "MLB franchise",
-    "year": 1977,
-    "fact": "The Seattle Mariners are an American professional baseball team based in Seattle.",
-    "wikipediaSlug": "Seattle_Mariners",
-    "image": "Seattle_Mariners_logo_(low_res).svg",
+    "year": 1883,
+    "fact": "The Philadelphia Phillies are an American professional baseball team based in Philadelphia.",
+    "wikipediaSlug": "Philadelphia_Phillies",
+    "image": "Philadelphia_Phillies_Insignia.svg",
+    "imageRepo": "commons",
+    "pageViews": 48203
+  },
+  {
+    "qid": "Q18736",
+    "title": "Stoke City F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1863,
+    "fact": "Stoke City Football Club is a professional football club based in Stoke-on-Trent, Staffordshire, England.",
+    "wikipediaSlug": "Stoke_City_F.C.",
+    "image": "Stoke_City_FC_crest_2001.svg",
     "imageRepo": "enwiki",
-    "pageViews": 47464
+    "pageViews": 47553
   },
   {
     "qid": "Q101859",
@@ -1397,50 +1386,6 @@
     "pageViews": 47454
   },
   {
-    "qid": "Q38245",
-    "title": "Eintracht Frankfurt is founded",
-    "subtitle": "Football club",
-    "year": 1899,
-    "fact": "Eintracht Frankfurt e.V. is a German professional sports club based in Frankfurt, Hesse.",
-    "wikipediaSlug": "Eintracht_Frankfurt",
-    "image": "Eintracht_Frankfurt_crest.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 47142
-  },
-  {
-    "qid": "Q206297",
-    "title": "Colorado Avalanche is founded",
-    "subtitle": "NHL franchise",
-    "year": 1972,
-    "fact": "The Colorado Avalanche are a professional ice hockey team based in Denver.",
-    "wikipediaSlug": "Colorado_Avalanche",
-    "image": "Colorado_Avalanche_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 47100
-  },
-  {
-    "qid": "Q276539",
-    "title": "Baltimore Ravens is founded",
-    "subtitle": "NFL franchise",
-    "year": 1996,
-    "fact": "The Baltimore Ravens are a professional American football team based in Baltimore.",
-    "wikipediaSlug": "Baltimore_Ravens",
-    "image": "Baltimore_Ravens_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 46837
-  },
-  {
-    "qid": "Q4512",
-    "title": "VfB Stuttgart is founded",
-    "subtitle": "Football club",
-    "year": 1893,
-    "fact": "Verein für Bewegungsspiele Stuttgart 1893 e.",
-    "wikipediaSlug": "VfB_Stuttgart",
-    "image": "VfB_Stuttgart_1893_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 46723
-  },
-  {
     "qid": "Q35933",
     "title": "S.C. Corinthians Paulista is founded",
     "subtitle": "Football club",
@@ -1449,18 +1394,29 @@
     "wikipediaSlug": "SC_Corinthians_Paulista",
     "image": "Sport_Club_Corinthians_Paulista_crest.svg",
     "imageRepo": "enwiki",
-    "pageViews": 46102
+    "pageViews": 47433
   },
   {
-    "qid": "Q59422166",
-    "title": "Seattle Kraken is founded",
+    "qid": "Q192751",
+    "title": "Anaheim Ducks is founded",
     "subtitle": "NHL franchise",
-    "year": 2021,
-    "fact": "The Seattle Kraken are a professional ice hockey team based in Seattle.",
-    "wikipediaSlug": "Seattle_Kraken",
-    "image": "Seattle_Kraken_official_logo.svg",
+    "year": 1993,
+    "fact": "The Anaheim Ducks are a professional ice hockey team based in Anaheim, California.",
+    "wikipediaSlug": "Anaheim_Ducks",
+    "image": "Anaheim_Ducks_logo_2024.svg",
     "imageRepo": "enwiki",
-    "pageViews": 45800
+    "pageViews": 47379
+  },
+  {
+    "qid": "Q272220",
+    "title": "Los Angeles Chargers is founded",
+    "subtitle": "NFL franchise",
+    "year": 1960,
+    "fact": "The Los Angeles Chargers are a professional American football team based in the Greater Los Angeles area.",
+    "wikipediaSlug": "Los_Angeles_Chargers",
+    "image": "Los_Angeles_Chargers_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 47352
   },
   {
     "qid": "Q572134",
@@ -1471,7 +1427,51 @@
     "wikipediaSlug": "Brooklyn_Nets",
     "image": "Brooklyn_Nets_primary_icon_logo_2024.svg",
     "imageRepo": "enwiki",
-    "pageViews": 45796
+    "pageViews": 47144
+  },
+  {
+    "qid": "Q38568",
+    "title": "São Paulo FC is founded",
+    "subtitle": "Football club",
+    "year": 1930,
+    "fact": "São Paulo Futebol Clube is a Brazilian professional football club based in the Morumbi district of São Paulo.",
+    "wikipediaSlug": "S%C3%A3o_Paulo_FC",
+    "image": "Logo_of_São_Paulo_Futebol_Clube_(without_the_stars).svg",
+    "imageRepo": "commons",
+    "pageViews": 47139
+  },
+  {
+    "qid": "Q18659",
+    "title": "Swansea City A.F.C. is founded",
+    "subtitle": "Football club",
+    "year": 1912,
+    "fact": "Swansea City Association Football Club is a Welsh professional football club based in Swansea, Wales.",
+    "wikipediaSlug": "Swansea_City_A.F.C.",
+    "image": "Swansea_City_AFC_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 46853
+  },
+  {
+    "qid": "Q166105",
+    "title": "Sacramento Kings is founded",
+    "subtitle": "NBA franchise",
+    "year": 1945,
+    "fact": "The Sacramento Kings are an American professional basketball team based in Sacramento, California.",
+    "wikipediaSlug": "Sacramento_Kings",
+    "image": "SacramentoKings.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 46657
+  },
+  {
+    "qid": "Q167253",
+    "title": "Portland Trail Blazers is founded",
+    "subtitle": "NBA franchise",
+    "year": 1970,
+    "fact": "The Portland Trail Blazers are an American professional basketball team based in Portland, Oregon.",
+    "wikipediaSlug": "Portland_Trail_Blazers",
+    "image": "Portland_Trail_Blazers_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 46119
   },
   {
     "qid": "Q205973",
@@ -1485,15 +1485,70 @@
     "pageViews": 45620
   },
   {
-    "qid": "Q224164",
-    "title": "Arizona Cardinals is founded",
+    "qid": "Q308966",
+    "title": "San Francisco Giants is founded",
+    "subtitle": "MLB franchise",
+    "year": 1883,
+    "fact": "The San Francisco Giants are an American professional baseball team based in San Francisco.",
+    "wikipediaSlug": "San_Francisco_Giants",
+    "image": "San_Francisco_Giants_Cap_Insignia.svg",
+    "imageRepo": "commons",
+    "pageViews": 45297
+  },
+  {
+    "qid": "Q272059",
+    "title": "Atlanta Falcons is founded",
     "subtitle": "NFL franchise",
-    "year": 1920,
-    "fact": "The Arizona Cardinals are a professional American football team based in the Phoenix metropolitan area.",
-    "wikipediaSlug": "Arizona_Cardinals",
-    "image": "Arizona_Cardinals_logo.svg",
+    "year": 1966,
+    "fact": "The Atlanta Falcons are a professional American football team based in Atlanta.",
+    "wikipediaSlug": "Atlanta_Falcons",
+    "image": "Atlanta_Falcons_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 44345
+    "pageViews": 44999
+  },
+  {
+    "qid": "Q330120",
+    "title": "Carolina Panthers is founded",
+    "subtitle": "NFL franchise",
+    "year": 1993,
+    "fact": "The Carolina Panthers are a professional American football team based in Charlotte, North Carolina.",
+    "wikipediaSlug": "Carolina_Panthers",
+    "image": "Carolina_Panthers_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 44978
+  },
+  {
+    "qid": "Q169637",
+    "title": "Milwaukee Bucks is founded",
+    "subtitle": "NBA franchise",
+    "year": 1968,
+    "fact": "The Milwaukee Bucks are an American professional basketball team based in Milwaukee.",
+    "wikipediaSlug": "Milwaukee_Bucks",
+    "image": "Milwaukee_Bucks_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 44701
+  },
+  {
+    "qid": "Q848103",
+    "title": "Milwaukee Brewers is founded",
+    "subtitle": "MLB franchise",
+    "year": 1969,
+    "fact": "The Milwaukee Brewers are an American professional baseball team based in Milwaukee.",
+    "wikipediaSlug": "Milwaukee_Brewers",
+    "image": "Milwaukee_Brewers_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 44669
+  },
+  {
+    "qid": "Q194116",
+    "title": "Detroit Red Wings is founded",
+    "subtitle": "NHL franchise",
+    "year": 1926,
+    "fact": "The Detroit Red Wings are a professional ice hockey team based in Detroit.",
+    "wikipediaSlug": "Detroit_Red_Wings",
+    "image": "Detroit_Red_Wings_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 44583
   },
   {
     "qid": "Q162990",
@@ -1507,37 +1562,59 @@
     "pageViews": 44325
   },
   {
-    "qid": "Q18659",
-    "title": "Swansea City A.F.C. is founded",
-    "subtitle": "Football club",
-    "year": 1912,
-    "fact": "Swansea City Association Football Club is a Welsh professional football club based in Swansea, Wales.",
-    "wikipediaSlug": "Swansea_City_A.F.C.",
-    "image": "Swansea_City_AFC_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 44161
-  },
-  {
-    "qid": "Q642553",
-    "title": "Cleveland Guardians is founded",
-    "subtitle": "MLB franchise",
-    "year": 1894,
-    "fact": "The Cleveland Guardians are an American professional baseball team based in Cleveland.",
-    "wikipediaSlug": "Cleveland_Guardians",
-    "image": "Cleveland_Guardians_cap_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 43627
-  },
-  {
-    "qid": "Q193643",
-    "title": "Pittsburgh Penguins is founded",
-    "subtitle": "NHL franchise",
+    "qid": "Q172435",
+    "title": "New Orleans Saints is founded",
+    "subtitle": "NFL franchise",
     "year": 1967,
-    "fact": "The Pittsburgh Penguins are a professional ice hockey team based in Pittsburgh.",
-    "wikipediaSlug": "Pittsburgh_Penguins",
-    "image": "Pittsburgh_Penguins_logo_(2016).svg",
+    "fact": "The New Orleans Saints are a professional American football team based in New Orleans, Louisiana.",
+    "wikipediaSlug": "New_Orleans_Saints",
+    "image": "New_Orleans_Saints_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 44211
+  },
+  {
+    "qid": "Q132880",
+    "title": "Toronto Raptors is founded",
+    "subtitle": "NBA franchise",
+    "year": 1995,
+    "fact": "The Toronto Raptors are a Canadian professional basketball team based in Toronto.",
+    "wikipediaSlug": "Toronto_Raptors",
+    "image": "Toronto_Raptors_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 43577
+    "pageViews": 43876
+  },
+  {
+    "qid": "Q24725640",
+    "title": "Vegas Golden Knights is founded",
+    "subtitle": "NHL franchise",
+    "year": 2017,
+    "fact": "The Vegas Golden Knights are a professional ice hockey team based in the Las Vegas metropolitan area.",
+    "wikipediaSlug": "Vegas_Golden_Knights",
+    "image": "Vegas_Golden_Knights_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 43852
+  },
+  {
+    "qid": "Q466586",
+    "title": "Seattle Mariners is founded",
+    "subtitle": "MLB franchise",
+    "year": 1977,
+    "fact": "The Seattle Mariners are an American professional baseball team based in Seattle.",
+    "wikipediaSlug": "Seattle_Mariners",
+    "image": "Seattle_Mariners_logo_(low_res).svg",
+    "imageRepo": "enwiki",
+    "pageViews": 43746
+  },
+  {
+    "qid": "Q206381",
+    "title": "San Jose Sharks is founded",
+    "subtitle": "NHL franchise",
+    "year": 1991,
+    "fact": "The San Jose Sharks are a professional ice hockey team based in San Jose, California.",
+    "wikipediaSlug": "San_Jose_Sharks",
+    "image": "SanJoseSharksLogo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 43402
   },
   {
     "qid": "Q162954",
@@ -1548,84 +1625,18 @@
     "wikipediaSlug": "Denver_Nuggets",
     "image": "Denver_Nuggets.svg",
     "imageRepo": "enwiki",
-    "pageViews": 43208
+    "pageViews": 42255
   },
   {
-    "qid": "Q161345",
-    "title": "Houston Rockets is founded",
-    "subtitle": "NBA franchise",
-    "year": 1967,
-    "fact": "The Houston Rockets are an American professional basketball team based in Houston.",
-    "wikipediaSlug": "Houston_Rockets",
-    "image": "Houston_Rockets.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 42946
-  },
-  {
-    "qid": "Q8780",
-    "title": "RCD Espanyol de Barcelona is founded",
-    "subtitle": "Football club",
-    "year": 1900,
-    "fact": "Reial Club Deportiu Espanyol de Barcelona, S.A.D., commonly known as RCD Espanyol, is a Spanish professional sports club based in Barcelona, Catalonia.",
-    "wikipediaSlug": "RCD_Espanyol",
-    "image": "RCD_Espanyol_crest.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 42484
-  },
-  {
-    "qid": "Q159893",
-    "title": "Atlanta Hawks is founded",
-    "subtitle": "NBA franchise",
-    "year": 1946,
-    "fact": "The Atlanta Hawks are an American professional basketball team based in Atlanta.",
-    "wikipediaSlug": "Atlanta_Hawks",
-    "image": "Atlanta_Hawks_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 42397
-  },
-  {
-    "qid": "Q138089",
-    "title": "Philadelphia 76ers is founded",
-    "subtitle": "NBA franchise",
-    "year": 1946,
-    "fact": "The Philadelphia 76ers, known colloquially as the Sixers, are an American professional basketball team based in the Philadelphia metropolitan area.",
-    "wikipediaSlug": "Philadelphia_76ers",
-    "image": "Philadelphia_76ers_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 42247
-  },
-  {
-    "qid": "Q335169",
-    "title": "Chicago White Sox is founded",
-    "subtitle": "MLB franchise",
-    "year": 1894,
-    "fact": "The Chicago White Sox are an American professional baseball team based in Chicago.",
-    "wikipediaSlug": "Chicago_White_Sox",
-    "image": "Chicago_White_Sox.svg",
-    "imageRepo": "commons",
-    "pageViews": 42243
-  },
-  {
-    "qid": "Q209636",
-    "title": "Chicago Blackhawks is founded",
+    "qid": "Q206312",
+    "title": "Arizona Coyotes is founded",
     "subtitle": "NHL franchise",
-    "year": 1926,
-    "fact": "The Chicago Blackhawks are a professional ice hockey team based in Chicago.",
-    "wikipediaSlug": "Chicago_Blackhawks",
-    "image": "Chicago_Blackhawks_logo.svg",
+    "year": 1972,
+    "fact": "The Arizona Coyotes are an inactive professional ice hockey team based in the Phoenix metropolitan area.",
+    "wikipediaSlug": "Arizona_Coyotes",
+    "image": "Arizona_Coyotes_logo_(2021).svg",
     "imageRepo": "enwiki",
-    "pageViews": 42116
-  },
-  {
-    "qid": "Q223507",
-    "title": "Denver Broncos is founded",
-    "subtitle": "NFL franchise",
-    "year": 1960,
-    "fact": "The Denver Broncos are a professional American football team based in Denver.",
-    "wikipediaSlug": "Denver_Broncos",
-    "image": "Denver_Broncos_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 41743
+    "pageViews": 42109
   },
   {
     "qid": "Q204623",
@@ -1639,59 +1650,59 @@
     "pageViews": 41608
   },
   {
-    "qid": "Q132880",
-    "title": "Toronto Raptors is founded",
-    "subtitle": "NBA franchise",
-    "year": 1995,
-    "fact": "The Toronto Raptors are a Canadian professional basketball team based in Toronto.",
-    "wikipediaSlug": "Toronto_Raptors",
-    "image": "Toronto_Raptors_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 41519
-  },
-  {
-    "qid": "Q194121",
-    "title": "Boston Bruins is founded",
-    "subtitle": "NHL franchise",
-    "year": 1924,
-    "fact": "The Boston Bruins are a professional ice hockey team based in Boston.",
-    "wikipediaSlug": "Boston_Bruins",
-    "image": "Boston_Bruins_100th_anniversary_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 41338
-  },
-  {
-    "qid": "Q223527",
-    "title": "Cleveland Browns is founded",
-    "subtitle": "NFL franchise",
-    "year": 1946,
-    "fact": "The Cleveland Browns are a professional American football team based in Cleveland.",
-    "wikipediaSlug": "Cleveland_Browns",
-    "image": "Cleveland_Browns_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 41254
-  },
-  {
-    "qid": "Q194369",
-    "title": "New York Islanders is founded",
-    "subtitle": "NHL franchise",
-    "year": 1972,
-    "fact": "The New York Islanders are a professional ice hockey team based in Elmont, New York.",
-    "wikipediaSlug": "New_York_Islanders",
-    "image": "Logo_New_York_Islanders.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 40954
-  },
-  {
-    "qid": "Q18736",
-    "title": "Stoke City F.C. is founded",
+    "qid": "Q2074",
+    "title": "Genoa CFC is founded",
     "subtitle": "Football club",
-    "year": 1863,
-    "fact": "Stoke City Football Club is a professional football club based in Stoke-on-Trent, Staffordshire, England.",
-    "wikipediaSlug": "Stoke_City_F.C.",
-    "image": "Stoke_City_FC_crest_2001.svg",
+    "year": 1893,
+    "fact": "Genoa Cricket and Football Club is an Italian professional football club based in Genoa, Liguria.",
+    "wikipediaSlug": "Genoa_CFC",
+    "image": "Genoa_through_the_ages_2025.jpg",
+    "imageRepo": "commons",
+    "pageViews": 41543
+  },
+  {
+    "qid": "Q223511",
+    "title": "Cincinnati Bengals is founded",
+    "subtitle": "NFL franchise",
+    "year": 1968,
+    "fact": "The Cincinnati Bengals are a professional American football team based in Cincinnati.",
+    "wikipediaSlug": "Cincinnati_Bengals",
+    "image": "Cincinnati_Bengals_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 41501
+  },
+  {
+    "qid": "Q161345",
+    "title": "Houston Rockets is founded",
+    "subtitle": "NBA franchise",
+    "year": 1967,
+    "fact": "The Houston Rockets are an American professional basketball team based in Houston.",
+    "wikipediaSlug": "Houston_Rockets",
+    "image": "Houston_Rockets.svg",
     "imageRepo": "enwiki",
-    "pageViews": 40868
+    "pageViews": 41275
+  },
+  {
+    "qid": "Q193753",
+    "title": "Indianapolis Colts is founded",
+    "subtitle": "NFL franchise",
+    "year": 1953,
+    "fact": "The Indianapolis Colts are a professional American football team based in Indianapolis.",
+    "wikipediaSlug": "Indianapolis_Colts",
+    "image": "Indianapolis_Colts_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 41067
+  },
+  {
+    "qid": "Q2798",
+    "title": "Udinese Calcio is founded",
+    "subtitle": "Football club",
+    "year": 1896,
+    "fact": "Udinese Calcio is a professional football club based in Udine, Friuli-Venezia Giulia, Italy.",
+    "wikipediaSlug": "Udinese_Calcio",
+    "image": "Udinese_through_the_ages_2025.jpg",
+    "imageRepo": "commons",
+    "pageViews": 40889
   },
   {
     "qid": "Q329816",
@@ -1705,6 +1716,17 @@
     "pageViews": 40835
   },
   {
+    "qid": "Q170558",
+    "title": "Minnesota Timberwolves is founded",
+    "subtitle": "NBA franchise",
+    "year": 1989,
+    "fact": "The Minnesota Timberwolves are an American professional basketball team based in Minneapolis.",
+    "wikipediaSlug": "Minnesota_Timberwolves",
+    "image": "Minnesota_Timberwolves_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 40802
+  },
+  {
     "qid": "Q504309",
     "title": "St. Louis Cardinals is founded",
     "subtitle": "MLB franchise",
@@ -1716,59 +1738,15 @@
     "pageViews": 40675
   },
   {
-    "qid": "Q650840",
-    "title": "Philadelphia Phillies is founded",
-    "subtitle": "MLB franchise",
-    "year": 1883,
-    "fact": "The Philadelphia Phillies are an American professional baseball team based in Philadelphia.",
-    "wikipediaSlug": "Philadelphia_Phillies",
-    "image": "Philadelphia_Phillies_Insignia.svg",
-    "imageRepo": "commons",
-    "pageViews": 40578
-  },
-  {
-    "qid": "Q206357",
-    "title": "Minnesota Wild is founded",
-    "subtitle": "NHL franchise",
-    "year": 2000,
-    "fact": "The Minnesota Wild are a professional ice hockey team based in Saint Paul, Minnesota.",
-    "wikipediaSlug": "Minnesota_Wild",
-    "image": "Minnesota_Wild.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 40179
-  },
-  {
-    "qid": "Q207507",
-    "title": "Columbus Blue Jackets is founded",
-    "subtitle": "NHL franchise",
-    "year": 2000,
-    "fact": "The Columbus Blue Jackets are a professional ice hockey team based in Columbus, Ohio.",
-    "wikipediaSlug": "Columbus_Blue_Jackets",
-    "image": "Columbus_Blue_Jackets_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 39737
-  },
-  {
-    "qid": "Q170649",
-    "title": "Utah Jazz is founded",
-    "subtitle": "NBA franchise",
-    "year": 1974,
-    "fact": "The Utah Jazz are an American professional basketball team based in Salt Lake City.",
-    "wikipediaSlug": "Utah_Jazz",
-    "image": "Utah_Jazz_logo_2025.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 39230
-  },
-  {
-    "qid": "Q2798",
-    "title": "Udinese Calcio is founded",
+    "qid": "Q51976",
+    "title": "SV Werder Bremen is founded",
     "subtitle": "Football club",
-    "year": 1896,
-    "fact": "Udinese Calcio is a professional football club based in Udine, Friuli-Venezia Giulia, Italy.",
-    "wikipediaSlug": "Udinese_Calcio",
-    "image": "Udinese_through_the_ages_2025.jpg",
+    "year": 1899,
+    "fact": "Sportverein Werder Bremen von 1899 e.",
+    "wikipediaSlug": "SV_Werder_Bremen",
+    "image": "SV-Werder-Bremen-Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 39217
+    "pageViews": 40383
   },
   {
     "qid": "Q188984",
@@ -1779,29 +1757,106 @@
     "wikipediaSlug": "New_York_Rangers",
     "image": "New_York_Rangers.svg",
     "imageRepo": "commons",
-    "pageViews": 39002
+    "pageViews": 40314
   },
   {
-    "qid": "Q271880",
-    "title": "Detroit Lions is founded",
-    "subtitle": "NFL franchise",
-    "year": 1929,
-    "fact": "The Detroit Lions are a professional American football team based in Detroit.",
-    "wikipediaSlug": "Detroit_Lions",
-    "image": "Detroit_Lions_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 38776
+    "qid": "Q171337",
+    "title": "Williams Racing is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1977,
+    "fact": "Williams Grand Prix Engineering Limited, competing in 2026 as Atlassian Williams F1 Team, is a British Formula One team and constructor.",
+    "wikipediaSlug": "Williams_Racing",
+    "image": "Atlassian_Williams_F1_Team_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 39893
   },
   {
-    "qid": "Q221150",
-    "title": "Minnesota Vikings is founded",
+    "qid": "Q194121",
+    "title": "Boston Bruins is founded",
+    "subtitle": "NHL franchise",
+    "year": 1924,
+    "fact": "The Boston Bruins are a professional ice hockey team based in Boston.",
+    "wikipediaSlug": "Boston_Bruins",
+    "image": "Boston_Bruins_100th_anniversary_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 39562
+  },
+  {
+    "qid": "Q272223",
+    "title": "Jacksonville Jaguars is founded",
     "subtitle": "NFL franchise",
-    "year": 1961,
-    "fact": "The Minnesota Vikings are a professional American football team based in Minneapolis.",
-    "wikipediaSlug": "Minnesota_Vikings",
-    "image": "Minnesota_Vikings_logo.svg",
+    "year": 1995,
+    "fact": "The Jacksonville Jaguars are a professional American football team based in Jacksonville, Florida.",
+    "wikipediaSlug": "Jacksonville_Jaguars",
+    "image": "Jacksonville_Jaguars_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 38685
+    "pageViews": 39324
+  },
+  {
+    "qid": "Q223514",
+    "title": "Houston Texans is founded",
+    "subtitle": "NFL franchise",
+    "year": 2002,
+    "fact": "The Houston Texans are a professional American football team based in Houston.",
+    "wikipediaSlug": "Houston_Texans",
+    "image": "Houston_Texans_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 39271
+  },
+  {
+    "qid": "Q59422166",
+    "title": "Seattle Kraken is founded",
+    "subtitle": "NHL franchise",
+    "year": 2021,
+    "fact": "The Seattle Kraken are a professional ice hockey team based in Seattle.",
+    "wikipediaSlug": "Seattle_Kraken",
+    "image": "Seattle_Kraken_official_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 38722
+  },
+  {
+    "qid": "Q194369",
+    "title": "New York Islanders is founded",
+    "subtitle": "NHL franchise",
+    "year": 1972,
+    "fact": "The New York Islanders are a professional ice hockey team based in Elmont, New York.",
+    "wikipediaSlug": "New_York_Islanders",
+    "image": "Logo_New_York_Islanders.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 38631
+  },
+  {
+    "qid": "Q209636",
+    "title": "Chicago Blackhawks is founded",
+    "subtitle": "NHL franchise",
+    "year": 1926,
+    "fact": "The Chicago Blackhawks are a professional ice hockey team based in Chicago.",
+    "wikipediaSlug": "Chicago_Blackhawks",
+    "image": "Chicago_Blackhawks_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 38150
+  },
+  {
+    "qid": "Q159893",
+    "title": "Atlanta Hawks is founded",
+    "subtitle": "NBA franchise",
+    "year": 1946,
+    "fact": "The Atlanta Hawks are an American professional basketball team based in Atlanta.",
+    "wikipediaSlug": "Atlanta_Hawks",
+    "image": "Atlanta_Hawks_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 38092
+  },
+  {
+    "qid": "Q193643",
+    "title": "Pittsburgh Penguins is founded",
+    "subtitle": "NHL franchise",
+    "year": 1967,
+    "fact": "The Pittsburgh Penguins are a professional ice hockey team based in Pittsburgh.",
+    "wikipediaSlug": "Pittsburgh_Penguins",
+    "image": "Pittsburgh_Penguins_logo_(2016).svg",
+    "imageRepo": "enwiki",
+    "pageViews": 38033
   },
   {
     "qid": "Q172339",
@@ -1812,29 +1867,7 @@
     "wikipediaSlug": "New_Orleans_Pelicans",
     "image": "New_Orleans_Pelicans_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 38659
-  },
-  {
-    "qid": "Q167253",
-    "title": "Portland Trail Blazers is founded",
-    "subtitle": "NBA franchise",
-    "year": 1970,
-    "fact": "The Portland Trail Blazers are an American professional basketball team based in Portland, Oregon.",
-    "wikipediaSlug": "Portland_Trail_Blazers",
-    "image": "Portland_Trail_Blazers_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 38230
-  },
-  {
-    "qid": "Q192081",
-    "title": "New Jersey Devils is founded",
-    "subtitle": "NHL franchise",
-    "year": 1974,
-    "fact": "The New Jersey Devils are a professional ice hockey team based in Newark, New Jersey.",
-    "wikipediaSlug": "New_Jersey_Devils",
-    "image": "New_Jersey_Devils_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 37994
+    "pageViews": 37982
   },
   {
     "qid": "Q192890",
@@ -1848,59 +1881,15 @@
     "pageViews": 37898
   },
   {
-    "qid": "Q650855",
-    "title": "Detroit Tigers is founded",
-    "subtitle": "MLB franchise",
-    "year": 1894,
-    "fact": "The Detroit Tigers are an American professional baseball team based in Detroit.",
-    "wikipediaSlug": "Detroit_Tigers",
-    "image": "Detroit_Tigers_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 37800
-  },
-  {
-    "qid": "Q650816",
-    "title": "Baltimore Orioles is founded",
-    "subtitle": "MLB franchise",
-    "year": 1894,
-    "fact": "The Baltimore Orioles are an American professional baseball team based in Baltimore.",
-    "wikipediaSlug": "Baltimore_Orioles",
-    "image": "Baltimore_Orioles_cap.svg",
+    "qid": "Q201857",
+    "title": "Carolina Hurricanes is founded",
+    "subtitle": "NHL franchise",
+    "year": 1972,
+    "fact": "The Carolina Hurricanes are a professional ice hockey team based in Raleigh, North Carolina.",
+    "wikipediaSlug": "Carolina_Hurricanes",
+    "image": "Carolina_Hurricanes.svg",
     "imageRepo": "enwiki",
-    "pageViews": 37620
-  },
-  {
-    "qid": "Q272059",
-    "title": "Atlanta Falcons is founded",
-    "subtitle": "NFL franchise",
-    "year": 1966,
-    "fact": "The Atlanta Falcons are a professional American football team based in Atlanta.",
-    "wikipediaSlug": "Atlanta_Falcons",
-    "image": "Atlanta_Falcons_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 37488
-  },
-  {
-    "qid": "Q826751",
-    "title": "Cincinnati Reds is founded",
-    "subtitle": "MLB franchise",
-    "year": 1881,
-    "fact": "The Cincinnati Reds are an American professional baseball team based in Cincinnati.",
-    "wikipediaSlug": "Cincinnati_Reds",
-    "image": "Cincinnati_Reds_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 37438
-  },
-  {
-    "qid": "Q2074",
-    "title": "Genoa CFC is founded",
-    "subtitle": "Football club",
-    "year": 1893,
-    "fact": "Genoa Cricket and Football Club is an Italian professional football club based in Genoa, Liguria.",
-    "wikipediaSlug": "Genoa_CFC",
-    "image": "Genoa_through_the_ages_2025.jpg",
-    "imageRepo": "commons",
-    "pageViews": 37233
+    "pageViews": 37728
   },
   {
     "qid": "Q1148233",
@@ -1911,95 +1900,117 @@
     "wikipediaSlug": "Montreal_Expos",
     "image": "Montreal_Expos_Cap_Logo_(1992_to_2004).svg",
     "imageRepo": "commons",
-    "pageViews": 37099
+    "pageViews": 37251
   },
   {
-    "qid": "Q170558",
-    "title": "Minnesota Timberwolves is founded",
-    "subtitle": "NBA franchise",
-    "year": 1989,
-    "fact": "The Minnesota Timberwolves are an American professional basketball team based in Minneapolis.",
-    "wikipediaSlug": "Minnesota_Timberwolves",
-    "image": "Minnesota_Timberwolves_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 36780
-  },
-  {
-    "qid": "Q169637",
-    "title": "Milwaukee Bucks is founded",
-    "subtitle": "NBA franchise",
-    "year": 1968,
-    "fact": "The Milwaukee Bucks are an American professional basketball team based in Milwaukee.",
-    "wikipediaSlug": "Milwaukee_Bucks",
-    "image": "Milwaukee_Bucks_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 36206
-  },
-  {
-    "qid": "Q848117",
-    "title": "Houston Astros is founded",
+    "qid": "Q650816",
+    "title": "Baltimore Orioles is founded",
     "subtitle": "MLB franchise",
-    "year": 1962,
-    "fact": "The Houston Astros are an American professional baseball team based in Houston.",
-    "wikipediaSlug": "Houston_Astros",
-    "image": "Houston-Astros-Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 36116
-  },
-  {
-    "qid": "Q472741",
-    "title": "Winnipeg Jets is founded",
-    "subtitle": "NHL franchise",
-    "year": 1997,
-    "fact": "The Winnipeg Jets are a professional ice hockey team based in Winnipeg.",
-    "wikipediaSlug": "Winnipeg_Jets",
-    "image": "Winnipeg_Jets_Logo_2011.svg",
+    "year": 1894,
+    "fact": "The Baltimore Orioles are an American professional baseball team based in Baltimore.",
+    "wikipediaSlug": "Baltimore_Orioles",
+    "image": "Baltimore_Orioles_cap.svg",
     "imageRepo": "enwiki",
-    "pageViews": 35614
+    "pageViews": 37124
   },
   {
-    "qid": "Q51976",
-    "title": "SV Werder Bremen is founded",
+    "qid": "Q170649",
+    "title": "Utah Jazz is founded",
+    "subtitle": "NBA franchise",
+    "year": 1974,
+    "fact": "The Utah Jazz are an American professional basketball team based in Salt Lake City.",
+    "wikipediaSlug": "Utah_Jazz",
+    "image": "Utah_Jazz_logo_2025.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 37027
+  },
+  {
+    "qid": "Q2768",
+    "title": "Torino FC is founded",
     "subtitle": "Football club",
-    "year": 1899,
-    "fact": "Sportverein Werder Bremen von 1899 e.",
-    "wikipediaSlug": "SV_Werder_Bremen",
-    "image": "SV-Werder-Bremen-Logo.svg",
+    "year": 2005,
+    "fact": "Torino Football Club, colloquially referred to as Toro, is an Italian professional football club based in Turin, Piedmont that currently plays in the Serie A, the highest football league of Italy.",
+    "wikipediaSlug": "Torino_FC",
+    "image": "Torino_through_the_ages_2025.jpg",
     "imageRepo": "commons",
-    "pageViews": 35576
+    "pageViews": 37026
   },
   {
-    "qid": "Q203008",
-    "title": "Los Angeles Kings is founded",
-    "subtitle": "NHL franchise",
-    "year": 1967,
-    "fact": "The Los Angeles Kings are a professional ice hockey team based in Los Angeles.",
-    "wikipediaSlug": "Los_Angeles_Kings",
-    "image": "Los_Angeles_Kings_2024_Logo.svg",
+    "qid": "Q650865",
+    "title": "Tampa Bay Rays is founded",
+    "subtitle": "MLB franchise",
+    "year": 1998,
+    "fact": "The Tampa Bay Rays are an American professional baseball team based in the Tampa Bay area.",
+    "wikipediaSlug": "Tampa_Bay_Rays",
+    "image": "Tampa_Bay_Rays_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 36971
+  },
+  {
+    "qid": "Q650855",
+    "title": "Detroit Tigers is founded",
+    "subtitle": "MLB franchise",
+    "year": 1894,
+    "fact": "The Detroit Tigers are an American professional baseball team based in Detroit.",
+    "wikipediaSlug": "Detroit_Tigers",
+    "image": "Detroit_Tigers_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 36788
+  },
+  {
+    "qid": "Q1900",
+    "title": "Cagliari Calcio is founded",
+    "subtitle": "Football club",
+    "year": 1920,
+    "fact": "Cagliari Calcio, commonly referred to as Cagliari, is a professional Italian football club based in Cagliari, Sardinia, that plays in Serie A, the first tier of Italian football.",
+    "wikipediaSlug": "Cagliari_Calcio",
+    "image": "Cagliari_Calcio_1920.svg",
     "imageRepo": "enwiki",
-    "pageViews": 35163
+    "pageViews": 36496
   },
   {
-    "qid": "Q848103",
-    "title": "Milwaukee Brewers is founded",
+    "qid": "Q192081",
+    "title": "New Jersey Devils is founded",
+    "subtitle": "NHL franchise",
+    "year": 1974,
+    "fact": "The New Jersey Devils are a professional ice hockey team based in Newark, New Jersey.",
+    "wikipediaSlug": "New_Jersey_Devils",
+    "image": "New_Jersey_Devils_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 36257
+  },
+  {
+    "qid": "Q165529",
+    "title": "Memphis Grizzlies is founded",
+    "subtitle": "NBA franchise",
+    "year": 1995,
+    "fact": "The Memphis Grizzlies are an American professional basketball team based in Memphis, Tennessee.",
+    "wikipediaSlug": "Memphis_Grizzlies",
+    "image": "Memphis_Grizzlies.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 36252
+  },
+  {
+    "qid": "Q721134",
+    "title": "San Diego Padres is founded",
     "subtitle": "MLB franchise",
     "year": 1969,
-    "fact": "The Milwaukee Brewers are an American professional baseball team based in Milwaukee.",
-    "wikipediaSlug": "Milwaukee_Brewers",
-    "image": "Milwaukee_Brewers_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 35123
+    "fact": "The San Diego Padres are an American professional baseball team based in San Diego.",
+    "wikipediaSlug": "San_Diego_Padres",
+    "image": "SD_Logo_Brown.svg",
+    "imageRepo": "commons",
+    "pageViews": 36049
   },
   {
-    "qid": "Q653772",
-    "title": "Pittsburgh Pirates is founded",
+    "qid": "Q826751",
+    "title": "Cincinnati Reds is founded",
     "subtitle": "MLB franchise",
-    "year": 1882,
-    "fact": "The Pittsburgh Pirates are an American professional baseball team based in Pittsburgh.",
-    "wikipediaSlug": "Pittsburgh_Pirates",
-    "image": "Pittsburgh_Pirates_logo_2014.svg",
+    "year": 1881,
+    "fact": "The Cincinnati Reds are an American professional baseball team based in Cincinnati.",
+    "wikipediaSlug": "Cincinnati_Reds",
+    "image": "Cincinnati_Reds_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 35056
+    "pageViews": 35531
   },
   {
     "qid": "Q104770",
@@ -2010,29 +2021,62 @@
     "wikipediaSlug": "1._FC_K%C3%B6ln",
     "image": "1._FC_Koeln_Logo_2014–.svg",
     "imageRepo": "commons",
-    "pageViews": 34204
+    "pageViews": 35336
   },
   {
-    "qid": "Q201857",
-    "title": "Carolina Hurricanes is founded",
+    "qid": "Q472741",
+    "title": "Winnipeg Jets is founded",
+    "subtitle": "NHL franchise",
+    "year": 1997,
+    "fact": "The Winnipeg Jets are a professional ice hockey team based in Winnipeg.",
+    "wikipediaSlug": "Winnipeg_Jets",
+    "image": "Winnipeg_Jets_Logo_2011.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 35255
+  },
+  {
+    "qid": "Q207373",
+    "title": "Club Social y Deportivo Colo Colo is founded",
+    "subtitle": "Football club",
+    "year": 1925,
+    "fact": "Colo-Colo, officially Club Social y Deportivo Colo-Colo, is a Chilean professional football club based in Macul, Santiago.",
+    "wikipediaSlug": "Colo-Colo",
+    "image": "Colo-Colo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 35223
+  },
+  {
+    "qid": "Q848117",
+    "title": "Houston Astros is founded",
+    "subtitle": "MLB franchise",
+    "year": 1962,
+    "fact": "The Houston Astros are an American professional baseball team based in Houston.",
+    "wikipediaSlug": "Houston_Astros",
+    "image": "Houston-Astros-Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 35048
+  },
+  {
+    "qid": "Q206297",
+    "title": "Colorado Avalanche is founded",
     "subtitle": "NHL franchise",
     "year": 1972,
-    "fact": "The Carolina Hurricanes are a professional ice hockey team based in Raleigh, North Carolina.",
-    "wikipediaSlug": "Carolina_Hurricanes",
-    "image": "Carolina_Hurricanes.svg",
+    "fact": "The Colorado Avalanche are a professional ice hockey team based in Denver.",
+    "wikipediaSlug": "Colorado_Avalanche",
+    "image": "Colorado_Avalanche_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 34108
+    "pageViews": 34495
   },
   {
-    "qid": "Q208652",
-    "title": "Dallas Stars is founded",
-    "subtitle": "NHL franchise",
-    "year": 1967,
-    "fact": "The Dallas Stars are a professional ice hockey team based in Dallas.",
-    "wikipediaSlug": "Dallas_Stars",
-    "image": "Dallas_Stars_logo_(2013).svg",
-    "imageRepo": "enwiki",
-    "pageViews": 33991
+    "qid": "Q604879",
+    "title": "Minnesota Twins is founded",
+    "subtitle": "MLB franchise",
+    "year": 1901,
+    "fact": "The Minnesota Twins are an American professional baseball team based in Minneapolis.",
+    "wikipediaSlug": "Minnesota_Twins",
+    "image": "Minnesota_Twins_New_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 34450
   },
   {
     "qid": "Q161337",
@@ -2046,26 +2090,15 @@
     "pageViews": 33871
   },
   {
-    "qid": "Q2768",
-    "title": "Torino FC is founded",
-    "subtitle": "Football club",
-    "year": 2005,
-    "fact": "Torino Football Club, colloquially referred to as Toro, is an Italian professional football club based in Turin, Piedmont that currently plays in the Serie A, the highest football league of Italy.",
-    "wikipediaSlug": "Torino_FC",
-    "image": "Torino_through_the_ages_2025.jpg",
-    "imageRepo": "commons",
-    "pageViews": 33721
-  },
-  {
-    "qid": "Q721134",
-    "title": "San Diego Padres is founded",
+    "qid": "Q652879",
+    "title": "Miami Marlins is founded",
     "subtitle": "MLB franchise",
-    "year": 1969,
-    "fact": "The San Diego Padres are an American professional baseball team based in San Diego.",
-    "wikipediaSlug": "San_Diego_Padres",
-    "image": "SD_Logo_Brown.svg",
-    "imageRepo": "commons",
-    "pageViews": 33707
+    "year": 1993,
+    "fact": "The Miami Marlins are an American professional baseball team based in Miami.",
+    "wikipediaSlug": "Miami_Marlins",
+    "image": "Marlins_team_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 33633
   },
   {
     "qid": "Q170329",
@@ -2076,7 +2109,18 @@
     "wikipediaSlug": "Indiana_Pacers",
     "image": "Indiana_Pacers.svg",
     "imageRepo": "enwiki",
-    "pageViews": 33502
+    "pageViews": 33170
+  },
+  {
+    "qid": "Q653772",
+    "title": "Pittsburgh Pirates is founded",
+    "subtitle": "MLB franchise",
+    "year": 1882,
+    "fact": "The Pittsburgh Pirates are an American professional baseball team based in Pittsburgh.",
+    "wikipediaSlug": "Pittsburgh_Pirates",
+    "image": "Pittsburgh_Pirates_logo_2014.svg",
+    "imageRepo": "commons",
+    "pageViews": 33032
   },
   {
     "qid": "Q164177",
@@ -2109,161 +2153,73 @@
     "wikipediaSlug": "Calgary_Flames",
     "image": "Calgary_Flames_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 32768
+    "pageViews": 31985
   },
   {
-    "qid": "Q207373",
-    "title": "Club Social y Deportivo Colo Colo is founded",
-    "subtitle": "Football club",
-    "year": 1925,
-    "fact": "Colo-Colo, officially Club Social y Deportivo Colo-Colo, is a Chilean professional football club based in Macul, Santiago.",
-    "wikipediaSlug": "Colo-Colo",
-    "image": "Colo-Colo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 32381
-  },
-  {
-    "qid": "Q165529",
-    "title": "Memphis Grizzlies is founded",
-    "subtitle": "NBA franchise",
-    "year": 1995,
-    "fact": "The Memphis Grizzlies are an American professional basketball team based in Memphis, Tennessee.",
-    "wikipediaSlug": "Memphis_Grizzlies",
-    "image": "Memphis_Grizzlies.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 32320
-  },
-  {
-    "qid": "Q650865",
-    "title": "Tampa Bay Rays is founded",
-    "subtitle": "MLB franchise",
-    "year": 1998,
-    "fact": "The Tampa Bay Rays are an American professional baseball team based in the Tampa Bay area.",
-    "wikipediaSlug": "Tampa_Bay_Rays",
-    "image": "Tampa_Bay_Rays_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 32081
-  },
-  {
-    "qid": "Q201864",
-    "title": "Tampa Bay Lightning is founded",
-    "subtitle": "NHL franchise",
-    "year": 1992,
-    "fact": "The Tampa Bay Lightning are a professional ice hockey team based in Tampa, Florida.",
-    "wikipediaSlug": "Tampa_Bay_Lightning",
-    "image": "Tampa_Bay_Lightning_2011.svg",
-    "imageRepo": "commons",
-    "pageViews": 32071
-  },
-  {
-    "qid": "Q1900",
-    "title": "Cagliari Calcio is founded",
-    "subtitle": "Football club",
-    "year": 1920,
-    "fact": "Cagliari Calcio, commonly referred to as Cagliari, is a professional Italian football club based in Cagliari, Sardinia, that plays in Serie A, the first tier of Italian football.",
-    "wikipediaSlug": "Cagliari_Calcio",
-    "image": "Cagliari_Calcio_1920.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 31880
-  },
-  {
-    "qid": "Q604879",
-    "title": "Minnesota Twins is founded",
-    "subtitle": "MLB franchise",
-    "year": 1901,
-    "fact": "The Minnesota Twins are an American professional baseball team based in Minneapolis.",
-    "wikipediaSlug": "Minnesota_Twins",
-    "image": "Minnesota_Twins_New_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 31703
-  },
-  {
-    "qid": "Q203013",
-    "title": "Ottawa Senators is founded",
-    "subtitle": "NHL franchise",
-    "year": 1992,
-    "fact": "The Ottawa Senators, officially the Ottawa Senators Hockey Club and colloquially known as the Sens, are a professional ice hockey team based in Ottawa.",
-    "wikipediaSlug": "Ottawa_Senators",
-    "image": "Ottawa_Senators_2020-2021_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 31478
-  },
-  {
-    "qid": "Q16320",
-    "title": "Club Atlético Peñarol is founded",
-    "subtitle": "Rugby club",
-    "year": 1891,
-    "fact": "Club Atlético Peñarol, more commonly referred to as Peñarol, is a Uruguayan professional football club based in Montevideo.",
-    "wikipediaSlug": "Pe%C3%B1arol",
-    "image": "Escudo_del_Club_Atlético_Peñarol.svg",
-    "imageRepo": "commons",
-    "pageViews": 31026
-  },
-  {
-    "qid": "Q193753",
-    "title": "Indianapolis Colts is founded",
-    "subtitle": "NFL franchise",
-    "year": 1953,
-    "fact": "The Indianapolis Colts are a professional American football team based in Indianapolis.",
-    "wikipediaSlug": "Indianapolis_Colts",
-    "image": "Indianapolis_Colts_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 30314
-  },
-  {
-    "qid": "Q172435",
-    "title": "New Orleans Saints is founded",
-    "subtitle": "NFL franchise",
-    "year": 1967,
-    "fact": "The New Orleans Saints are a professional American football team based in New Orleans, Louisiana.",
-    "wikipediaSlug": "New_Orleans_Saints",
-    "image": "New_Orleans_Saints_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 29974
-  },
-  {
-    "qid": "Q207735",
-    "title": "St. Louis Blues is founded",
+    "qid": "Q203008",
+    "title": "Los Angeles Kings is founded",
     "subtitle": "NHL franchise",
     "year": 1967,
-    "fact": "The St.",
-    "wikipediaSlug": "St._Louis_Blues",
-    "image": "St._Louis_Blues_logo.svg",
+    "fact": "The Los Angeles Kings are a professional ice hockey team based in Los Angeles.",
+    "wikipediaSlug": "Los_Angeles_Kings",
+    "image": "Los_Angeles_Kings_2024_Logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 29387
+    "pageViews": 31101
   },
   {
-    "qid": "Q272223",
-    "title": "Jacksonville Jaguars is founded",
-    "subtitle": "NFL franchise",
-    "year": 1995,
-    "fact": "The Jacksonville Jaguars are a professional American football team based in Jacksonville, Florida.",
-    "wikipediaSlug": "Jacksonville_Jaguars",
-    "image": "Jacksonville_Jaguars_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 29382
-  },
-  {
-    "qid": "Q223514",
-    "title": "Houston Texans is founded",
-    "subtitle": "NFL franchise",
-    "year": 2002,
-    "fact": "The Houston Texans are a professional American football team based in Houston.",
-    "wikipediaSlug": "Houston_Texans",
-    "image": "Houston_Texans_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 29353
-  },
-  {
-    "qid": "Q744530",
-    "title": "Kansas City Royals is founded",
-    "subtitle": "MLB franchise",
-    "year": 1969,
-    "fact": "The Kansas City Royals are an American professional baseball team based in Kansas City, Missouri.",
-    "wikipediaSlug": "Kansas_City_Royals",
-    "image": "Kansas_City_Royals_Primary_Logo.svg",
+    "qid": "Q179075",
+    "title": "FC Dynamo Kyiv is founded",
+    "subtitle": "Football club",
+    "year": 1927,
+    "fact": "Football Club 'Dynamo Kyiv', also known as Dynamo Kyiv, or simply Dynamo, is a Ukrainian professional football club based in Kyiv.",
+    "wikipediaSlug": "FC_Dynamo_Kyiv",
+    "image": "Dynamo_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 29315
+    "pageViews": 30698
+  },
+  {
+    "qid": "Q499616",
+    "title": "Club Nacional de Football is founded",
+    "subtitle": "Football club",
+    "year": 1899,
+    "fact": "Club Nacional de Football is a Uruguayan professional sports club based La Blanqueada, a neighborhood in the capital city of Montevideo.",
+    "wikipediaSlug": "Club_Nacional_de_Football",
+    "image": "Club_Nacional_de_Football.png",
+    "imageRepo": "commons",
+    "pageViews": 30413
+  },
+  {
+    "qid": "Q206357",
+    "title": "Minnesota Wild is founded",
+    "subtitle": "NHL franchise",
+    "year": 2000,
+    "fact": "The Minnesota Wild are a professional ice hockey team based in Saint Paul, Minnesota.",
+    "wikipediaSlug": "Minnesota_Wild",
+    "image": "Minnesota_Wild.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 30133
+  },
+  {
+    "qid": "Q207507",
+    "title": "Columbus Blue Jackets is founded",
+    "subtitle": "NHL franchise",
+    "year": 2000,
+    "fact": "The Columbus Blue Jackets are a professional ice hockey team based in Columbus, Ohio.",
+    "wikipediaSlug": "Columbus_Blue_Jackets",
+    "image": "Columbus_Blue_Jackets_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 30073
+  },
+  {
+    "qid": "Q16300222",
+    "title": "Haas F1 Team is founded",
+    "subtitle": "Formula 1 team",
+    "year": 2014,
+    "fact": "Haas Formula LLC, competing as TGR Haas F1 Team, is an American-licensed Formula One (F1) racing team established by NASCAR Cup Series team owner Gene Haas in April 2014.",
+    "wikipediaSlug": "Haas_F1_Team",
+    "image": "TGR_Haas_F1_Team_Logo_(2026).svg",
+    "imageRepo": "commons",
+    "pageViews": 29900
   },
   {
     "qid": "Q192083",
@@ -2277,6 +2233,17 @@
     "pageViews": 29306
   },
   {
+    "qid": "Q201864",
+    "title": "Tampa Bay Lightning is founded",
+    "subtitle": "NHL franchise",
+    "year": 1992,
+    "fact": "The Tampa Bay Lightning are a professional ice hockey team based in Tampa, Florida.",
+    "wikipediaSlug": "Tampa_Bay_Lightning",
+    "image": "Tampa_Bay_Lightning_2011.svg",
+    "imageRepo": "commons",
+    "pageViews": 29040
+  },
+  {
     "qid": "Q388858",
     "title": "Colorado Rockies is founded",
     "subtitle": "MLB franchise",
@@ -2285,18 +2252,18 @@
     "wikipediaSlug": "Colorado_Rockies",
     "image": "Colorado_Rockies_Cap_Insignia.svg",
     "imageRepo": "commons",
-    "pageViews": 29119
+    "pageViews": 28704
   },
   {
-    "qid": "Q330120",
-    "title": "Carolina Panthers is founded",
-    "subtitle": "NFL franchise",
-    "year": 1993,
-    "fact": "The Carolina Panthers are a professional American football team based in Charlotte, North Carolina.",
-    "wikipediaSlug": "Carolina_Panthers",
-    "image": "Carolina_Panthers_logo.svg",
+    "qid": "Q203013",
+    "title": "Ottawa Senators is founded",
+    "subtitle": "NHL franchise",
+    "year": 1992,
+    "fact": "The Ottawa Senators, officially the Ottawa Senators Hockey Club and colloquially known as the Sens, are a professional ice hockey team based in Ottawa.",
+    "wikipediaSlug": "Ottawa_Senators",
+    "image": "Ottawa_Senators_2020-2021_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 28693
+    "pageViews": 28627
   },
   {
     "qid": "Q29108",
@@ -2310,6 +2277,17 @@
     "pageViews": 28442
   },
   {
+    "qid": "Q15755",
+    "title": "FC Augsburg is founded",
+    "subtitle": "Football club",
+    "year": 1907,
+    "fact": "Fußball-Club Augsburg 1907 e.",
+    "wikipediaSlug": "FC_Augsburg",
+    "image": "FC_Augsburg_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 28428
+  },
+  {
     "qid": "Q1457",
     "title": "U.C. Sampdoria is founded",
     "subtitle": "Football club",
@@ -2321,70 +2299,26 @@
     "pageViews": 28189
   },
   {
-    "qid": "Q179075",
-    "title": "FC Dynamo Kyiv is founded",
-    "subtitle": "Football club",
-    "year": 1927,
-    "fact": "Football Club 'Dynamo Kyiv', also known as Dynamo Kyiv, or simply Dynamo, is a Ukrainian professional football club based in Kyiv.",
-    "wikipediaSlug": "FC_Dynamo_Kyiv",
-    "image": "Dynamo_logo.svg",
+    "qid": "Q16320",
+    "title": "Club Atlético Peñarol is founded",
+    "subtitle": "Rugby club",
+    "year": 1891,
+    "fact": "Club Atlético Peñarol, more commonly referred to as Peñarol, is a Uruguayan professional football club based in Montevideo.",
+    "wikipediaSlug": "Pe%C3%B1arol",
+    "image": "Escudo_del_Club_Atlético_Peñarol.svg",
     "imageRepo": "commons",
-    "pageViews": 27956
+    "pageViews": 27615
   },
   {
-    "qid": "Q223511",
-    "title": "Cincinnati Bengals is founded",
-    "subtitle": "NFL franchise",
-    "year": 1968,
-    "fact": "The Cincinnati Bengals are a professional American football team based in Cincinnati.",
-    "wikipediaSlug": "Cincinnati_Bengals",
-    "image": "Cincinnati_Bengals_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 27583
-  },
-  {
-    "qid": "Q272220",
-    "title": "Los Angeles Chargers is founded",
-    "subtitle": "NFL franchise",
-    "year": 1960,
-    "fact": "The Los Angeles Chargers are a professional American football team based in the Greater Los Angeles area.",
-    "wikipediaSlug": "Los_Angeles_Chargers",
-    "image": "Los_Angeles_Chargers_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 27551
-  },
-  {
-    "qid": "Q670376",
-    "title": "Arizona Diamondbacks is founded",
+    "qid": "Q744530",
+    "title": "Kansas City Royals is founded",
     "subtitle": "MLB franchise",
-    "year": 1998,
-    "fact": "The Arizona Diamondbacks are an American professional baseball team based in Phoenix, Arizona.",
-    "wikipediaSlug": "Arizona_Diamondbacks",
-    "image": "Arizona_Diamondbacks_logo_teal.svg",
+    "year": 1969,
+    "fact": "The Kansas City Royals are an American professional baseball team based in Kansas City, Missouri.",
+    "wikipediaSlug": "Kansas_City_Royals",
+    "image": "Kansas_City_Royals_Primary_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 27304
-  },
-  {
-    "qid": "Q499616",
-    "title": "Club Nacional de Football is founded",
-    "subtitle": "Football club",
-    "year": 1899,
-    "fact": "Club Nacional de Football is a Uruguayan professional sports club based La Blanqueada, a neighborhood in the capital city of Montevideo.",
-    "wikipediaSlug": "Club_Nacional_de_Football",
-    "image": "Club_Nacional_de_Football.png",
-    "imageRepo": "commons",
-    "pageViews": 27198
-  },
-  {
-    "qid": "Q15755",
-    "title": "FC Augsburg is founded",
-    "subtitle": "Football club",
-    "year": 1907,
-    "fact": "Fußball-Club Augsburg 1907 e.",
-    "wikipediaSlug": "FC_Augsburg",
-    "image": "FC_Augsburg_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 27068
+    "pageViews": 27601
   },
   {
     "qid": "Q242260",
@@ -2398,48 +2332,26 @@
     "pageViews": 26808
   },
   {
-    "qid": "Q830968",
-    "title": "Hartford Whalers is founded",
+    "qid": "Q131206",
+    "title": "Buffalo Sabres is founded",
     "subtitle": "NHL franchise",
-    "year": 1972,
-    "fact": "The Hartford Whalers were a professional ice hockey team based for most of its 25-year existence in Hartford, Connecticut.",
-    "wikipediaSlug": "Hartford_Whalers",
-    "image": "Hartford_Whalers_1992.svg",
-    "imageRepo": "commons",
-    "pageViews": 26325
-  },
-  {
-    "qid": "Q138933",
-    "title": "Force India is founded",
-    "subtitle": "Formula 1 team",
-    "year": 2007,
-    "fact": "Force India Formula One Team Limited, commonly known as Force India and later Sahara Force India, was a Formula One racing team and constructor based in Silverstone, United Kingdom, with an Indian licence.",
-    "wikipediaSlug": "Force_India",
-    "image": "Force_India_VJM07_in_Jerez_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 26111
-  },
-  {
-    "qid": "Q207980",
-    "title": "Nashville Predators is founded",
-    "subtitle": "NHL franchise",
-    "year": 1998,
-    "fact": "The Nashville Predators are a professional ice hockey team based in Nashville, Tennessee.",
-    "wikipediaSlug": "Nashville_Predators",
-    "image": "Nashville_Predators_Logo_(2011).svg",
+    "year": 1970,
+    "fact": "The Buffalo Sabres are a professional ice hockey team based in Buffalo, New York.",
+    "wikipediaSlug": "Buffalo_Sabres",
+    "image": "Buffalo_Sabres_Logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 25957
+    "pageViews": 26747
   },
   {
-    "qid": "Q204627",
-    "title": "Washington Capitals is founded",
+    "qid": "Q208652",
+    "title": "Dallas Stars is founded",
     "subtitle": "NHL franchise",
-    "year": 1974,
-    "fact": "The Washington Capitals are a professional ice hockey team based in Washington, D.C.",
-    "wikipediaSlug": "Washington_Capitals",
-    "image": "Washington_Capitals.svg",
-    "imageRepo": "commons",
-    "pageViews": 25224
+    "year": 1967,
+    "fact": "The Dallas Stars are a professional ice hockey team based in Dallas.",
+    "wikipediaSlug": "Dallas_Stars",
+    "image": "Dallas_Stars_logo_(2013).svg",
+    "imageRepo": "enwiki",
+    "pageViews": 26685
   },
   {
     "qid": "Q2674",
@@ -2450,18 +2362,51 @@
     "wikipediaSlug": "Palermo_FC",
     "image": "Palermo_Calcio_logo_(2019).svg",
     "imageRepo": "enwiki",
-    "pageViews": 24860
+    "pageViews": 26357
   },
   {
-    "qid": "Q530764",
-    "title": "Quebec Nordiques is founded",
+    "qid": "Q207735",
+    "title": "St. Louis Blues is founded",
+    "subtitle": "NHL franchise",
+    "year": 1967,
+    "fact": "The St.",
+    "wikipediaSlug": "St._Louis_Blues",
+    "image": "St._Louis_Blues_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 26353
+  },
+  {
+    "qid": "Q670376",
+    "title": "Arizona Diamondbacks is founded",
+    "subtitle": "MLB franchise",
+    "year": 1998,
+    "fact": "The Arizona Diamondbacks are an American professional baseball team based in Phoenix, Arizona.",
+    "wikipediaSlug": "Arizona_Diamondbacks",
+    "image": "Arizona_Diamondbacks_logo_teal.svg",
+    "imageRepo": "commons",
+    "pageViews": 25994
+  },
+  {
+    "qid": "Q124350606",
+    "title": "Racing Bulls is founded",
+    "subtitle": "Formula 1 team",
+    "year": 2024,
+    "fact": "Racing Bulls S.p.A., competing as Visa Cash App Racing Bulls Formula One Team, is an Italian Formula One racing team and constructor that has been competing since the 2024 season.",
+    "wikipediaSlug": "Racing_Bulls",
+    "image": "VCARB_F1_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 25036
+  },
+  {
+    "qid": "Q830968",
+    "title": "Hartford Whalers is founded",
     "subtitle": "NHL franchise",
     "year": 1972,
-    "fact": "The Quebec Nordiques were a professional ice hockey team based in Quebec City.",
-    "wikipediaSlug": "Quebec_Nordiques",
-    "image": "Quebec_Nordiques_Logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 24148
+    "fact": "The Hartford Whalers were a professional ice hockey team based for most of its 25-year existence in Hartford, Connecticut.",
+    "wikipediaSlug": "Hartford_Whalers",
+    "image": "Hartford_Whalers_1992.svg",
+    "imageRepo": "commons",
+    "pageViews": 24873
   },
   {
     "qid": "Q478317",
@@ -2472,7 +2417,29 @@
     "wikipediaSlug": "Coritiba_Foot_Ball_Club",
     "image": "Coritiba_Foot_Ball_Club_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 22177
+    "pageViews": 24661
+  },
+  {
+    "qid": "Q207980",
+    "title": "Nashville Predators is founded",
+    "subtitle": "NHL franchise",
+    "year": 1998,
+    "fact": "The Nashville Predators are a professional ice hockey team based in Nashville, Tennessee.",
+    "wikipediaSlug": "Nashville_Predators",
+    "image": "Nashville_Predators_Logo_(2011).svg",
+    "imageRepo": "enwiki",
+    "pageViews": 24281
+  },
+  {
+    "qid": "Q204627",
+    "title": "Washington Capitals is founded",
+    "subtitle": "NHL franchise",
+    "year": 1974,
+    "fact": "The Washington Capitals are a professional ice hockey team based in Washington, D.C.",
+    "wikipediaSlug": "Washington_Capitals",
+    "image": "Washington_Capitals.svg",
+    "imageRepo": "commons",
+    "pageViews": 24203
   },
   {
     "qid": "Q176371",
@@ -2483,40 +2450,18 @@
     "wikipediaSlug": "PFC_CSKA_Moscow",
     "image": "PFK_CSKA_Logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 20985
+    "pageViews": 22108
   },
   {
-    "qid": "Q71371541",
-    "title": "Scuderia AlphaTauri is founded",
-    "subtitle": "Formula 1 team",
-    "year": 2020,
-    "fact": "Scuderia AlphaTauri S.p.A., commonly known as AlphaTauri, was an Italian Formula One racing team and constructor that competed from 2020 to 2023.",
-    "wikipediaSlug": "Scuderia_AlphaTauri",
-    "image": "Scuderia_Alpha-Tauri.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 18433
-  },
-  {
-    "qid": "Q9641",
-    "title": "Saracens F.C. is founded",
-    "subtitle": "Rugby club",
-    "year": 1876,
-    "fact": "Saracens Rugby Club is an English professional rugby union club based in North London, currently playing in the Gallagher PREM – the highest level of competition in England – and European Professional Club Rugby.",
-    "wikipediaSlug": "Saracens_F.C.",
-    "image": "Saracens_F.C._Logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 17173
-  },
-  {
-    "qid": "Q902512",
-    "title": "Minnesota North Stars is founded",
+    "qid": "Q530764",
+    "title": "Quebec Nordiques is founded",
     "subtitle": "NHL franchise",
-    "year": 1967,
-    "fact": "The Minnesota North Stars were a professional ice hockey team in the National Hockey League (NHL) for 26 seasons, from 1967 to 1993.",
-    "wikipediaSlug": "Minnesota_North_Stars",
-    "image": "Minnesota_North_Stars_Logo_2.svg",
+    "year": 1972,
+    "fact": "The Quebec Nordiques were a professional ice hockey team based in Quebec City.",
+    "wikipediaSlug": "Quebec_Nordiques",
+    "image": "Quebec_Nordiques_Logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 16722
+    "pageViews": 20157
   },
   {
     "qid": "Q18640",
@@ -2527,7 +2472,51 @@
     "wikipediaSlug": "Club_de_Gimnasia_y_Esgrima_La_Plata",
     "image": "Gimnasia_Esgrima_LP_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 15886
+    "pageViews": 19741
+  },
+  {
+    "qid": "Q171335",
+    "title": "Sauber Motorsport is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1970,
+    "fact": "Sauber Motorsport AG was a Swiss motorsport engineering company and race team.",
+    "wikipediaSlug": "Sauber_Motorsport",
+    "image": "Logo_sauber_2023.jpg",
+    "imageRepo": "commons",
+    "pageViews": 15304
+  },
+  {
+    "qid": "Q138933",
+    "title": "Force India is founded",
+    "subtitle": "Formula 1 team",
+    "year": 2007,
+    "fact": "Force India Formula One Team Limited, commonly known as Force India and later Sahara Force India, was a Formula One racing team and constructor based in Silverstone, United Kingdom, with an Indian licence.",
+    "wikipediaSlug": "Force_India",
+    "image": "Force_India_VJM07_in_Jerez_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 14095
+  },
+  {
+    "qid": "Q902512",
+    "title": "Minnesota North Stars is founded",
+    "subtitle": "NHL franchise",
+    "year": 1967,
+    "fact": "The Minnesota North Stars were a professional ice hockey team in the National Hockey League (NHL) for 26 seasons, from 1967 to 1993.",
+    "wikipediaSlug": "Minnesota_North_Stars",
+    "image": "Minnesota_North_Stars_Logo_2.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 13763
+  },
+  {
+    "qid": "Q9641",
+    "title": "Saracens F.C. is founded",
+    "subtitle": "Rugby club",
+    "year": 1876,
+    "fact": "Saracens Rugby Club is an English professional rugby union club based in North London, currently playing in the Gallagher PREM – the highest level of competition in England – and European Professional Club Rugby.",
+    "wikipediaSlug": "Saracens_F.C.",
+    "image": "Saracens_F.C._Logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 13589
   },
   {
     "qid": "Q1149835",
@@ -2538,84 +2527,18 @@
     "wikipediaSlug": "Harlequin_F.C.",
     "image": "Harlequin_FC_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 14967
+    "pageViews": 12766
   },
   {
-    "qid": "Q56245286",
-    "title": "Racing Point F1 Team is founded",
+    "qid": "Q71371541",
+    "title": "Scuderia AlphaTauri is founded",
     "subtitle": "Formula 1 team",
-    "year": 2018,
-    "fact": "Racing Point F1 Team, which competed as BWT Racing Point F1 Team and commonly known as Racing Point, was a British motor racing team and constructor that Racing Point UK entered into the Formula One World Championship.",
-    "wikipediaSlug": "Racing_Point_F1_Team",
-    "image": "BWT_Racing_Point_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 14948
-  },
-  {
-    "qid": "Q521129",
-    "title": "Benetton Rugby Treviso is founded",
-    "subtitle": "Rugby club",
-    "year": 1932,
-    "fact": "Benetton Rugby, also known as Benetton Treviso, is an Italian professional rugby union team based in Treviso, Veneto which competes in the United Rugby Championship, the European Rugby Challenge Cup and European Champions Cup.",
-    "wikipediaSlug": "Benetton_Rugby",
-    "image": "Benetton_rugby.svg",
+    "year": 2020,
+    "fact": "Scuderia AlphaTauri S.p.A., commonly known as AlphaTauri, was an Italian Formula One racing team and constructor that competed from 2020 to 2023.",
+    "wikipediaSlug": "Scuderia_AlphaTauri",
+    "image": "Scuderia_Alpha-Tauri.svg",
     "imageRepo": "enwiki",
-    "pageViews": 14422
-  },
-  {
-    "qid": "Q1071691",
-    "title": "Leicester Tigers is founded",
-    "subtitle": "Rugby club",
-    "year": 1880,
-    "fact": "Leicester Tigers are a professional rugby union club based in Leicester, England.",
-    "wikipediaSlug": "Leicester_Tigers",
-    "image": "Leicester_Tigers_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 12411
-  },
-  {
-    "qid": "Q810786",
-    "title": "Bath Rugby is founded",
-    "subtitle": "Rugby club",
-    "year": 1865,
-    "fact": "Bath Rugby is a professional rugby union club in Bath, Somerset, England.",
-    "wikipediaSlug": "Bath_Rugby",
-    "image": "Bath_Rugby_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 11914
-  },
-  {
-    "qid": "Q173055",
-    "title": "Jaguar Racing is founded",
-    "subtitle": "Formula 1 team",
-    "year": 2014,
-    "fact": "Jaguar Racing is the name given to Jaguar Land Rover's racing interests.",
-    "wikipediaSlug": "Jaguar_Racing",
-    "image": "Jaguar_TCS_Racing_Logo_2024.png",
-    "imageRepo": "commons",
-    "pageViews": 11911
-  },
-  {
-    "qid": "Q1157975",
-    "title": "Dallara is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1972,
-    "fact": "Dallara Group S.r.l. is the largest multi-national Italian race car manufacturer, founded by its current President, Giampaolo Dallara.",
-    "wikipediaSlug": "Dallara",
-    "image": "Bruno_Senna_2006_Australian_Grand_Prix-3.jpg",
-    "imageRepo": "commons",
-    "pageViews": 11473
-  },
-  {
-    "qid": "Q431412",
-    "title": "Stade Toulousain is founded",
-    "subtitle": "Rugby club",
-    "year": 1907,
-    "fact": "Stade Toulousain, also referred to as Toulouse, is a professional rugby union club based in Toulouse, France.",
-    "wikipediaSlug": "Stade_Toulousain",
-    "image": "StadeToulousainLogo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 11318
+    "pageViews": 10558
   },
   {
     "qid": "Q849315",
@@ -2626,40 +2549,7 @@
     "wikipediaSlug": "California_Golden_Seals",
     "image": "California_Golden_Seals_Logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 10788
-  },
-  {
-    "qid": "Q374981",
-    "title": "Glasgow Warriors is founded",
-    "subtitle": "Rugby club",
-    "year": 1996,
-    "fact": "The Glasgow Warriors are a professional rugby union side from Scotland.",
-    "wikipediaSlug": "Glasgow_Warriors",
-    "image": "Glasgow_Warriors_Logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 10441
-  },
-  {
-    "qid": "Q910657",
-    "title": "Newcastle Red Bulls is founded",
-    "subtitle": "Rugby club",
-    "year": 1877,
-    "fact": "Newcastle Red Bulls, formerly known as Newcastle Falcons, is a rugby union team that play in Premiership Rugby, England's highest division of rugby union.",
-    "wikipediaSlug": "Newcastle_Red_Bulls",
-    "image": "Newcastle_Red_Bulls_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 10396
-  },
-  {
-    "qid": "Q1201283",
-    "title": "Northampton Saints is founded",
-    "subtitle": "Rugby club",
-    "year": 1880,
-    "fact": "Northampton Saints is a professional rugby union club from Northampton, England.",
-    "wikipediaSlug": "Northampton_Saints",
-    "image": "Northampton_Saints_Logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 10355
+    "pageViews": 10458
   },
   {
     "qid": "Q1150127",
@@ -2670,7 +2560,18 @@
     "wikipediaSlug": "Wasps_RFC",
     "image": "Wasps_RFC_logo_2021.svg",
     "imageRepo": "enwiki",
-    "pageViews": 10293
+    "pageViews": 9662
+  },
+  {
+    "qid": "Q810786",
+    "title": "Bath Rugby is founded",
+    "subtitle": "Rugby club",
+    "year": 1865,
+    "fact": "Bath Rugby is a professional rugby union club in Bath, Somerset, England.",
+    "wikipediaSlug": "Bath_Rugby",
+    "image": "Bath_Rugby_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 9646
   },
   {
     "qid": "Q1378158",
@@ -2684,6 +2585,28 @@
     "pageViews": 9594
   },
   {
+    "qid": "Q1201283",
+    "title": "Northampton Saints is founded",
+    "subtitle": "Rugby club",
+    "year": 1880,
+    "fact": "Northampton Saints is a professional rugby union club from Northampton, England.",
+    "wikipediaSlug": "Northampton_Saints",
+    "image": "Northampton_Saints_Logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 9489
+  },
+  {
+    "qid": "Q794910",
+    "title": "Stormers is founded",
+    "subtitle": "Rugby club",
+    "year": 1996,
+    "fact": "The Stormers is a South African professional rugby union team based in Cape Town in the Western Cape that competes in the United Rugby Championship, a trans-hemispheric competition that also involves sides from Ireland, Italy, Scotland and Wales and the domestic Currie Cup competition as the Stormers XXIII.",
+    "wikipediaSlug": "Stormers",
+    "image": "Stormers_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 9393
+  },
+  {
     "qid": "Q576406",
     "title": "Winnipeg Jets is founded",
     "subtitle": "NHL franchise",
@@ -2695,61 +2618,6 @@
     "pageViews": 9313
   },
   {
-    "qid": "Q928517",
-    "title": "Sale Sharks is founded",
-    "subtitle": "Rugby club",
-    "year": 1861,
-    "fact": "Sale Sharks is a professional rugby union club from Greater Manchester, England, United Kingdom.",
-    "wikipediaSlug": "Sale_Sharks",
-    "image": "Sale_Sharks_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 9104
-  },
-  {
-    "qid": "Q1548720",
-    "title": "Ulster Rugby is founded",
-    "subtitle": "Rugby club",
-    "year": 1879,
-    "fact": "Ulster Rugby is one of the four professional provincial rugby union teams from the island of Ireland.",
-    "wikipediaSlug": "Ulster_Rugby",
-    "image": "Ulster_Rugby_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 9017
-  },
-  {
-    "qid": "Q794910",
-    "title": "Stormers is founded",
-    "subtitle": "Rugby club",
-    "year": 1996,
-    "fact": "The Stormers is a South African professional rugby union team based in Cape Town in the Western Cape that competes in the United Rugby Championship, a trans-hemispheric competition that also involves sides from Ireland, Italy, Scotland and Wales and the domestic Currie Cup competition as the Stormers XXIII.",
-    "wikipediaSlug": "Stormers",
-    "image": "Stormers_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 8741
-  },
-  {
-    "qid": "Q118498",
-    "title": "Racing 92 is founded",
-    "subtitle": "Rugby club",
-    "year": 1890,
-    "fact": "Racing 92 is a French professional rugby union club based in the Hauts-de-Seine department, Paris' western inner suburbs, that competes in Top 14.",
-    "wikipediaSlug": "Racing_92",
-    "image": "Racing_92_(logo).svg",
-    "imageRepo": "commons",
-    "pageViews": 8134
-  },
-  {
-    "qid": "Q917973",
-    "title": "Bristol Bears is founded",
-    "subtitle": "Rugby club",
-    "year": 1888,
-    "fact": "Bristol Bears are a professional men's rugby union club based in Bristol, England.",
-    "wikipediaSlug": "Bristol_Bears",
-    "image": "Bristol_Bears_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 7979
-  },
-  {
     "qid": "Q500988",
     "title": "FK Žalgiris is founded",
     "subtitle": "Football club",
@@ -2758,84 +2626,18 @@
     "wikipediaSlug": "FK_%C5%BDalgiris",
     "image": "FK_Žalgiris_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 7952
+    "pageViews": 9126
   },
   {
-    "qid": "Q1865460",
-    "title": "Union Bordeaux Bègles is founded",
+    "qid": "Q431412",
+    "title": "Stade Toulousain is founded",
     "subtitle": "Rugby club",
-    "year": 2006,
-    "fact": "Union Bordeaux Bègles is a French professional rugby union team playing in the Top 14, the first level of the country's professional league system.",
-    "wikipediaSlug": "Union_Bordeaux_B%C3%A8gles",
-    "image": "UnionBordeauxBeglesLogo.svg",
+    "year": 1907,
+    "fact": "Stade Toulousain, also referred to as Toulouse, is a professional rugby union club based in Toulouse, France.",
+    "wikipediaSlug": "Stade_Toulousain",
+    "image": "StadeToulousainLogo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 7719
-  },
-  {
-    "qid": "Q675305",
-    "title": "Exeter Chiefs is founded",
-    "subtitle": "Rugby club",
-    "year": 1871,
-    "fact": "Exeter Chiefs is an English professional rugby union club based in Exeter, Devon.",
-    "wikipediaSlug": "Exeter_Chiefs",
-    "image": "Exeter_Chiefs_new_logo_2022.png",
-    "imageRepo": "enwiki",
-    "pageViews": 7429
-  },
-  {
-    "qid": "Q807749",
-    "title": "Barbarian FC is founded",
-    "subtitle": "Rugby club",
-    "year": 1890,
-    "fact": "The Barbarian Football Club, known as the Barbarians, is a British-based invitational rugby union club.",
-    "wikipediaSlug": "Barbarian_F.C.",
-    "image": "Barbarians.png",
-    "imageRepo": "enwiki",
-    "pageViews": 7324
-  },
-  {
-    "qid": "Q1518257",
-    "title": "Ospreys is founded",
-    "subtitle": "Rugby club",
-    "year": 2003,
-    "fact": "The Ospreys, formerly the Neath–Swansea Ospreys is one of the four professional men's rugby union teams from Wales.",
-    "wikipediaSlug": "Ospreys_(rugby_union)",
-    "image": "Ospreys_Rugby_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 7318
-  },
-  {
-    "qid": "Q586617",
-    "title": "Chiefs is founded",
-    "subtitle": "Rugby club",
-    "year": 1996,
-    "fact": "The Chiefs are a New Zealand professional rugby union team based in Hamilton, Waikato.",
-    "wikipediaSlug": "Chiefs_(Super_Rugby)",
-    "image": "Chiefs_(Super_Rugby)_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 6968
-  },
-  {
-    "qid": "Q745758",
-    "title": "Gloucester Rugby is founded",
-    "subtitle": "Rugby club",
-    "year": 1873,
-    "fact": "Gloucester Rugby are a professional men's rugby union club based in the West Country city of Gloucester, England.",
-    "wikipediaSlug": "Gloucester_Rugby",
-    "image": "Gloucester_Rugby_(2018)_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 6698
-  },
-  {
-    "qid": "Q959847",
-    "title": "Crusaders is founded",
-    "subtitle": "Rugby club",
-    "year": 1996,
-    "fact": "The Crusaders are a New Zealand professional rugby union team based in Christchurch, who compete in the Super Rugby competition.",
-    "wikipediaSlug": "Crusaders_(rugby_union)",
-    "image": "Crusaders_(rugby_union)_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 6582
+    "pageViews": 9077
   },
   {
     "qid": "Q12654411",
@@ -2846,7 +2648,161 @@
     "wikipediaSlug": "FK_Kauno_%C5%BDalgiris",
     "image": "BC_Žalgiris_2023.png",
     "imageRepo": "commons",
-    "pageViews": 6570
+    "pageViews": 8962
+  },
+  {
+    "qid": "Q1071691",
+    "title": "Leicester Tigers is founded",
+    "subtitle": "Rugby club",
+    "year": 1880,
+    "fact": "Leicester Tigers are a professional rugby union club based in Leicester, England.",
+    "wikipediaSlug": "Leicester_Tigers",
+    "image": "Leicester_Tigers_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 8842
+  },
+  {
+    "qid": "Q910657",
+    "title": "Newcastle Red Bulls is founded",
+    "subtitle": "Rugby club",
+    "year": 1877,
+    "fact": "Newcastle Red Bulls, formerly known as Newcastle Falcons, is a rugby union team that play in Premiership Rugby, England's highest division of rugby union.",
+    "wikipediaSlug": "Newcastle_Red_Bulls",
+    "image": "Newcastle_Red_Bulls_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 8809
+  },
+  {
+    "qid": "Q1157975",
+    "title": "Dallara is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1972,
+    "fact": "Dallara Group S.r.l. is the largest multi-national Italian race car manufacturer, founded by its current President, Giampaolo Dallara.",
+    "wikipediaSlug": "Dallara",
+    "image": "Bruno_Senna_2006_Australian_Grand_Prix-3.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8603
+  },
+  {
+    "qid": "Q56245286",
+    "title": "Racing Point F1 Team is founded",
+    "subtitle": "Formula 1 team",
+    "year": 2018,
+    "fact": "Racing Point F1 Team, which competed as BWT Racing Point F1 Team and commonly known as Racing Point, was a British motor racing team and constructor that Racing Point UK entered into the Formula One World Championship.",
+    "wikipediaSlug": "Racing_Point_F1_Team",
+    "image": "BWT_Racing_Point_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 8360
+  },
+  {
+    "qid": "Q675305",
+    "title": "Exeter Chiefs is founded",
+    "subtitle": "Rugby club",
+    "year": 1871,
+    "fact": "Exeter Chiefs is an English professional rugby union club based in Exeter, Devon.",
+    "wikipediaSlug": "Exeter_Chiefs",
+    "image": "Exeter_Chiefs_new_logo_2022.png",
+    "imageRepo": "enwiki",
+    "pageViews": 8081
+  },
+  {
+    "qid": "Q928517",
+    "title": "Sale Sharks is founded",
+    "subtitle": "Rugby club",
+    "year": 1861,
+    "fact": "Sale Sharks is a professional rugby union club from Greater Manchester, England, United Kingdom.",
+    "wikipediaSlug": "Sale_Sharks",
+    "image": "Sale_Sharks_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 8004
+  },
+  {
+    "qid": "Q118498",
+    "title": "Racing 92 is founded",
+    "subtitle": "Rugby club",
+    "year": 1890,
+    "fact": "Racing 92 is a French professional rugby union club based in the Hauts-de-Seine department, Paris' western inner suburbs, that competes in Top 14.",
+    "wikipediaSlug": "Racing_92",
+    "image": "Racing_92_(logo).svg",
+    "imageRepo": "commons",
+    "pageViews": 7857
+  },
+  {
+    "qid": "Q173055",
+    "title": "Jaguar Racing is founded",
+    "subtitle": "Formula 1 team",
+    "year": 2014,
+    "fact": "Jaguar Racing is the name given to Jaguar Land Rover's racing interests.",
+    "wikipediaSlug": "Jaguar_Racing",
+    "image": "Jaguar_TCS_Racing_Logo_2024.png",
+    "imageRepo": "commons",
+    "pageViews": 7500
+  },
+  {
+    "qid": "Q1548720",
+    "title": "Ulster Rugby is founded",
+    "subtitle": "Rugby club",
+    "year": 1879,
+    "fact": "Ulster Rugby is one of the four professional provincial rugby union teams from the island of Ireland.",
+    "wikipediaSlug": "Ulster_Rugby",
+    "image": "Ulster_Rugby_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 7475
+  },
+  {
+    "qid": "Q1865460",
+    "title": "Union Bordeaux Bègles is founded",
+    "subtitle": "Rugby club",
+    "year": 2006,
+    "fact": "Union Bordeaux Bègles is a French professional rugby union team playing in the Top 14, the first level of the country's professional league system.",
+    "wikipediaSlug": "Union_Bordeaux_B%C3%A8gles",
+    "image": "UnionBordeauxBeglesLogo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 7388
+  },
+  {
+    "qid": "Q917973",
+    "title": "Bristol Bears is founded",
+    "subtitle": "Rugby club",
+    "year": 1888,
+    "fact": "Bristol Bears are a professional men's rugby union club based in Bristol, England.",
+    "wikipediaSlug": "Bristol_Bears",
+    "image": "Bristol_Bears_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 7033
+  },
+  {
+    "qid": "Q374981",
+    "title": "Glasgow Warriors is founded",
+    "subtitle": "Rugby club",
+    "year": 1996,
+    "fact": "The Glasgow Warriors are a professional rugby union side from Scotland.",
+    "wikipediaSlug": "Glasgow_Warriors",
+    "image": "Glasgow_Warriors_Logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 6706
+  },
+  {
+    "qid": "Q807749",
+    "title": "Barbarian FC is founded",
+    "subtitle": "Rugby club",
+    "year": 1890,
+    "fact": "The Barbarian Football Club, known as the Barbarians, is a British-based invitational rugby union club.",
+    "wikipediaSlug": "Barbarian_F.C.",
+    "image": "Barbarians.png",
+    "imageRepo": "enwiki",
+    "pageViews": 6625
+  },
+  {
+    "qid": "Q959847",
+    "title": "Crusaders is founded",
+    "subtitle": "Rugby club",
+    "year": 1996,
+    "fact": "The Crusaders are a New Zealand professional rugby union team based in Christchurch, who compete in the Super Rugby competition.",
+    "wikipediaSlug": "Crusaders_(rugby_union)",
+    "image": "Crusaders_(rugby_union)_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 6599
   },
   {
     "qid": "Q1361000",
@@ -2857,7 +2813,18 @@
     "wikipediaSlug": "Stade_Fran%C3%A7ais",
     "image": "Stade_francais_logo18.svg",
     "imageRepo": "enwiki",
-    "pageViews": 6376
+    "pageViews": 6477
+  },
+  {
+    "qid": "Q745758",
+    "title": "Gloucester Rugby is founded",
+    "subtitle": "Rugby club",
+    "year": 1873,
+    "fact": "Gloucester Rugby are a professional men's rugby union club based in the West Country city of Gloucester, England.",
+    "wikipediaSlug": "Gloucester_Rugby",
+    "image": "Gloucester_Rugby_(2018)_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 6397
   },
   {
     "qid": "Q1210146",
@@ -2868,18 +2835,18 @@
     "wikipediaSlug": "Lions_(United_Rugby_Championship)",
     "image": "Lions_(United_Rugby_Championship)_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 6123
+    "pageViews": 6275
   },
   {
-    "qid": "Q1857064",
-    "title": "RC Toulonnais is founded",
+    "qid": "Q1518257",
+    "title": "Ospreys is founded",
     "subtitle": "Rugby club",
-    "year": 1908,
-    "fact": "Rugby Club Toulonnais, also referred to as Rugby Club Toulon or simply Toulon, is a French professional rugby union club based in Toulon and competing in the Top 14.",
-    "wikipediaSlug": "RC_Toulon",
-    "image": "RCT_LOGO.png",
-    "imageRepo": "commons",
-    "pageViews": 5581
+    "year": 2003,
+    "fact": "The Ospreys, formerly the Neath–Swansea Ospreys is one of the four professional men's rugby union teams from Wales.",
+    "wikipediaSlug": "Ospreys_(rugby_union)",
+    "image": "Ospreys_Rugby_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 5789
   },
   {
     "qid": "Q1022938",
@@ -2893,37 +2860,15 @@
     "pageViews": 5452
   },
   {
-    "qid": "Q169941",
-    "title": "Cardiff Rugby is founded",
+    "qid": "Q521129",
+    "title": "Benetton Rugby Treviso is founded",
     "subtitle": "Rugby club",
-    "year": 2003,
-    "fact": "Cardiff Rugby are one of the four professional Welsh rugby union teams.",
-    "wikipediaSlug": "Cardiff_Rugby",
-    "image": "Cardiff_Rugby_logo_(2021).jpg",
+    "year": 1932,
+    "fact": "Benetton Rugby, also known as Benetton Treviso, is an Italian professional rugby union team based in Treviso, Veneto which competes in the United Rugby Championship, the European Rugby Challenge Cup and European Champions Cup.",
+    "wikipediaSlug": "Benetton_Rugby",
+    "image": "Benetton_rugby.svg",
     "imageRepo": "enwiki",
-    "pageViews": 5264
-  },
-  {
-    "qid": "Q15055309",
-    "title": "Section Paloise is founded",
-    "subtitle": "Rugby club",
-    "year": 1902,
-    "fact": "Section Paloise, often referred to simply as la Section or Pau, is a professional rugby union club based in Pau, France.",
-    "wikipediaSlug": "Section_Paloise",
-    "image": "Section_Paloise_2024.png",
-    "imageRepo": "enwiki",
-    "pageViews": 5190
-  },
-  {
-    "qid": "Q173012",
-    "title": "British Racing Motors is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1945,
-    "fact": "British Racing Motors (BRM) was a British Formula One motor racing team.",
-    "wikipediaSlug": "British_Racing_Motors",
-    "image": "BritishRacingMotorsLogo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 5128
+    "pageViews": 5204
   },
   {
     "qid": "Q2094512",
@@ -2937,6 +2882,28 @@
     "pageViews": 5037
   },
   {
+    "qid": "Q169941",
+    "title": "Cardiff Rugby is founded",
+    "subtitle": "Rugby club",
+    "year": 2003,
+    "fact": "Cardiff Rugby are one of the four professional Welsh rugby union teams.",
+    "wikipediaSlug": "Cardiff_Rugby",
+    "image": "Cardiff_Rugby_logo_(2021).jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4770
+  },
+  {
+    "qid": "Q1053725",
+    "title": "Cheetahs is founded",
+    "subtitle": "Rugby club",
+    "year": 2005,
+    "fact": "The Cheetahs, is a South African professional rugby union team based at the Free State Stadium in Bloemfontein.",
+    "wikipediaSlug": "Cheetahs_(rugby_union)",
+    "image": "Logo_Cheetahs_Rugby.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 4768
+  },
+  {
     "qid": "Q23894576",
     "title": "FK Panevėžys is founded",
     "subtitle": "Football club",
@@ -2948,37 +2915,48 @@
     "pageViews": 4761
   },
   {
-    "qid": "Q950674",
-    "title": "Zebre is founded",
+    "qid": "Q15055309",
+    "title": "Section Paloise is founded",
     "subtitle": "Rugby club",
-    "year": 2012,
-    "fact": "Zebre Parma are an Italian professional rugby union team competing in the United Rugby Championship and EPCR competitions from the 2012–13 season.",
-    "wikipediaSlug": "Zebre_Parma",
-    "image": "Zebre_parma_logo23.png",
+    "year": 1902,
+    "fact": "Section Paloise, often referred to simply as la Section or Pau, is a professional rugby union club based in Pau, France.",
+    "wikipediaSlug": "Section_Paloise",
+    "image": "Section_Paloise_2024.png",
     "imageRepo": "enwiki",
-    "pageViews": 4623
+    "pageViews": 4732
   },
   {
-    "qid": "Q12654265",
-    "title": "FC Hegelmann is founded",
-    "subtitle": "Football club",
-    "year": 2009,
-    "fact": "Futbolo klubas Hegelmann, commonly known as Hegelmann, is a Lithuanian professional football club located in Raudondvaris in Kaunas district.",
-    "wikipediaSlug": "FC_Hegelmann",
-    "image": "FC_Hegelmann_logo.svg",
+    "qid": "Q173012",
+    "title": "British Racing Motors is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1945,
+    "fact": "British Racing Motors (BRM) was a British Formula One motor racing team.",
+    "wikipediaSlug": "British_Racing_Motors",
+    "image": "BritishRacingMotorsLogo.png",
     "imageRepo": "enwiki",
-    "pageViews": 4347
+    "pageViews": 4641
   },
   {
-    "qid": "Q596985",
-    "title": "Montpellier Hérault Rugby is founded",
+    "qid": "Q1857064",
+    "title": "RC Toulonnais is founded",
     "subtitle": "Rugby club",
-    "year": 1986,
-    "fact": "Montpellier Hérault Rugby (MHR) is a French professional rugby union club, based in Montpellier, Occitanie and named after the Hérault department.",
-    "wikipediaSlug": "Montpellier_H%C3%A9rault_Rugby",
-    "image": "Logo_Montpellier_Hérault_rugby_2013.svg",
+    "year": 1908,
+    "fact": "Rugby Club Toulonnais, also referred to as Rugby Club Toulon or simply Toulon, is a French professional rugby union club based in Toulon and competing in the Top 14.",
+    "wikipediaSlug": "RC_Toulon",
+    "image": "RCT_LOGO.png",
+    "imageRepo": "commons",
+    "pageViews": 4385
+  },
+  {
+    "qid": "Q586617",
+    "title": "Chiefs is founded",
+    "subtitle": "Rugby club",
+    "year": 1996,
+    "fact": "The Chiefs are a New Zealand professional rugby union team based in Hamilton, Waikato.",
+    "wikipediaSlug": "Chiefs_(Super_Rugby)",
+    "image": "Chiefs_(Super_Rugby)_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 4317
+    "pageViews": 4181
   },
   {
     "qid": "Q1471265",
@@ -2989,18 +2967,7 @@
     "wikipediaSlug": "USA_Perpignan",
     "image": "Usa_perpignan_badge.png",
     "imageRepo": "commons",
-    "pageViews": 4308
-  },
-  {
-    "qid": "Q173066",
-    "title": "Stewart Grand Prix is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1996,
-    "fact": "Stewart Grand Prix Limited was a Formula One constructor and racing team founded by triple Formula One champion Jackie Stewart and his son Paul Stewart in 1996.",
-    "wikipediaSlug": "Stewart_Grand_Prix",
-    "image": "Stewart_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 4259
+    "pageViews": 3957
   },
   {
     "qid": "Q806459",
@@ -3014,37 +2981,15 @@
     "pageViews": 3921
   },
   {
-    "qid": "Q171326",
-    "title": "Super Aguri F1 is founded",
-    "subtitle": "Formula 1 team",
-    "year": 2006,
-    "fact": "Super Aguri F1 was a Formula One team that competed from 2006 to 2008.",
-    "wikipediaSlug": "Super_Aguri_F1",
-    "image": "SuperAguri_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 3855
-  },
-  {
-    "qid": "Q1022912",
-    "title": "CA Brive is founded",
+    "qid": "Q596985",
+    "title": "Montpellier Hérault Rugby is founded",
     "subtitle": "Rugby club",
-    "year": 1910,
-    "fact": "Club Athlétique Brive Corrèze Limousin, also referred to as CA Brive, Brive or CAB, is a French professional rugby union club based in Brive-la-Gaillarde, in the Corrèze department.",
-    "wikipediaSlug": "CA_Brive",
-    "image": "CABriveRugbyLogo.svg",
+    "year": 1986,
+    "fact": "Montpellier Hérault Rugby (MHR) is a French professional rugby union club, based in Montpellier, Occitanie and named after the Hérault department.",
+    "wikipediaSlug": "Montpellier_H%C3%A9rault_Rugby",
+    "image": "Logo_Montpellier_Hérault_rugby_2013.svg",
     "imageRepo": "enwiki",
-    "pageViews": 3845
-  },
-  {
-    "qid": "Q173110",
-    "title": "Prost Grand Prix is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1997,
-    "fact": "Prost Grand Prix was a Formula One racing team owned and managed by four-time Formula One world champion Alain Prost.",
-    "wikipediaSlug": "Prost_Grand_Prix",
-    "image": "Prost_Grand_Prix_Formula_One_Logo.png",
-    "imageRepo": "commons",
-    "pageViews": 3697
+    "pageViews": 3867
   },
   {
     "qid": "Q2928124",
@@ -3058,17 +3003,6 @@
     "pageViews": 3665
   },
   {
-    "qid": "Q1053725",
-    "title": "Cheetahs is founded",
-    "subtitle": "Rugby club",
-    "year": 2005,
-    "fact": "The Cheetahs, is a South African professional rugby union team based at the Free State Stadium in Bloemfontein.",
-    "wikipediaSlug": "Cheetahs_(rugby_union)",
-    "image": "Logo_Cheetahs_Rugby.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 3608
-  },
-  {
     "qid": "Q297901",
     "title": "ASM Clermont Auvergne is founded",
     "subtitle": "Rugby club",
@@ -3077,29 +3011,40 @@
     "wikipediaSlug": "ASM_Clermont_Auvergne",
     "image": "ASMClermontLogo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 3555
+    "pageViews": 3475
   },
   {
-    "qid": "Q173879",
-    "title": "Shadow Racing Cars is founded",
+    "qid": "Q173066",
+    "title": "Stewart Grand Prix is founded",
     "subtitle": "Formula 1 team",
-    "year": 1971,
-    "fact": "Shadow Racing Cars was a Formula One and sports car racing team and constructor.",
-    "wikipediaSlug": "Shadow_Racing_Cars",
-    "image": "Shadow_MKI-1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2843
+    "year": 1996,
+    "fact": "Stewart Grand Prix Limited was a Formula One constructor and racing team founded by triple Formula One champion Jackie Stewart and his son Paul Stewart in 1996.",
+    "wikipediaSlug": "Stewart_Grand_Prix",
+    "image": "Stewart_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 3251
   },
   {
-    "qid": "Q855496",
-    "title": "Biarritz Olympique is founded",
+    "qid": "Q950674",
+    "title": "Zebre is founded",
     "subtitle": "Rugby club",
-    "year": 1913,
-    "fact": "Biarritz Olympique Pays Basque, usually known simply as Biarritz, is a French professional rugby union team based in the Basque city of Biarritz in the Pyrénées-Atlantiques department of Nouvelle-Aquitaine which competes in the Pro D2, the second division of French rugby.",
-    "wikipediaSlug": "Biarritz_Olympique",
-    "image": "Biarritz_olympique_badge.png",
+    "year": 2012,
+    "fact": "Zebre Parma are an Italian professional rugby union team competing in the United Rugby Championship and EPCR competitions from the 2012–13 season.",
+    "wikipediaSlug": "Zebre_Parma",
+    "image": "Zebre_parma_logo23.png",
     "imageRepo": "enwiki",
-    "pageViews": 2840
+    "pageViews": 3143
+  },
+  {
+    "qid": "Q173110",
+    "title": "Prost Grand Prix is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1997,
+    "fact": "Prost Grand Prix was a Formula One racing team owned and managed by four-time Formula One world champion Alain Prost.",
+    "wikipediaSlug": "Prost_Grand_Prix",
+    "image": "Prost_Grand_Prix_Formula_One_Logo.png",
+    "imageRepo": "commons",
+    "pageViews": 3050
   },
   {
     "qid": "Q714581",
@@ -3113,6 +3058,17 @@
     "pageViews": 2774
   },
   {
+    "qid": "Q1022912",
+    "title": "CA Brive is founded",
+    "subtitle": "Rugby club",
+    "year": 1910,
+    "fact": "Club Athlétique Brive Corrèze Limousin, also referred to as CA Brive, Brive or CAB, is a French professional rugby union club based in Brive-la-Gaillarde, in the Corrèze department.",
+    "wikipediaSlug": "CA_Brive",
+    "image": "CABriveRugbyLogo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 2762
+  },
+  {
     "qid": "Q964957",
     "title": "Castres Olympique is founded",
     "subtitle": "Rugby club",
@@ -3121,29 +3077,51 @@
     "wikipediaSlug": "Castres_Olympique",
     "image": "Castres_olympique_badge.png",
     "imageRepo": "enwiki",
-    "pageViews": 2679
+    "pageViews": 2709
   },
   {
-    "qid": "Q1573571",
-    "title": "Hamilton Tigers is founded",
-    "subtitle": "NHL franchise",
-    "year": 1920,
-    "fact": "The Hamilton Tigers were a professional ice hockey team based in Hamilton, Ontario, that competed in the National Hockey League (NHL) from 1920 to 1925.",
-    "wikipediaSlug": "Hamilton_Tigers",
-    "image": "Hamilton_Tigers_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 2671
+    "qid": "Q855496",
+    "title": "Biarritz Olympique is founded",
+    "subtitle": "Rugby club",
+    "year": 1913,
+    "fact": "Biarritz Olympique Pays Basque, usually known simply as Biarritz, is a French professional rugby union team based in the Basque city of Biarritz in the Pyrénées-Atlantiques department of Nouvelle-Aquitaine which competes in the Pro D2, the second division of French rugby.",
+    "wikipediaSlug": "Biarritz_Olympique",
+    "image": "Biarritz_olympique_badge.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2652
   },
   {
-    "qid": "Q172976",
-    "title": "Simtek is founded",
+    "qid": "Q171326",
+    "title": "Super Aguri F1 is founded",
     "subtitle": "Formula 1 team",
-    "year": 1989,
-    "fact": "Simtek was an engineering consultancy firm and Formula One racing team.",
-    "wikipediaSlug": "Simtek",
-    "image": "Simtek_logo.svg",
+    "year": 2006,
+    "fact": "Super Aguri F1 was a Formula One team that competed from 2006 to 2008.",
+    "wikipediaSlug": "Super_Aguri_F1",
+    "image": "SuperAguri_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 2576
+  },
+  {
+    "qid": "Q12654265",
+    "title": "FC Hegelmann is founded",
+    "subtitle": "Football club",
+    "year": 2009,
+    "fact": "Futbolo klubas Hegelmann, commonly known as Hegelmann, is a Lithuanian professional football club located in Raudondvaris in Kaunas district.",
+    "wikipediaSlug": "FC_Hegelmann",
+    "image": "FC_Hegelmann_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 2525
+  },
+  {
+    "qid": "Q173879",
+    "title": "Shadow Racing Cars is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1971,
+    "fact": "Shadow Racing Cars was a Formula One and sports car racing team and constructor.",
+    "wikipediaSlug": "Shadow_Racing_Cars",
+    "image": "Shadow_MKI-1.jpg",
     "imageRepo": "commons",
-    "pageViews": 2589
+    "pageViews": 2519
   },
   {
     "qid": "Q844092",
@@ -3154,7 +3132,29 @@
     "wikipediaSlug": "Equipe_Matra_Sports",
     "image": "Matra_sports_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 2579
+    "pageViews": 2498
+  },
+  {
+    "qid": "Q172976",
+    "title": "Simtek is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1989,
+    "fact": "Simtek was an engineering consultancy firm and Formula One racing team.",
+    "wikipediaSlug": "Simtek",
+    "image": "Simtek_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2211
+  },
+  {
+    "qid": "Q1573571",
+    "title": "Hamilton Tigers is founded",
+    "subtitle": "NHL franchise",
+    "year": 1920,
+    "fact": "The Hamilton Tigers were a professional ice hockey team based in Hamilton, Ontario, that competed in the National Hockey League (NHL) from 1920 to 1925.",
+    "wikipediaSlug": "Hamilton_Tigers",
+    "image": "Hamilton_Tigers_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 2133
   },
   {
     "qid": "Q1469113",
@@ -3165,7 +3165,7 @@
     "wikipediaSlug": "Quebec_Bulldogs",
     "image": "Bulldogs_Quebec.png",
     "imageRepo": "commons",
-    "pageViews": 2212
+    "pageViews": 2080
   },
   {
     "qid": "Q14657783",
@@ -3179,17 +3179,6 @@
     "pageViews": 1991
   },
   {
-    "qid": "Q172153",
-    "title": "English Racing Automobiles is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1933,
-    "fact": "English Racing Automobiles (ERA) was a British racing car manufacturer active from 1933 to 1954.",
-    "wikipediaSlug": "English_Racing_Automobiles",
-    "image": "ERA_R6B_Donington_2007.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1876
-  },
-  {
     "qid": "Q1469370",
     "title": "Pittsburgh Pirates is founded",
     "subtitle": "NHL franchise",
@@ -3199,6 +3188,17 @@
     "image": "Pittsburgh_Pirates_Logo.svg",
     "imageRepo": "commons",
     "pageViews": 1791
+  },
+  {
+    "qid": "Q172153",
+    "title": "English Racing Automobiles is founded",
+    "subtitle": "Formula 1 team",
+    "year": 1933,
+    "fact": "English Racing Automobiles (ERA) was a British racing car manufacturer active from 1933 to 1954.",
+    "wikipediaSlug": "English_Racing_Automobiles",
+    "image": "ERA_R6B_Donington_2007.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1728
   },
   {
     "qid": "Q173450",
@@ -3212,17 +3212,6 @@
     "pageViews": 1706
   },
   {
-    "qid": "Q172974",
-    "title": "Forti is founded",
-    "subtitle": "Formula 1 team",
-    "year": 1978,
-    "fact": "Forti Corse, commonly known as Forti, was an Italian motor racing team chiefly known for its brief and unsuccessful involvement in Formula One in the mid-1990s.",
-    "wikipediaSlug": "Forti",
-    "image": "Forti_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 1673
-  },
-  {
     "qid": "Q3360254",
     "title": "Anderson Packers is founded",
     "subtitle": "NBA franchise",
@@ -3231,29 +3220,18 @@
     "wikipediaSlug": "Anderson_Packers",
     "image": "Anderson_Packers_logo.PNG",
     "imageRepo": "commons",
-    "pageViews": 1571
+    "pageViews": 1484
   },
   {
-    "qid": "Q131323328",
-    "title": "Cadillac Formula 1 Team is founded",
+    "qid": "Q172974",
+    "title": "Forti is founded",
     "subtitle": "Formula 1 team",
-    "year": 2026,
-    "fact": "The American car manufacturer General Motors (GM) has been a Formula One constructor under the luxury Cadillac brand as Cadillac Formula 1 Team since 2026 and is expected to become a power unit manufacturer starting in 2029.",
-    "wikipediaSlug": "Cadillac_Formula_1_Team",
-    "image": "Cadillac_Formula_1_Team_Logo_(2025).svg",
+    "year": 1978,
+    "fact": "Forti Corse, commonly known as Forti, was an Italian motor racing team chiefly known for its brief and unsuccessful involvement in Formula One in the mid-1990s.",
+    "wikipediaSlug": "Forti",
+    "image": "Forti_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 1556
-  },
-  {
-    "qid": "Q19840257",
-    "title": "Sunwolves is founded",
-    "subtitle": "Rugby club",
-    "year": 2015,
-    "fact": "The Sunwolves – previously known as the HITO-Communications Sunwolves for sponsorship reasons – were a professional rugby union team and Japan's representative team in SANZAAR's international Super Rugby competition.",
-    "wikipediaSlug": "Sunwolves",
-    "image": "Sunwolves_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 1517
+    "pageViews": 1433
   },
   {
     "qid": "Q513372",
@@ -3264,7 +3242,18 @@
     "wikipediaSlug": "Indianapolis_Olympians",
     "image": "Indianapolis_Olympians_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 1300
+    "pageViews": 1360
+  },
+  {
+    "qid": "Q19840257",
+    "title": "Sunwolves is founded",
+    "subtitle": "Rugby club",
+    "year": 2015,
+    "fact": "The Sunwolves – previously known as the HITO-Communications Sunwolves for sponsorship reasons – were a professional rugby union team and Japan's representative team in SANZAAR's international Super Rugby competition.",
+    "wikipediaSlug": "Sunwolves",
+    "image": "Sunwolves_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 1337
   },
   {
     "qid": "Q1422627",

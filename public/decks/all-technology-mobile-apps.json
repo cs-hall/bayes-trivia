@@ -1,27 +1,5 @@
 [
   {
-    "qid": "Q603337",
-    "title": "‘Apple Wallet’ launches",
-    "subtitle": "Mobile app",
-    "year": 2012,
-    "fact": "Apple Wallet is a digital wallet developed by Apple Inc. and included with iOS and watchOS that allows users to store Wallet passes such as coupons, boarding passes, student ID cards, government ID cards, business credentials, resort passes, car keys, home keys, event tickets, public transportation passes, store cards, and – starting with iOS 8.1 – credit cards, and debit cards for use via Apple Pay.",
-    "wikipediaSlug": "Apple_Wallet",
-    "image": "Apple_Wallet_screenshot.png",
-    "imageRepo": "enwiki",
-    "pageViews": 53883
-  },
-  {
-    "qid": "Q20966579",
-    "title": "‘Pokémon Go’ launches",
-    "subtitle": "Mobile app",
-    "year": 2016,
-    "fact": "Pokémon Go is a 2016 augmented reality (AR) mobile game developed and published by Niantic, in partnership with Nintendo and The Pokémon Company, for iOS and Android devices.",
-    "wikipediaSlug": "Pok%C3%A9mon_Go",
-    "image": "Pokemon_Go.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 34984
-  },
-  {
     "qid": "Q30309023",
     "title": "‘Google Lens’ launches",
     "subtitle": "Mobile app",
@@ -33,6 +11,17 @@
     "pageViews": 32765
   },
   {
+    "qid": "Q20966579",
+    "title": "‘Pokémon Go’ launches",
+    "subtitle": "Mobile app",
+    "year": 2016,
+    "fact": "Pokémon Go is a 2016 augmented reality (AR) mobile game developed and published by Niantic, in partnership with Nintendo and The Pokémon Company, for iOS and Android devices.",
+    "wikipediaSlug": "Pok%C3%A9mon_Go",
+    "image": "Pokemon_Go.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 30302
+  },
+  {
     "qid": "Q103994532",
     "title": "‘Obsidian’ launches",
     "subtitle": "Mobile app",
@@ -41,18 +30,7 @@
     "wikipediaSlug": "Obsidian_(software)",
     "image": "2023_Obsidian_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 29639
-  },
-  {
-    "qid": "Q602471",
-    "title": "‘LINE’ launches",
-    "subtitle": "Mobile app",
-    "year": 2011,
-    "fact": "Line is a Japanese freeware app and service for instant messaging and social networking, operated by the Japanese company LY Corporation, co-owned by SoftBank Group and Naver.",
-    "wikipediaSlug": "Line_(software)",
-    "image": "LINE_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 29434
+    "pageViews": 28106
   },
   {
     "qid": "Q283233",
@@ -63,7 +41,18 @@
     "wikipediaSlug": "WeChat",
     "image": "WeChat_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 27772
+    "pageViews": 26746
+  },
+  {
+    "qid": "Q602471",
+    "title": "‘LINE’ launches",
+    "subtitle": "Mobile app",
+    "year": 2011,
+    "fact": "Line is a Japanese freeware app and service for instant messaging and social networking, operated by the Japanese company LY Corporation, co-owned by SoftBank Group and Naver.",
+    "wikipediaSlug": "Line_(software)",
+    "image": "LINE_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 23879
   },
   {
     "qid": "Q24037520",
@@ -74,18 +63,7 @@
     "wikipediaSlug": "Musical.ly",
     "image": "Musical.ly_vector_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 17225
-  },
-  {
-    "qid": "Q64221183",
-    "title": "‘Amino’ launches",
-    "subtitle": "Mobile app",
-    "year": 2016,
-    "fact": "Amino was a social media application originally developed by Narvii, Inc.",
-    "wikipediaSlug": "Amino_(app)",
-    "image": "The_logo_of_Amino_(app)_since_2023.png",
-    "imageRepo": "enwiki",
-    "pageViews": 16773
+    "pageViews": 15809
   },
   {
     "qid": "Q648357",
@@ -96,7 +74,18 @@
     "wikipediaSlug": "FaceTime",
     "image": "FaceTime_iOS.svg",
     "imageRepo": "commons",
-    "pageViews": 16128
+    "pageViews": 14673
+  },
+  {
+    "qid": "Q64221183",
+    "title": "‘Amino’ launches",
+    "subtitle": "Mobile app",
+    "year": 2016,
+    "fact": "Amino was a social media application originally developed by Narvii, Inc.",
+    "wikipediaSlug": "Amino_(app)",
+    "image": "The_logo_of_Amino_(app)_since_2023.png",
+    "imageRepo": "enwiki",
+    "pageViews": 13610
   },
   {
     "qid": "Q132324293",
@@ -107,7 +96,18 @@
     "wikipediaSlug": "DeepSeek_(chatbot)",
     "image": "DeepSeek_chatbot_example_screenshot.png",
     "imageRepo": "commons",
-    "pageViews": 14180
+    "pageViews": 13145
+  },
+  {
+    "qid": "Q603337",
+    "title": "‘Apple Wallet’ launches",
+    "subtitle": "Mobile app",
+    "year": 2012,
+    "fact": "Apple Wallet is a digital wallet developed by Apple Inc. and included with iOS and watchOS that allows users to store Wallet passes such as coupons, boarding passes, student ID cards, government ID cards, business credentials, resort passes, car keys, home keys, event tickets, public transportation passes, store cards, and – starting with iOS 8.1 – credit cards, and debit cards for use via Apple Pay.",
+    "wikipediaSlug": "Apple_Wallet",
+    "image": "Apple_Wallet_screenshot.png",
+    "imageRepo": "enwiki",
+    "pageViews": 11934
   },
   {
     "qid": "Q104101703",
@@ -118,18 +118,7 @@
     "wikipediaSlug": "Clubhouse_(app)",
     "image": "Clubhouse_App_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 10638
-  },
-  {
-    "qid": "Q65072923",
-    "title": "‘Procreate’ launches",
-    "subtitle": "Mobile app",
-    "year": 2011,
-    "fact": "Procreate is a raster graphics editor app for digital painting developed and published by the Australian company Savage Interactive for iOS and iPadOS.",
-    "wikipediaSlug": "Procreate_(software)",
-    "image": "Procreate_icon.png",
-    "imageRepo": "enwiki",
-    "pageViews": 9746
+    "pageViews": 8912
   },
   {
     "qid": "Q17318432",
@@ -140,18 +129,18 @@
     "wikipediaSlug": "Android_Auto",
     "image": "Android_Auto_Screenshot.png",
     "imageRepo": "enwiki",
-    "pageViews": 9591
+    "pageViews": 8223
   },
   {
-    "qid": "Q13512316",
-    "title": "‘Threema’ launches",
+    "qid": "Q65072923",
+    "title": "‘Procreate’ launches",
     "subtitle": "Mobile app",
-    "year": 2012,
-    "fact": "Threema is a paid cross-platform encrypted instant messaging app developed by Threema GmbH in Switzerland and launched in 2012.",
-    "wikipediaSlug": "Threema",
-    "image": "Threema_app_logo_SVG.svg",
-    "imageRepo": "commons",
-    "pageViews": 7721
+    "year": 2011,
+    "fact": "Procreate is a raster graphics editor app for digital painting developed and published by the Australian company Savage Interactive for iOS and iPadOS.",
+    "wikipediaSlug": "Procreate_(software)",
+    "image": "Procreate_icon.png",
+    "imageRepo": "enwiki",
+    "pageViews": 7286
   },
   {
     "qid": "Q17280647",
@@ -162,7 +151,7 @@
     "wikipediaSlug": "Maps.me",
     "image": "MAPS.ME_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 6902
+    "pageViews": 6642
   },
   {
     "qid": "Q19687076",
@@ -173,7 +162,7 @@
     "wikipediaSlug": "Periscope_(service)",
     "image": "Periscope_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 6453
+    "pageViews": 5909
   },
   {
     "qid": "Q130740384",
@@ -184,18 +173,18 @@
     "wikipediaSlug": "Nintendo_Music",
     "image": "Nintendo_Music.png",
     "imageRepo": "enwiki",
-    "pageViews": 6314
+    "pageViews": 5335
   },
   {
-    "qid": "Q106615404",
-    "title": "‘Clipchamp’ launches",
+    "qid": "Q13512316",
+    "title": "‘Threema’ launches",
     "subtitle": "Mobile app",
-    "year": 2013,
-    "fact": "Microsoft Clipchamp is a freemium video editing tool developed by Australian company Clipchamp Pty Ltd., a subsidiary of Microsoft.",
-    "wikipediaSlug": "Microsoft_Clipchamp",
-    "image": "Microsoft_Clipchamp_(2025–present).svg",
+    "year": 2012,
+    "fact": "Threema is a paid cross-platform encrypted instant messaging app developed by Threema GmbH in Switzerland and launched in 2012.",
+    "wikipediaSlug": "Threema",
+    "image": "Threema_app_logo_SVG.svg",
     "imageRepo": "commons",
-    "pageViews": 4624
+    "pageViews": 5041
   },
   {
     "qid": "Q550315",
@@ -206,7 +195,18 @@
     "wikipediaSlug": "Firefox_for_Android",
     "image": "Firefox_logo,_2019.svg",
     "imageRepo": "commons",
-    "pageViews": 4473
+    "pageViews": 4456
+  },
+  {
+    "qid": "Q106615404",
+    "title": "‘Clipchamp’ launches",
+    "subtitle": "Mobile app",
+    "year": 2013,
+    "fact": "Microsoft Clipchamp is a freemium video editing tool developed by Australian company Clipchamp Pty Ltd., a subsidiary of Microsoft.",
+    "wikipediaSlug": "Microsoft_Clipchamp",
+    "image": "Microsoft_Clipchamp_(2025–present).svg",
+    "imageRepo": "commons",
+    "pageViews": 3678
   },
   {
     "qid": "Q2445269",
@@ -217,29 +217,7 @@
     "wikipediaSlug": "Draw_Something",
     "image": "Draw_Something_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 3738
-  },
-  {
-    "qid": "Q27630596",
-    "title": "‘Jamboard’ launches",
-    "subtitle": "Mobile app",
-    "year": 2017,
-    "fact": "Jamboard was a digital interactive whiteboard developed by Google to work with Google Workspace, formerly known as G Suite.",
-    "wikipediaSlug": "Jamboard",
-    "image": "Jamboard1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3353
-  },
-  {
-    "qid": "Q109946538",
-    "title": "‘Rocket League Sideswipe’ launches",
-    "subtitle": "Mobile app",
-    "year": 2021,
-    "fact": "Rocket League Sideswipe is a free-to-play mobile vehicular soccer video game published by Psyonix.",
-    "wikipediaSlug": "Rocket_League_Sideswipe",
-    "image": "RL_Sideswipe_Coverart.png",
-    "imageRepo": "enwiki",
-    "pageViews": 2944
+    "pageViews": 3480
   },
   {
     "qid": "Q22662086",
@@ -250,18 +228,29 @@
     "wikipediaSlug": "Miitomo",
     "image": "Miitomo_Android_icon.webp",
     "imageRepo": "enwiki",
-    "pageViews": 2845
+    "pageViews": 3029
   },
   {
-    "qid": "Q44789053",
-    "title": "‘Monobank’ launches",
+    "qid": "Q27630596",
+    "title": "‘Jamboard’ launches",
     "subtitle": "Mobile app",
     "year": 2017,
-    "fact": "monobank is a Ukrainian neobank founded in 2017.",
-    "wikipediaSlug": "Monobank_(Ukraine)",
-    "image": "Black_card_mono.png",
+    "fact": "Jamboard was a digital interactive whiteboard developed by Google to work with Google Workspace, formerly known as G Suite.",
+    "wikipediaSlug": "Jamboard",
+    "image": "Jamboard1.jpg",
     "imageRepo": "commons",
-    "pageViews": 2624
+    "pageViews": 2471
+  },
+  {
+    "qid": "Q109946538",
+    "title": "‘Rocket League Sideswipe’ launches",
+    "subtitle": "Mobile app",
+    "year": 2021,
+    "fact": "Rocket League Sideswipe is a free-to-play mobile vehicular soccer video game published by Psyonix.",
+    "wikipediaSlug": "Rocket_League_Sideswipe",
+    "image": "RL_Sideswipe_Coverart.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2289
   },
   {
     "qid": "Q7202970",
@@ -272,7 +261,29 @@
     "wikipediaSlug": "PlayStation_App",
     "image": "PlayStation_App_Icon.jpg",
     "imageRepo": "commons",
-    "pageViews": 2498
+    "pageViews": 2270
+  },
+  {
+    "qid": "Q44789053",
+    "title": "‘Monobank’ launches",
+    "subtitle": "Mobile app",
+    "year": 2017,
+    "fact": "monobank is a Ukrainian neobank founded in 2017.",
+    "wikipediaSlug": "Monobank_(Ukraine)",
+    "image": "Black_card_mono.png",
+    "imageRepo": "commons",
+    "pageViews": 1852
+  },
+  {
+    "qid": "Q17150417",
+    "title": "‘Baidu Cloud’ launches",
+    "subtitle": "Mobile app",
+    "year": 2012,
+    "fact": "Baidu Netdisk or Baidu Wangpan is a cloud service provided by Baidu, Inc., headquartered in Haidian District in Beijing.",
+    "wikipediaSlug": "Baidu_Netdisk",
+    "image": "Baidu_Cloud_Logo_(Sep_2012)_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 1657
   },
   {
     "qid": "Q65245762",
@@ -294,6 +305,6 @@
     "wikipediaSlug": "Inoreader",
     "image": "Inoreader_icon.png",
     "imageRepo": "commons",
-    "pageViews": 1180
+    "pageViews": 1104
   }
 ]

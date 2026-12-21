@@ -8,18 +8,7 @@
     "wikipediaSlug": "Genghis_Khan",
     "image": "YuanEmperorAlbumGenghisPortrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 353084
-  },
-  {
-    "qid": "Q39619",
-    "title": "ʻAlī ibn Abī Ṭālib dies",
-    "subtitle": null,
-    "year": 661,
-    "fact": "Ali ibn Abi Talib was the fourth Rashidun caliph who ruled from 656 CE until his assassination in 661, as well as the first Shia Imam.",
-    "wikipediaSlug": "Ali",
-    "image": "Istanbul_-_Santa_Sofia_-_Medalló_(cropped).JPG",
-    "imageRepo": "commons",
-    "pageViews": 227138
+    "pageViews": 277665
   },
   {
     "qid": "Q7226",
@@ -30,18 +19,7 @@
     "wikipediaSlug": "Joan_of_Arc",
     "image": "Joan_of_Arc_miniature_graded.jpg",
     "imageRepo": "commons",
-    "pageViews": 221006
-  },
-  {
-    "qid": "Q133028",
-    "title": "Richard III of England dies",
-    "subtitle": null,
-    "year": 1485,
-    "fact": "Richard III was King of England from 26 June 1483 until his death in 1485.",
-    "wikipediaSlug": "Richard_III_of_England",
-    "image": "Richard_III_portrait.jpg",
-    "imageRepo": "commons",
-    "pageViews": 179016
+    "pageViews": 208202
   },
   {
     "qid": "Q3044",
@@ -63,18 +41,18 @@
     "wikipediaSlug": "William_the_Conqueror",
     "image": "William_the_Conqueror_(TFA).jpg",
     "imageRepo": "commons",
-    "pageViews": 158386
+    "pageViews": 159281
   },
   {
-    "qid": "Q160337",
-    "title": "Henry VI of England dies",
+    "qid": "Q133028",
+    "title": "Richard III of England dies",
     "subtitle": null,
-    "year": 1471,
-    "fact": "Henry VI was King of England from 1422 to 1461 and again from 1470 to 1471, and claimant to the French throne from 1422 to 1453 under the terms of the Treaty of Troyes.",
-    "wikipediaSlug": "Henry_VI_of_England",
-    "image": "Henry_VI_of_England,_Shrewsbury_book.jpg",
+    "year": 1485,
+    "fact": "Richard III was King of England from 26 June 1483 until his death in 1485.",
+    "wikipediaSlug": "Richard_III_of_England",
+    "image": "Richard_III_portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 133472
+    "pageViews": 130639
   },
   {
     "qid": "Q42305",
@@ -85,7 +63,7 @@
     "wikipediaSlug": "Richard_I_of_England",
     "image": "Church_of_Fontevraud_Abbey_Richard_I_effigy.jpg",
     "imageRepo": "commons",
-    "pageViews": 120449
+    "pageViews": 117052
   },
   {
     "qid": "Q83476",
@@ -96,7 +74,7 @@
     "wikipediaSlug": "Alfred_the_Great",
     "image": "Alfred_the_Great,_silver_penny;_struck_875–880_(obverse).png",
     "imageRepo": "commons",
-    "pageViews": 110238
+    "pageViews": 106773
   },
   {
     "qid": "Q129308",
@@ -107,7 +85,18 @@
     "wikipediaSlug": "John,_King_of_England",
     "image": "Jan_tomb.jpg",
     "imageRepo": "commons",
-    "pageViews": 109182
+    "pageViews": 105308
+  },
+  {
+    "qid": "Q160337",
+    "title": "Henry VI of England dies",
+    "subtitle": null,
+    "year": 1471,
+    "fact": "Henry VI was King of England from 1422 to 1461 and again from 1470 to 1471, and claimant to the French throne from 1422 to 1453 under the terms of the Treaty of Troyes.",
+    "wikipediaSlug": "Henry_VI_of_England",
+    "image": "Henry_VI_of_England,_Shrewsbury_book.jpg",
+    "imageRepo": "commons",
+    "pageViews": 102302
   },
   {
     "qid": "Q102140",
@@ -118,29 +107,7 @@
     "wikipediaSlug": "Henry_II_of_England",
     "image": "Henry_II_Illumination.jpg",
     "imageRepo": "commons",
-    "pageViews": 99639
-  },
-  {
-    "qid": "Q160341",
-    "title": "Edward IV of England dies",
-    "subtitle": null,
-    "year": 1483,
-    "fact": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until his death in 1483.",
-    "wikipediaSlug": "Edward_IV",
-    "image": "King_Edward_IV.jpg",
-    "imageRepo": "commons",
-    "pageViews": 99459
-  },
-  {
-    "qid": "Q8467",
-    "title": "ʻUmar ibn al-khiṭāb dies",
-    "subtitle": null,
-    "year": 644,
-    "fact": "Umar ibn al-Khattab, also spelled Omar, was the second Rashidun caliph, ruling from August 634 until his assassination in 644.",
-    "wikipediaSlug": "Umar",
-    "image": "Hagia_Sopia_6163502494_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 98019
+    "pageViews": 100828
   },
   {
     "qid": "Q9438",
@@ -151,62 +118,7 @@
     "wikipediaSlug": "Thomas_Aquinas",
     "image": "St-thomas-aquinasFXD.jpg",
     "imageRepo": "commons",
-    "pageViews": 95947
-  },
-  {
-    "qid": "Q129247",
-    "title": "Edward III of England dies",
-    "subtitle": null,
-    "year": 1377,
-    "fact": "Edward III, also known as Edward of Windsor before accession, was King of England from January 1327 until his death in 1377.",
-    "wikipediaSlug": "Edward_III",
-    "image": "Edward_III_of_England_(Order_of_the_Garter).jpg",
-    "imageRepo": "commons",
-    "pageViews": 89882
-  },
-  {
-    "qid": "Q5236",
-    "title": "Edward II of England dies",
-    "subtitle": null,
-    "year": 1327,
-    "fact": "Edward II, also known as Edward of Caernarfon or Caernarvon, was King of England from 1307 until he was deposed in January 1327.",
-    "wikipediaSlug": "Edward_II",
-    "image": "Cathedral_Church_of_St_Peter_and_the_Holy_and_Indivisible_Trinity,_Monument_to_Edward_II_of_England_Gloucester_1245952_20230819_0030.jpg",
-    "imageRepo": "commons",
-    "pageViews": 88353
-  },
-  {
-    "qid": "Q43347",
-    "title": "Rumi dies",
-    "subtitle": "Iranian poet",
-    "year": 1273,
-    "fact": "Jalāl al-Dīn Muḥammad Rūmī, commonly known as Rumi, was a Sufi mystic, poet, and founder of the Islamic brotherhood known as the Mevlevi Order.",
-    "wikipediaSlug": "Rumi",
-    "image": "مولانا_اثر_حسین_بهزاد_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 86799
-  },
-  {
-    "qid": "Q57798",
-    "title": "Edward I of England dies",
-    "subtitle": null,
-    "year": 1307,
-    "fact": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
-    "wikipediaSlug": "Edward_I",
-    "image": "Edward_I_-_Westminster_Abbey_Sedilia.jpg",
-    "imageRepo": "commons",
-    "pageViews": 85677
-  },
-  {
-    "qid": "Q34503",
-    "title": "Mehmed II dies",
-    "subtitle": "Seventh Sultan of the Ottoman Empire",
-    "year": 1481,
-    "fact": "Mehmed II, commonly known as Mehmed the Conqueror, was the sultan of the Ottoman Empire twice, from August 1444 to September 1446 and then later from February 1451 to May 1481.",
-    "wikipediaSlug": "Mehmed_II",
-    "image": "Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
-    "imageRepo": "commons",
-    "pageViews": 84815
+    "pageViews": 99380
   },
   {
     "qid": "Q1067",
@@ -217,29 +129,84 @@
     "wikipediaSlug": "Dante_Alighieri",
     "image": "Bargello_-_Kapelle_Fresko_2a.jpg",
     "imageRepo": "commons",
-    "pageViews": 82563
+    "pageViews": 92257
   },
   {
-    "qid": "Q182914",
-    "title": "Hasan ibn Ali dies",
+    "qid": "Q39619",
+    "title": "ʻAlī ibn Abī Ṭālib dies",
     "subtitle": null,
-    "year": 669,
-    "fact": "Hasan ibn Ali was an Alid political and religious leader.",
-    "wikipediaSlug": "Hasan_ibn_Ali",
-    "image": "Chester_Beatty_T_414_fol_125v_Hasan_ibn_Ali.jpg",
+    "year": 661,
+    "fact": "Ali ibn Abi Talib was the fourth Rashidun caliph who ruled from 656 CE until his assassination in 661, as well as the first Shia Imam.",
+    "wikipediaSlug": "Ali",
+    "image": "Istanbul_-_Santa_Sofia_-_Medalló_(cropped).JPG",
     "imageRepo": "commons",
-    "pageViews": 82519
+    "pageViews": 91728
   },
   {
-    "qid": "Q6101",
-    "title": "Marco Polo dies",
-    "subtitle": "Venetian explorer and merchant who travelled through Asia",
-    "year": 1324,
-    "fact": "Marco Polo was a Venetian merchant, explorer, and writer who travelled through Asia along the Silk Road between 1271 and 1295.",
-    "wikipediaSlug": "Marco_Polo",
-    "image": "Marco_Polo_-_costume_tartare.jpg",
+    "qid": "Q5236",
+    "title": "Edward II of England dies",
+    "subtitle": null,
+    "year": 1327,
+    "fact": "Edward II, also known as Edward of Caernarfon or Caernarvon, was King of England from 1307 until he was deposed in January 1327.",
+    "wikipediaSlug": "Edward_II",
+    "image": "Cathedral_Church_of_St_Peter_and_the_Holy_and_Indivisible_Trinity,_Monument_to_Edward_II_of_England_Gloucester_1245952_20230819_0030.jpg",
     "imageRepo": "commons",
-    "pageViews": 74805
+    "pageViews": 90892
+  },
+  {
+    "qid": "Q129247",
+    "title": "Edward III of England dies",
+    "subtitle": null,
+    "year": 1377,
+    "fact": "Edward III, also known as Edward of Windsor before accession, was King of England from January 1327 until his death in 1377.",
+    "wikipediaSlug": "Edward_III",
+    "image": "Edward_III_of_England_(Order_of_the_Garter).jpg",
+    "imageRepo": "commons",
+    "pageViews": 90281
+  },
+  {
+    "qid": "Q160341",
+    "title": "Edward IV of England dies",
+    "subtitle": null,
+    "year": 1483,
+    "fact": "Edward IV was King of England from 4 March 1461 to 3 October 1470, then again from 11 April 1471 until his death in 1483.",
+    "wikipediaSlug": "Edward_IV",
+    "image": "King_Edward_IV.jpg",
+    "imageRepo": "commons",
+    "pageViews": 89067
+  },
+  {
+    "qid": "Q57798",
+    "title": "Edward I of England dies",
+    "subtitle": null,
+    "year": 1307,
+    "fact": "Edward I, also known as Edward Longshanks and the Hammer of the Scots, was King of England from 1272 to 1307.",
+    "wikipediaSlug": "Edward_I",
+    "image": "Edward_I_-_Westminster_Abbey_Sedilia.jpg",
+    "imageRepo": "commons",
+    "pageViews": 85037
+  },
+  {
+    "qid": "Q34503",
+    "title": "Mehmed II dies",
+    "subtitle": "Seventh Sultan of the Ottoman Empire",
+    "year": 1481,
+    "fact": "Mehmed II, commonly known as Mehmed the Conqueror, was the sultan of the Ottoman Empire twice, from August 1444 to September 1446 and then later from February 1451 to May 1481.",
+    "wikipediaSlug": "Mehmed_II",
+    "image": "Bellini,_Gentile_-_Sultan_Mehmet_II.jpg",
+    "imageRepo": "commons",
+    "pageViews": 82267
+  },
+  {
+    "qid": "Q43347",
+    "title": "Rumi dies",
+    "subtitle": "Iranian poet",
+    "year": 1273,
+    "fact": "Jalāl al-Dīn Muḥammad Rūmī, commonly known as Rumi, was a Sufi mystic, poet, and founder of the Islamic brotherhood known as the Mevlevi Order.",
+    "wikipediaSlug": "Rumi",
+    "image": "مولانا_اثر_حسین_بهزاد_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 72390
   },
   {
     "qid": "Q160311",
@@ -253,6 +220,17 @@
     "pageViews": 71969
   },
   {
+    "qid": "Q6101",
+    "title": "Marco Polo dies",
+    "subtitle": "Venetian explorer and merchant who travelled through Asia",
+    "year": 1324,
+    "fact": "Marco Polo was a Venetian merchant, explorer, and writer who travelled through Asia along the Silk Road between 1271 and 1295.",
+    "wikipediaSlug": "Marco_Polo",
+    "image": "Marco_Polo_-_costume_tartare.jpg",
+    "imageRepo": "commons",
+    "pageViews": 70842
+  },
+  {
     "qid": "Q134128",
     "title": "Cnut the Great dies",
     "subtitle": "King of Denmark, Norway, and England",
@@ -261,18 +239,7 @@
     "wikipediaSlug": "Cnut",
     "image": "Canute_and_Ælfgifu_cropped_(Canute).jpg",
     "imageRepo": "commons",
-    "pageViews": 60432
-  },
-  {
-    "qid": "Q70991",
-    "title": "Hildegard of Bingen dies",
-    "subtitle": "German Benedictine abbess, polymath, mystic and Doctor of Church",
-    "year": 1179,
-    "fact": "Hildegard of Bingen OSB, also known as the Sibyl of the Rhine, was a German Benedictine abbess and polymath active as a writer, composer, philosopher, mystic, visionary, and as a medical writer and practitioner of the Catholic Church during the High Middle Ages.",
-    "wikipediaSlug": "Hildegard_of_Bingen",
-    "image": "Hildegard_von_Bingen.jpg",
-    "imageRepo": "commons",
-    "pageViews": 57884
+    "pageViews": 69875
   },
   {
     "qid": "Q42838",
@@ -283,7 +250,18 @@
     "wikipediaSlug": "Leif_Erikson",
     "image": "Leif_Erikson_Statue,_Duluth_(15290644106).jpg",
     "imageRepo": "commons",
-    "pageViews": 56222
+    "pageViews": 55505
+  },
+  {
+    "qid": "Q70991",
+    "title": "Hildegard of Bingen dies",
+    "subtitle": "German Benedictine abbess, polymath, mystic and Doctor of Church",
+    "year": 1179,
+    "fact": "Hildegard of Bingen OSB, also known as the Sibyl of the Rhine, was a German Benedictine abbess and polymath active as a writer, composer, philosopher, mystic, visionary, and as a medical writer and practitioner of the Catholic Church during the High Middle Ages.",
+    "wikipediaSlug": "Hildegard_of_Bingen",
+    "image": "Hildegard_von_Bingen.jpg",
+    "imageRepo": "commons",
+    "pageViews": 50726
   },
   {
     "qid": "Q8011",
@@ -294,7 +272,7 @@
     "wikipediaSlug": "Avicenna",
     "image": "Avicenna_Bust,_left_profile_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 51997
+    "pageViews": 49812
   },
   {
     "qid": "Q5683",
@@ -308,17 +286,6 @@
     "pageViews": 49364
   },
   {
-    "qid": "Q9038",
-    "title": "Muḥammad ibn Musa al-Khwarizmi dies",
-    "subtitle": "Persian mathematician and astronomer",
-    "year": 850,
-    "fact": "Muhammad ibn Musa al-Khwarizmi, or simply al-Khwarizmi was a mathematician active during the Islamic Golden Age, who produced Arabic-language works in mathematics, astronomy, and geography.",
-    "wikipediaSlug": "Al-Khwarizmi",
-    "image": "Madrid_-_Ciudad_Universitaria,_Monumento_a_Muhammad_al-Juarismi_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 46390
-  },
-  {
     "qid": "Q203647",
     "title": "Harald III of Norway dies",
     "subtitle": null,
@@ -327,18 +294,18 @@
     "wikipediaSlug": "Harald_Hardrada",
     "image": "Harold-III-Coin.png",
     "imageRepo": "commons",
-    "pageViews": 45021
+    "pageViews": 46586
   },
   {
-    "qid": "Q8958",
-    "title": "Johannes Gutenberg dies",
-    "subtitle": "German inventor and craftsman",
-    "year": 1468,
-    "fact": "Johannes Gensfleisch zur Laden zum Gutenberg was a German inventor and craftsman who invented the movable-type printing press.",
-    "wikipediaSlug": "Johannes_Gutenberg",
-    "image": "Mainz_Gutenbergdenkmal_2016_(cropped).jpg",
+    "qid": "Q8467",
+    "title": "ʻUmar ibn al-khiṭāb dies",
+    "subtitle": null,
+    "year": 644,
+    "fact": "Umar ibn al-Khattab, also spelled Omar, was the second Rashidun caliph, ruling from August 634 until his assassination in 644.",
+    "wikipediaSlug": "Umar",
+    "image": "Hagia_Sopia_6163502494_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 44219
+    "pageViews": 43337
   },
   {
     "qid": "Q7331",
@@ -349,7 +316,29 @@
     "wikipediaSlug": "Ibn_Battuta",
     "image": "Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt,_a_painting_by_Hippolyte_Leon_Benett..jpg",
     "imageRepo": "commons",
-    "pageViews": 43068
+    "pageViews": 41903
+  },
+  {
+    "qid": "Q9038",
+    "title": "Muḥammad ibn Musa al-Khwarizmi dies",
+    "subtitle": "Persian mathematician and astronomer",
+    "year": 850,
+    "fact": "Muhammad ibn Musa al-Khwarizmi, or simply al-Khwarizmi was a mathematician active during the Islamic Golden Age, who produced Arabic-language works in mathematics, astronomy, and geography.",
+    "wikipediaSlug": "Al-Khwarizmi",
+    "image": "Madrid_-_Ciudad_Universitaria,_Monumento_a_Muhammad_al-Juarismi_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 38642
+  },
+  {
+    "qid": "Q8958",
+    "title": "Johannes Gutenberg dies",
+    "subtitle": "German inventor and craftsman",
+    "year": 1468,
+    "fact": "Johannes Gensfleisch zur Laden zum Gutenberg was a German inventor and craftsman who invented the movable-type printing press.",
+    "wikipediaSlug": "Johannes_Gutenberg",
+    "image": "Mainz_Gutenbergdenkmal_2016_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 37962
   },
   {
     "qid": "Q160349",
@@ -360,18 +349,7 @@
     "wikipediaSlug": "Charles_VI_of_France",
     "image": "Charles_VI_de_France_-_Dialogues_de_Pierre_Salmon_-_Bib_de_Genève_MsFr165f4.jpg",
     "imageRepo": "commons",
-    "pageViews": 38548
-  },
-  {
-    "qid": "Q130221",
-    "title": "Frederick II, Holy Roman Emperor dies",
-    "subtitle": "King of Sicily, Holy Roman Emperor",
-    "year": 1250,
-    "fact": "Frederick II was King of Sicily from 1198, King of Germany from 1212, King of Italy and Holy Roman Emperor from 1220, and King of Jerusalem from 1225 to 1228.",
-    "wikipediaSlug": "Frederick_II,_Holy_Roman_Emperor",
-    "image": "Frederick_II_and_eagle.jpg",
-    "imageRepo": "commons",
-    "pageViews": 37956
+    "pageViews": 37663
   },
   {
     "qid": "Q346",
@@ -382,29 +360,18 @@
     "wikipediaSlug": "Louis_IX_of_France",
     "image": "Saintlouis_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 36894
+    "pageViews": 35316
   },
   {
-    "qid": "Q174943",
-    "title": "Belisarius dies",
-    "subtitle": null,
-    "year": 565,
-    "fact": "Flavius Belisarius was a military commander of the Byzantine Empire under Emperor Justinian I.",
-    "wikipediaSlug": "Belisarius",
-    "image": "Belisarius_mosaic.jpg",
+    "qid": "Q130221",
+    "title": "Frederick II, Holy Roman Emperor dies",
+    "subtitle": "King of Sicily, Holy Roman Emperor",
+    "year": 1250,
+    "fact": "Frederick II was King of Sicily from 1198, King of Germany from 1212, King of Italy and Holy Roman Emperor from 1220, and King of Jerusalem from 1225 to 1228.",
+    "wikipediaSlug": "Frederick_II,_Holy_Roman_Emperor",
+    "image": "Frederick_II_and_eagle.jpg",
     "imageRepo": "commons",
-    "pageViews": 36237
-  },
-  {
-    "qid": "Q133372",
-    "title": "Charles VII of France dies",
-    "subtitle": "Monarch of the House of Valois who ruled as King of France",
-    "year": 1461,
-    "fact": "Charles VII, called the Victorious or the Well-Served, was King of France from 1422 to his death in 1461.",
-    "wikipediaSlug": "Charles_VII_of_France",
-    "image": "KarlVII.jpg",
-    "imageRepo": "commons",
-    "pageViews": 36048
+    "pageViews": 35156
   },
   {
     "qid": "Q3301",
@@ -415,18 +382,7 @@
     "wikipediaSlug": "Charles_Martel",
     "image": "Charles_Martel_divise_le_royaume_entre_Pépin_et_Carloman.jpg",
     "imageRepo": "commons",
-    "pageViews": 35247
-  },
-  {
-    "qid": "Q82339",
-    "title": "Clovis I dies",
-    "subtitle": "First king of the Franks",
-    "year": 511,
-    "fact": "Clovis I was the first Frankish king to unite the Franks, changing the form of leadership from a group of petty kings to rule by a single king, and ensuring that the kingship was passed down to his heirs.",
-    "wikipediaSlug": "Clovis_I",
-    "image": "Saint_Remy_baptise_Clovis_détail.jpg",
-    "imageRepo": "commons",
-    "pageViews": 31232
+    "pageViews": 33040
   },
   {
     "qid": "Q7333",
@@ -437,18 +393,29 @@
     "wikipediaSlug": "Zheng_He",
     "image": "2016_Malakka,_Stadhuys_(09).jpg",
     "imageRepo": "commons",
-    "pageViews": 29730
+    "pageViews": 32342
   },
   {
-    "qid": "Q35900",
-    "title": "Omar Khayyám dies",
-    "subtitle": "Persian mathematician and poet",
-    "year": 1131,
-    "fact": "Omar Khayyam (1048–1131) was a Persian poet and polymath, known for his contributions to mathematics, astronomy, philosophy, and Persian literature.",
-    "wikipediaSlug": "Omar_Khayyam",
-    "image": "Hakim_Omar_Khayam_-_panoramio.jpg",
+    "qid": "Q174943",
+    "title": "Belisarius dies",
+    "subtitle": null,
+    "year": 565,
+    "fact": "Flavius Belisarius was a military commander of the Byzantine Empire under Emperor Justinian I.",
+    "wikipediaSlug": "Belisarius",
+    "image": "Belisarius_mosaic.jpg",
     "imageRepo": "commons",
-    "pageViews": 29395
+    "pageViews": 31764
+  },
+  {
+    "qid": "Q82339",
+    "title": "Clovis I dies",
+    "subtitle": "First king of the Franks",
+    "year": 511,
+    "fact": "Clovis I was the first Frankish king to unite the Franks, changing the form of leadership from a group of petty kings to rule by a single king, and ensuring that the kingship was passed down to his heirs.",
+    "wikipediaSlug": "Clovis_I",
+    "image": "Saint_Remy_baptise_Clovis_détail.jpg",
+    "imageRepo": "commons",
+    "pageViews": 30527
   },
   {
     "qid": "Q160614",
@@ -459,18 +426,29 @@
     "wikipediaSlug": "Skanderbeg",
     "image": "Portrait_of_Skanderbeg_(1466).png",
     "imageRepo": "commons",
-    "pageViews": 28161
+    "pageViews": 30460
   },
   {
-    "qid": "Q155669",
-    "title": "Charles IV dies",
-    "subtitle": "Holy Roman Emperor",
-    "year": 1378,
-    "fact": "Charles IV was Holy Roman Emperor from 1355 until his death in 1378.",
-    "wikipediaSlug": "Charles_IV,_Holy_Roman_Emperor",
-    "image": "Charles_IV-John_Ocko_votive_picture-fragment.jpg",
+    "qid": "Q182914",
+    "title": "Hasan ibn Ali dies",
+    "subtitle": null,
+    "year": 669,
+    "fact": "Hasan ibn Ali was an Alid political and religious leader.",
+    "wikipediaSlug": "Hasan_ibn_Ali",
+    "image": "Chester_Beatty_T_414_fol_125v_Hasan_ibn_Ali.jpg",
     "imageRepo": "commons",
-    "pageViews": 26880
+    "pageViews": 30375
+  },
+  {
+    "qid": "Q133372",
+    "title": "Charles VII of France dies",
+    "subtitle": "Monarch of the House of Valois who ruled as King of France",
+    "year": 1461,
+    "fact": "Charles VII, called the Victorious or the Well-Served, was King of France from 1422 to his death in 1461.",
+    "wikipediaSlug": "Charles_VII_of_France",
+    "image": "KarlVII.jpg",
+    "imageRepo": "commons",
+    "pageViews": 29934
   },
   {
     "qid": "Q9294",
@@ -481,7 +459,7 @@
     "wikipediaSlug": "Ibn_Khaldun",
     "image": "Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg",
     "imageRepo": "commons",
-    "pageViews": 26703
+    "pageViews": 26654
   },
   {
     "qid": "Q81212",
@@ -495,15 +473,26 @@
     "pageViews": 26536
   },
   {
-    "qid": "Q243245",
-    "title": "Ertuğrul dies",
-    "subtitle": "Ottoman ruler, father of Osman I",
-    "year": 1280,
-    "fact": "Ertuğrul or Ertuğrul Ghazi was a 13th-century uch bey (marcher-lord), who was the father of Osman I.",
-    "wikipediaSlug": "Ertu%C4%9Frul",
-    "image": "Ertugrul-gazi-1.jpg",
+    "qid": "Q1401",
+    "title": "Petrarch dies",
+    "subtitle": "Italian scholar and poet",
+    "year": 1374,
+    "fact": "Francis Petrarch was an Italian scholar and poet of the early Italian Renaissance, as well as one of the earliest humanists.",
+    "wikipediaSlug": "Petrarch",
+    "image": "Altichiero,_ritratto_di_Francesco_Petrarca.jpg",
     "imageRepo": "commons",
-    "pageViews": 26165
+    "pageViews": 26088
+  },
+  {
+    "qid": "Q155669",
+    "title": "Charles IV dies",
+    "subtitle": "Holy Roman Emperor",
+    "year": 1378,
+    "fact": "Charles IV was Holy Roman Emperor from 1355 until his death in 1378.",
+    "wikipediaSlug": "Charles_IV,_Holy_Roman_Emperor",
+    "image": "Charles_IV-John_Ocko_votive_picture-fragment.jpg",
+    "imageRepo": "commons",
+    "pageViews": 25142
   },
   {
     "qid": "Q131394",
@@ -514,62 +503,7 @@
     "wikipediaSlug": "Murad_II",
     "image": "Murad_II._Hünername,_folio_143b._TSMK_Hazine_1523_(created_1584-1588).jpg",
     "imageRepo": "commons",
-    "pageViews": 25934
-  },
-  {
-    "qid": "Q96261",
-    "title": "Murad I dies",
-    "subtitle": "Third Ottoman sultan",
-    "year": 1389,
-    "fact": "Murad I, nicknamed Hüdavendigâr, was the sultan of the Ottoman Empire from 1362 to 1389.",
-    "wikipediaSlug": "Murad_I",
-    "image": "Murad_I_Rests_After_a_Triumph._Hünername_(1584–1588)._TSMK_H.1523.jpg",
-    "imageRepo": "commons",
-    "pageViews": 25586
-  },
-  {
-    "qid": "Q1401",
-    "title": "Petrarch dies",
-    "subtitle": "Italian scholar and poet",
-    "year": 1374,
-    "fact": "Francis Petrarch was an Italian scholar and poet of the early Italian Renaissance, as well as one of the earliest humanists.",
-    "wikipediaSlug": "Petrarch",
-    "image": "Altichiero,_ritratto_di_Francesco_Petrarca.jpg",
-    "imageRepo": "commons",
-    "pageViews": 24972
-  },
-  {
-    "qid": "Q172345",
-    "title": "Erik the Red dies",
-    "subtitle": "Explorer and founder of the first viking settlement in Greenland",
-    "year": 1003,
-    "fact": "Erik Thorvaldsson, known as Erik the Red, was a Norse explorer, described in medieval and Icelandic saga sources as having founded the first European settlement in Greenland.",
-    "wikipediaSlug": "Erik_the_Red",
-    "image": "Eric_the_Red.png",
-    "imageRepo": "commons",
-    "pageViews": 24749
-  },
-  {
-    "qid": "Q43974",
-    "title": "Louis the Pious dies",
-    "subtitle": "King of the Franks",
-    "year": 840,
-    "fact": "Louis the Pious, also called the Fair and the Debonaire, was King of the Franks and co-emperor with his father, Charlemagne, from 813.",
-    "wikipediaSlug": "Louis_the_Pious",
-    "image": "Ludwik_I_Pobożny.jpg",
-    "imageRepo": "commons",
-    "pageViews": 23671
-  },
-  {
-    "qid": "Q71231",
-    "title": "Charles the Bald dies",
-    "subtitle": null,
-    "year": 877,
-    "fact": "Charles the Bald was king of West Francia (843–77), king of Italy (875–77) and emperor of the Carolingian Empire (875–77).",
-    "wikipediaSlug": "Charles_the_Bald",
-    "image": "Bibliothèque_nationale_de_France_-_Bible_de_Vivien_Ms._Latin_1_folio_423r_détail_Le_comte_Vivien_offre_le_manuscrit_de_la_Bible_faite_à_l'abbaye_de_Saint-Martin_de_Tours_à_Charles_le_Chauve.jpg",
-    "imageRepo": "commons",
-    "pageViews": 22776
+    "pageViews": 24640
   },
   {
     "qid": "Q105105",
@@ -580,29 +514,73 @@
     "wikipediaSlug": "Theodoric_the_Great",
     "image": "Teodorico_re_dei_Goti_(493-526).png",
     "imageRepo": "commons",
-    "pageViews": 22766
+    "pageViews": 23323
   },
   {
-    "qid": "Q124745907",
-    "title": "Hasan-i Sabbah dies",
-    "subtitle": "The founder of the Ismaili state of Alamut and the Imam of the Nizari Ismailis",
-    "year": 1124,
-    "fact": "Hasan-i Sabbah also known as Hasan I of Alamut, was a religious and military leader, founder of the Nizari Ismai'li sect, Order of Assassins, as well as the Nizari Ismaili state, ruling from 1090 to 1124 AD.",
-    "wikipediaSlug": "Hasan-i_Sabbah",
-    "image": "Asabah2.jpg",
+    "qid": "Q43974",
+    "title": "Louis the Pious dies",
+    "subtitle": "King of the Franks",
+    "year": 840,
+    "fact": "Louis the Pious, also called the Fair and the Debonaire, was King of the Franks and co-emperor with his father, Charlemagne, from 813.",
+    "wikipediaSlug": "Louis_the_Pious",
+    "image": "Ludwik_I_Pobożny.jpg",
     "imageRepo": "commons",
-    "pageViews": 22712
+    "pageViews": 23215
   },
   {
-    "qid": "Q39837",
-    "title": "Ibn Rushd dies",
-    "subtitle": "Arab Andalusian Muslim writer and philosopher",
-    "year": 1198,
-    "fact": "Ibn Rushd, Latinized as Averroes, was an Andalusian polymath and jurist who was proficient in a variety of intellectual fields, including philosophy, theology, medicine, astronomy, physics, psychology, mathematics, neurology, Islamic jurisprudence and law, and linguistics.",
-    "wikipediaSlug": "Averroes",
-    "image": "Andrea_di_bonaiuto,_apotesosi_di_san_tommaso_d'aquino,_11_averroè.jpg",
+    "qid": "Q96261",
+    "title": "Murad I dies",
+    "subtitle": "Third Ottoman sultan",
+    "year": 1389,
+    "fact": "Murad I, nicknamed Hüdavendigâr, was the sultan of the Ottoman Empire from 1362 to 1389.",
+    "wikipediaSlug": "Murad_I",
+    "image": "Murad_I_Rests_After_a_Triumph._Hünername_(1584–1588)._TSMK_H.1523.jpg",
     "imageRepo": "commons",
-    "pageViews": 21615
+    "pageViews": 23032
+  },
+  {
+    "qid": "Q35900",
+    "title": "Omar Khayyám dies",
+    "subtitle": "Persian mathematician and poet",
+    "year": 1131,
+    "fact": "Omar Khayyam (1048–1131) was a Persian poet and polymath, known for his contributions to mathematics, astronomy, philosophy, and Persian literature.",
+    "wikipediaSlug": "Omar_Khayyam",
+    "image": "Hakim_Omar_Khayam_-_panoramio.jpg",
+    "imageRepo": "commons",
+    "pageViews": 22519
+  },
+  {
+    "qid": "Q172345",
+    "title": "Erik the Red dies",
+    "subtitle": "Explorer and founder of the first viking settlement in Greenland",
+    "year": 1003,
+    "fact": "Erik Thorvaldsson, known as Erik the Red, was a Norse explorer, described in medieval and Icelandic saga sources as having founded the first European settlement in Greenland.",
+    "wikipediaSlug": "Erik_the_Red",
+    "image": "Eric_the_Red.png",
+    "imageRepo": "commons",
+    "pageViews": 22196
+  },
+  {
+    "qid": "Q71231",
+    "title": "Charles the Bald dies",
+    "subtitle": null,
+    "year": 877,
+    "fact": "Charles the Bald was king of West Francia (843–77), king of Italy (875–77) and emperor of the Carolingian Empire (875–77).",
+    "wikipediaSlug": "Charles_the_Bald",
+    "image": "Bibliothèque_nationale_de_France_-_Bible_de_Vivien_Ms._Latin_1_folio_423r_détail_Le_comte_Vivien_offre_le_manuscrit_de_la_Bible_faite_à_l'abbaye_de_Saint-Martin_de_Tours_à_Charles_le_Chauve.jpg",
+    "imageRepo": "commons",
+    "pageViews": 22131
+  },
+  {
+    "qid": "Q102272",
+    "title": "Jan van Eyck dies",
+    "subtitle": "Flemish painter",
+    "year": 1441,
+    "fact": "Jan van Eyck was a Flemish painter active in Bruges who was one of the early innovators of what became known as Early Netherlandish painting, and one of the supreme figures of the Early Northern Renaissance.",
+    "wikipediaSlug": "Jan_van_Eyck",
+    "image": "Portrait_of_a_Man_by_Jan_van_Eyck-small.jpg",
+    "imageRepo": "commons",
+    "pageViews": 21882
   },
   {
     "qid": "Q11104",
@@ -616,17 +594,6 @@
     "pageViews": 21603
   },
   {
-    "qid": "Q14974",
-    "title": "Vladimir the Great dies",
-    "subtitle": "Grand Prince of Kiev",
-    "year": 1015,
-    "fact": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
-    "wikipediaSlug": "Vladimir_the_Great",
-    "image": "Coin_of_Vladimir_the_Great.JPG",
-    "imageRepo": "commons",
-    "pageViews": 21318
-  },
-  {
     "qid": "Q42063",
     "title": "Xuanzang dies",
     "subtitle": "Chinese Buddhist monk and scholar",
@@ -635,18 +602,40 @@
     "wikipediaSlug": "Xuanzang",
     "image": "Xuanzang_w.jpg",
     "imageRepo": "commons",
-    "pageViews": 20899
+    "pageViews": 20745
   },
   {
-    "qid": "Q102272",
-    "title": "Jan van Eyck dies",
-    "subtitle": "Flemish painter",
-    "year": 1441,
-    "fact": "Jan van Eyck was a Flemish painter active in Bruges who was one of the early innovators of what became known as Early Netherlandish painting, and one of the supreme figures of the Early Northern Renaissance.",
-    "wikipediaSlug": "Jan_van_Eyck",
-    "image": "Portrait_of_a_Man_by_Jan_van_Eyck-small.jpg",
+    "qid": "Q39837",
+    "title": "Ibn Rushd dies",
+    "subtitle": "Arab Andalusian Muslim writer and philosopher",
+    "year": 1198,
+    "fact": "Ibn Rushd, Latinized as Averroes, was an Andalusian polymath and jurist who was proficient in a variety of intellectual fields, including philosophy, theology, medicine, astronomy, physics, psychology, mathematics, neurology, Islamic jurisprudence and law, and linguistics.",
+    "wikipediaSlug": "Averroes",
+    "image": "Andrea_di_bonaiuto,_apotesosi_di_san_tommaso_d'aquino,_11_averroè.jpg",
     "imageRepo": "commons",
-    "pageViews": 20801
+    "pageViews": 20739
+  },
+  {
+    "qid": "Q14974",
+    "title": "Vladimir the Great dies",
+    "subtitle": "Grand Prince of Kiev",
+    "year": 1015,
+    "fact": "Vladimir I Sviatoslavich or Volodymyr I Sviatoslavych, given the epithet \"the Great\", was Prince of Novgorod from 970 and Grand Prince of Kiev from 978 until his death in 1015.",
+    "wikipediaSlug": "Vladimir_the_Great",
+    "image": "Coin_of_Vladimir_the_Great.JPG",
+    "imageRepo": "commons",
+    "pageViews": 20502
+  },
+  {
+    "qid": "Q243245",
+    "title": "Ertuğrul dies",
+    "subtitle": "Ottoman ruler, father of Osman I",
+    "year": 1280,
+    "fact": "Ertuğrul or Ertuğrul Ghazi was a 13th-century uch bey (marcher-lord), who was the father of Osman I.",
+    "wikipediaSlug": "Ertu%C4%9Frul",
+    "image": "Ertugrul-gazi-1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 20498
   },
   {
     "qid": "Q37562",
@@ -657,18 +646,7 @@
     "wikipediaSlug": "Donatello",
     "image": "Five_Famous_Men_of_the_Florentine_Renaissance,_Donatello_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 20638
-  },
-  {
-    "qid": "Q207817",
-    "title": "Amir Khusrau dies",
-    "subtitle": "Indian poet, writer, singer and scholar",
-    "year": 1325,
-    "fact": "Abu'l Hasan Yamīn ud-Dīn Khusrau, better known as Amīr Khusrau, sometimes spelled as, Amir Khusrow or Amir Khusro, was an Indo-Persian Sufi singer, musician, court poet and scholar, who lived during the period of the Delhi Sultanate.",
-    "wikipediaSlug": "Amir_Khusrau",
-    "image": "Amir_Khusro.jpg",
-    "imageRepo": "commons",
-    "pageViews": 20329
+    "pageViews": 20371
   },
   {
     "qid": "Q134259",
@@ -679,7 +657,18 @@
     "wikipediaSlug": "Louis_VII_of_France",
     "image": "Louis_7.jpg",
     "imageRepo": "commons",
-    "pageViews": 18570
+    "pageViews": 17154
+  },
+  {
+    "qid": "Q207817",
+    "title": "Amir Khusrau dies",
+    "subtitle": "Indian poet, writer, singer and scholar",
+    "year": 1325,
+    "fact": "Abu'l Hasan Yamīn ud-Dīn Khusrau, better known as Amīr Khusrau, sometimes spelled as, Amir Khusrow or Amir Khusro, was an Indo-Persian Sufi singer, musician, court poet and scholar, who lived during the period of the Delhi Sultanate.",
+    "wikipediaSlug": "Amir_Khusrau",
+    "image": "Amir_Khusro.jpg",
+    "imageRepo": "commons",
+    "pageViews": 16932
   },
   {
     "qid": "Q7814",
@@ -690,7 +679,7 @@
     "wikipediaSlug": "Giotto",
     "image": "Five_Famous_Men_of_the_Florentine_Renaissance,_Giotto_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 16455
+    "pageViews": 16886
   },
   {
     "qid": "Q171677",
@@ -701,18 +690,18 @@
     "wikipediaSlug": "Roger_Bacon",
     "image": "Roger-bacon-statue.jpg",
     "imageRepo": "commons",
-    "pageViews": 16012
+    "pageViews": 15431
   },
   {
-    "qid": "Q771686",
-    "title": "Basava dies",
-    "subtitle": "Hindu philosopher, statesman, Kannada Bhakti poet of Lingayatism",
-    "year": 1196,
-    "fact": "Basava (1131–1196), also called Basavēśvara and Basavaṇṇa, was an Indian philosopher, poet, Lingayat social reformer in the Shiva-focused bhakti movement, and a Hindu Shaivite social reformer during the reign of the Kalyani Chalukya and the Kalachuri Dynasty.",
-    "wikipediaSlug": "Basava",
-    "image": "Basava_Gaint_Statue_108_feet,_Basava_Kalyana.JPG",
+    "qid": "Q124745907",
+    "title": "Hasan-i Sabbah dies",
+    "subtitle": "The founder of the Ismaili state of Alamut and the Imam of the Nizari Ismailis",
+    "year": 1124,
+    "fact": "Hasan-i Sabbah also known as Hasan I of Alamut, was a religious and military leader, founder of the Nizari Ismai'li sect, Order of Assassins, as well as the Nizari Ismaili state, ruling from 1090 to 1124 AD.",
+    "wikipediaSlug": "Hasan-i_Sabbah",
+    "image": "Asabah2.jpg",
     "imageRepo": "commons",
-    "pageViews": 13847
+    "pageViews": 15308
   },
   {
     "qid": "Q7071",
@@ -723,7 +712,7 @@
     "wikipediaSlug": "Li_Bai",
     "image": "LiBai.jpg",
     "imageRepo": "commons",
-    "pageViews": 13728
+    "pageViews": 13855
   },
   {
     "qid": "Q4295",
@@ -734,18 +723,7 @@
     "wikipediaSlug": "Peter_Abelard",
     "image": "Piotr_Abelard_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 13306
-  },
-  {
-    "qid": "Q208961",
-    "title": "Brendan the Navigator dies",
-    "subtitle": "Irish monastic saint",
-    "year": 577,
-    "fact": "Brendan of Clonfert is one of the early Irish monastic saints and one of the Twelve Apostles of Ireland.",
-    "wikipediaSlug": "Brendan_the_Navigator",
-    "image": "Saint_brendan_german_manuscript.jpg",
-    "imageRepo": "commons",
-    "pageViews": 12466
+    "pageViews": 13434
   },
   {
     "qid": "Q81731",
@@ -756,7 +734,29 @@
     "wikipediaSlug": "Murasaki_Shikibu",
     "image": "Murasaki-Shikibu-composing-Genji-Monogatari.png",
     "imageRepo": "commons",
-    "pageViews": 12035
+    "pageViews": 12018
+  },
+  {
+    "qid": "Q208961",
+    "title": "Brendan the Navigator dies",
+    "subtitle": "Irish monastic saint",
+    "year": 577,
+    "fact": "Brendan of Clonfert is one of the early Irish monastic saints and one of the Twelve Apostles of Ireland.",
+    "wikipediaSlug": "Brendan_the_Navigator",
+    "image": "Saint_brendan_german_manuscript.jpg",
+    "imageRepo": "commons",
+    "pageViews": 10862
+  },
+  {
+    "qid": "Q771686",
+    "title": "Basava dies",
+    "subtitle": "Hindu philosopher, statesman, Kannada Bhakti poet of Lingayatism",
+    "year": 1196,
+    "fact": "Basava (1131–1196), also called Basavēśvara and Basavaṇṇa, was an Indian philosopher, poet, Lingayat social reformer in the Shiva-focused bhakti movement, and a Hindu Shaivite social reformer during the reign of the Kalyani Chalukya and the Kalachuri Dynasty.",
+    "wikipediaSlug": "Basava",
+    "image": "Basava_Gaint_Statue_108_feet,_Basava_Kalyana.JPG",
+    "imageRepo": "commons",
+    "pageViews": 10811
   },
   {
     "qid": "Q587697",
@@ -778,40 +778,7 @@
     "wikipediaSlug": "Abu_Bakr_al-Razi",
     "image": "زکریای_رازی_اثر_حسین_بهزاد_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 10245
-  },
-  {
-    "qid": "Q25088",
-    "title": "Muḥammad al-Jawwād dies",
-    "subtitle": "Ninth of the Twelve Imams of Twelver Shi'ism",
-    "year": 835,
-    "fact": "Muhammad ibn Ali al-Jawad was a descendant of the Islamic prophet Muhammad and the ninth of the Twelve Imams, succeeding his father, Ali al-Rida.",
-    "wikipediaSlug": "Muhammad_al-Jawad",
-    "image": "Chester_Beatty_T_414_fol_129r_Muhammad_al-Jawad.png",
-    "imageRepo": "commons",
-    "pageViews": 10090
-  },
-  {
-    "qid": "Q302835",
-    "title": "Nasir al-Din al-Tusi dies",
-    "subtitle": "Persian astronomer",
-    "year": 1274,
-    "fact": "Muḥammad ibn Muḥammad ibn al-Ḥasan al-Ṭūsī, also known as Naṣīr al-Dīn al-Ṭūsī or simply as (al-)Tusi, was a Persian polymath, architect, philosopher, physician, scientist, and theologian.",
-    "wikipediaSlug": "Nasir_al-Din_al-Tusi",
-    "image": "Nasir_al-Din_Tusi.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9936
-  },
-  {
-    "qid": "Q293599",
-    "title": "Al-ʻAbbās dies",
-    "subtitle": "Paternal uncle of Muhammad",
-    "year": 653,
-    "fact": "Al-Abbas ibn Abd al-Muttalib was a paternal uncle and sahabi (companion) of the Islamic prophet Muhammad, just three years older than his nephew.",
-    "wikipediaSlug": "Abbas_ibn_Abd_al-Muttalib",
-    "image": "New_York_Public_Library,_Spencer_Collection_Turk._MS._3_Siyar-i_Nabî_fol._57r_Abû_Tâlib,_'Abbâs_ibn_al-Muttalib,_and_other_leaders_of_the_Quraysh_question_Muhammad_about_Isra'_and_Mi'raj.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9786
+    "pageViews": 9247
   },
   {
     "qid": "Q29000",
@@ -825,6 +792,17 @@
     "pageViews": 9242
   },
   {
+    "qid": "Q302835",
+    "title": "Nasir al-Din al-Tusi dies",
+    "subtitle": "Persian astronomer",
+    "year": 1274,
+    "fact": "Muḥammad ibn Muḥammad ibn al-Ḥasan al-Ṭūsī, also known as Naṣīr al-Dīn al-Ṭūsī or simply as (al-)Tusi, was a Persian polymath, architect, philosopher, physician, scientist, and theologian.",
+    "wikipediaSlug": "Nasir_al-Din_al-Tusi",
+    "image": "Nasir_al-Din_Tusi.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8288
+  },
+  {
     "qid": "Q182046",
     "title": "Leon Battista Alberti dies",
     "subtitle": "Italian architect and writer",
@@ -836,28 +814,6 @@
     "pageViews": 6921
   },
   {
-    "qid": "Q298427",
-    "title": "Nizam al-Mulk dies",
-    "subtitle": "Persian Seljuk scholar, politician, vizier and court official",
-    "year": 1092,
-    "fact": "Abū ʿAlī al-Ḥasan ibn ʿAlī Ṭūsī, better known by his honorific title of Niẓām al-Mulk, was a Persian Sunni scholar, jurist, and vizier of the Seljuk Empire.",
-    "wikipediaSlug": "Nizam_al-Mulk",
-    "image": "Nizam_Al-Mulk.png",
-    "imageRepo": "commons",
-    "pageViews": 6597
-  },
-  {
-    "qid": "Q379997",
-    "title": "Babak Khorramdin dies",
-    "subtitle": "Iranian revolutionary leader",
-    "year": 838,
-    "fact": "Bābak Khorramdin was one of the main Iranian revolutionary leaders of the Azerbaijani Khorram-Dinān, which was a local freedom movement fighting the Abbasid Caliphate.",
-    "wikipediaSlug": "Babak_Khorramdin",
-    "image": "Illustrated_leaf_from_the_Tarikhnama_of_Abu_'Ali_Muhammad_ibn_Muhammad_al-Bal'ami;_Afshin_and_Babak_arriving_at_Samarra._Persia,_Safavid_dynasty,_16th_century_(Babak_detail).jpg",
-    "imageRepo": "commons",
-    "pageViews": 6429
-  },
-  {
     "qid": "Q317787",
     "title": "Ibn Hazm dies",
     "subtitle": "Andalusian Muslim polymath, historian, jurist, philosopher and theologian",
@@ -866,7 +822,40 @@
     "wikipediaSlug": "Ibn_Hazm",
     "image": "Statue_of_Abén_Házam_(Ibn_Hazm)_in_Córdoba,_2021.jpg",
     "imageRepo": "commons",
-    "pageViews": 6273
+    "pageViews": 6572
+  },
+  {
+    "qid": "Q293599",
+    "title": "Al-ʻAbbās dies",
+    "subtitle": "Paternal uncle of Muhammad",
+    "year": 653,
+    "fact": "Al-Abbas ibn Abd al-Muttalib was a paternal uncle and sahabi (companion) of the Islamic prophet Muhammad, just three years older than his nephew.",
+    "wikipediaSlug": "Abbas_ibn_Abd_al-Muttalib",
+    "image": "New_York_Public_Library,_Spencer_Collection_Turk._MS._3_Siyar-i_Nabî_fol._57r_Abû_Tâlib,_'Abbâs_ibn_al-Muttalib,_and_other_leaders_of_the_Quraysh_question_Muhammad_about_Isra'_and_Mi'raj.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6036
+  },
+  {
+    "qid": "Q298427",
+    "title": "Nizam al-Mulk dies",
+    "subtitle": "Persian Seljuk scholar, politician, vizier and court official",
+    "year": 1092,
+    "fact": "Abū ʿAlī al-Ḥasan ibn ʿAlī Ṭūsī, better known by his honorific title of Niẓām al-Mulk, was a Persian Sunni scholar, jurist, and vizier of the Seljuk Empire.",
+    "wikipediaSlug": "Nizam_al-Mulk",
+    "image": "Nizam_Al-Mulk.png",
+    "imageRepo": "commons",
+    "pageViews": 5920
+  },
+  {
+    "qid": "Q9397",
+    "title": "Zhu Xi dies",
+    "subtitle": null,
+    "year": 1200,
+    "fact": "Zhu Xi, formerly romanized Chu Hsi, was a Chinese philosopher, historian, politician, poet, and calligrapher of the Southern Song dynasty.",
+    "wikipediaSlug": "Zhu_Xi",
+    "image": "Zhu_xi.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5308
   },
   {
     "qid": "Q188995",
@@ -880,15 +869,15 @@
     "pageViews": 5110
   },
   {
-    "qid": "Q9397",
-    "title": "Zhu Xi dies",
-    "subtitle": null,
-    "year": 1200,
-    "fact": "Zhu Xi, formerly romanized Chu Hsi, was a Chinese philosopher, historian, politician, poet, and calligrapher of the Southern Song dynasty.",
-    "wikipediaSlug": "Zhu_Xi",
-    "image": "Zhu_xi.jpg",
+    "qid": "Q25088",
+    "title": "Muḥammad al-Jawwād dies",
+    "subtitle": "Ninth of the Twelve Imams of Twelver Shi'ism",
+    "year": 835,
+    "fact": "Muhammad ibn Ali al-Jawad was a descendant of the Islamic prophet Muhammad and the ninth of the Twelve Imams, succeeding his father, Ali al-Rida.",
+    "wikipediaSlug": "Muhammad_al-Jawad",
+    "image": "Chester_Beatty_T_414_fol_129r_Muhammad_al-Jawad.png",
     "imageRepo": "commons",
-    "pageViews": 4999
+    "pageViews": 4989
   },
   {
     "qid": "Q328782",
@@ -902,6 +891,17 @@
     "pageViews": 3881
   },
   {
+    "qid": "Q379997",
+    "title": "Babak Khorramdin dies",
+    "subtitle": "Iranian revolutionary leader",
+    "year": 838,
+    "fact": "Bābak Khorramdin was one of the main Iranian revolutionary leaders of the Azerbaijani Khorram-Dinān, which was a local freedom movement fighting the Abbasid Caliphate.",
+    "wikipediaSlug": "Babak_Khorramdin",
+    "image": "Illustrated_leaf_from_the_Tarikhnama_of_Abu_'Ali_Muhammad_ibn_Muhammad_al-Bal'ami;_Afshin_and_Babak_arriving_at_Samarra._Persia,_Safavid_dynasty,_16th_century_(Babak_detail).jpg",
+    "imageRepo": "commons",
+    "pageViews": 3866
+  },
+  {
     "qid": "Q512934",
     "title": "Shinran dies",
     "subtitle": "Japanese Buddhist monk and founder of the Jōdo Shinshū sect",
@@ -910,7 +910,7 @@
     "wikipediaSlug": "Shinran",
     "image": "Shinran_(Nara_National_Museum).jpg",
     "imageRepo": "commons",
-    "pageViews": 3226
+    "pageViews": 3283
   },
   {
     "qid": "Q209138",
@@ -921,7 +921,7 @@
     "wikipediaSlug": "Ing%C3%B3lfr_Arnarson",
     "image": "Ingolf_by_Raadsig.jpg",
     "imageRepo": "commons",
-    "pageViews": 3097
+    "pageViews": 3161
   },
   {
     "qid": "Q503130",
@@ -932,29 +932,7 @@
     "wikipediaSlug": "Hunayn_ibn_Ishaq",
     "image": "Hunayn_ibn-Ishaq_al-'Ibadi_Isagoge.jpg",
     "imageRepo": "commons",
-    "pageViews": 2890
-  },
-  {
-    "qid": "Q315149",
-    "title": "Giovanni da Pian del Carpine dies",
-    "subtitle": "Roman Catholic archbishop and traveller",
-    "year": 1252,
-    "fact": "Giovanni da Pian del Carpine OFM was a medieval Italian diplomat, Catholic archbishop, explorer and one of the first Europeans to enter the court of the Great Khan of the Mongol Empire.",
-    "wikipediaSlug": "Giovanni_da_Pian_del_Carpine",
-    "image": "Central_Asian_trade_routes.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2357
-  },
-  {
-    "qid": "Q2704613",
-    "title": "Abū al-Ḥasan al-Shādhilī dies",
-    "subtitle": "Founder of the Shadhili order",
-    "year": 1258,
-    "fact": "Abu al-Hasan al-Shadhili also known as Sheikh al-Shadhili was an influential Moroccan Islamic scholar and Sufi, founder of the Shadhili Sufi order.",
-    "wikipediaSlug": "Al-Shadhili",
-    "image": "Humaithara_on_urus.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2039
+    "pageViews": 2580
   },
   {
     "qid": "Q565148",
@@ -965,7 +943,18 @@
     "wikipediaSlug": "Qiu_Chuji",
     "image": "Guo_Xu_album_dated_1503_(4).jpg",
     "imageRepo": "commons",
-    "pageViews": 1847
+    "pageViews": 2506
+  },
+  {
+    "qid": "Q315149",
+    "title": "Giovanni da Pian del Carpine dies",
+    "subtitle": "Roman Catholic archbishop and traveller",
+    "year": 1252,
+    "fact": "Giovanni da Pian del Carpine OFM was a medieval Italian diplomat, Catholic archbishop, explorer and one of the first Europeans to enter the court of the Great Khan of the Mongol Empire.",
+    "wikipediaSlug": "Giovanni_da_Pian_del_Carpine",
+    "image": "Central_Asian_trade_routes.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2396
   },
   {
     "qid": "Q221059",
@@ -976,7 +965,18 @@
     "wikipediaSlug": "Romanos_the_Melodist",
     "image": "1649._Пакроў.jpg",
     "imageRepo": "commons",
-    "pageViews": 1828
+    "pageViews": 1613
+  },
+  {
+    "qid": "Q2704613",
+    "title": "Abū al-Ḥasan al-Shādhilī dies",
+    "subtitle": "Founder of the Shadhili order",
+    "year": 1258,
+    "fact": "Abu al-Hasan al-Shadhili also known as Sheikh al-Shadhili was an influential Moroccan Islamic scholar and Sufi, founder of the Shadhili Sufi order.",
+    "wikipediaSlug": "Al-Shadhili",
+    "image": "Humaithara_on_urus.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1539
   },
   {
     "qid": "Q371345",
@@ -987,6 +987,6 @@
     "wikipediaSlug": "Gerard_of_Ridefort",
     "image": "Blason_Gérard_de_Ridefort.svg",
     "imageRepo": "commons",
-    "pageViews": 1261
+    "pageViews": 1217
   }
 ]

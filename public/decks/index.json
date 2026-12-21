@@ -1,8 +1,8 @@
 {
   "difficultyCounts": {
-    "easy": 609,
-    "normal": 980,
-    "hard": 1814
+    "easy": 587,
+    "normal": 961,
+    "hard": 1810
   },
   "id": "all",
   "minScore": 1000,
@@ -12,9 +12,9 @@
   "children": [
     {
       "difficultyCounts": {
-        "easy": 301,
+        "easy": 290,
         "normal": 517,
-        "hard": 893
+        "hard": 895
       },
       "id": "all-history",
       "minScore": 1000,
@@ -25,9 +25,9 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 170,
-            "normal": 302,
-            "hard": 531
+            "easy": 169,
+            "normal": 299,
+            "hard": 532
           },
           "id": "all-history-nations",
           "minScore": 12,
@@ -38,9 +38,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 21,
-            "normal": 39,
-            "hard": 81
+            "easy": 20,
+            "normal": 37,
+            "hard": 82
           },
           "id": "all-history-eras",
           "minScore": 3,
@@ -51,8 +51,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 35,
-            "normal": 76,
+            "easy": 29,
+            "normal": 73,
             "hard": 152
           },
           "id": "all-history-battles",
@@ -64,9 +64,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 88,
-            "normal": 156,
-            "hard": 288
+            "easy": 90,
+            "normal": 158,
+            "hard": 289
           },
           "id": "all-history-wars",
           "minScore": 22,
@@ -78,7 +78,7 @@
         {
           "difficultyCounts": {
             "easy": 25,
-            "normal": 45,
+            "normal": 47,
             "hard": 78
           },
           "id": "all-history-revolts",
@@ -91,8 +91,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 16,
-            "normal": 43,
+            "easy": 13,
+            "normal": 44,
             "hard": 82
           },
           "id": "all-history-writing",
@@ -105,7 +105,7 @@
         },
         {
           "difficultyCounts": {
-            "easy": 1,
+            "easy": 0,
             "normal": 2,
             "hard": 8
           },
@@ -121,9 +121,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 212,
-        "normal": 425,
-        "hard": 1063
+        "easy": 206,
+        "normal": 412,
+        "hard": 1056
       },
       "id": "all-leaders",
       "minScore": 1000,
@@ -135,7 +135,7 @@
         {
           "difficultyCounts": {
             "easy": 50,
-            "normal": 90,
+            "normal": 86,
             "hard": 162
           },
           "id": "all-leaders-politicians",
@@ -147,8 +147,8 @@
           "children": [
             {
               "difficultyCounts": {
-                "easy": 23,
-                "normal": 43,
+                "easy": 22,
+                "normal": 40,
                 "hard": 86
               },
               "id": "all-leaders-politicians-europe",
@@ -200,7 +200,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 2,
-                    "normal": 8,
+                    "normal": 6,
                     "hard": 25
                   },
                   "id": "all-leaders-politicians-europe-italy",
@@ -212,8 +212,8 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 2,
-                    "normal": 5,
+                    "easy": 1,
+                    "normal": 4,
                     "hard": 8
                   },
                   "id": "all-leaders-politicians-europe-spain",
@@ -228,7 +228,7 @@
             {
               "difficultyCounts": {
                 "easy": 22,
-                "normal": 43,
+                "normal": 44,
                 "hard": 82
               },
               "id": "all-leaders-politicians-americas",
@@ -294,8 +294,8 @@
             },
             {
               "difficultyCounts": {
-                "easy": 14,
-                "normal": 31,
+                "easy": 13,
+                "normal": 26,
                 "hard": 77
               },
               "id": "all-leaders-politicians-asia",
@@ -320,8 +320,8 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 4,
-                    "normal": 14,
+                    "easy": 3,
+                    "normal": 10,
                     "hard": 58
                   },
                   "id": "all-leaders-politicians-asia-japan",
@@ -362,7 +362,7 @@
             {
               "difficultyCounts": {
                 "easy": 6,
-                "normal": 18,
+                "normal": 17,
                 "hard": 42
               },
               "id": "all-leaders-politicians-oceania",
@@ -375,7 +375,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 4,
-                    "normal": 15,
+                    "normal": 14,
                     "hard": 27
                   },
                   "id": "all-leaders-politicians-oceania-australia",
@@ -418,9 +418,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 173,
-            "normal": 366,
-            "hard": 973
+            "easy": 165,
+            "normal": 355,
+            "hard": 966
           },
           "id": "all-leaders-rulers",
           "minScore": 1000,
@@ -431,9 +431,9 @@
           "children": [
             {
               "difficultyCounts": {
-                "easy": 111,
-                "normal": 249,
-                "hard": 596
+                "easy": 112,
+                "normal": 247,
+                "hard": 595
               },
               "id": "all-leaders-rulers-europe",
               "minScore": 1000,
@@ -484,7 +484,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 0,
-                    "normal": 1,
+                    "normal": 2,
                     "hard": 8
                   },
                   "id": "all-leaders-rulers-europe-northumbria",
@@ -498,7 +498,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 3,
-                    "normal": 6,
+                    "normal": 5,
                     "hard": 11
                   },
                   "id": "all-leaders-rulers-europe-britain",
@@ -550,7 +550,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 4,
-                    "normal": 12,
+                    "normal": 11,
                     "hard": 33
                   },
                   "id": "all-leaders-rulers-europe-portugal",
@@ -628,8 +628,8 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 12,
-                    "normal": 20,
+                    "easy": 11,
+                    "normal": 19,
                     "hard": 49
                   },
                   "id": "all-leaders-rulers-europe-hungary",
@@ -642,7 +642,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 2,
-                    "normal": 10,
+                    "normal": 9,
                     "hard": 32
                   },
                   "id": "all-leaders-rulers-europe-poland",
@@ -723,7 +723,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 5,
-                    "normal": 14,
+                    "normal": 15,
                     "hard": 51
                   },
                   "id": "all-leaders-rulers-europe-denmark",
@@ -735,8 +735,8 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 3,
-                    "normal": 14,
+                    "easy": 5,
+                    "normal": 16,
                     "hard": 43
                   },
                   "id": "all-leaders-rulers-europe-norway",
@@ -748,8 +748,8 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 3,
-                    "normal": 13,
+                    "easy": 4,
+                    "normal": 15,
                     "hard": 39
                   },
                   "id": "all-leaders-rulers-europe-sweden",
@@ -802,8 +802,8 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 4,
-                    "normal": 18,
+                    "easy": 3,
+                    "normal": 16,
                     "hard": 78
                   },
                   "id": "all-leaders-rulers-europe-byzantium",
@@ -817,7 +817,7 @@
                   "difficultyCounts": {
                     "easy": 10,
                     "normal": 20,
-                    "hard": 39
+                    "hard": 40
                   },
                   "id": "all-leaders-rulers-europe-holy-roman-empire",
                   "minScore": 15,
@@ -828,7 +828,7 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 3,
+                    "easy": 4,
                     "normal": 7,
                     "hard": 14
                   },
@@ -843,7 +843,7 @@
                   "difficultyCounts": {
                     "easy": 0,
                     "normal": 0,
-                    "hard": 6
+                    "hard": 3
                   },
                   "id": "all-leaders-rulers-europe-trebizond",
                   "minScore": 0,
@@ -870,9 +870,9 @@
             },
             {
               "difficultyCounts": {
-                "easy": 25,
-                "normal": 53,
-                "hard": 162
+                "easy": 18,
+                "normal": 40,
+                "hard": 155
               },
               "id": "all-leaders-rulers-middle-east",
               "minScore": 1000,
@@ -910,9 +910,9 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 7,
-                    "normal": 12,
-                    "hard": 22
+                    "easy": 3,
+                    "normal": 7,
+                    "hard": 21
                   },
                   "id": "all-leaders-rulers-middle-east-persia",
                   "minScore": 20,
@@ -923,8 +923,8 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 1,
-                    "normal": 5,
+                    "easy": 0,
+                    "normal": 2,
                     "hard": 10
                   },
                   "id": "all-leaders-rulers-middle-east-safavids",
@@ -938,7 +938,7 @@
                   "difficultyCounts": {
                     "easy": 1,
                     "normal": 1,
-                    "hard": 8
+                    "hard": 7
                   },
                   "id": "all-leaders-rulers-middle-east-ayyubids",
                   "minScore": 0,
@@ -950,8 +950,8 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 2,
-                    "normal": 5,
+                    "easy": 1,
+                    "normal": 4,
                     "hard": 10
                   },
                   "id": "all-leaders-rulers-middle-east-umayyads",
@@ -963,9 +963,9 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 1,
-                    "normal": 4,
-                    "hard": 34
+                    "easy": 0,
+                    "normal": 1,
+                    "hard": 32
                   },
                   "id": "all-leaders-rulers-middle-east-abbasids",
                   "minScore": 0,
@@ -977,8 +977,8 @@
                 {
                   "difficultyCounts": {
                     "easy": 0,
-                    "normal": 1,
-                    "hard": 12
+                    "normal": 0,
+                    "hard": 10
                   },
                   "id": "all-leaders-rulers-middle-east-fatimids",
                   "minScore": 0,
@@ -998,7 +998,8 @@
                   "slug": "mamluks",
                   "themeHue": 180,
                   "title": "Mamluks",
-                  "frequency": 0.03
+                  "frequency": 0.03,
+                  "hidden": true
                 },
                 {
                   "difficultyCounts": {
@@ -1018,7 +1019,7 @@
                   "difficultyCounts": {
                     "easy": 2,
                     "normal": 4,
-                    "hard": 12
+                    "hard": 11
                   },
                   "id": "all-leaders-rulers-middle-east-babylon",
                   "minScore": 0,
@@ -1032,7 +1033,7 @@
                   "difficultyCounts": {
                     "easy": 0,
                     "normal": 2,
-                    "hard": 14
+                    "hard": 13
                   },
                   "id": "all-leaders-rulers-middle-east-assyria",
                   "minScore": 0,
@@ -1045,9 +1046,9 @@
             },
             {
               "difficultyCounts": {
-                "easy": 16,
-                "normal": 31,
-                "hard": 119
+                "easy": 14,
+                "normal": 33,
+                "hard": 117
               },
               "id": "all-leaders-rulers-africa",
               "minScore": 1000,
@@ -1058,8 +1059,8 @@
               "children": [
                 {
                   "difficultyCounts": {
-                    "easy": 11,
-                    "normal": 21,
+                    "easy": 9,
+                    "normal": 22,
                     "hard": 76
                   },
                   "id": "all-leaders-rulers-africa-egypt",
@@ -1072,8 +1073,8 @@
                 {
                   "difficultyCounts": {
                     "easy": 2,
-                    "normal": 3,
-                    "hard": 20
+                    "normal": 4,
+                    "hard": 18
                   },
                   "id": "all-leaders-rulers-africa-ethiopia",
                   "minScore": 10,
@@ -1127,9 +1128,9 @@
             },
             {
               "difficultyCounts": {
-                "easy": 18,
-                "normal": 46,
-                "hard": 241
+                "easy": 17,
+                "normal": 45,
+                "hard": 240
               },
               "id": "all-leaders-rulers-east-asia",
               "minScore": 1000,
@@ -1140,7 +1141,7 @@
               "children": [
                 {
                   "difficultyCounts": {
-                    "easy": 2,
+                    "easy": 0,
                     "normal": 6,
                     "hard": 12
                   },
@@ -1154,7 +1155,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 2,
-                    "normal": 6,
+                    "normal": 7,
                     "hard": 23
                   },
                   "id": "all-leaders-rulers-east-asia-thailand",
@@ -1166,9 +1167,9 @@
                 },
                 {
                   "difficultyCounts": {
-                    "easy": 8,
-                    "normal": 28,
-                    "hard": 108
+                    "easy": 9,
+                    "normal": 26,
+                    "hard": 107
                   },
                   "id": "all-leaders-rulers-east-asia-china",
                   "minScore": 20,
@@ -1195,7 +1196,7 @@
             {
               "difficultyCounts": {
                 "easy": 7,
-                "normal": 15,
+                "normal": 14,
                 "hard": 33
               },
               "id": "all-leaders-rulers-south-asia",
@@ -1235,7 +1236,7 @@
                 {
                   "difficultyCounts": {
                     "easy": 0,
-                    "normal": 2,
+                    "normal": 1,
                     "hard": 7
                   },
                   "id": "all-leaders-rulers-south-asia-guptas",
@@ -1250,7 +1251,7 @@
             },
             {
               "difficultyCounts": {
-                "easy": 1,
+                "easy": 0,
                 "normal": 2,
                 "hard": 7
               },
@@ -1264,7 +1265,7 @@
               "children": [
                 {
                   "difficultyCounts": {
-                    "easy": 1,
+                    "easy": 0,
                     "normal": 2,
                     "hard": 7
                   },
@@ -1284,7 +1285,7 @@
     },
     {
       "difficultyCounts": {
-        "easy": 227,
+        "easy": 228,
         "normal": 348,
         "hard": 503
       },
@@ -1297,8 +1298,8 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 220,
-            "normal": 342,
+            "easy": 221,
+            "normal": 343,
             "hard": 503
           },
           "id": "all-people-famous-deaths",
@@ -1336,7 +1337,7 @@
             },
             {
               "difficultyCounts": {
-                "easy": 45,
+                "easy": 44,
                 "normal": 80,
                 "hard": 136
               },
@@ -1349,8 +1350,8 @@
             },
             {
               "difficultyCounts": {
-                "easy": 70,
-                "normal": 110,
+                "easy": 69,
+                "normal": 111,
                 "hard": 137
               },
               "id": "all-people-famous-deaths-modern",
@@ -1362,7 +1363,7 @@
             },
             {
               "difficultyCounts": {
-                "easy": 65,
+                "easy": 68,
                 "normal": 74,
                 "hard": 77
               },
@@ -1378,7 +1379,7 @@
         {
           "difficultyCounts": {
             "easy": 23,
-            "normal": 44,
+            "normal": 45,
             "hard": 71
           },
           "id": "all-people-nobel-laureates",
@@ -1461,9 +1462,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 148,
+        "easy": 144,
         "normal": 198,
-        "hard": 294
+        "hard": 292
       },
       "id": "all-entertainment",
       "minScore": 1000,
@@ -1474,8 +1475,8 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 64,
-            "normal": 75,
+            "easy": 63,
+            "normal": 73,
             "hard": 100
           },
           "id": "all-entertainment-films",
@@ -1487,8 +1488,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 32,
-            "normal": 46,
+            "easy": 37,
+            "normal": 48,
             "hard": 65
           },
           "id": "all-entertainment-tv",
@@ -1500,8 +1501,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 91,
-            "normal": 135,
+            "easy": 89,
+            "normal": 136,
             "hard": 185
           },
           "id": "all-entertainment-books",
@@ -1513,7 +1514,7 @@
         },
         {
           "difficultyCounts": {
-            "easy": 57,
+            "easy": 56,
             "normal": 66,
             "hard": 67
           },
@@ -1539,9 +1540,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 11,
-            "normal": 24,
-            "hard": 66
+            "easy": 9,
+            "normal": 23,
+            "hard": 65
           },
           "id": "all-entertainment-plays",
           "minScore": 20,
@@ -1552,8 +1553,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 26,
-            "normal": 42,
+            "easy": 25,
+            "normal": 39,
             "hard": 57
           },
           "id": "all-entertainment-characters",
@@ -1566,8 +1567,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 23,
-            "normal": 40,
+            "easy": 26,
+            "normal": 39,
             "hard": 52
           },
           "id": "all-entertainment-comics",
@@ -1580,7 +1581,7 @@
         },
         {
           "difficultyCounts": {
-            "easy": 2,
+            "easy": 1,
             "normal": 3,
             "hard": 21
           },
@@ -1594,9 +1595,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 10,
-            "normal": 25,
-            "hard": 83
+            "easy": 8,
+            "normal": 24,
+            "hard": 81
           },
           "id": "all-entertainment-songs",
           "minScore": 0,
@@ -1608,7 +1609,7 @@
         },
         {
           "difficultyCounts": {
-            "easy": 3,
+            "easy": 2,
             "normal": 13,
             "hard": 36
           },
@@ -1637,8 +1638,8 @@
         {
           "difficultyCounts": {
             "easy": 2,
-            "normal": 10,
-            "hard": 23
+            "normal": 7,
+            "hard": 22
           },
           "id": "all-entertainment-podcasts",
           "minScore": 1,
@@ -1652,9 +1653,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 44,
-        "normal": 100,
-        "hard": 378
+        "easy": 40,
+        "normal": 89,
+        "hard": 373
       },
       "id": "all-art",
       "minScore": 1000,
@@ -1665,9 +1666,9 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 27,
-            "normal": 60,
-            "hard": 225
+            "easy": 23,
+            "normal": 51,
+            "hard": 222
           },
           "id": "all-art-paintings",
           "minScore": 5,
@@ -1678,9 +1679,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 8,
-            "normal": 30,
-            "hard": 182
+            "easy": 9,
+            "normal": 25,
+            "hard": 180
           },
           "id": "all-art-sculptures",
           "minScore": 3,
@@ -1706,8 +1707,8 @@
     },
     {
       "difficultyCounts": {
-        "easy": 47,
-        "normal": 58,
+        "easy": 45,
+        "normal": 57,
         "hard": 71
       },
       "id": "all-technology",
@@ -1719,9 +1720,9 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 18,
-            "normal": 37,
-            "hard": 59
+            "easy": 17,
+            "normal": 33,
+            "hard": 60
           },
           "id": "all-technology-computing",
           "minScore": 1000,
@@ -1733,7 +1734,7 @@
             {
               "difficultyCounts": {
                 "easy": 10,
-                "normal": 20,
+                "normal": 18,
                 "hard": 33
               },
               "id": "all-technology-computing-languages",
@@ -1746,9 +1747,9 @@
             },
             {
               "difficultyCounts": {
-                "easy": 7,
-                "normal": 20,
-                "hard": 41
+                "easy": 6,
+                "normal": 16,
+                "hard": 42
               },
               "id": "all-technology-computing-systems",
               "minScore": 20,
@@ -1762,7 +1763,7 @@
               "difficultyCounts": {
                 "easy": 2,
                 "normal": 5,
-                "hard": 10
+                "hard": 11
               },
               "id": "all-technology-computing-browsers",
               "minScore": 20,
@@ -1818,7 +1819,7 @@
         },
         {
           "difficultyCounts": {
-            "easy": 42,
+            "easy": 40,
             "normal": 52,
             "hard": 58
           },
@@ -1831,8 +1832,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 18,
-            "normal": 23,
+            "easy": 17,
+            "normal": 22,
             "hard": 31
           },
           "id": "all-technology-websites",
@@ -1844,7 +1845,7 @@
         },
         {
           "difficultyCounts": {
-            "easy": 5,
+            "easy": 4,
             "normal": 8,
             "hard": 12
           },
@@ -1859,8 +1860,8 @@
     },
     {
       "difficultyCounts": {
-        "easy": 111,
-        "normal": 133,
+        "easy": 108,
+        "normal": 135,
         "hard": 168
       },
       "id": "all-engineering",
@@ -1872,7 +1873,7 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 9,
+            "easy": 8,
             "normal": 25,
             "hard": 43
           },
@@ -1886,7 +1887,7 @@
         {
           "difficultyCounts": {
             "easy": 84,
-            "normal": 100,
+            "normal": 98,
             "hard": 115
           },
           "id": "all-engineering-aeroplanes",
@@ -1898,8 +1899,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 20,
-            "normal": 52,
+            "easy": 12,
+            "normal": 46,
             "hard": 96
           },
           "id": "all-engineering-military-vehicles",
@@ -1911,7 +1912,7 @@
         },
         {
           "difficultyCounts": {
-            "easy": 64,
+            "easy": 50,
             "normal": 96,
             "hard": 121
           },
@@ -1924,8 +1925,8 @@
         },
         {
           "difficultyCounts": {
-            "easy": 8,
-            "normal": 17,
+            "easy": 5,
+            "normal": 14,
             "hard": 55
           },
           "id": "all-engineering-space",
@@ -1939,7 +1940,7 @@
           "difficultyCounts": {
             "easy": 2,
             "normal": 13,
-            "hard": 83
+            "hard": 78
           },
           "id": "all-engineering-rail",
           "minScore": 10,
@@ -2008,9 +2009,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 68,
-        "normal": 207,
-        "hard": 738
+        "easy": 52,
+        "normal": 194,
+        "hard": 732
       },
       "id": "all-architecture",
       "minScore": 1000,
@@ -2021,7 +2022,7 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 17,
+            "easy": 13,
             "normal": 37,
             "hard": 81
           },
@@ -2034,9 +2035,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 16,
-            "normal": 55,
-            "hard": 260
+            "easy": 15,
+            "normal": 46,
+            "hard": 259
           },
           "id": "all-architecture-medieval",
           "minScore": 10,
@@ -2047,9 +2048,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 7,
-            "normal": 34,
-            "hard": 193
+            "easy": 6,
+            "normal": 31,
+            "hard": 189
           },
           "id": "all-architecture-early-modern",
           "minScore": 10,
@@ -2060,9 +2061,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 28,
-            "normal": 81,
-            "hard": 204
+            "easy": 18,
+            "normal": 80,
+            "hard": 203
           },
           "id": "all-architecture-modern",
           "minScore": 10,
@@ -2075,9 +2076,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 70,
-        "normal": 104,
-        "hard": 144
+        "easy": 62,
+        "normal": 105,
+        "hard": 143
       },
       "id": "all-sport",
       "minScore": 1000,
@@ -2088,9 +2089,9 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 50,
-            "normal": 76,
-            "hard": 116
+            "easy": 48,
+            "normal": 77,
+            "hard": 115
           },
           "id": "all-sport-teams",
           "minScore": 10,
@@ -2101,7 +2102,7 @@
         },
         {
           "difficultyCounts": {
-            "easy": 25,
+            "easy": 17,
             "normal": 46,
             "hard": 87
           },
@@ -2116,9 +2117,9 @@
     },
     {
       "difficultyCounts": {
-        "easy": 86,
-        "normal": 143,
-        "hard": 198
+        "easy": 82,
+        "normal": 138,
+        "hard": 199
       },
       "id": "all-business",
       "minScore": 1000,
@@ -2129,7 +2130,7 @@
       "children": [
         {
           "difficultyCounts": {
-            "easy": 56,
+            "easy": 54,
             "normal": 86,
             "hard": 122
           },
@@ -2142,9 +2143,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 38,
-            "normal": 85,
-            "hard": 151
+            "easy": 36,
+            "normal": 81,
+            "hard": 152
           },
           "id": "all-business-food-drink",
           "minScore": 5,
@@ -2155,9 +2156,9 @@
         },
         {
           "difficultyCounts": {
-            "easy": 29,
-            "normal": 62,
-            "hard": 130
+            "easy": 24,
+            "normal": 56,
+            "hard": 129
           },
           "id": "all-business-media",
           "minScore": 0,

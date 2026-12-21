@@ -8,18 +8,7 @@
     "wikipediaSlug": "Narendra_Modi",
     "image": "The_official_portrait_of_Shri_Narendra_Modi,_the_Prime_Minister_of_the_Republic_of_India.jpg",
     "imageRepo": "commons",
-    "pageViews": 1031659
-  },
-  {
-    "qid": "Q218661",
-    "title": "Morarji Desai becomes prime minister of India",
-    "subtitle": null,
-    "year": 1977,
-    "fact": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
-    "wikipediaSlug": "Morarji_Desai",
-    "image": "Morarji_Desai_During_his_visit_to_the_United_States_of_America_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 182905
+    "pageViews": 330196
   },
   {
     "qid": "Q1149",
@@ -30,7 +19,7 @@
     "wikipediaSlug": "Indira_Gandhi",
     "image": "IndiraGandhi.png",
     "imageRepo": "commons",
-    "pageViews": 166278
+    "pageViews": 163214
   },
   {
     "qid": "Q1047",
@@ -41,7 +30,7 @@
     "wikipediaSlug": "Jawaharlal_Nehru",
     "image": "Nehru_in_the_Netherlands,_1957.jpg",
     "imageRepo": "commons",
-    "pageViews": 116006
+    "pageViews": 124391
   },
   {
     "qid": "Q4593",
@@ -52,7 +41,7 @@
     "wikipediaSlug": "Rajiv_Gandhi",
     "image": "Rajiv_Gandhi_(1987).jpg",
     "imageRepo": "commons",
-    "pageViews": 88962
+    "pageViews": 98231
   },
   {
     "qid": "Q233289",
@@ -63,7 +52,7 @@
     "wikipediaSlug": "Atal_Bihari_Vajpayee",
     "image": "Atal_Bihari_Vajpayee_(crop_2).jpg",
     "imageRepo": "commons",
-    "pageViews": 88346
+    "pageViews": 79309
   },
   {
     "qid": "Q41914",
@@ -74,7 +63,18 @@
     "wikipediaSlug": "Manmohan_Singh",
     "image": "Official_Portrait_of_the_Prime_Minister_Dr._Manmohan_Singh_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 76046
+    "pageViews": 74585
+  },
+  {
+    "qid": "Q218661",
+    "title": "Morarji Desai becomes prime minister of India",
+    "subtitle": null,
+    "year": 1977,
+    "fact": "Morarji Ranchhodji Desai was an Indian politician and independence activist who served as the prime minister of India between 1977 and 1979 leading the government formed by the Janata Party.",
+    "wikipediaSlug": "Morarji_Desai",
+    "image": "Morarji_Desai_During_his_visit_to_the_United_States_of_America_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 48140
   },
   {
     "qid": "Q275146",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "P._V._Narasimha_Rao",
     "image": "Visit_of_Narasimha_Rao,_Indian_Minister_for_Foreign_Affairs,_to_the_CEC_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 36798
+    "pageViews": 38864
   },
   {
     "qid": "Q244689",
@@ -96,40 +96,7 @@
     "wikipediaSlug": "Lal_Bahadur_Shastri",
     "image": "Lal_Bahadur_Shastri_(from_stamp).jpg",
     "imageRepo": "commons",
-    "pageViews": 36180
-  },
-  {
-    "qid": "Q248484",
-    "title": "Inder Kumar Gujral becomes prime minister of India",
-    "subtitle": null,
-    "year": 1997,
-    "fact": "Inder Kumar Gujral was an Indian diplomat, politician, and anti-colonial independence activist, who served as prime minister of India from April 1997 to March 1998.",
-    "wikipediaSlug": "Inder_Kumar_Gujral",
-    "image": "Inder_Kumar_Gujral_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 26218
-  },
-  {
-    "qid": "Q315338",
-    "title": "V. P. Singh becomes prime minister of India",
-    "subtitle": null,
-    "year": 1989,
-    "fact": "Vishwanath Pratap Singh was an Indian politician who served as the Prime Minister of India from 1989 to 1990 and the Raja Bahadur of Manda.",
-    "wikipediaSlug": "V._P._Singh",
-    "image": "Visit_of_Vishwanath_Pratap_Singh,_Indian_Minister_for_Trade,_to_the_CEC_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 24057
-  },
-  {
-    "qid": "Q319824",
-    "title": "Charan Singh becomes prime minister of India",
-    "subtitle": null,
-    "year": 1979,
-    "fact": "Chaudhary Charan Singh was an Indian politician, peasant leader, author and an independence activist who briefly served as the prime minister of India from July 1979 to January 1980.",
-    "wikipediaSlug": "Charan_Singh",
-    "image": "Charan_Singh_Portrait.jpg",
-    "imageRepo": "commons",
-    "pageViews": 23746
+    "pageViews": 32265
   },
   {
     "qid": "Q334279",
@@ -140,7 +107,40 @@
     "wikipediaSlug": "Chandra_Shekhar",
     "image": "PM_Chandra_Shekhar_at_ThakurJi_Pathak_home(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 22893
+    "pageViews": 27548
+  },
+  {
+    "qid": "Q315338",
+    "title": "V. P. Singh becomes prime minister of India",
+    "subtitle": null,
+    "year": 1989,
+    "fact": "Vishwanath Pratap Singh was an Indian politician who served as the Prime Minister of India from 1989 to 1990 and the Raja Bahadur of Manda.",
+    "wikipediaSlug": "V._P._Singh",
+    "image": "Visit_of_Vishwanath_Pratap_Singh,_Indian_Minister_for_Trade,_to_the_CEC_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 27396
+  },
+  {
+    "qid": "Q319824",
+    "title": "Charan Singh becomes prime minister of India",
+    "subtitle": null,
+    "year": 1979,
+    "fact": "Chaudhary Charan Singh was an Indian politician, peasant leader, author and an independence activist who briefly served as the prime minister of India from July 1979 to January 1980.",
+    "wikipediaSlug": "Charan_Singh",
+    "image": "Charan_Singh_Portrait.jpg",
+    "imageRepo": "commons",
+    "pageViews": 23770
+  },
+  {
+    "qid": "Q248484",
+    "title": "Inder Kumar Gujral becomes prime minister of India",
+    "subtitle": null,
+    "year": 1997,
+    "fact": "Inder Kumar Gujral was an Indian diplomat, politician, and anti-colonial independence activist, who served as prime minister of India from April 1997 to March 1998.",
+    "wikipediaSlug": "Inder_Kumar_Gujral",
+    "image": "Inder_Kumar_Gujral_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 20818
   },
   {
     "qid": "Q317769",
@@ -151,6 +151,6 @@
     "wikipediaSlug": "Gulzarilal_Nanda",
     "image": "Gulzarilal_Nanda_1.jpg",
     "imageRepo": "commons",
-    "pageViews": 10665
+    "pageViews": 11434
   }
 ]

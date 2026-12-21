@@ -8,7 +8,7 @@
     "wikipediaSlug": "Cleopatra",
     "image": "Kleopatra-VII.-Altes-Museum-Berlin1.jpg",
     "imageRepo": "commons",
-    "pageViews": 1073875
+    "pageViews": 899078
   },
   {
     "qid": "Q8409",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Alexander_the_Great",
     "image": "Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 372082
+    "pageViews": 306254
   },
   {
     "qid": "Q12154",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Tutankhamun",
     "image": "CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
     "imageRepo": "commons",
-    "pageViews": 126232
+    "pageViews": 111303
   },
   {
     "qid": "Q1523",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Ramesses_II",
     "image": "Ramses_II_British_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 110364
-  },
-  {
-    "qid": "Q44387",
-    "title": "Darius I becomes pharaoh",
-    "subtitle": null,
-    "year": -521,
-    "fact": "Darius I, commonly known as Darius the Great, was the third King of Kings of the Achaemenid Empire, reigning from 522 BCE until his death in 486 BCE.",
-    "wikipediaSlug": "Darius_the_Great",
-    "image": "Darius_I.jpg",
-    "imageRepo": "commons",
-    "pageViews": 69459
+    "pageViews": 91839
   },
   {
     "qid": "Q81794",
@@ -63,7 +52,18 @@
     "wikipediaSlug": "Akhenaten",
     "image": "GD-EG-Caire-Musée061.JPG",
     "imageRepo": "commons",
-    "pageViews": 66177
+    "pageViews": 54812
+  },
+  {
+    "qid": "Q44387",
+    "title": "Darius I becomes pharaoh",
+    "subtitle": null,
+    "year": -521,
+    "fact": "Darius I, commonly known as Darius the Great, was the third King of Kings of the Achaemenid Empire, reigning from 522 BCE until his death in 486 BCE.",
+    "wikipediaSlug": "Darius_the_Great",
+    "image": "Darius_I.jpg",
+    "imageRepo": "commons",
+    "pageViews": 45525
   },
   {
     "qid": "Q129234",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Hatshepsut",
     "image": "Seated_Statue_of_Hatshepsut_MET_Hatshepsut2012.jpg",
     "imageRepo": "commons",
-    "pageViews": 45568
+    "pageViews": 40409
   },
   {
     "qid": "Q39589",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Caesarion",
     "image": "Caesarion_granite_head.jpg",
     "imageRepo": "commons",
-    "pageViews": 44183
+    "pageViews": 39133
   },
   {
     "qid": "Q168261",
@@ -99,17 +99,6 @@
     "pageViews": 31007
   },
   {
-    "qid": "Q102865",
-    "title": "Darius III becomes pharaoh",
-    "subtitle": null,
-    "year": -335,
-    "fact": "Darius III was the thirteenth and last Achaemenid King of Kings of Persia, reigning from 336 BC to his death in 330 BC.",
-    "wikipediaSlug": "Darius_III",
-    "image": "Darius_III_mosaic.jpg",
-    "imageRepo": "commons",
-    "pageViews": 28392
-  },
-  {
     "qid": "Q157918",
     "title": "Seti I becomes pharaoh",
     "subtitle": null,
@@ -118,51 +107,18 @@
     "wikipediaSlug": "Seti_I",
     "image": "SetiI-KneelingStatueOfferingToOsiris-CloseUp_MetropolitanMuseum.png",
     "imageRepo": "commons",
-    "pageViews": 26029
+    "pageViews": 22768
   },
   {
-    "qid": "Q1528",
-    "title": "Ramesses III becomes pharaoh",
+    "qid": "Q102865",
+    "title": "Darius III becomes pharaoh",
     "subtitle": null,
-    "year": -1185,
-    "fact": "Usermaatre Meryamun Ramesses III was the second Pharaoh of the Twentieth Dynasty in Ancient Egypt.",
-    "wikipediaSlug": "Ramesses_III",
-    "image": "KhonsuTemple-Karnak-RamessesIII-2.jpg",
+    "year": -335,
+    "fact": "Darius III was the thirteenth and last Achaemenid King of Kings of Persia, reigning from 336 BC to his death in 330 BC.",
+    "wikipediaSlug": "Darius_III",
+    "image": "Darius_III_mosaic.jpg",
     "imageRepo": "commons",
-    "pageViews": 22916
-  },
-  {
-    "qid": "Q207847",
-    "title": "Alexandros IV of Macedon becomes pharaoh",
-    "subtitle": null,
-    "year": -321,
-    "fact": "Alexander IV, sometimes called Aegus, was the younger son of Alexander the Great by his wife Roxana of Bactria, born after his father's death.",
-    "wikipediaSlug": "Alexander_IV_of_Macedon",
-    "image": "Alexandros_IV_Aigos_Budge.png",
-    "imageRepo": "commons",
-    "pageViews": 20693
-  },
-  {
-    "qid": "Q146029",
-    "title": "Ay becomes pharaoh",
-    "subtitle": null,
-    "year": -1323,
-    "fact": "Ay was the penultimate pharaoh of ancient Egypt's 18th Dynasty.",
-    "wikipediaSlug": "Ay_(pharaoh)",
-    "image": "Ay_detail_in_KV62_-_Opening_of_the_Mouth_for_Tutankhamun.jpeg",
-    "imageRepo": "commons",
-    "pageViews": 19933
-  },
-  {
-    "qid": "Q182483",
-    "title": "Cambyses II becomes pharaoh",
-    "subtitle": null,
-    "year": -524,
-    "fact": "Cambyses II was the second King of Kings of the Achaemenid Empire, reigning from 530 to 522 BCE.",
-    "wikipediaSlug": "Cambyses_II",
-    "image": "Stela_Cambyses_Apis_closeup.jpg",
-    "imageRepo": "commons",
-    "pageViews": 19789
+    "pageViews": 19986
   },
   {
     "qid": "Q42606",
@@ -176,6 +132,39 @@
     "pageViews": 18803
   },
   {
+    "qid": "Q207847",
+    "title": "Alexandros IV of Macedon becomes pharaoh",
+    "subtitle": null,
+    "year": -321,
+    "fact": "Alexander IV, sometimes called Aegus, was the younger son of Alexander the Great by his wife Roxana of Bactria, born after his father's death.",
+    "wikipediaSlug": "Alexander_IV_of_Macedon",
+    "image": "Alexandros_IV_Aigos_Budge.png",
+    "imageRepo": "commons",
+    "pageViews": 18346
+  },
+  {
+    "qid": "Q1528",
+    "title": "Ramesses III becomes pharaoh",
+    "subtitle": null,
+    "year": -1185,
+    "fact": "Usermaatre Meryamun Ramesses III was the second Pharaoh of the Twentieth Dynasty in Ancient Egypt.",
+    "wikipediaSlug": "Ramesses_III",
+    "image": "KhonsuTemple-Karnak-RamessesIII-2.jpg",
+    "imageRepo": "commons",
+    "pageViews": 15783
+  },
+  {
+    "qid": "Q146029",
+    "title": "Ay becomes pharaoh",
+    "subtitle": null,
+    "year": -1323,
+    "fact": "Ay was the penultimate pharaoh of ancient Egypt's 18th Dynasty.",
+    "wikipediaSlug": "Ay_(pharaoh)",
+    "image": "Ay_detail_in_KV62_-_Opening_of_the_Mouth_for_Tutankhamun.jpeg",
+    "imageRepo": "commons",
+    "pageViews": 14094
+  },
+  {
     "qid": "Q1526",
     "title": "Ramesses I becomes pharaoh",
     "subtitle": null,
@@ -184,51 +173,18 @@
     "wikipediaSlug": "Ramesses_I",
     "image": "Tumba_de_Ramsés_I,_Valle_de_las_Reyes_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 16190
+    "pageViews": 14058
   },
   {
-    "qid": "Q242267",
-    "title": "Bardiya becomes pharaoh",
+    "qid": "Q182483",
+    "title": "Cambyses II becomes pharaoh",
     "subtitle": null,
-    "year": -521,
-    "fact": "Bardiya or Smerdis, also named as Tanyoxarces by Ctesias, was a son of Cyrus the Great and the younger brother of Cambyses II, both Persian kings.",
-    "wikipediaSlug": "Bardiya",
-    "image": "Gaumata_portrait_on_the_Behistun_inscription.jpg",
+    "year": -524,
+    "fact": "Cambyses II was the second King of Kings of the Achaemenid Empire, reigning from 530 to 522 BCE.",
+    "wikipediaSlug": "Cambyses_II",
+    "image": "Stela_Cambyses_Apis_closeup.jpg",
     "imageRepo": "commons",
-    "pageViews": 16065
-  },
-  {
-    "qid": "Q157995",
-    "title": "Horemheb becomes pharaoh",
-    "subtitle": null,
-    "year": -1319,
-    "fact": "Horemheb, also spelled Horemhab, Haremheb or Haremhab, was the last pharaoh of the 18th Dynasty of Egypt.",
-    "wikipediaSlug": "Horemheb",
-    "image": "StatueOfHoremhebAndTheGodHorus-DetailOfHoremheb01_KunsthistorischesMuseum_Nov13-10.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14126
-  },
-  {
-    "qid": "Q158043",
-    "title": "Merneptah becomes pharaoh",
-    "subtitle": null,
-    "year": -1211,
-    "fact": "Merneptah or Merenptah was the fourth pharaoh of the Nineteenth Dynasty of Ancient Egypt.",
-    "wikipediaSlug": "Merneptah",
-    "image": "Buste_de_Meremptah_(la_Villette,_2023).jpg",
-    "imageRepo": "commons",
-    "pageViews": 13011
-  },
-  {
-    "qid": "Q189574",
-    "title": "Menes becomes pharaoh",
-    "subtitle": null,
-    "year": -3199,
-    "fact": "Menes was a pharaoh of the Early Dynastic Period of ancient Egypt, credited by classical tradition with having united Upper and Lower Egypt, and as the founder of the First Dynasty.",
-    "wikipediaSlug": "Menes",
-    "image": "Abydos_KL_01-01_n01.jpg",
-    "imageRepo": "commons",
-    "pageViews": 12166
+    "pageViews": 13538
   },
   {
     "qid": "Q158052",
@@ -239,29 +195,40 @@
     "wikipediaSlug": "Amenhotep_II",
     "image": "Statua_di_Amenhotep_II_che_presenta_due_vasi_-_Museo_Egizio_Torino_C_1375_f05_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 11534
+    "pageViews": 12820
   },
   {
-    "qid": "Q6198",
-    "title": "Pepi II becomes pharaoh",
+    "qid": "Q189574",
+    "title": "Menes becomes pharaoh",
     "subtitle": null,
-    "year": -2244,
-    "fact": "Pepi II Neferkare was a king of the Sixth Dynasty in Egypt's Old Kingdom.",
-    "wikipediaSlug": "Pepi_II_Neferkare",
-    "image": "Royal_head_from_a_small_statue.jpg",
+    "year": -3199,
+    "fact": "Menes was a pharaoh of the Early Dynastic Period of ancient Egypt, credited by classical tradition with having united Upper and Lower Egypt, and as the founder of the First Dynasty.",
+    "wikipediaSlug": "Menes",
+    "image": "Abydos_KL_01-01_n01.jpg",
     "imageRepo": "commons",
-    "pageViews": 9854
+    "pageViews": 11850
   },
   {
-    "qid": "Q158025",
-    "title": "Thutmose II becomes pharaoh",
+    "qid": "Q157995",
+    "title": "Horemheb becomes pharaoh",
     "subtitle": null,
-    "year": -1488,
-    "fact": "Thutmose II was the fourth pharaoh of the Eighteenth Dynasty of Egypt, and his reign is thought to have lasted for 14 years, from 1493 to 1479 BC, or just 3 years from around 1482 to 1479 BC.",
-    "wikipediaSlug": "Thutmose_II",
-    "image": "Stone_block_with_relief_at_Karnak_Temple_Thutmosis_II.jpg",
+    "year": -1319,
+    "fact": "Horemheb, also spelled Horemhab, Haremheb or Haremhab, was the last pharaoh of the 18th Dynasty of Egypt.",
+    "wikipediaSlug": "Horemheb",
+    "image": "StatueOfHoremhebAndTheGodHorus-DetailOfHoremheb01_KunsthistorischesMuseum_Nov13-10.jpg",
     "imageRepo": "commons",
-    "pageViews": 9697
+    "pageViews": 11605
+  },
+  {
+    "qid": "Q158043",
+    "title": "Merneptah becomes pharaoh",
+    "subtitle": null,
+    "year": -1211,
+    "fact": "Merneptah or Merenptah was the fourth pharaoh of the Nineteenth Dynasty of Ancient Egypt.",
+    "wikipediaSlug": "Merneptah",
+    "image": "Buste_de_Meremptah_(la_Villette,_2023).jpg",
+    "imageRepo": "commons",
+    "pageViews": 11167
   },
   {
     "qid": "Q7222",
@@ -272,18 +239,29 @@
     "wikipediaSlug": "Ahmose_I",
     "image": "Head_of_Ahmose_I_MET_DP140854.jpg",
     "imageRepo": "commons",
-    "pageViews": 9626
+    "pageViews": 11056
   },
   {
-    "qid": "Q157962",
-    "title": "Thutmose I becomes pharaoh",
+    "qid": "Q242267",
+    "title": "Bardiya becomes pharaoh",
     "subtitle": null,
-    "year": -1498,
-    "fact": "Thutmose I was the third pharaoh of the 18th Dynasty of Egypt.",
-    "wikipediaSlug": "Thutmose_I",
-    "image": "Egyptian_Sandstone_Head_of_Thutmose_I,_Karnak_(Thebes),_18th_Dynasty_(35727582483).jpg",
+    "year": -521,
+    "fact": "Bardiya or Smerdis, also named as Tanyoxarces by Ctesias, was a son of Cyrus the Great and the younger brother of Cambyses II, both Persian kings.",
+    "wikipediaSlug": "Bardiya",
+    "image": "Gaumata_portrait_on_the_Behistun_inscription.jpg",
     "imageRepo": "commons",
-    "pageViews": 9130
+    "pageViews": 9814
+  },
+  {
+    "qid": "Q6198",
+    "title": "Pepi II becomes pharaoh",
+    "subtitle": null,
+    "year": -2244,
+    "fact": "Pepi II Neferkare was a king of the Sixth Dynasty in Egypt's Old Kingdom.",
+    "wikipediaSlug": "Pepi_II_Neferkare",
+    "image": "Royal_head_from_a_small_statue.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9328
   },
   {
     "qid": "Q157958",
@@ -294,29 +272,29 @@
     "wikipediaSlug": "Neferneferuaten",
     "image": "Golden_Nut_Pectoral_Carter_no._261p1_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 8056
+    "pageViews": 8566
   },
   {
-    "qid": "Q199861",
-    "title": "Khafra becomes pharaoh",
+    "qid": "Q157962",
+    "title": "Thutmose I becomes pharaoh",
     "subtitle": null,
-    "year": -2569,
-    "fact": "Khafre or Chephren was an ancient Egyptian monarch who was the fourth king of the Fourth Dynasty, during the earlier half of the Old Kingdom period.",
-    "wikipediaSlug": "Khafre",
-    "image": "Khafre_statue.jpg",
+    "year": -1498,
+    "fact": "Thutmose I was the third pharaoh of the 18th Dynasty of Egypt.",
+    "wikipediaSlug": "Thutmose_I",
+    "image": "Egyptian_Sandstone_Head_of_Thutmose_I,_Karnak_(Thebes),_18th_Dynasty_(35727582483).jpg",
     "imageRepo": "commons",
-    "pageViews": 8047
+    "pageViews": 8255
   },
   {
-    "qid": "Q157966",
-    "title": "Amenhotep I becomes pharaoh",
+    "qid": "Q158025",
+    "title": "Thutmose II becomes pharaoh",
     "subtitle": null,
-    "year": -1519,
-    "fact": "Amenhotep I or Amenophis I, was the second Pharaoh of the 18th Dynasty of Egypt.",
-    "wikipediaSlug": "Amenhotep_I",
-    "image": "Cult_statue_of_Amenhotep_I,_limestone_-_Museo_Egizio_Turin_C_1372_p02.jpg",
+    "year": -1488,
+    "fact": "Thutmose II was the fourth pharaoh of the Eighteenth Dynasty of Egypt, and his reign is thought to have lasted for 14 years, from 1493 to 1479 BC, or just 3 years from around 1482 to 1479 BC.",
+    "wikipediaSlug": "Thutmose_II",
+    "image": "Stone_block_with_relief_at_Karnak_Temple_Thutmosis_II.jpg",
     "imageRepo": "commons",
-    "pageViews": 7467
+    "pageViews": 8144
   },
   {
     "qid": "Q157985",
@@ -327,7 +305,7 @@
     "wikipediaSlug": "Thutmose_IV",
     "image": "Thutmosis_IV.jpg",
     "imageRepo": "commons",
-    "pageViews": 7401
+    "pageViews": 7886
   },
   {
     "qid": "Q158003",
@@ -338,7 +316,18 @@
     "wikipediaSlug": "Smenkhkare",
     "image": "Relief_of_a_young_pharaoh_and_a_queen_holding_flowers_02.jpg",
     "imageRepo": "commons",
-    "pageViews": 7287
+    "pageViews": 7821
+  },
+  {
+    "qid": "Q199861",
+    "title": "Khafra becomes pharaoh",
+    "subtitle": null,
+    "year": -2569,
+    "fact": "Khafre or Chephren was an ancient Egyptian monarch who was the fourth king of the Fourth Dynasty, during the earlier half of the Old Kingdom period.",
+    "wikipediaSlug": "Khafre",
+    "image": "Khafre_statue.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7312
   },
   {
     "qid": "Q228951",
@@ -349,18 +338,7 @@
     "wikipediaSlug": "Sobekneferu",
     "image": "Statue_of_Sobekneferu_(Berlin_Egyptian_Museum_14475).jpg",
     "imageRepo": "commons",
-    "pageViews": 7002
-  },
-  {
-    "qid": "Q19248",
-    "title": "Senusret III becomes pharaoh",
-    "subtitle": null,
-    "year": -1871,
-    "fact": "Khakaure Senusret III was the fifth king of the late 12th Dynasty of the Egyptian Middle Kingdom.",
-    "wikipediaSlug": "Senusret_III",
-    "image": "Portrait_head_of_pharaoh_Sesostris-Senusret_III_from_a_sphinx_statue_02_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 6720
+    "pageViews": 6654
   },
   {
     "qid": "Q314809",
@@ -374,37 +352,15 @@
     "pageViews": 6614
   },
   {
-    "qid": "Q8048",
-    "title": "Seti II becomes pharaoh",
+    "qid": "Q157966",
+    "title": "Amenhotep I becomes pharaoh",
     "subtitle": null,
-    "year": -1198,
-    "fact": "Seti II was the fifth pharaoh of the Nineteenth Dynasty of Egypt and reigned from c.",
-    "wikipediaSlug": "Seti_II",
-    "image": "Turin_statue_of_Seti_II.jpg",
+    "year": -1519,
+    "fact": "Amenhotep I or Amenophis I, was the second Pharaoh of the 18th Dynasty of Egypt.",
+    "wikipediaSlug": "Amenhotep_I",
+    "image": "Cult_statue_of_Amenhotep_I,_limestone_-_Museo_Egizio_Turin_C_1372_p02.jpg",
     "imageRepo": "commons",
-    "pageViews": 6425
-  },
-  {
-    "qid": "Q19244",
-    "title": "Amenemhat III becomes pharaoh",
-    "subtitle": null,
-    "year": -1852,
-    "fact": "Amenemhat III, alternatively Amenemhet III, was a pharaoh of ancient Egypt and the sixth king of the Twelfth Dynasty of the Middle Kingdom.",
-    "wikipediaSlug": "Amenemhat_III",
-    "image": "Amenemhet_III,_basalto,_seconda_metà_del_XIX_sec._ac._01_(cropped).JPG",
-    "imageRepo": "commons",
-    "pageViews": 6107
-  },
-  {
-    "qid": "Q312402",
-    "title": "Setnakhte becomes pharaoh",
-    "subtitle": null,
-    "year": -1189,
-    "fact": "Userkhaure-setepenre Setnakhte was the first pharaoh (1189 BC–1186 BC) of the Twentieth Dynasty of the New Kingdom of Egypt and the father of Ramesses III.",
-    "wikipediaSlug": "Setnakhte",
-    "image": "Sethnakht_closeup_Lepsius.png",
-    "imageRepo": "commons",
-    "pageViews": 5705
+    "pageViews": 6607
   },
   {
     "qid": "Q125102",
@@ -415,18 +371,29 @@
     "wikipediaSlug": "Necho_II",
     "image": "Necho-KnellingStatue_BrooklynMuseum.png",
     "imageRepo": "commons",
-    "pageViews": 5686
+    "pageViews": 5812
   },
   {
-    "qid": "Q1532",
-    "title": "Ramesses IV becomes pharaoh",
+    "qid": "Q8048",
+    "title": "Seti II becomes pharaoh",
     "subtitle": null,
-    "year": -1153,
-    "fact": "Usermaatre Heqamaatre Setepenamun Ramesses IV was the third pharaoh of the Twentieth Dynasty of the New Kingdom of Ancient Egypt.",
-    "wikipediaSlug": "Ramesses_IV",
-    "image": "M-Ramses_IV.jpg",
+    "year": -1198,
+    "fact": "Seti II was the fifth pharaoh of the Nineteenth Dynasty of Egypt and reigned from c.",
+    "wikipediaSlug": "Seti_II",
+    "image": "Turin_statue_of_Seti_II.jpg",
     "imageRepo": "commons",
-    "pageViews": 5395
+    "pageViews": 5549
+  },
+  {
+    "qid": "Q19248",
+    "title": "Senusret III becomes pharaoh",
+    "subtitle": null,
+    "year": -1871,
+    "fact": "Khakaure Senusret III was the fifth king of the late 12th Dynasty of the Egyptian Middle Kingdom.",
+    "wikipediaSlug": "Senusret_III",
+    "image": "Portrait_head_of_pharaoh_Sesostris-Senusret_III_from_a_sphinx_statue_02_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 5261
   },
   {
     "qid": "Q296439",
@@ -437,29 +404,7 @@
     "wikipediaSlug": "Mentuhotep_II",
     "image": "Statue_of_Montuhotep_from_Deir_al-Bahri,_11th_Dynasty,_2065-2014_BCE;_Egyptian_Museum,_Cairo_(3).jpg",
     "imageRepo": "commons",
-    "pageViews": 5338
-  },
-  {
-    "qid": "Q158059",
-    "title": "Siptah becomes pharaoh",
-    "subtitle": null,
-    "year": -1195,
-    "fact": "Akhenre Setepenre Siptah or Merneptah Siptah was the penultimate ruler of the Nineteenth Dynasty of Egypt.",
-    "wikipediaSlug": "Siptah",
-    "image": "Siptah.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5077
-  },
-  {
-    "qid": "Q5167",
-    "title": "Ramesses VI becomes pharaoh",
-    "subtitle": null,
-    "year": -1142,
-    "fact": "Ramesses VI Nebmaatre-Meryamun was the fifth ruler of the Twentieth Dynasty of Egypt.",
-    "wikipediaSlug": "Ramesses_VI",
-    "image": "RamassesVIFragmentarySarcophagusHead-BritishMuseum-August19-08.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5035
+    "pageViews": 5217
   },
   {
     "qid": "Q244985",
@@ -473,15 +418,37 @@
     "pageViews": 4922
   },
   {
-    "qid": "Q313121",
-    "title": "Ramesses XI becomes pharaoh",
+    "qid": "Q19244",
+    "title": "Amenemhat III becomes pharaoh",
     "subtitle": null,
-    "year": -1102,
-    "fact": "Menmaatre Ramesses XI reigned from 1106 BC to somewhere between 1078 BC and 1068 BC and is generally considered the tenth and final pharaoh of the Twentieth Dynasty of Egypt and as such, the last king of the New Kingdom period.",
-    "wikipediaSlug": "Ramesses_XI",
-    "image": "Temple_Khonsu_Ramesses_XI_Lepsius.jpg",
+    "year": -1852,
+    "fact": "Amenemhat III, alternatively Amenemhet III, was a pharaoh of ancient Egypt and the sixth king of the Twelfth Dynasty of the Middle Kingdom.",
+    "wikipediaSlug": "Amenemhat_III",
+    "image": "Amenemhet_III,_basalto,_seconda_metà_del_XIX_sec._ac._01_(cropped).JPG",
     "imageRepo": "commons",
-    "pageViews": 4389
+    "pageViews": 4853
+  },
+  {
+    "qid": "Q312402",
+    "title": "Setnakhte becomes pharaoh",
+    "subtitle": null,
+    "year": -1189,
+    "fact": "Userkhaure-setepenre Setnakhte was the first pharaoh (1189 BC–1186 BC) of the Twentieth Dynasty of the New Kingdom of Egypt and the father of Ramesses III.",
+    "wikipediaSlug": "Setnakhte",
+    "image": "Sethnakht_closeup_Lepsius.png",
+    "imageRepo": "commons",
+    "pageViews": 4664
+  },
+  {
+    "qid": "Q1532",
+    "title": "Ramesses IV becomes pharaoh",
+    "subtitle": null,
+    "year": -1153,
+    "fact": "Usermaatre Heqamaatre Setepenamun Ramesses IV was the third pharaoh of the Twentieth Dynasty of the New Kingdom of Ancient Egypt.",
+    "wikipediaSlug": "Ramesses_IV",
+    "image": "M-Ramses_IV.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4366
   },
   {
     "qid": "Q328763",
@@ -492,7 +459,18 @@
     "wikipediaSlug": "Psamtik_I",
     "image": "Bust_from_Statue_of_a_King_MET_EGX.358.jpeg",
     "imageRepo": "commons",
-    "pageViews": 4377
+    "pageViews": 4299
+  },
+  {
+    "qid": "Q158059",
+    "title": "Siptah becomes pharaoh",
+    "subtitle": null,
+    "year": -1195,
+    "fact": "Akhenre Setepenre Siptah or Merneptah Siptah was the penultimate ruler of the Nineteenth Dynasty of Egypt.",
+    "wikipediaSlug": "Siptah",
+    "image": "Siptah.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4244
   },
   {
     "qid": "Q18763",
@@ -503,7 +481,7 @@
     "wikipediaSlug": "Senusret_I",
     "image": "Cairo,_Egyptian_Museum,_Antiquities,_photo_4_of_97_-_Archivio_fotografico_Museo_Egizio,_Turin_Album3_010_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 4261
+    "pageViews": 4203
   },
   {
     "qid": "Q18771",
@@ -514,40 +492,29 @@
     "wikipediaSlug": "Amenemhat_I",
     "image": "Amenemhat_I_cropped.jpg",
     "imageRepo": "commons",
-    "pageViews": 4246
+    "pageViews": 3857
   },
   {
-    "qid": "Q4064",
-    "title": "Ramesses V becomes pharaoh",
+    "qid": "Q313121",
+    "title": "Ramesses XI becomes pharaoh",
     "subtitle": null,
-    "year": -1147,
-    "fact": "Usermaatre Sekheperenre Ramesses V was the fourth pharaoh of the Twentieth Dynasty of Egypt and was the son of Ramesses IV and Duatentopet.",
-    "wikipediaSlug": "Ramesses_V",
-    "image": "Ramesses_V_cropped.jpg",
+    "year": -1102,
+    "fact": "Menmaatre Ramesses XI reigned from 1106 BC to somewhere between 1078 BC and 1068 BC and is generally considered the tenth and final pharaoh of the Twentieth Dynasty of Egypt and as such, the last king of the New Kingdom period.",
+    "wikipediaSlug": "Ramesses_XI",
+    "image": "Temple_Khonsu_Ramesses_XI_Lepsius.jpg",
     "imageRepo": "commons",
-    "pageViews": 4048
+    "pageViews": 3831
   },
   {
-    "qid": "Q158065",
-    "title": "Amenmesse becomes pharaoh",
+    "qid": "Q5167",
+    "title": "Ramesses VI becomes pharaoh",
     "subtitle": null,
-    "year": -1201,
-    "fact": "Amenmesse was the fifth pharaoh of the Nineteenth Dynasty in Ancient Egypt, possibly the son of Merneptah and Queen Takhat.",
-    "wikipediaSlug": "Amenmesse",
-    "image": "Amenmesses_drawn_by_Rosellini.jpg",
+    "year": -1142,
+    "fact": "Ramesses VI Nebmaatre-Meryamun was the fifth ruler of the Twentieth Dynasty of Egypt.",
+    "wikipediaSlug": "Ramesses_VI",
+    "image": "RamassesVIFragmentarySarcophagusHead-BritishMuseum-August19-08.jpg",
     "imageRepo": "commons",
-    "pageViews": 3754
-  },
-  {
-    "qid": "Q18722",
-    "title": "Senusret II becomes pharaoh",
-    "subtitle": null,
-    "year": -1878,
-    "fact": "Senusret II or Sesostris II was the fourth king of the 12th Dynasty of Egypt.",
-    "wikipediaSlug": "Senusret_II",
-    "image": "Upper_part_of_portrait_statue_of_pharaoh_Sesostris_II_with_nemes_and_ritual_beard_01_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 3673
+    "pageViews": 3745
   },
   {
     "qid": "Q312045",
@@ -558,18 +525,7 @@
     "wikipediaSlug": "Amasis_II",
     "image": "Head_of_Amasis_II,_c._550_BCE._From_Egypt._Neues_Museum,_Berlin,_Germany.jpg",
     "imageRepo": "commons",
-    "pageViews": 3643
-  },
-  {
-    "qid": "Q4009",
-    "title": "Ramesses IX becomes pharaoh",
-    "subtitle": null,
-    "year": -1126,
-    "fact": "Neferkare Setepenre Ramesses IX or 1129–1111 BC) was the eighth pharaoh of the Twentieth Dynasty of Egypt.",
-    "wikipediaSlug": "Ramesses_IX",
-    "image": "Ramesses9.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3384
+    "pageViews": 3483
   },
   {
     "qid": "Q209397",
@@ -580,7 +536,29 @@
     "wikipediaSlug": "Djedefre",
     "image": "Djedefre_sphinx_head-E_12626-IMG_4294-gradient.jpg",
     "imageRepo": "commons",
-    "pageViews": 3375
+    "pageViews": 3340
+  },
+  {
+    "qid": "Q158065",
+    "title": "Amenmesse becomes pharaoh",
+    "subtitle": null,
+    "year": -1201,
+    "fact": "Amenmesse was the fifth pharaoh of the Nineteenth Dynasty in Ancient Egypt, possibly the son of Merneptah and Queen Takhat.",
+    "wikipediaSlug": "Amenmesse",
+    "image": "Amenmesses_drawn_by_Rosellini.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3303
+  },
+  {
+    "qid": "Q4064",
+    "title": "Ramesses V becomes pharaoh",
+    "subtitle": null,
+    "year": -1147,
+    "fact": "Usermaatre Sekheperenre Ramesses V was the fourth pharaoh of the Twentieth Dynasty of Egypt and was the son of Ramesses IV and Duatentopet.",
+    "wikipediaSlug": "Ramesses_V",
+    "image": "Ramesses_V_cropped.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3246
   },
   {
     "qid": "Q269265",
@@ -591,7 +569,18 @@
     "wikipediaSlug": "Pepi_I_Meryre",
     "image": "Pepy_I_cropped.jpg",
     "imageRepo": "commons",
-    "pageViews": 3071
+    "pageViews": 3014
+  },
+  {
+    "qid": "Q349291",
+    "title": "Apries becomes pharaoh",
+    "subtitle": null,
+    "year": -588,
+    "fact": "Apries is the name by which Herodotus and Diodorus designate Wahibre Haaibre, a pharaoh of Egypt, the fourth king of the Twenty-sixth dynasty of Egypt.",
+    "wikipediaSlug": "Apries",
+    "image": "Apries.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2837
   },
   {
     "qid": "Q243692",
@@ -602,7 +591,29 @@
     "wikipediaSlug": "Sahure",
     "image": "King_Sahure_and_a_Nome_God_MET_DP-1691-04.jpg",
     "imageRepo": "commons",
-    "pageViews": 2996
+    "pageViews": 2836
+  },
+  {
+    "qid": "Q230548",
+    "title": "Merneith becomes pharaoh",
+    "subtitle": null,
+    "year": -2960,
+    "fact": "Merneith was a consort and a regent of Ancient Egypt during the First Dynasty.",
+    "wikipediaSlug": "Merneith",
+    "image": "Merneith_stele.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2748
+  },
+  {
+    "qid": "Q4009",
+    "title": "Ramesses IX becomes pharaoh",
+    "subtitle": null,
+    "year": -1126,
+    "fact": "Neferkare Setepenre Ramesses IX or 1129–1111 BC) was the eighth pharaoh of the Twentieth Dynasty of Egypt.",
+    "wikipediaSlug": "Ramesses_IX",
+    "image": "Ramesses9.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2738
   },
   {
     "qid": "Q158012",
@@ -616,28 +627,6 @@
     "pageViews": 2702
   },
   {
-    "qid": "Q230548",
-    "title": "Merneith becomes pharaoh",
-    "subtitle": null,
-    "year": -2960,
-    "fact": "Merneith was a consort and a regent of Ancient Egypt during the First Dynasty.",
-    "wikipediaSlug": "Merneith",
-    "image": "Merneith_stele.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2701
-  },
-  {
-    "qid": "Q18734",
-    "title": "Amenemhat II becomes pharaoh",
-    "subtitle": null,
-    "year": -1910,
-    "fact": "Amenemhat II, also known as Amenemhet II was the third king of the 12th Dynasty during the Middle Kingdom of Egypt.",
-    "wikipediaSlug": "Amenemhat_II",
-    "image": "Amenemhat_II.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2635
-  },
-  {
     "qid": "Q268614",
     "title": "Userkaf becomes pharaoh",
     "subtitle": null,
@@ -646,18 +635,18 @@
     "wikipediaSlug": "Userkaf",
     "image": "By_ovedc_-_Egyptian_Museum_(Cairo)_-_046_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 2617
+    "pageViews": 2507
   },
   {
-    "qid": "Q8045",
-    "title": "Ramesses VIII becomes pharaoh",
+    "qid": "Q18722",
+    "title": "Senusret II becomes pharaoh",
     "subtitle": null,
-    "year": -1127,
-    "fact": "Usermaatre Akhenamun Ramesses VIII or Ramesses Sethherkhepshef Meryamun, the seventh Pharaoh of the Twentieth Dynasty of the New Kingdom of Egypt.",
-    "wikipediaSlug": "Ramesses_VIII",
-    "image": "Ostracon_of_Prince_Sethherkhepshef_or_the_Future_king_Ramesses_VIII.jpg",
+    "year": -1878,
+    "fact": "Senusret II or Sesostris II was the fourth king of the 12th Dynasty of Egypt.",
+    "wikipediaSlug": "Senusret_II",
+    "image": "Upper_part_of_portrait_statue_of_pharaoh_Sesostris_II_with_nemes_and_ritual_beard_01_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 2581
+    "pageViews": 2452
   },
   {
     "qid": "Q269247",
@@ -668,18 +657,7 @@
     "wikipediaSlug": "Djedkare_Isesi",
     "image": "Part_of_a_door_jamb_showing_the_cartouche_of_Djedkare_Isesi._From_the_Sun_Temple_of_Nyuserre_Ini_at_Abu_Gurob,_Egypt._c._2430_BCE._Neues_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 2567
-  },
-  {
-    "qid": "Q6215",
-    "title": "Ramesses VII becomes pharaoh",
-    "subtitle": null,
-    "year": -1134,
-    "fact": "Usermaatre Setepenre Meryamun Ramesses VII was the sixth pharaoh of the 20th Dynasty of Ancient Egypt.",
-    "wikipediaSlug": "Ramesses_VII",
-    "image": "Tomb_KV1_Ramesses_VII_Lepsius.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2557
+    "pageViews": 2406
   },
   {
     "qid": "Q269209",
@@ -690,84 +668,40 @@
     "wikipediaSlug": "Merenre_Nemtyemsaf_I",
     "image": "Merenre_Hatnub_(Nemtyemsaf).png",
     "imageRepo": "commons",
-    "pageViews": 2471
+    "pageViews": 2319
   },
   {
-    "qid": "Q349291",
-    "title": "Apries becomes pharaoh",
+    "qid": "Q18734",
+    "title": "Amenemhat II becomes pharaoh",
     "subtitle": null,
-    "year": -588,
-    "fact": "Apries is the name by which Herodotus and Diodorus designate Wahibre Haaibre, a pharaoh of Egypt, the fourth king of the Twenty-sixth dynasty of Egypt.",
-    "wikipediaSlug": "Apries",
-    "image": "Apries.jpg",
+    "year": -1910,
+    "fact": "Amenemhat II, also known as Amenemhet II was the third king of the 12th Dynasty during the Middle Kingdom of Egypt.",
+    "wikipediaSlug": "Amenemhat_II",
+    "image": "Amenemhat_II.jpg",
     "imageRepo": "commons",
-    "pageViews": 2463
+    "pageViews": 2313
   },
   {
-    "qid": "Q4026",
-    "title": "Ramesses X becomes pharaoh",
+    "qid": "Q8045",
+    "title": "Ramesses VIII becomes pharaoh",
     "subtitle": null,
-    "year": -1106,
-    "fact": "Khepermaatre Ramesses X was the ninth pharaoh of the 20th Dynasty of Ancient Egypt.",
-    "wikipediaSlug": "Ramesses_X",
-    "image": "RamsesXCrop.jpg",
+    "year": -1127,
+    "fact": "Usermaatre Akhenamun Ramesses VIII or Ramesses Sethherkhepshef Meryamun, the seventh Pharaoh of the Twentieth Dynasty of the New Kingdom of Egypt.",
+    "wikipediaSlug": "Ramesses_VIII",
+    "image": "Ostracon_of_Prince_Sethherkhepshef_or_the_Future_king_Ramesses_VIII.jpg",
     "imageRepo": "commons",
-    "pageViews": 2378
+    "pageViews": 2228
   },
   {
-    "qid": "Q318000",
-    "title": "Amyrtaeus becomes pharaoh",
+    "qid": "Q6215",
+    "title": "Ramesses VII becomes pharaoh",
     "subtitle": null,
-    "year": -403,
-    "fact": "Amyrtaeus of Sais is the only pharaoh of the Twenty-eighth Dynasty of Egypt and is thought to be related to the royal family of the Twenty-sixth Dynasty.",
-    "wikipediaSlug": "Amyrtaeus",
-    "image": "Amyrtaios_aramaic_papyrus_Sachau.png",
+    "year": -1134,
+    "fact": "Usermaatre Setepenre Meryamun Ramesses VII was the sixth pharaoh of the 20th Dynasty of Ancient Egypt.",
+    "wikipediaSlug": "Ramesses_VII",
+    "image": "Tomb_KV1_Ramesses_VII_Lepsius.jpg",
     "imageRepo": "commons",
-    "pageViews": 2167
-  },
-  {
-    "qid": "Q111079",
-    "title": "Anedjib becomes pharaoh",
-    "subtitle": null,
-    "year": -2929,
-    "fact": "Anedjib, more correctly Adjib and also known as Hor-Anedjib, Hor-Adjib, Anezib and Azib, is the Horus name of an early Egyptian king who ruled during the 1st Dynasty.",
-    "wikipediaSlug": "Anedjib",
-    "image": "Anedjib_Closeup.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2084
-  },
-  {
-    "qid": "Q19246",
-    "title": "Amenemhat IV becomes pharaoh",
-    "subtitle": null,
-    "year": -1805,
-    "fact": "Amenemhat IV was the seventh and penultimate king of the late Twelfth Dynasty of Egypt during the late Middle Kingdom period.",
-    "wikipediaSlug": "Amenemhat_IV",
-    "image": "Amenemhat_IV_upclose.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2006
-  },
-  {
-    "qid": "Q268576",
-    "title": "Neferirkare Kakai becomes pharaoh",
-    "subtitle": null,
-    "year": -2474,
-    "fact": "Neferirkare Kakai was an ancient Egyptian pharaoh, the third king of the Fifth Dynasty.",
-    "wikipediaSlug": "Neferirkare_Kakai",
-    "image": "Neferirkare_Kakai_2.png",
-    "imageRepo": "commons",
-    "pageViews": 1984
-  },
-  {
-    "qid": "Q269271",
-    "title": "Neferefre becomes pharaoh",
-    "subtitle": null,
-    "year": -2459,
-    "fact": "Neferefre Isi was an ancient Egyptian pharaoh of the Fifth Dynasty during the Old Kingdom period.",
-    "wikipediaSlug": "Neferefre",
-    "image": "Neferefre.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1947
+    "pageViews": 2137
   },
   {
     "qid": "Q373521",
@@ -778,7 +712,73 @@
     "wikipediaSlug": "Psamtik_II",
     "image": "Statue_Psamtik_II_Louvre.jpg",
     "imageRepo": "commons",
-    "pageViews": 1858
+    "pageViews": 2075
+  },
+  {
+    "qid": "Q111079",
+    "title": "Anedjib becomes pharaoh",
+    "subtitle": null,
+    "year": -2929,
+    "fact": "Anedjib, more correctly Adjib and also known as Hor-Anedjib, Hor-Adjib, Anezib and Azib, is the Horus name of an early Egyptian king who ruled during the 1st Dynasty.",
+    "wikipediaSlug": "Anedjib",
+    "image": "Anedjib_Closeup.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2041
+  },
+  {
+    "qid": "Q4026",
+    "title": "Ramesses X becomes pharaoh",
+    "subtitle": null,
+    "year": -1106,
+    "fact": "Khepermaatre Ramesses X was the ninth pharaoh of the 20th Dynasty of Ancient Egypt.",
+    "wikipediaSlug": "Ramesses_X",
+    "image": "RamsesXCrop.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2040
+  },
+  {
+    "qid": "Q318000",
+    "title": "Amyrtaeus becomes pharaoh",
+    "subtitle": null,
+    "year": -403,
+    "fact": "Amyrtaeus of Sais is the only pharaoh of the Twenty-eighth Dynasty of Egypt and is thought to be related to the royal family of the Twenty-sixth Dynasty.",
+    "wikipediaSlug": "Amyrtaeus",
+    "image": "Amyrtaios_aramaic_papyrus_Sachau.png",
+    "imageRepo": "commons",
+    "pageViews": 1932
+  },
+  {
+    "qid": "Q268576",
+    "title": "Neferirkare Kakai becomes pharaoh",
+    "subtitle": null,
+    "year": -2474,
+    "fact": "Neferirkare Kakai was an ancient Egyptian pharaoh, the third king of the Fifth Dynasty.",
+    "wikipediaSlug": "Neferirkare_Kakai",
+    "image": "Neferirkare_Kakai_2.png",
+    "imageRepo": "commons",
+    "pageViews": 1890
+  },
+  {
+    "qid": "Q269271",
+    "title": "Neferefre becomes pharaoh",
+    "subtitle": null,
+    "year": -2459,
+    "fact": "Neferefre Isi was an ancient Egyptian pharaoh of the Fifth Dynasty during the Old Kingdom period.",
+    "wikipediaSlug": "Neferefre",
+    "image": "Neferefre.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1847
+  },
+  {
+    "qid": "Q19246",
+    "title": "Amenemhat IV becomes pharaoh",
+    "subtitle": null,
+    "year": -1805,
+    "fact": "Amenemhat IV was the seventh and penultimate king of the late Twelfth Dynasty of Egypt during the late Middle Kingdom period.",
+    "wikipediaSlug": "Amenemhat_IV",
+    "image": "Amenemhat_IV_upclose.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1780
   },
   {
     "qid": "Q268601",
@@ -789,7 +789,7 @@
     "wikipediaSlug": "Shepseskare",
     "image": "Shepseskare_Cylinder_Seal.png",
     "imageRepo": "commons",
-    "pageViews": 1677
+    "pageViews": 1594
   },
   {
     "qid": "Q198688",
@@ -800,7 +800,7 @@
     "wikipediaSlug": "Teos_of_Egypt",
     "image": "Il_re_Amirteo_(Teos)_fa_offerta_a_Scions_(NYPL_b14291206-425590)_(Teos).jpg",
     "imageRepo": "commons",
-    "pageViews": 1562
+    "pageViews": 1504
   },
   {
     "qid": "Q310278",
@@ -811,18 +811,7 @@
     "wikipediaSlug": "Mentuhotep_III",
     "image": "Mentuhotep-OsirideStatue-CloseUp_MuseumOfFineArtsBoston.png",
     "imageRepo": "commons",
-    "pageViews": 1513
-  },
-  {
-    "qid": "Q360012",
-    "title": "Hakor becomes pharaoh",
-    "subtitle": null,
-    "year": -390,
-    "fact": "Hakor or Hagar, also known by the hellenized forms Achoris or Hakoris, was an ancient Egyptian pharaoh of the 29th Dynasty.",
-    "wikipediaSlug": "Hakor",
-    "image": "Statue_Achoris_Petrie_01.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1428
+    "pageViews": 1445
   },
   {
     "qid": "Q269257",
@@ -844,7 +833,18 @@
     "wikipediaSlug": "Bakenranef",
     "image": "Apis_Bakenranef_6_Mariette.jpg",
     "imageRepo": "commons",
-    "pageViews": 1317
+    "pageViews": 1353
+  },
+  {
+    "qid": "Q360012",
+    "title": "Hakor becomes pharaoh",
+    "subtitle": null,
+    "year": -390,
+    "fact": "Hakor or Hagar, also known by the hellenized forms Achoris or Hakoris, was an ancient Egyptian pharaoh of the 29th Dynasty.",
+    "wikipediaSlug": "Hakor",
+    "image": "Statue_Achoris_Petrie_01.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1254
   },
   {
     "qid": "Q40258",
@@ -855,6 +855,6 @@
     "wikipediaSlug": "Arsinoe_III",
     "image": "Dinastia_tolemaica,_arsinoe_III,_octodracma,_204-203_ac_ca.JPG",
     "imageRepo": "commons",
-    "pageViews": 1245
+    "pageViews": 1125
   }
 ]

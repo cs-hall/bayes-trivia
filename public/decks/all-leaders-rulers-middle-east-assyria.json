@@ -8,7 +8,7 @@
     "wikipediaSlug": "Ashurbanipal",
     "image": "AshurbanipalKingOfAssyria.jpg",
     "imageRepo": "commons",
-    "pageViews": 23457
+    "pageViews": 20133
   },
   {
     "qid": "Q207140",
@@ -19,18 +19,7 @@
     "wikipediaSlug": "Sennacherib",
     "image": "Sanherib-tr-4271.jpg",
     "imageRepo": "commons",
-    "pageViews": 14885
-  },
-  {
-    "qid": "Q193290",
-    "title": "Ashurnasirpal II becomes King of Assyria",
-    "subtitle": null,
-    "year": -883,
-    "fact": "Ashur-nasir-pal II was the third king of the Neo-Assyrian Empire from 883 to 859 BC.",
-    "wikipediaSlug": "Ashurnasirpal_II",
-    "image": "Ashurnasipal_with_official.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9878
+    "pageViews": 14658
   },
   {
     "qid": "Q208336",
@@ -41,7 +30,7 @@
     "wikipediaSlug": "Sargon_II",
     "image": "Sargon_II,_Iraq_Museum_in_Baghdad.jpg",
     "imageRepo": "commons",
-    "pageViews": 9464
+    "pageViews": 8372
   },
   {
     "qid": "Q210074",
@@ -52,7 +41,18 @@
     "wikipediaSlug": "Tiglath-Pileser_III",
     "image": "Tilglath_pileser_iii.jpg",
     "imageRepo": "commons",
-    "pageViews": 7382
+    "pageViews": 6800
+  },
+  {
+    "qid": "Q193290",
+    "title": "Ashurnasirpal II becomes King of Assyria",
+    "subtitle": null,
+    "year": -883,
+    "fact": "Ashur-nasir-pal II was the third king of the Neo-Assyrian Empire from 883 to 859 BC.",
+    "wikipediaSlug": "Ashurnasirpal_II",
+    "image": "Ashurnasipal_with_official.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6198
   },
   {
     "qid": "Q211928",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Shalmaneser_III",
     "image": "Shalmaneser_III_(relief_detail).jpg",
     "imageRepo": "commons",
-    "pageViews": 3989
+    "pageViews": 3675
   },
   {
     "qid": "Q310640",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Shalmaneser_V",
     "image": "Shalmaneser_V_crown_prince.png",
     "imageRepo": "commons",
-    "pageViews": 3366
+    "pageViews": 3010
   },
   {
     "qid": "Q254523",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Shamshi-Adad_I",
     "image": "Shamshi-Adad_I_portrait_crop.png",
     "imageRepo": "commons",
-    "pageViews": 2619
+    "pageViews": 2444
   },
   {
     "qid": "Q299013",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Tukulti-Ninurta_I",
     "image": "Detail._Assyrian_king_Tukulti-Ninurta_I_stands_and_kneels,_13th_century_BCE._From_Assur,_Iraq._Pergamon_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 2589
+    "pageViews": 2333
   },
   {
     "qid": "Q296295",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Tiglath-Pileser_I",
     "image": "Relief_of_Tiglath-Pileser_I.jpg",
     "imageRepo": "commons",
-    "pageViews": 2297
+    "pageViews": 1998
   },
   {
     "qid": "Q315465",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Shamshi-Adad_V",
     "image": "Shamshi-Adad_V-1.jpg",
     "imageRepo": "commons",
-    "pageViews": 1769
+    "pageViews": 1602
   },
   {
     "qid": "Q313127",
@@ -140,17 +140,6 @@
     "wikipediaSlug": "Tukulti-Ninurta_II",
     "image": "Annals_Tukulti-Ninurta_II_Louvre_AO4655.jpg",
     "imageRepo": "commons",
-    "pageViews": 1448
-  },
-  {
-    "qid": "Q352931",
-    "title": "Ashurnasirpal I becomes King of Assyria",
-    "subtitle": null,
-    "year": -1049,
-    "fact": "Ashurnasirpal I was the king of Assyria, 1049–1031 BC, and the 92nd to appear on the Assyrian Kinglist.",
-    "wikipediaSlug": "Ashurnasirpal_I",
-    "image": "Neo-Assyrian_Limestone_White_Obelisk_of_Ashurnasirpal_I,_Nineveh,_1049-1031_BC.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1375
+    "pageViews": 1229
   }
 ]

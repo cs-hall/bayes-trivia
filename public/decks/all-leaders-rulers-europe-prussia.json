@@ -19,7 +19,7 @@
     "wikipediaSlug": "Frederick_the_Great",
     "image": "Friedrich_der_Große_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_(cropped_2).jpg",
     "imageRepo": "commons",
-    "pageViews": 73151
+    "pageViews": 68854
   },
   {
     "qid": "Q58600",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Frederick_III,_German_Emperor",
     "image": "Emperor_Friedrich_III_(3x4_cropped).png",
     "imageRepo": "commons",
-    "pageViews": 41694
+    "pageViews": 42990
   },
   {
     "qid": "Q150652",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Wilhelm_I",
     "image": "Kaiser_Wilhelm_I_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 26739
-  },
-  {
-    "qid": "Q37134",
-    "title": "Frederick William III of Prussia becomes King of Prussia",
-    "subtitle": null,
-    "year": 1797,
-    "fact": "Frederick William III was King of Prussia from 16 November 1797 until his death in 1840.",
-    "wikipediaSlug": "Frederick_William_III_of_Prussia",
-    "image": "Portrait_of_Frederick_William_III.jpg",
-    "imageRepo": "commons",
-    "pageViews": 23354
+    "pageViews": 27755
   },
   {
     "qid": "Q105013",
@@ -77,6 +66,17 @@
     "pageViews": 18444
   },
   {
+    "qid": "Q37134",
+    "title": "Frederick William III of Prussia becomes King of Prussia",
+    "subtitle": null,
+    "year": 1797,
+    "fact": "Frederick William III was King of Prussia from 16 November 1797 until his death in 1840.",
+    "wikipediaSlug": "Frederick_William_III_of_Prussia",
+    "image": "Portrait_of_Frederick_William_III.jpg",
+    "imageRepo": "commons",
+    "pageViews": 16830
+  },
+  {
     "qid": "Q151826",
     "title": "Frederick I of Prussia becomes King of Prussia",
     "subtitle": null,
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Frederick_I_of_Prussia",
     "image": "FriedrichI.1712.JPG",
     "imageRepo": "commons",
-    "pageViews": 13363
+    "pageViews": 13507
   },
   {
     "qid": "Q57180",
@@ -96,6 +96,6 @@
     "wikipediaSlug": "Frederick_William_IV",
     "image": "Friedrich_Wilhelm_IV_of_Prussia_(1847).jpg",
     "imageRepo": "commons",
-    "pageViews": 11530
+    "pageViews": 12042
   }
 ]

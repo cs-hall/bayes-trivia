@@ -8,7 +8,7 @@
     "wikipediaSlug": "World_War_II",
     "image": "Bundesarchiv_Bild_101I-646-5188-17,_Flugzeuge_Junkers_Ju_87.jpg",
     "imageRepo": "commons",
-    "pageViews": 2486615
+    "pageViews": 2235125
   },
   {
     "qid": "Q8683",
@@ -19,18 +19,7 @@
     "wikipediaSlug": "Cold_War",
     "image": "NATO_vs._Warsaw_Pact_(1949-1990).svg",
     "imageRepo": "commons",
-    "pageViews": 260571
-  },
-  {
-    "qid": "Q2269",
-    "title": "Industrial Revolution begins",
-    "subtitle": "Historical era",
-    "year": 1760,
-    "fact": "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution.",
-    "wikipediaSlug": "Industrial_Revolution",
-    "image": "Powerloom_weaving_in_1835.jpg",
-    "imageRepo": "commons",
-    "pageViews": 139332
+    "pageViews": 173216
   },
   {
     "qid": "Q12554",
@@ -41,7 +30,18 @@
     "wikipediaSlug": "Middle_Ages",
     "image": "Canterbury_Cathedral,_window_nXV_detail_(46220634195).jpg",
     "imageRepo": "commons",
-    "pageViews": 127008
+    "pageViews": 120004
+  },
+  {
+    "qid": "Q2269",
+    "title": "Industrial Revolution begins",
+    "subtitle": "Historical era",
+    "year": 1760,
+    "fact": "The Industrial Revolution, sometimes called the First Industrial Revolution in contrast to the subsequent Second Industrial Revolution, was a transitional period of the global economy toward more widespread, efficient and stable manufacturing processes, succeeding the Second Agricultural Revolution.",
+    "wikipediaSlug": "Industrial_Revolution",
+    "image": "Powerloom_weaving_in_1835.jpg",
+    "imageRepo": "commons",
+    "pageViews": 116932
   },
   {
     "qid": "Q4692",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Renaissance",
     "image": "El_nacimiento_de_Venus,_por_Sandro_Botticelli.jpg",
     "imageRepo": "commons",
-    "pageViews": 117676
+    "pageViews": 112477
   },
   {
     "qid": "Q35355",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Sumer",
     "image": "Sumer_satellite_map.jpg",
     "imageRepo": "commons",
-    "pageViews": 105786
+    "pageViews": 93661
   },
   {
     "qid": "Q12539",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Age_of_Enlightenment",
     "image": "Les_salons_au_XVIIIe_siècle_-_Histoire_Image.jpg",
     "imageRepo": "commons",
-    "pageViews": 98278
+    "pageViews": 91273
   },
   {
     "qid": "Q42534",
@@ -85,18 +85,7 @@
     "wikipediaSlug": "Indus_Valley_Civilisation",
     "image": "Indus_Valley_Civilization,_Mature_Phase_(2600-1900_BCE).png",
     "imageRepo": "commons",
-    "pageViews": 86392
-  },
-  {
-    "qid": "Q133641",
-    "title": "Age of Discovery begins",
-    "subtitle": "Historical era",
-    "year": 1500,
-    "fact": "The Age of Discovery, also known as the Age of Exploration, was part of the early modern period and overlapped with the Age of Sail.",
-    "wikipediaSlug": "Age_of_Discovery",
-    "image": "Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg",
-    "imageRepo": "commons",
-    "pageViews": 84859
+    "pageViews": 87386
   },
   {
     "qid": "Q1753636",
@@ -107,7 +96,7 @@
     "wikipediaSlug": "Gilded_Age",
     "image": "The_Breakers_Newport.jpg",
     "imageRepo": "commons",
-    "pageViews": 79714
+    "pageViews": 79632
   },
   {
     "qid": "Q11761",
@@ -118,7 +107,7 @@
     "wikipediaSlug": "Bronze_Age",
     "image": "AlacaStandarte.jpg",
     "imageRepo": "commons",
-    "pageViews": 77899
+    "pageViews": 74557
   },
   {
     "qid": "Q182688",
@@ -129,29 +118,7 @@
     "wikipediaSlug": "Victorian_era",
     "image": "Queen_Victoria_-_Winterhalter_1859.jpg",
     "imageRepo": "commons",
-    "pageViews": 74618
-  },
-  {
-    "qid": "Q44626",
-    "title": "Cretaceous begins",
-    "subtitle": "Historical era",
-    "year": -145000000,
-    "fact": "The Cretaceous is a geological period that lasted from about 143.1 to 66 Ma.",
-    "wikipediaSlug": "Cretaceous",
-    "image": "Mollweide_Paleographic_Map_of_Earth,_105_Ma_(Albian_Age).png",
-    "imageRepo": "commons",
-    "pageViews": 72213
-  },
-  {
-    "qid": "Q45805",
-    "title": "Jurassic begins",
-    "subtitle": "Historical era",
-    "year": -201400000,
-    "fact": "The Jurassic is a geologic period and stratigraphic system that spanned from the end of the Triassic Period 201.4 Ma to the beginning of the Cretaceous Period, 143.1 Ma.",
-    "wikipediaSlug": "Jurassic",
-    "image": "Mollweide_Paleographic_Map_of_Earth,_170_Ma_(Bajocian_Age).png",
-    "imageRepo": "commons",
-    "pageViews": 64474
+    "pageViews": 67219
   },
   {
     "qid": "Q36422",
@@ -165,6 +132,17 @@
     "pageViews": 55627
   },
   {
+    "qid": "Q44626",
+    "title": "Cretaceous begins",
+    "subtitle": "Historical era",
+    "year": -145000000,
+    "fact": "The Cretaceous is a geological period that lasted from about 143.1 to 66 Ma.",
+    "wikipediaSlug": "Cretaceous",
+    "image": "Mollweide_Paleographic_Map_of_Earth,_105_Ma_(Albian_Age).png",
+    "imageRepo": "commons",
+    "pageViews": 54166
+  },
+  {
     "qid": "Q39950",
     "title": "Vedas begins",
     "subtitle": "Archaeological culture",
@@ -173,18 +151,7 @@
     "wikipediaSlug": "Vedas",
     "image": "1500-1200_BCE_Rigveda,_manuscript_page_sample_i,_Mandala_1,_Hymn_1_(Sukta_1),_Adhyaya_1,_lines_1.1.1_to_1.1.9,_Sanskrit,_Devanagari.jpg",
     "imageRepo": "commons",
-    "pageViews": 51141
-  },
-  {
-    "qid": "Q466887",
-    "title": "Belle Époque begins",
-    "subtitle": "Historical era",
-    "year": 1871,
-    "fact": "The Belle Époque or La Belle Époque was a period of French and European history that began after the end of the Franco-Prussian War in 1871 and continued until the outbreak of World War I in 1914.",
-    "wikipediaSlug": "Belle_%C3%89poque",
-    "image": "Le_Chateau_d'eau_and_plaza,_Exposition_Universal,_1900,_Paris,_France.jpg",
-    "imageRepo": "commons",
-    "pageViews": 48168
+    "pageViews": 48315
   },
   {
     "qid": "Q134178",
@@ -195,18 +162,40 @@
     "wikipediaSlug": "Minoan_civilization",
     "image": "Map_Minoan_Crete-en.svg",
     "imageRepo": "commons",
-    "pageViews": 42924
+    "pageViews": 44691
   },
   {
-    "qid": "Q2635158",
-    "title": "Progressive Era begins",
+    "qid": "Q45805",
+    "title": "Jurassic begins",
     "subtitle": "Historical era",
-    "year": 1897,
-    "fact": "The Progressive Era (1890s–1920s) was a period in the United States characterized by multiple social and political reform efforts.",
-    "wikipediaSlug": "Progressive_Era",
-    "image": "Henry_Mayer,_The_Awakening,_1915_Cornell_CUL_PJM_1176_01_-_Restoration.jpg",
+    "year": -201400000,
+    "fact": "The Jurassic is a geologic period and stratigraphic system that spanned from the end of the Triassic Period 201.4 Ma to the beginning of the Cretaceous Period, 143.1 Ma.",
+    "wikipediaSlug": "Jurassic",
+    "image": "Mollweide_Paleographic_Map_of_Earth,_170_Ma_(Bajocian_Age).png",
     "imageRepo": "commons",
-    "pageViews": 40907
+    "pageViews": 44056
+  },
+  {
+    "qid": "Q466887",
+    "title": "Belle Époque begins",
+    "subtitle": "Historical era",
+    "year": 1871,
+    "fact": "The Belle Époque or La Belle Époque was a period of French and European history that began after the end of the Franco-Prussian War in 1871 and continued until the outbreak of World War I in 1914.",
+    "wikipediaSlug": "Belle_%C3%89poque",
+    "image": "Le_Chateau_d'eau_and_plaza,_Exposition_Universal,_1900,_Paris,_France.jpg",
+    "imageRepo": "commons",
+    "pageViews": 42016
+  },
+  {
+    "qid": "Q133641",
+    "title": "Age of Discovery begins",
+    "subtitle": "Historical era",
+    "year": 1500,
+    "fact": "The Age of Discovery, also known as the Age of Exploration, was part of the early modern period and overlapped with the Age of Sail.",
+    "wikipediaSlug": "Age_of_Discovery",
+    "image": "Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg",
+    "imageRepo": "commons",
+    "pageViews": 41999
   },
   {
     "qid": "Q181264",
@@ -217,18 +206,18 @@
     "wikipediaSlug": "Mycenaean_Greece",
     "image": "Mycenaean_World_en.png",
     "imageRepo": "commons",
-    "pageViews": 37670
+    "pageViews": 39826
   },
   {
-    "qid": "Q5308718",
-    "title": "Early modern period begins",
+    "qid": "Q2635158",
+    "title": "Progressive Era begins",
     "subtitle": "Historical era",
-    "year": 1500,
-    "fact": "The early modern period (1500–1800) is a historical period, with divisions based primarily on the history of Europe and the broader concept of modernity.",
-    "wikipediaSlug": "Early_modern_period",
-    "image": "1700_map_of_the_world_by_Paolo_Petrini.jpg",
+    "year": 1897,
+    "fact": "The Progressive Era (1890s–1920s) was a period in the United States characterized by multiple social and political reform efforts.",
+    "wikipediaSlug": "Progressive_Era",
+    "image": "Henry_Mayer,_The_Awakening,_1915_Cornell_CUL_PJM_1176_01_-_Restoration.jpg",
     "imageRepo": "commons",
-    "pageViews": 34172
+    "pageViews": 34740
   },
   {
     "qid": "Q426737",
@@ -239,7 +228,7 @@
     "wikipediaSlug": "Yamnaya_culture",
     "image": "Yamnaya_culture.jpg",
     "imageRepo": "commons",
-    "pageViews": 32306
+    "pageViews": 34265
   },
   {
     "qid": "Q202763",
@@ -250,18 +239,7 @@
     "wikipediaSlug": "Early_Middle_Ages",
     "image": "Codex_Aureus_Sankt_Emmeram.jpg",
     "imageRepo": "commons",
-    "pageViews": 30766
-  },
-  {
-    "qid": "Q154611",
-    "title": "Interwar period begins",
-    "subtitle": "Historical era",
-    "year": 1918,
-    "fact": "In the history of the 20th century, the interwar period lasted from 11 November 1918 to 1 September 1939 – from the end of World War I (WWI) to the beginning of World War II (WWII).",
-    "wikipediaSlug": "Interwar_period",
-    "image": "Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg",
-    "imageRepo": "commons",
-    "pageViews": 29297
+    "pageViews": 29588
   },
   {
     "qid": "Q212685",
@@ -272,7 +250,40 @@
     "wikipediaSlug": "High_Middle_Ages",
     "image": "Europe_mediterranean_1190.jpg",
     "imageRepo": "commons",
-    "pageViews": 25322
+    "pageViews": 25231
+  },
+  {
+    "qid": "Q5308718",
+    "title": "Early modern period begins",
+    "subtitle": "Historical era",
+    "year": 1500,
+    "fact": "The early modern period (1500–1800) is a historical period, with divisions based primarily on the history of Europe and the broader concept of modernity.",
+    "wikipediaSlug": "Early_modern_period",
+    "image": "1700_map_of_the_world_by_Paolo_Petrini.jpg",
+    "imageRepo": "commons",
+    "pageViews": 24776
+  },
+  {
+    "qid": "Q154611",
+    "title": "Interwar period begins",
+    "subtitle": "Historical era",
+    "year": 1918,
+    "fact": "In the history of the 20th century, the interwar period lasted from 11 November 1918 to 1 September 1939 – from the end of World War I (WWI) to the beginning of World War II (WWII).",
+    "wikipediaSlug": "Interwar_period",
+    "image": "Treaty_of_Versailles_Signing,_Hall_of_Mirrors.jpg",
+    "imageRepo": "commons",
+    "pageViews": 24279
+  },
+  {
+    "qid": "Q131192",
+    "title": "Migration Period begins",
+    "subtitle": "Historical era",
+    "year": 375,
+    "fact": "The Migration Period, also known as the Barbarian Invasions, was a period in European history marked by large-scale migrations that saw the fall of the Western Roman Empire and subsequent settlement of its former territories by various tribes, and the establishment of post-Roman kingdoms there.",
+    "wikipediaSlug": "Migration_Period",
+    "image": "Invasions_of_the_Roman_Empire_1.png",
+    "imageRepo": "commons",
+    "pageViews": 23727
   },
   {
     "qid": "Q212976",
@@ -286,17 +297,6 @@
     "pageViews": 23587
   },
   {
-    "qid": "Q131192",
-    "title": "Migration Period begins",
-    "subtitle": "Historical era",
-    "year": 375,
-    "fact": "The Migration Period, also known as the Barbarian Invasions, was a period in European history marked by large-scale migrations that saw the fall of the Western Roman Empire and subsequent settlement of its former territories by various tribes, and the establishment of post-Roman kingdoms there.",
-    "wikipediaSlug": "Migration_Period",
-    "image": "Invasions_of_the_Roman_Empire_1.png",
-    "imageRepo": "commons",
-    "pageViews": 23055
-  },
-  {
     "qid": "Q470867",
     "title": "Bell beaker culture begins",
     "subtitle": "Archaeological culture",
@@ -305,18 +305,7 @@
     "wikipediaSlug": "Bell_Beaker_culture",
     "image": "Bell_Beaker_culture.jpg",
     "imageRepo": "commons",
-    "pageViews": 22889
-  },
-  {
-    "qid": "Q843745",
-    "title": "Classical Greece begins",
-    "subtitle": "Archaeological culture",
-    "year": -489,
-    "fact": "Classical Greece was a period of around 200 years in Ancient Greece, marked by much of the eastern Aegean and northern regions of Greek culture gaining increased autonomy from the Persian Empire; the peak flourishing of democratic Athens; the First and Second Peloponnesian Wars; the Spartan and then Theban hegemonies; and the expansion of Macedonia under Philip II.",
-    "wikipediaSlug": "Classical_Greece",
-    "image": "The_Acropolis_of_Athens_as_seen_from_the_Pnyx_in_October_2025.jpg",
-    "imageRepo": "commons",
-    "pageViews": 20605
+    "pageViews": 21526
   },
   {
     "qid": "Q44155",
@@ -327,7 +316,18 @@
     "wikipediaSlug": "Mesolithic",
     "image": "Hunter_gatherer's_camp_at_Irish_National_Heritage_Park_-_geograph.org.uk_-_1252699.jpg",
     "imageRepo": "commons",
-    "pageViews": 20178
+    "pageViews": 20367
+  },
+  {
+    "qid": "Q843745",
+    "title": "Classical Greece begins",
+    "subtitle": "Archaeological culture",
+    "year": -489,
+    "fact": "Classical Greece was a period of around 200 years in Ancient Greece, marked by much of the eastern Aegean and northern regions of Greek culture gaining increased autonomy from the Persian Empire; the peak flourishing of democratic Athens; the First and Second Peloponnesian Wars; the Spartan and then Theban hegemonies; and the expansion of Macedonia under Philip II.",
+    "wikipediaSlug": "Classical_Greece",
+    "image": "The_Acropolis_of_Athens_as_seen_from_the_Pnyx_in_October_2025.jpg",
+    "imageRepo": "commons",
+    "pageViews": 17740
   },
   {
     "qid": "Q733489",
@@ -338,7 +338,7 @@
     "wikipediaSlug": "Natufian_culture",
     "image": "NatufianSpread.svg",
     "imageRepo": "commons",
-    "pageViews": 18122
+    "pageViews": 16866
   },
   {
     "qid": "Q933996",
@@ -349,40 +349,7 @@
     "wikipediaSlug": "Corded_Ware_culture",
     "image": "Corded_Ware_culture.jpg",
     "imageRepo": "commons",
-    "pageViews": 17699
-  },
-  {
-    "qid": "Q245156",
-    "title": "Ubaid period begins",
-    "subtitle": "Archaeological culture",
-    "year": -5500,
-    "fact": "The Ubaid period is a prehistoric period of Mesopotamia.",
-    "wikipediaSlug": "Ubaid_period",
-    "image": "Bowl_MET_DP104228_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 16352
-  },
-  {
-    "qid": "Q3485378",
-    "title": "Clovis culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -9050,
-    "fact": "The Clovis culture is an archaeological culture from the Paleoindian period of North America, spanning around 13,050 to 12,750 years Before Present (BP).",
-    "wikipediaSlug": "Clovis_culture",
-    "image": "Clovis_spearpoints_-_Cleveland_Museum_of_Natural_History.jpg",
-    "imageRepo": "commons",
-    "pageViews": 16132
-  },
-  {
-    "qid": "Q1052095",
-    "title": "Mississippian culture begins",
-    "subtitle": "Archaeological culture",
-    "year": 800,
-    "fact": "The Mississippian culture was a collection of Native American societies that flourished in what is now the Midwestern, Eastern, and Southeastern United States from approximately 800 to 1600 CE, varying regionally.",
-    "wikipediaSlug": "Mississippian_culture",
-    "image": "Mississippian_cultures_HRoe_2010.jpg",
-    "imageRepo": "commons",
-    "pageViews": 15443
+    "pageViews": 16345
   },
   {
     "qid": "Q208520",
@@ -393,18 +360,18 @@
     "wikipediaSlug": "Prehistoric_Egypt",
     "image": "Petrie-Decorated-01.jpg",
     "imageRepo": "commons",
-    "pageViews": 15438
+    "pageViews": 16167
   },
   {
-    "qid": "Q208247",
-    "title": "La Tène culture begins",
+    "qid": "Q3485378",
+    "title": "Clovis culture begins",
     "subtitle": "Archaeological culture",
-    "year": -449,
-    "fact": "The La Tène culture was a European Iron Age culture.",
-    "wikipediaSlug": "La_T%C3%A8ne_culture",
-    "image": "Hallstatt_LaTene.png",
+    "year": -9050,
+    "fact": "The Clovis culture is an archaeological culture from the Paleoindian period of North America, spanning around 13,050 to 12,750 years Before Present (BP).",
+    "wikipediaSlug": "Clovis_culture",
+    "image": "Clovis_spearpoints_-_Cleveland_Museum_of_Natural_History.jpg",
     "imageRepo": "commons",
-    "pageViews": 15289
+    "pageViews": 15484
   },
   {
     "qid": "Q202165",
@@ -415,7 +382,29 @@
     "wikipediaSlug": "Hallstatt_culture",
     "image": "Hallstatt_LaTene.png",
     "imageRepo": "commons",
-    "pageViews": 14949
+    "pageViews": 15148
+  },
+  {
+    "qid": "Q245156",
+    "title": "Ubaid period begins",
+    "subtitle": "Archaeological culture",
+    "year": -5500,
+    "fact": "The Ubaid period is a prehistoric period of Mesopotamia.",
+    "wikipediaSlug": "Ubaid_period",
+    "image": "Bowl_MET_DP104228_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 14787
+  },
+  {
+    "qid": "Q208247",
+    "title": "La Tène culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -449,
+    "fact": "The La Tène culture was a European Iron Age culture.",
+    "wikipediaSlug": "La_T%C3%A8ne_culture",
+    "image": "Hallstatt_LaTene.png",
+    "imageRepo": "commons",
+    "pageViews": 14338
   },
   {
     "qid": "Q731494",
@@ -426,7 +415,51 @@
     "wikipediaSlug": "Uruk_period",
     "image": "Uruk_expansion.svg",
     "imageRepo": "commons",
-    "pageViews": 12956
+    "pageViews": 12213
+  },
+  {
+    "qid": "Q1052095",
+    "title": "Mississippian culture begins",
+    "subtitle": "Archaeological culture",
+    "year": 800,
+    "fact": "The Mississippian culture was a collection of Native American societies that flourished in what is now the Midwestern, Eastern, and Southeastern United States from approximately 800 to 1600 CE, varying regionally.",
+    "wikipediaSlug": "Mississippian_culture",
+    "image": "Mississippian_cultures_HRoe_2010.jpg",
+    "imageRepo": "commons",
+    "pageViews": 12203
+  },
+  {
+    "qid": "Q1162419",
+    "title": "Cucuteni–Trypillia culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -5400,
+    "fact": "The Cucuteni–Trypillia culture, also known as the Cucuteni culture or Trypillia culture is a Neolithic–Chalcolithic archaeological culture of Southeast Europe.",
+    "wikipediaSlug": "Cucuteni%E2%80%93Trypillia_culture",
+    "image": "CucuteniOmega.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11673
+  },
+  {
+    "qid": "Q210774",
+    "title": "Acheulean begins",
+    "subtitle": "Archaeological culture",
+    "year": -1760000,
+    "fact": "Acheulean, from the French acheuléen after the type site of Saint-Acheul, is an archaeological industry of stone tool manufacture characterized by the distinctive oval and pear-shaped \"hand axes\" associated with Homo erectus and derived species such as Homo heidelbergensis.",
+    "wikipediaSlug": "Acheulean",
+    "image": "Distribution_of_the_Acheulean_cultural_tradition_as_it_is_currently_understood.webp",
+    "imageRepo": "commons",
+    "pageViews": 11462
+  },
+  {
+    "qid": "Q153836",
+    "title": "Caral–Supe civilization begins",
+    "subtitle": "Archaeological culture",
+    "year": -3500,
+    "fact": "Caral–Supe was a complex pre-Columbian era society that included as many as thirty major population centers in what is now the Caral region of north-central coastal Peru.",
+    "wikipediaSlug": "Caral%E2%80%93Supe_civilization",
+    "image": "Peru_site_locations.png",
+    "imageRepo": "commons",
+    "pageViews": 11326
   },
   {
     "qid": "Q221901",
@@ -440,50 +473,6 @@
     "pageViews": 10828
   },
   {
-    "qid": "Q210774",
-    "title": "Acheulean begins",
-    "subtitle": "Archaeological culture",
-    "year": -1760000,
-    "fact": "Acheulean, from the French acheuléen after the type site of Saint-Acheul, is an archaeological industry of stone tool manufacture characterized by the distinctive oval and pear-shaped \"hand axes\" associated with Homo erectus and derived species such as Homo heidelbergensis.",
-    "wikipediaSlug": "Acheulean",
-    "image": "Distribution_of_the_Acheulean_cultural_tradition_as_it_is_currently_understood.webp",
-    "imageRepo": "commons",
-    "pageViews": 10662
-  },
-  {
-    "qid": "Q153836",
-    "title": "Caral–Supe civilization begins",
-    "subtitle": "Archaeological culture",
-    "year": -3500,
-    "fact": "Caral–Supe was a complex pre-Columbian era society that included as many as thirty major population centers in what is now the Caral region of north-central coastal Peru.",
-    "wikipediaSlug": "Caral%E2%80%93Supe_civilization",
-    "image": "Peru_site_locations.png",
-    "imageRepo": "commons",
-    "pageViews": 10623
-  },
-  {
-    "qid": "Q459376",
-    "title": "Andronovo culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -2299,
-    "fact": "The Andronovo culture is a collection of similar local Late Bronze Age cultures that flourished c.",
-    "wikipediaSlug": "Andronovo_culture",
-    "image": "Andronovo_area.png",
-    "imageRepo": "commons",
-    "pageViews": 10320
-  },
-  {
-    "qid": "Q1162419",
-    "title": "Cucuteni–Trypillia culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -5400,
-    "fact": "The Cucuteni–Trypillia culture, also known as the Cucuteni culture or Trypillia culture is a Neolithic–Chalcolithic archaeological culture of Southeast Europe.",
-    "wikipediaSlug": "Cucuteni%E2%80%93Trypillia_culture",
-    "image": "CucuteniOmega.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10147
-  },
-  {
     "qid": "Q746287",
     "title": "Oldowan begins",
     "subtitle": "Archaeological culture",
@@ -492,29 +481,7 @@
     "wikipediaSlug": "Oldowan",
     "image": "Canto_tallado_2-Guelmim-Es_Semara.jpg",
     "imageRepo": "commons",
-    "pageViews": 10063
-  },
-  {
-    "qid": "Q693549",
-    "title": "Magdalenian begins",
-    "subtitle": "Archaeological culture",
-    "year": -15000,
-    "fact": "The Magdalenian is a technocomplex of the Late Upper Paleolithic in parts of Western and Central Europe.",
-    "wikipediaSlug": "Magdalenian",
-    "image": "Homo_Sapiens_in_Europe_-_magdalenian_distribution_map-fr.svg",
-    "imageRepo": "commons",
-    "pageViews": 9666
-  },
-  {
-    "qid": "Q716742",
-    "title": "Early Dynastic period begins",
-    "subtitle": "Archaeological culture",
-    "year": -2900,
-    "fact": "The Early Dynastic Period is an archaeological culture in Mesopotamia that is generally dated to c. 2900 – c.",
-    "wikipediaSlug": "Early_Dynastic_Period_(Mesopotamia)",
-    "image": "Basse_Mesopotamie_DA.PNG",
-    "imageRepo": "commons",
-    "pageViews": 9592
+    "pageViews": 9656
   },
   {
     "qid": "Q223998",
@@ -525,18 +492,7 @@
     "wikipediaSlug": "Urnfield_culture",
     "image": "UrnfieldCulture.jpg",
     "imageRepo": "commons",
-    "pageViews": 9586
-  },
-  {
-    "qid": "Q208188",
-    "title": "Moche culture begins",
-    "subtitle": "Archaeological culture",
-    "year": 1,
-    "fact": "The Moche civilization flourished in northern Peru from about 100 to 800 AD, during the Regional Development Epoch.",
-    "wikipediaSlug": "Moche_culture",
-    "image": "H_Luna_Frisorestaurado_lou.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9211
+    "pageViews": 9409
   },
   {
     "qid": "Q1421436",
@@ -547,18 +503,40 @@
     "wikipediaSlug": "Nuragic_civilization",
     "image": "Il_Nuraghe_Su_Nuraxi_incantato_\"_Tra_Fiaba_e_Realtà_\"_01.JPG",
     "imageRepo": "commons",
-    "pageViews": 8158
+    "pageViews": 9315
   },
   {
-    "qid": "Q259118",
-    "title": "Mousterian begins",
+    "qid": "Q459376",
+    "title": "Andronovo culture begins",
     "subtitle": "Archaeological culture",
-    "year": -313000,
-    "fact": "The Mousterian is an archaeological industry of stone tools, associated primarily with the Neanderthals in Europe, and with the earliest anatomically modern humans in North Africa and West Asia.",
-    "wikipediaSlug": "Mousterian",
-    "image": "Neanderthal_distribution.jpg",
+    "year": -2299,
+    "fact": "The Andronovo culture is a collection of similar local Late Bronze Age cultures that flourished c.",
+    "wikipediaSlug": "Andronovo_culture",
+    "image": "Andronovo_area.png",
     "imageRepo": "commons",
-    "pageViews": 7976
+    "pageViews": 9000
+  },
+  {
+    "qid": "Q716742",
+    "title": "Early Dynastic period begins",
+    "subtitle": "Archaeological culture",
+    "year": -2900,
+    "fact": "The Early Dynastic Period is an archaeological culture in Mesopotamia that is generally dated to c. 2900 – c.",
+    "wikipediaSlug": "Early_Dynastic_Period_(Mesopotamia)",
+    "image": "Basse_Mesopotamie_DA.PNG",
+    "imageRepo": "commons",
+    "pageViews": 8813
+  },
+  {
+    "qid": "Q693549",
+    "title": "Magdalenian begins",
+    "subtitle": "Archaeological culture",
+    "year": -15000,
+    "fact": "The Magdalenian is a technocomplex of the Late Upper Paleolithic in parts of Western and Central Europe.",
+    "wikipediaSlug": "Magdalenian",
+    "image": "Homo_Sapiens_in_Europe_-_magdalenian_distribution_map-fr.svg",
+    "imageRepo": "commons",
+    "pageViews": 8704
   },
   {
     "qid": "Q756905",
@@ -569,7 +547,29 @@
     "wikipediaSlug": "Gravettian",
     "image": "Female_face,_ivory_carving,_Dolní_Věstonice,_Gravettian,_28_000_-_22_000_BP.jpg",
     "imageRepo": "commons",
-    "pageViews": 7753
+    "pageViews": 8565
+  },
+  {
+    "qid": "Q208188",
+    "title": "Moche culture begins",
+    "subtitle": "Archaeological culture",
+    "year": 1,
+    "fact": "The Moche civilization flourished in northern Peru from about 100 to 800 AD, during the Regional Development Epoch.",
+    "wikipediaSlug": "Moche_culture",
+    "image": "H_Luna_Frisorestaurado_lou.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8329
+  },
+  {
+    "qid": "Q259118",
+    "title": "Mousterian begins",
+    "subtitle": "Archaeological culture",
+    "year": -313000,
+    "fact": "The Mousterian is an archaeological industry of stone tools, associated primarily with the Neanderthals in Europe, and with the earliest anatomically modern humans in North Africa and West Asia.",
+    "wikipediaSlug": "Mousterian",
+    "image": "Neanderthal_distribution.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7452
   },
   {
     "qid": "Q831336",
@@ -580,7 +580,7 @@
     "wikipediaSlug": "Vin%C4%8Da_culture",
     "image": "Neolithic_vinca_culture_en.png",
     "imageRepo": "commons",
-    "pageViews": 7492
+    "pageViews": 7386
   },
   {
     "qid": "Q927291",
@@ -594,28 +594,6 @@
     "pageViews": 7326
   },
   {
-    "qid": "Q721840",
-    "title": "Naqada III begins",
-    "subtitle": "Archaeological culture",
-    "year": -3199,
-    "fact": "Naqada III is the last archaeological phase of the Naqada culture of ancient Egyptian prehistory.",
-    "wikipediaSlug": "Naqada_III",
-    "image": "Male_figurine_from_Tell_el-Farkha._Late_Predynastic_period_(Naqada_IIIB,_c._3200–3000_BCE)._Egyptian_Museum_(Cairo)._30cm_height_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 7191
-  },
-  {
-    "qid": "Q938328",
-    "title": "Space Age begins",
-    "subtitle": "Historical era",
-    "year": 1957,
-    "fact": "The Space Age is a period encompassing the activities related to the Space Race, space exploration, space technology, and the cultural developments influenced by these events, beginning with the launch of Sputnik 1 on October 4, 1957.",
-    "wikipediaSlug": "Space_Age",
-    "image": "Sputnik_asm.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6921
-  },
-  {
     "qid": "Q1021436",
     "title": "Lapita begins",
     "subtitle": "Archaeological culture",
@@ -624,7 +602,18 @@
     "wikipediaSlug": "Lapita_culture",
     "image": "Carte_lapita.png",
     "imageRepo": "commons",
-    "pageViews": 6846
+    "pageViews": 7113
+  },
+  {
+    "qid": "Q721840",
+    "title": "Naqada III begins",
+    "subtitle": "Archaeological culture",
+    "year": -3199,
+    "fact": "Naqada III is the last archaeological phase of the Naqada culture of ancient Egyptian prehistory.",
+    "wikipediaSlug": "Naqada_III",
+    "image": "Male_figurine_from_Tell_el-Farkha._Late_Predynastic_period_(Naqada_IIIB,_c._3200–3000_BCE)._Egyptian_Museum_(Cairo)._30cm_height_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 6999
   },
   {
     "qid": "Q806348",
@@ -638,26 +627,15 @@
     "pageViews": 6546
   },
   {
-    "qid": "Q210570",
-    "title": "Nazca culture begins",
-    "subtitle": "Archaeological culture",
-    "year": 100,
-    "fact": "The Nazca culture was the archaeological culture that flourished from c.",
-    "wikipediaSlug": "Nazca_culture",
-    "image": "NazcaMap.svg",
+    "qid": "Q938328",
+    "title": "Space Age begins",
+    "subtitle": "Historical era",
+    "year": 1957,
+    "fact": "The Space Age is a period encompassing the activities related to the Space Race, space exploration, space technology, and the cultural developments influenced by these events, beginning with the launch of Sputnik 1 on October 4, 1957.",
+    "wikipediaSlug": "Space_Age",
+    "image": "Sputnik_asm.jpg",
     "imageRepo": "commons",
-    "pageViews": 6503
-  },
-  {
-    "qid": "Q773818",
-    "title": "Unetice culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -2300,
-    "fact": "The Únětice culture, Aunjetitz culture, or Unetician culture is an archaeological culture at the start of the Central European Bronze Age, dated roughly to about 2300–1600 BC.",
-    "wikipediaSlug": "%C3%9An%C4%9Btice_culture",
-    "image": "Unetice_culture_map.png",
-    "imageRepo": "commons",
-    "pageViews": 6192
+    "pageViews": 6256
   },
   {
     "qid": "Q1255768",
@@ -671,6 +649,28 @@
     "pageViews": 5804
   },
   {
+    "qid": "Q210570",
+    "title": "Nazca culture begins",
+    "subtitle": "Archaeological culture",
+    "year": 100,
+    "fact": "The Nazca culture was the archaeological culture that flourished from c.",
+    "wikipediaSlug": "Nazca_culture",
+    "image": "NazcaMap.svg",
+    "imageRepo": "commons",
+    "pageViews": 5641
+  },
+  {
+    "qid": "Q773818",
+    "title": "Unetice culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -2300,
+    "fact": "The Únětice culture, Aunjetitz culture, or Unetician culture is an archaeological culture at the start of the Central European Bronze Age, dated roughly to about 2300–1600 BC.",
+    "wikipediaSlug": "%C3%9An%C4%9Btice_culture",
+    "image": "Unetice_culture_map.png",
+    "imageRepo": "commons",
+    "pageViews": 5610
+  },
+  {
     "qid": "Q875115",
     "title": "Funnelbeaker culture begins",
     "subtitle": "Archaeological culture",
@@ -679,7 +679,7 @@
     "wikipediaSlug": "Funnelbeaker_culture",
     "image": "Funnelbeaker_culture.jpg",
     "imageRepo": "commons",
-    "pageViews": 5800
+    "pageViews": 5570
   },
   {
     "qid": "Q1241067",
@@ -701,40 +701,7 @@
     "wikipediaSlug": "Erlitou_culture",
     "image": "Erlitou_map.svg",
     "imageRepo": "commons",
-    "pageViews": 4889
-  },
-  {
-    "qid": "Q1500702",
-    "title": "Mogollon culture begins",
-    "subtitle": "Archaeological culture",
-    "year": 300,
-    "fact": "The Mogollon culture is a pre-historic archaeological culture of Native American peoples from Southern New Mexico and Arizona, Northern Sonora and Chihuahua, and Western Texas.",
-    "wikipediaSlug": "Mogollon_culture",
-    "image": "Ancient-Regions.svg",
-    "imageRepo": "commons",
-    "pageViews": 4582
-  },
-  {
-    "qid": "Q1121344",
-    "title": "Solutrean begins",
-    "subtitle": "Archaeological culture",
-    "year": -20000,
-    "fact": "The Solutrean industry is a relatively advanced flint tool-making style of the Upper Paleolithic of the Final Gravettian, from around 22,000 to 17,000 BP.",
-    "wikipediaSlug": "Solutrean",
-    "image": "Homo_Sapiens_in_Europe_-_solutrean_distribution_map-en.svg",
-    "imageRepo": "commons",
-    "pageViews": 4548
-  },
-  {
-    "qid": "Q13341477",
-    "title": "Chavín culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -1300,
-    "fact": "The Chavín culture was a pre-Columbian civilization, developed in the northern Andean highlands of Peru around 900 BCE, ending around 250 BCE.",
-    "wikipediaSlug": "Chav%C3%ADn_culture",
-    "image": "ChavinMap.svg",
-    "imageRepo": "commons",
-    "pageViews": 4471
+    "pageViews": 5219
   },
   {
     "qid": "Q1127723",
@@ -748,15 +715,15 @@
     "pageViews": 4371
   },
   {
-    "qid": "Q2525293",
-    "title": "Painted Grey Ware culture begins",
+    "qid": "Q587309",
+    "title": "Villanovan culture begins",
     "subtitle": "Archaeological culture",
-    "year": -1199,
-    "fact": "The Painted Grey Ware culture (PGW) is an Iron Age Indo-Aryan culture of the western Gangetic plain and the Ghaggar-Hakra valley in the Indian subcontinent, conventionally dated c.1200 to 600–500 BCE, or from 1300 to 500–300 BCE.",
-    "wikipediaSlug": "Painted_Grey_Ware_culture",
-    "image": "Painted_Grey_Ware_Culture_(1200-600_BCE).png",
+    "year": -899,
+    "fact": "The Villanovan culture, regarded as the earliest phase of the Etruscan civilization, was the earliest Iron Age culture of Italy.",
+    "wikipediaSlug": "Villanovan_culture",
+    "image": "Map_of_the_VIllanovan_Culture_tenth–eighth_century_BC.png",
     "imageRepo": "commons",
-    "pageViews": 4297
+    "pageViews": 4364
   },
   {
     "qid": "Q1474345",
@@ -767,95 +734,18 @@
     "wikipediaSlug": "Chernyakhov_culture",
     "image": "Chernyakhov.PNG",
     "imageRepo": "commons",
-    "pageViews": 4272
+    "pageViews": 4340
   },
   {
-    "qid": "Q169349",
-    "title": "Kura–Araxes culture begins",
+    "qid": "Q13341477",
+    "title": "Chavín culture begins",
     "subtitle": "Archaeological culture",
-    "year": -3399,
-    "fact": "The Kura–Araxes culture was an archaeological culture that existed from about 4000 BC until about 2000 BC, which has traditionally been regarded as the date of its end; in some locations it may have disappeared as early as 2600 or 2700 BC.",
-    "wikipediaSlug": "Kura%E2%80%93Araxes_culture",
-    "image": "Influencedurartu1.PNG",
+    "year": -1300,
+    "fact": "The Chavín culture was a pre-Columbian civilization, developed in the northern Andean highlands of Peru around 900 BCE, ending around 250 BCE.",
+    "wikipediaSlug": "Chav%C3%ADn_culture",
+    "image": "ChavinMap.svg",
     "imageRepo": "commons",
-    "pageViews": 4192
-  },
-  {
-    "qid": "Q500099",
-    "title": "Jastorf culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -599,
-    "fact": "The Jastorf culture was an Iron Age material culture in what is now Germany, stretching north into Jutland, and east into Poland, spanning the 6th to 1st centuries BC, forming the southern part of the Pre-Roman Iron Age.",
-    "wikipediaSlug": "Jastorf_culture",
-    "image": "Archeological_cultures_in_Northern_and_Central_Europe_at_the_late_pre-Roman_Iron_Age.png",
-    "imageRepo": "commons",
-    "pageViews": 4171
-  },
-  {
-    "qid": "Q587309",
-    "title": "Villanovan culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -899,
-    "fact": "The Villanovan culture, regarded as the earliest phase of the Etruscan civilization, was the earliest Iron Age culture of Italy.",
-    "wikipediaSlug": "Villanovan_culture",
-    "image": "Map_of_the_VIllanovan_Culture_tenth–eighth_century_BC.png",
-    "imageRepo": "commons",
-    "pageViews": 4126
-  },
-  {
-    "qid": "Q428101",
-    "title": "Jemdet Nasr period begins",
-    "subtitle": "Archaeological culture",
-    "year": -3099,
-    "fact": "The Jemdet Nasr Period is an archaeological culture in southern Mesopotamia.",
-    "wikipediaSlug": "Jemdet_Nasr_period",
-    "image": "Uruk-jemdetnasr.png",
-    "imageRepo": "commons",
-    "pageViews": 4125
-  },
-  {
-    "qid": "Q1470903",
-    "title": "Iberomaurusian begins",
-    "subtitle": "Archaeological culture",
-    "year": -17000,
-    "fact": "The Iberomaurusian is a backed bladelet lithic industry found near the coasts of Morocco, Algeria, and Tunisia.",
-    "wikipediaSlug": "Iberomaurusian",
-    "image": "Distribution_of_major_Iberomaurusian_and_Capsian_sites_in_the_Maghreb.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4115
-  },
-  {
-    "qid": "Q218257",
-    "title": "Globular Amphora culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -3100,
-    "fact": "The Globular Amphora culture (GAC, German: Kugelamphoren-Kultur ; c.",
-    "wikipediaSlug": "Globular_Amphora_culture",
-    "image": "Globular_Amphora_culture.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4056
-  },
-  {
-    "qid": "Q603383",
-    "title": "Tumulus culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -1600,
-    "fact": "The Tumulus culture was the dominant material culture in Central Europe during the Middle Bronze Age.",
-    "wikipediaSlug": "Tumulus_culture",
-    "image": "Tumulus1a.png",
-    "imageRepo": "commons",
-    "pageViews": 3984
-  },
-  {
-    "qid": "Q604100",
-    "title": "Serednii Stih culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -5000,
-    "fact": "The Sredny Stog culture or Serednii Stih culture is a pre-Kurgan archaeological culture from the mid. 5th – mid. 4th millennia BC.",
-    "wikipediaSlug": "Sredny_Stog_culture",
-    "image": "Sredny_Stog_culture.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3923
+    "pageViews": 4283
   },
   {
     "qid": "Q318144",
@@ -866,18 +756,73 @@
     "wikipediaSlug": "Cycladic_culture",
     "image": "Cyclades_map-fr.jpg",
     "imageRepo": "commons",
-    "pageViews": 3867
+    "pageViews": 4200
   },
   {
-    "qid": "Q605340",
-    "title": "Wari begins",
+    "qid": "Q1470903",
+    "title": "Iberomaurusian begins",
     "subtitle": "Archaeological culture",
-    "year": 600,
-    "fact": "The Wari were a Middle Horizon civilization that flourished in the south-central Andes and coastal area of modern-day Peru, from about 500 to 1000 AD.",
-    "wikipediaSlug": "Wari_culture",
-    "image": "Map_of_Wari_in_Peru.svg",
+    "year": -17000,
+    "fact": "The Iberomaurusian is a backed bladelet lithic industry found near the coasts of Morocco, Algeria, and Tunisia.",
+    "wikipediaSlug": "Iberomaurusian",
+    "image": "Distribution_of_major_Iberomaurusian_and_Capsian_sites_in_the_Maghreb.jpg",
     "imageRepo": "commons",
-    "pageViews": 3810
+    "pageViews": 4147
+  },
+  {
+    "qid": "Q1500702",
+    "title": "Mogollon culture begins",
+    "subtitle": "Archaeological culture",
+    "year": 300,
+    "fact": "The Mogollon culture is a pre-historic archaeological culture of Native American peoples from Southern New Mexico and Arizona, Northern Sonora and Chihuahua, and Western Texas.",
+    "wikipediaSlug": "Mogollon_culture",
+    "image": "Ancient-Regions.svg",
+    "imageRepo": "commons",
+    "pageViews": 4034
+  },
+  {
+    "qid": "Q500099",
+    "title": "Jastorf culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -599,
+    "fact": "The Jastorf culture was an Iron Age material culture in what is now Germany, stretching north into Jutland, and east into Poland, spanning the 6th to 1st centuries BC, forming the southern part of the Pre-Roman Iron Age.",
+    "wikipediaSlug": "Jastorf_culture",
+    "image": "Archeological_cultures_in_Northern_and_Central_Europe_at_the_late_pre-Roman_Iron_Age.png",
+    "imageRepo": "commons",
+    "pageViews": 4026
+  },
+  {
+    "qid": "Q2525293",
+    "title": "Painted Grey Ware culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -1199,
+    "fact": "The Painted Grey Ware culture (PGW) is an Iron Age Indo-Aryan culture of the western Gangetic plain and the Ghaggar-Hakra valley in the Indian subcontinent, conventionally dated c.1200 to 600–500 BCE, or from 1300 to 500–300 BCE.",
+    "wikipediaSlug": "Painted_Grey_Ware_culture",
+    "image": "Painted_Grey_Ware_Culture_(1200-600_BCE).png",
+    "imageRepo": "commons",
+    "pageViews": 3944
+  },
+  {
+    "qid": "Q428101",
+    "title": "Jemdet Nasr period begins",
+    "subtitle": "Archaeological culture",
+    "year": -3099,
+    "fact": "The Jemdet Nasr Period is an archaeological culture in southern Mesopotamia.",
+    "wikipediaSlug": "Jemdet_Nasr_period",
+    "image": "Uruk-jemdetnasr.png",
+    "imageRepo": "commons",
+    "pageViews": 3926
+  },
+  {
+    "qid": "Q1121344",
+    "title": "Solutrean begins",
+    "subtitle": "Archaeological culture",
+    "year": -20000,
+    "fact": "The Solutrean industry is a relatively advanced flint tool-making style of the Upper Paleolithic of the Final Gravettian, from around 22,000 to 17,000 BP.",
+    "wikipediaSlug": "Solutrean",
+    "image": "Homo_Sapiens_in_Europe_-_solutrean_distribution_map-en.svg",
+    "imageRepo": "commons",
+    "pageViews": 3812
   },
   {
     "qid": "Q611017",
@@ -888,29 +833,73 @@
     "wikipediaSlug": "Lusatian_culture",
     "image": "KulturaLuzycka_1.png",
     "imageRepo": "commons",
-    "pageViews": 3603
+    "pageViews": 3797
   },
   {
-    "qid": "Q687230",
-    "title": "Baden culture begins",
+    "qid": "Q604100",
+    "title": "Serednii Stih culture begins",
     "subtitle": "Archaeological culture",
-    "year": -3499,
-    "fact": "The Baden culture or Baden-Pécel culture is a Chalcolithic archaeological culture dating to c.",
-    "wikipediaSlug": "Baden_culture",
-    "image": "Map_Corded_Ware_culture-en.svg",
+    "year": -5000,
+    "fact": "The Sredny Stog culture or Serednii Stih culture is a pre-Kurgan archaeological culture from the mid. 5th – mid. 4th millennia BC.",
+    "wikipediaSlug": "Sredny_Stog_culture",
+    "image": "Sredny_Stog_culture.jpg",
     "imageRepo": "commons",
-    "pageViews": 3402
+    "pageViews": 3780
   },
   {
-    "qid": "Q996912",
-    "title": "Dong Son culture begins",
+    "qid": "Q605340",
+    "title": "Wari begins",
     "subtitle": "Archaeological culture",
-    "year": -999,
-    "fact": "The Đông Sơn culture, Dongsonian culture, or the Lạc Việt culture was a Bronze Age material centered on the Red River Delta in northern Vietnam.",
-    "wikipediaSlug": "%C4%90%C3%B4ng_S%C6%A1n_culture",
-    "image": "Dong_Son_axe.JPG",
+    "year": 600,
+    "fact": "The Wari were a Middle Horizon civilization that flourished in the south-central Andes and coastal area of modern-day Peru, from about 500 to 1000 AD.",
+    "wikipediaSlug": "Wari_culture",
+    "image": "Map_of_Wari_in_Peru.svg",
     "imageRepo": "commons",
-    "pageViews": 3194
+    "pageViews": 3773
+  },
+  {
+    "qid": "Q603383",
+    "title": "Tumulus culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -1600,
+    "fact": "The Tumulus culture was the dominant material culture in Central Europe during the Middle Bronze Age.",
+    "wikipediaSlug": "Tumulus_culture",
+    "image": "Tumulus1a.png",
+    "imageRepo": "commons",
+    "pageViews": 3678
+  },
+  {
+    "qid": "Q218257",
+    "title": "Globular Amphora culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -3100,
+    "fact": "The Globular Amphora culture (GAC, German: Kugelamphoren-Kultur ; c.",
+    "wikipediaSlug": "Globular_Amphora_culture",
+    "image": "Globular_Amphora_culture.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3604
+  },
+  {
+    "qid": "Q904998",
+    "title": "Halaf culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -6100,
+    "fact": "The Halaf culture is a prehistoric period which lasted between about 6100 BC and 5100 BC.",
+    "wikipediaSlug": "Halaf_culture",
+    "image": "Mesopotamian_Prehistorical_cultures.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3494
+  },
+  {
+    "qid": "Q169349",
+    "title": "Kura–Araxes culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -3399,
+    "fact": "The Kura–Araxes culture was an archaeological culture that existed from about 4000 BC until about 2000 BC, which has traditionally been regarded as the date of its end; in some locations it may have disappeared as early as 2600 or 2700 BC.",
+    "wikipediaSlug": "Kura%E2%80%93Araxes_culture",
+    "image": "Influencedurartu1.PNG",
+    "imageRepo": "commons",
+    "pageViews": 3428
   },
   {
     "qid": "Q1257373",
@@ -924,17 +913,6 @@
     "pageViews": 3136
   },
   {
-    "qid": "Q904998",
-    "title": "Halaf culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -6100,
-    "fact": "The Halaf culture is a prehistoric period which lasted between about 6100 BC and 5100 BC.",
-    "wikipediaSlug": "Halaf_culture",
-    "image": "Mesopotamian_Prehistorical_cultures.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3031
-  },
-  {
     "qid": "Q752688",
     "title": "Chachapoya culture begins",
     "subtitle": "Archaeological culture",
@@ -943,7 +921,7 @@
     "wikipediaSlug": "Chachapoya_culture",
     "image": "Mapa_cultura_chachapoyas.png",
     "imageRepo": "commons",
-    "pageViews": 3021
+    "pageViews": 3124
   },
   {
     "qid": "Q1502858",
@@ -954,29 +932,7 @@
     "wikipediaSlug": "Samarra_culture",
     "image": "Mesopotamian_Prehistorical_cultures.jpg",
     "imageRepo": "commons",
-    "pageViews": 2832
-  },
-  {
-    "qid": "Q1423912",
-    "title": "Przeworsk culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -300,
-    "fact": "The Przeworsk culture was an Iron Age material culture in the region of what is now Poland, that dates from the 3rd century BC to the 5th century AD.",
-    "wikipediaSlug": "Przeworsk_culture",
-    "image": "Archeological_cultures_in_Northern_and_Central_Europe_at_the_late_pre-Roman_Iron_Age.png",
-    "imageRepo": "commons",
-    "pageViews": 2818
-  },
-  {
-    "qid": "Q906822",
-    "title": "Gerzeh culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -3649,
-    "fact": "Naqada II refers to the second Pre-dynastic archaeological stage centered around the Naqada region of Upper Egypt.",
-    "wikipediaSlug": "Naqada_II",
-    "image": "WLA_brooklynmuseum_Terracotta_female_figure.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2617
+    "pageViews": 2943
   },
   {
     "qid": "Q937774",
@@ -987,7 +943,7 @@
     "wikipediaSlug": "Helladic_chronology",
     "image": "Map_of_Greece,_Archipelago_and_part_of_Anadoli;_Louis_Stanislas_d'Arcy_Delarochette_1791.jpg",
     "imageRepo": "commons",
-    "pageViews": 2568
+    "pageViews": 2814
   },
   {
     "qid": "Q1511519",
@@ -1001,13 +957,24 @@
     "pageViews": 2555
   },
   {
-    "qid": "Q928511",
-    "title": "Maglemosian culture begins",
+    "qid": "Q1423912",
+    "title": "Przeworsk culture begins",
     "subtitle": "Archaeological culture",
-    "year": -9000,
-    "fact": "Maglemosian is the name given to a culture of the early Mesolithic period in Northern Europe.",
-    "wikipediaSlug": "Maglemosian_culture",
-    "image": "Baltic_History_7500-BC.svg",
+    "year": -300,
+    "fact": "The Przeworsk culture was an Iron Age material culture in the region of what is now Poland, that dates from the 3rd century BC to the 5th century AD.",
+    "wikipediaSlug": "Przeworsk_culture",
+    "image": "Archeological_cultures_in_Northern_and_Central_Europe_at_the_late_pre-Roman_Iron_Age.png",
+    "imageRepo": "commons",
+    "pageViews": 2532
+  },
+  {
+    "qid": "Q906822",
+    "title": "Gerzeh culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -3649,
+    "fact": "Naqada II refers to the second Pre-dynastic archaeological stage centered around the Naqada region of Upper Egypt.",
+    "wikipediaSlug": "Naqada_II",
+    "image": "WLA_brooklynmuseum_Terracotta_female_figure.jpg",
     "imageRepo": "commons",
     "pageViews": 2448
   },
@@ -1020,7 +987,29 @@
     "wikipediaSlug": "Aterian",
     "image": "Atérien_(Djelfa).JPG",
     "imageRepo": "commons",
-    "pageViews": 2242
+    "pageViews": 2293
+  },
+  {
+    "qid": "Q996912",
+    "title": "Dong Son culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -999,
+    "fact": "The Đông Sơn culture, Dongsonian culture, or the Lạc Việt culture was a Bronze Age material centered on the Red River Delta in northern Vietnam.",
+    "wikipediaSlug": "%C4%90%C3%B4ng_S%C6%A1n_culture",
+    "image": "Dong_Son_axe.JPG",
+    "imageRepo": "commons",
+    "pageViews": 2222
+  },
+  {
+    "qid": "Q928511",
+    "title": "Maglemosian culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -9000,
+    "fact": "Maglemosian is the name given to a culture of the early Mesolithic period in Northern Europe.",
+    "wikipediaSlug": "Maglemosian_culture",
+    "image": "Baltic_History_7500-BC.svg",
+    "imageRepo": "commons",
+    "pageViews": 2209
   },
   {
     "qid": "Q666758",
@@ -1031,7 +1020,18 @@
     "wikipediaSlug": "Saqqaq_culture",
     "image": "Sermermiut.JPG",
     "imageRepo": "commons",
-    "pageViews": 2014
+    "pageViews": 2156
+  },
+  {
+    "qid": "Q1362485",
+    "title": "Ertebølle culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -5100,
+    "fact": "The Ertebølle culture is a hunter-gatherer and fisher, pottery-making culture dating to the end of the Mesolithic period.",
+    "wikipediaSlug": "Erteb%C3%B8lle_culture",
+    "image": "European-middle-neolithic-en.svg",
+    "imageRepo": "commons",
+    "pageViews": 1997
   },
   {
     "qid": "Q129282",
@@ -1045,28 +1045,6 @@
     "pageViews": 1982
   },
   {
-    "qid": "Q1362485",
-    "title": "Ertebølle culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -5100,
-    "fact": "The Ertebølle culture is a hunter-gatherer and fisher, pottery-making culture dating to the end of the Mesolithic period.",
-    "wikipediaSlug": "Erteb%C3%B8lle_culture",
-    "image": "European-middle-neolithic-en.svg",
-    "imageRepo": "commons",
-    "pageViews": 1977
-  },
-  {
-    "qid": "Q962354",
-    "title": "Amratian culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -3999,
-    "fact": "The Naqada I culture, originally called the Amratian culture, was the first Pre-dynastic archaeological culture of prehistoric Egypt, centering on Upper Egypt.",
-    "wikipediaSlug": "Naqada_I",
-    "image": "Naqada_I_statuettes.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1976
-  },
-  {
     "qid": "Q775089",
     "title": "Chinchorro culture begins",
     "subtitle": "Archaeological culture",
@@ -1075,7 +1053,18 @@
     "wikipediaSlug": "Chinchorro_culture",
     "image": "Chinchorro_culture_map.svg",
     "imageRepo": "commons",
-    "pageViews": 1917
+    "pageViews": 1885
+  },
+  {
+    "qid": "Q687230",
+    "title": "Baden culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -3499,
+    "fact": "The Baden culture or Baden-Pécel culture is a Chalcolithic archaeological culture dating to c.",
+    "wikipediaSlug": "Baden_culture",
+    "image": "Map_Corded_Ware_culture-en.svg",
+    "imageRepo": "commons",
+    "pageViews": 1866
   },
   {
     "qid": "Q1398184",
@@ -1086,29 +1075,18 @@
     "wikipediaSlug": "Fatyanovo%E2%80%93Balanovo_culture",
     "image": "Fatyanovo-Balanovo_culture.jpg",
     "imageRepo": "commons",
-    "pageViews": 1804
+    "pageViews": 1677
   },
   {
-    "qid": "Q958351",
-    "title": "Quimbaya civilization begins",
+    "qid": "Q962354",
+    "title": "Amratian culture begins",
     "subtitle": "Archaeological culture",
-    "year": -500,
-    "fact": "The Quimbaya were a small, ancient indigenous group in present-day Colombia noted for their gold work characterized by technical accuracy and detailed designs.",
-    "wikipediaSlug": "Quimbaya",
-    "image": "Cacique_Quimbaya_de_oro_(M._América,_Madrid)_01.jpg",
+    "year": -3999,
+    "fact": "The Naqada I culture, originally called the Amratian culture, was the first Pre-dynastic archaeological culture of prehistoric Egypt, centering on Upper Egypt.",
+    "wikipediaSlug": "Naqada_I",
+    "image": "Naqada_I_statuettes.jpg",
     "imageRepo": "commons",
-    "pageViews": 1788
-  },
-  {
-    "qid": "Q402743",
-    "title": "Ahrensburg culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -10760,
-    "fact": "The Ahrensburg culture or Ahrensburgian was a late Upper Paleolithic nomadic hunter culture in north-central Europe during the Younger Dryas, the last spell of cold at the end of the Weichsel glaciation resulting in deforestation and the formation of a tundra with bushy arctic white birch and rowan.",
-    "wikipediaSlug": "Ahrensburg_culture",
-    "image": "Kultura_ahrensburska.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1679
+    "pageViews": 1668
   },
   {
     "qid": "Q793777",
@@ -1122,15 +1100,26 @@
     "pageViews": 1642
   },
   {
-    "qid": "Q2015677",
-    "title": "Zarubintsy culture begins",
+    "qid": "Q402743",
+    "title": "Ahrensburg culture begins",
     "subtitle": "Archaeological culture",
-    "year": -300,
-    "fact": "The Zarubintsy, Zarubyntsi or Zarubinets culture was a culture that, from the 3rd century BC until the 1st century AD, flourished in the area north of the Black Sea along the upper and middle Dnieper and Pripyat Rivers, stretching west towards the Southern Bug river.",
-    "wikipediaSlug": "Zarubintsy_culture",
-    "image": "Przeworsk_culture.png",
+    "year": -10760,
+    "fact": "The Ahrensburg culture or Ahrensburgian was a late Upper Paleolithic nomadic hunter culture in north-central Europe during the Younger Dryas, the last spell of cold at the end of the Weichsel glaciation resulting in deforestation and the formation of a tundra with bushy arctic white birch and rowan.",
+    "wikipediaSlug": "Ahrensburg_culture",
+    "image": "Kultura_ahrensburska.jpg",
     "imageRepo": "commons",
-    "pageViews": 1403
+    "pageViews": 1592
+  },
+  {
+    "qid": "Q958351",
+    "title": "Quimbaya civilization begins",
+    "subtitle": "Archaeological culture",
+    "year": -500,
+    "fact": "The Quimbaya were a small, ancient indigenous group in present-day Colombia noted for their gold work characterized by technical accuracy and detailed designs.",
+    "wikipediaSlug": "Quimbaya",
+    "image": "Cacique_Quimbaya_de_oro_(M._América,_Madrid)_01.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1502
   },
   {
     "qid": "Q675717",
@@ -1141,29 +1130,18 @@
     "wikipediaSlug": "Clactonian",
     "image": "Hand-axe-Clactonian.JPG",
     "imageRepo": "commons",
-    "pageViews": 1383
+    "pageViews": 1390
   },
   {
-    "qid": "Q668742",
-    "title": "Lengyel culture begins",
+    "qid": "Q2015677",
+    "title": "Zarubintsy culture begins",
     "subtitle": "Archaeological culture",
-    "year": -5000,
-    "fact": "The Lengyel culture is an archaeological culture of the European Neolithic, centered on the Middle Danube in Central Europe.",
-    "wikipediaSlug": "Lengyel_culture",
-    "image": "European-late-neolithic-english.svg",
+    "year": -300,
+    "fact": "The Zarubintsy, Zarubyntsi or Zarubinets culture was a culture that, from the 3rd century BC until the 1st century AD, flourished in the area north of the Black Sea along the upper and middle Dnieper and Pripyat Rivers, stretching west towards the Southern Bug river.",
+    "wikipediaSlug": "Zarubintsy_culture",
+    "image": "Przeworsk_culture.png",
     "imageRepo": "commons",
-    "pageViews": 1328
-  },
-  {
-    "qid": "Q2372667",
-    "title": "Swiderian culture begins",
-    "subtitle": "Archaeological culture",
-    "year": -13000,
-    "fact": "The Swiderian culture is an Upper Palaeolithic/Mesolithic cultural complex, centred on the area of modern Poland.",
-    "wikipediaSlug": "Swiderian_culture",
-    "image": "Swiderian_culture.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1147
+    "pageViews": 1315
   },
   {
     "qid": "Q1262502",
@@ -1174,6 +1152,39 @@
     "wikipediaSlug": "Merimde_culture",
     "image": "Merimde_clay_head,_Predynastic_Period,_Maadi_Era,_4th_millennium_BCE.jpg",
     "imageRepo": "commons",
-    "pageViews": 1100
+    "pageViews": 1086
+  },
+  {
+    "qid": "Q2372667",
+    "title": "Swiderian culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -13000,
+    "fact": "The Swiderian culture is an Upper Palaeolithic/Mesolithic cultural complex, centred on the area of modern Poland.",
+    "wikipediaSlug": "Swiderian_culture",
+    "image": "Swiderian_culture.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1072
+  },
+  {
+    "qid": "Q169320",
+    "title": "Trialeti-Vanadzor culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -2199,
+    "fact": "The Trialeti-Vanadzor culture, also known simply as the Trialeti culture and previously referred to as the Trialeti-Kirovakan culture, is named after the Trialeti region in present-day Georgia and the city of Vanadzor in Armenia.",
+    "wikipediaSlug": "Trialeti-Vanadzor_culture",
+    "image": "Gold_goblet_cropped.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1059
+  },
+  {
+    "qid": "Q668742",
+    "title": "Lengyel culture begins",
+    "subtitle": "Archaeological culture",
+    "year": -5000,
+    "fact": "The Lengyel culture is an archaeological culture of the European Neolithic, centered on the Middle Danube in Central Europe.",
+    "wikipediaSlug": "Lengyel_culture",
+    "image": "European-late-neolithic-english.svg",
+    "imageRepo": "commons",
+    "pageViews": 1011
   }
 ]

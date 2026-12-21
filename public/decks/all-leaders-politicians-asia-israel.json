@@ -8,18 +8,7 @@
     "wikipediaSlug": "Benjamin_Netanyahu",
     "image": "Benjamin_Netanyahu,_February_2023.jpg",
     "imageRepo": "commons",
-    "pageViews": 3222541
-  },
-  {
-    "qid": "Q60206",
-    "title": "Ariel Sharon becomes prime minister of Israel",
-    "subtitle": null,
-    "year": 2001,
-    "fact": "Ariel \"Arik\" Sharon was an Israeli general and politician who served as the prime minister of Israel from March 2001 until April 2006.",
-    "wikipediaSlug": "Ariel_Sharon",
-    "image": "Ariel_Sharon_official_portrait_2001.webp",
-    "imageRepo": "commons",
-    "pageViews": 153710
+    "pageViews": 443622
   },
   {
     "qid": "Q34060",
@@ -30,18 +19,7 @@
     "wikipediaSlug": "Yitzhak_Rabin",
     "image": "Yitzhak_Rabin_1994_Portrait_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 146041
-  },
-  {
-    "qid": "Q1396120",
-    "title": "Yair Lapid becomes prime minister of Israel",
-    "subtitle": null,
-    "year": 2022,
-    "fact": "Yair Lapid is an Israeli politician of the centrist Yesh Atid party and a former journalist who has been the Leader of the Opposition since January 2023, having previously served in that role from 2020 to 2021.",
-    "wikipediaSlug": "Yair_Lapid",
-    "image": "Yair_Lapid_(D1237-011).jpg",
-    "imageRepo": "commons",
-    "pageViews": 133398
+    "pageViews": 68418
   },
   {
     "qid": "Q37610",
@@ -52,7 +30,7 @@
     "wikipediaSlug": "David_Ben-Gurion",
     "image": "David_Ben-Gurion_(D597-087).jpg",
     "imageRepo": "commons",
-    "pageViews": 123703
+    "pageViews": 55535
   },
   {
     "qid": "Q42992",
@@ -63,7 +41,7 @@
     "wikipediaSlug": "Golda_Meir",
     "image": "Golda_Meir_(1964)_cropped.jpg",
     "imageRepo": "commons",
-    "pageViews": 110636
+    "pageViews": 52768
   },
   {
     "qid": "Q39318",
@@ -74,29 +52,29 @@
     "wikipediaSlug": "Naftali_Bennett",
     "image": "Naftali_Bennett_official_portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 108578
+    "pageViews": 50229
   },
   {
-    "qid": "Q125731",
-    "title": "Ehud Barak becomes prime minister of Israel",
+    "qid": "Q60206",
+    "title": "Ariel Sharon becomes prime minister of Israel",
     "subtitle": null,
-    "year": 1999,
-    "fact": "Ehud Barak is an Israeli former general and politician who served as the prime minister and Minister of Defense from 1999 to 2001.",
-    "wikipediaSlug": "Ehud_Barak",
-    "image": "Ehud_Barak_1999.jpg",
+    "year": 2001,
+    "fact": "Ariel \"Arik\" Sharon was an Israeli general and politician who served as the prime minister of Israel from March 2001 until April 2006.",
+    "wikipediaSlug": "Ariel_Sharon",
+    "image": "Ariel_Sharon_official_portrait_2001.webp",
     "imageRepo": "commons",
-    "pageViews": 103683
+    "pageViews": 38225
   },
   {
-    "qid": "Q57410",
-    "title": "Shimon Peres becomes prime minister of Israel",
+    "qid": "Q1396120",
+    "title": "Yair Lapid becomes prime minister of Israel",
     "subtitle": null,
-    "year": 1977,
-    "fact": "Shimon Peres was an Israeli politician and statesman who served as the prime minister of Israel from 1984 to 1986 and from 1995 to 1996 and as the president of Israel from 2007 to 2014.",
-    "wikipediaSlug": "Shimon_Peres",
-    "image": "Shimon_Peres_2010_(cropped_2).jpg",
+    "year": 2022,
+    "fact": "Yair Lapid is an Israeli politician of the centrist Yesh Atid party and a former journalist who has been the Leader of the Opposition since January 2023, having previously served in that role from 2020 to 2021.",
+    "wikipediaSlug": "Yair_Lapid",
+    "image": "Yair_Lapid_(D1237-011).jpg",
     "imageRepo": "commons",
-    "pageViews": 86213
+    "pageViews": 37784
   },
   {
     "qid": "Q130873",
@@ -107,7 +85,29 @@
     "wikipediaSlug": "Menachem_Begin",
     "image": "Menachem_Begin_and_Cyrus_R._Vance_(cropped)_(2).JPEG",
     "imageRepo": "commons",
-    "pageViews": 70351
+    "pageViews": 36943
+  },
+  {
+    "qid": "Q57410",
+    "title": "Shimon Peres becomes prime minister of Israel",
+    "subtitle": null,
+    "year": 1977,
+    "fact": "Shimon Peres was an Israeli politician and statesman who served as the prime minister of Israel from 1984 to 1986 and from 1995 to 1996 and as the president of Israel from 2007 to 2014.",
+    "wikipediaSlug": "Shimon_Peres",
+    "image": "Shimon_Peres_2010_(cropped_2).jpg",
+    "imageRepo": "commons",
+    "pageViews": 36656
+  },
+  {
+    "qid": "Q125731",
+    "title": "Ehud Barak becomes prime minister of Israel",
+    "subtitle": null,
+    "year": 1999,
+    "fact": "Ehud Barak is an Israeli former general and politician who served as the prime minister and Minister of Defense from 1999 to 2001.",
+    "wikipediaSlug": "Ehud_Barak",
+    "image": "Ehud_Barak_1999.jpg",
+    "imageRepo": "commons",
+    "pageViews": 34071
   },
   {
     "qid": "Q93181",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Ehud_Olmert",
     "image": "Clinton_and_Olmert_2009_(cropped).png",
     "imageRepo": "commons",
-    "pageViews": 51997
+    "pageViews": 18142
   },
   {
     "qid": "Q184351",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Yitzhak_Shamir",
     "image": "Yitzhak_Shamir_1992_Dan_Hadani_Archive.jpg",
     "imageRepo": "commons",
-    "pageViews": 32953
+    "pageViews": 15149
   },
   {
     "qid": "Q191123",
@@ -140,18 +140,7 @@
     "wikipediaSlug": "Levi_Eshkol",
     "image": "Portrait_of_prime_minister_Levy_Eshkol._August_1963_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 25816
-  },
-  {
-    "qid": "Q319015",
-    "title": "Yigal Allon becomes prime minister of Israel",
-    "subtitle": null,
-    "year": 1969,
-    "fact": "Yigal Allon was an Israeli military leader and politician.",
-    "wikipediaSlug": "Yigal_Allon",
-    "image": "Portrait_of_Yigal_Allon.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14660
+    "pageViews": 12499
   },
   {
     "qid": "Q208477",
@@ -162,6 +151,17 @@
     "wikipediaSlug": "Moshe_Sharett",
     "image": "Moshe_Sharett_Portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 13798
+    "pageViews": 6997
+  },
+  {
+    "qid": "Q319015",
+    "title": "Yigal Allon becomes prime minister of Israel",
+    "subtitle": null,
+    "year": 1969,
+    "fact": "Yigal Allon was an Israeli military leader and politician.",
+    "wikipediaSlug": "Yigal_Allon",
+    "image": "Portrait_of_Yigal_Allon.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6369
   }
 ]

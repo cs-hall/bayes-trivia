@@ -8,7 +8,7 @@
     "wikipediaSlug": "Barack_Obama",
     "image": "President_Barack_Obama.jpg",
     "imageRepo": "commons",
-    "pageViews": 646110
+    "pageViews": 610189
   },
   {
     "qid": "Q33866",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Theodore_Roosevelt",
     "image": "Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 314530
+    "pageViews": 311883
   },
   {
     "qid": "Q23685",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Jimmy_Carter",
     "image": "Jimmy_Carter_Official_Portrait2_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 313306
+    "pageViews": 247779
   },
   {
     "qid": "Q8027",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Martin_Luther_King_Jr.",
     "image": "Martin_Luther_King,_Jr..jpg",
     "imageRepo": "commons",
-    "pageViews": 266638
+    "pageViews": 211589
   },
   {
     "qid": "Q8023",
@@ -52,29 +52,7 @@
     "wikipediaSlug": "Nelson_Mandela",
     "image": "Nelson_Mandela_1994.jpg",
     "imageRepo": "commons",
-    "pageViews": 204826
-  },
-  {
-    "qid": "Q30547",
-    "title": "Mother Teresa wins the Nobel Peace Prize",
-    "subtitle": null,
-    "year": 1979,
-    "fact": "Mary Teresa Bojaxhiu, better known as Mother Teresa or Saint Mother Teresa, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.",
-    "wikipediaSlug": "Mother_Teresa",
-    "image": "Mother_Teresa_1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 185236
-  },
-  {
-    "qid": "Q32732",
-    "title": "Malala Yousafzai wins the Nobel Peace Prize",
-    "subtitle": null,
-    "year": 2014,
-    "fact": "Malala Yousafzai is a Pakistani female education activist, and producer of film and television.",
-    "wikipediaSlug": "Malala_Yousafzai",
-    "image": "Malala_Yousafzai_2023_portrait_2x3.jpg",
-    "imageRepo": "commons",
-    "pageViews": 180363
+    "pageViews": 204440
   },
   {
     "qid": "Q30487",
@@ -85,7 +63,7 @@
     "wikipediaSlug": "Mikhail_Gorbachev",
     "image": "RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg",
     "imageRepo": "commons",
-    "pageViews": 161214
+    "pageViews": 158789
   },
   {
     "qid": "Q66107",
@@ -107,29 +85,29 @@
     "wikipediaSlug": "Woodrow_Wilson",
     "image": "President_Woodrow_Wilson_Harris_&_Ewing_(3x4_cropped_b).jpg",
     "imageRepo": "commons",
-    "pageViews": 154471
+    "pageViews": 146879
   },
   {
-    "qid": "Q34211",
-    "title": "Yasser Arafat wins the Nobel Peace Prize",
+    "qid": "Q30547",
+    "title": "Mother Teresa wins the Nobel Peace Prize",
     "subtitle": null,
-    "year": 1994,
-    "fact": "Yasser Arafat, also popularly known by his kunya Abu Ammar, was a Palestinian political leader.",
-    "wikipediaSlug": "Yasser_Arafat",
-    "image": "Leader_of_the_PLO,_Yasser_Arafat,_1996_Dan_Hadani_Archive.jpg",
+    "year": 1979,
+    "fact": "Mary Teresa Bojaxhiu, better known as Mother Teresa or Saint Mother Teresa, was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.",
+    "wikipediaSlug": "Mother_Teresa",
+    "image": "Mother_Teresa_1.jpg",
     "imageRepo": "commons",
-    "pageViews": 147313
+    "pageViews": 143519
   },
   {
-    "qid": "Q19673",
-    "title": "Al Gore wins the Nobel Peace Prize",
+    "qid": "Q32732",
+    "title": "Malala Yousafzai wins the Nobel Peace Prize",
     "subtitle": null,
-    "year": 2007,
-    "fact": "Albert Arnold Gore Jr. is an American politician, businessman, and environmentalist who served as the 45th vice president of the United States from 1993 to 2001 under President Bill Clinton.",
-    "wikipediaSlug": "Al_Gore",
-    "image": "Al_Gore,_Vice_President_of_the_United_States,_official_portrait_1994.jpg",
+    "year": 2014,
+    "fact": "Malala Yousafzai is a Pakistani female education activist, and producer of film and television.",
+    "wikipediaSlug": "Malala_Yousafzai",
+    "image": "Malala_Yousafzai_2023_portrait_2x3.jpg",
     "imageRepo": "commons",
-    "pageViews": 127021
+    "pageViews": 139162
   },
   {
     "qid": "Q17293",
@@ -140,7 +118,18 @@
     "wikipediaSlug": "14th_Dalai_Lama",
     "image": "The_Dalai_Lama_in_2012.jpg",
     "imageRepo": "commons",
-    "pageViews": 105071
+    "pageViews": 119102
+  },
+  {
+    "qid": "Q19673",
+    "title": "Al Gore wins the Nobel Peace Prize",
+    "subtitle": null,
+    "year": 2007,
+    "fact": "Albert Arnold Gore Jr. is an American politician, businessman, and environmentalist who served as the 45th vice president of the United States from 1993 to 2001 under President Bill Clinton.",
+    "wikipediaSlug": "Al_Gore",
+    "image": "Al_Gore,_Vice_President_of_the_United_States,_official_portrait_1994.jpg",
+    "imageRepo": "commons",
+    "pageViews": 106043
   },
   {
     "qid": "Q36740",
@@ -151,7 +140,18 @@
     "wikipediaSlug": "Aung_San_Suu_Kyi",
     "image": "Aung_San_Suu_Kyi_at_the_Enthronement_of_Naruhito_(1).jpg",
     "imageRepo": "commons",
-    "pageViews": 102587
+    "pageViews": 103479
+  },
+  {
+    "qid": "Q34211",
+    "title": "Yasser Arafat wins the Nobel Peace Prize",
+    "subtitle": null,
+    "year": 1994,
+    "fact": "Yasser Arafat, also popularly known by his kunya Abu Ammar, was a Palestinian political leader.",
+    "wikipediaSlug": "Yasser_Arafat",
+    "image": "Leader_of_the_PLO,_Yasser_Arafat,_1996_Dan_Hadani_Archive.jpg",
+    "imageRepo": "commons",
+    "pageViews": 76126
   },
   {
     "qid": "Q42013",
@@ -162,7 +162,7 @@
     "wikipediaSlug": "Anwar_Sadat",
     "image": "Anwar_Sadat_cropped_(cropped)(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 92410
+    "pageViews": 57941
   },
   {
     "qid": "Q57410",
@@ -173,18 +173,7 @@
     "wikipediaSlug": "Shimon_Peres",
     "image": "Shimon_Peres_2010_(cropped_2).jpg",
     "imageRepo": "commons",
-    "pageViews": 86213
-  },
-  {
-    "qid": "Q43969",
-    "title": "Muhammad Yunus wins the Nobel Peace Prize",
-    "subtitle": null,
-    "year": 2006,
-    "fact": "Muhammad Yunus is a Bangladeshi economist and social business entrepreneur.",
-    "wikipediaSlug": "Muhammad_Yunus",
-    "image": "Muhammad_Yunus_speaking_at_Jamuna_State_Guesthouse,_Dhaka_2026-02-16_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 45165
+    "pageViews": 36656
   },
   {
     "qid": "Q1254",
@@ -195,7 +184,18 @@
     "wikipediaSlug": "Kofi_Annan",
     "image": "Kofi_Annan_2012_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 38012
+    "pageViews": 36577
+  },
+  {
+    "qid": "Q43969",
+    "title": "Muhammad Yunus wins the Nobel Peace Prize",
+    "subtitle": null,
+    "year": 2006,
+    "fact": "Muhammad Yunus is a Bangladeshi economist and social business entrepreneur.",
+    "wikipediaSlug": "Muhammad_Yunus",
+    "image": "Muhammad_Yunus_speaking_at_Jamuna_State_Guesthouse,_Dhaka_2026-02-16_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 36174
   },
   {
     "qid": "Q444",
@@ -206,18 +206,7 @@
     "wikipediaSlug": "Lech_Wa%C5%82%C4%99sa",
     "image": "Lech_Wałęsa_(2019),_FORUM_2000,_Prague_(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 33855
-  },
-  {
-    "qid": "Q1267",
-    "title": "Dag Hammarskjöld wins the Nobel Peace Prize",
-    "subtitle": null,
-    "year": 1961,
-    "fact": "Dag Hjalmar Agne Carl Hammarskjöld was a Swedish economist and diplomat who served as the second secretary-general of the United Nations from April 1953 until his death in a plane crash in September 1961.",
-    "wikipediaSlug": "Dag_Hammarskj%C3%B6ld",
-    "image": "Dag_Hammarskjöld.jpg",
-    "imageRepo": "commons",
-    "pageViews": 31666
+    "pageViews": 33715
   },
   {
     "qid": "Q2514",
@@ -231,6 +220,17 @@
     "pageViews": 26894
   },
   {
+    "qid": "Q1267",
+    "title": "Dag Hammarskjöld wins the Nobel Peace Prize",
+    "subtitle": null,
+    "year": 1961,
+    "fact": "Dag Hjalmar Agne Carl Hammarskjöld was a Swedish economist and diplomat who served as the second secretary-general of the United Nations from April 1953 until his death in a plane crash in September 1961.",
+    "wikipediaSlug": "Dag_Hammarskj%C3%B6ld",
+    "image": "Dag_Hammarskjöld.jpg",
+    "imageRepo": "commons",
+    "pageViews": 24110
+  },
+  {
     "qid": "Q49325",
     "title": "Albert Schweitzer wins the Nobel Peace Prize",
     "subtitle": null,
@@ -239,18 +239,7 @@
     "wikipediaSlug": "Albert_Schweitzer",
     "image": "Bundesarchiv_Bild_183-D0116-0041-019,_Albert_Schweitzer.jpg",
     "imageRepo": "commons",
-    "pageViews": 22508
-  },
-  {
-    "qid": "Q46795",
-    "title": "Wangari Muta Maathai wins the Nobel Peace Prize",
-    "subtitle": null,
-    "year": 2004,
-    "fact": "Wangarĩ Maathai was a Kenyan social, environmental, and political activist who founded the Green Belt Movement, an environmental non-governmental organization focused on planting trees, environmental conservation, and women's rights.",
-    "wikipediaSlug": "Wangar%C4%A9_Maathai",
-    "image": "Wangari_Maathai_in_2001.jpg",
-    "imageRepo": "commons",
-    "pageViews": 16579
+    "pageViews": 23380
   },
   {
     "qid": "Q43179",
@@ -261,6 +250,17 @@
     "wikipediaSlug": "Ellen_Johnson_Sirleaf",
     "image": "Ellen_Johnson_Sirleaf_February_2015.jpg",
     "imageRepo": "commons",
-    "pageViews": 15984
+    "pageViews": 15569
+  },
+  {
+    "qid": "Q46795",
+    "title": "Wangari Muta Maathai wins the Nobel Peace Prize",
+    "subtitle": null,
+    "year": 2004,
+    "fact": "Wangarĩ Maathai was a Kenyan social, environmental, and political activist who founded the Green Belt Movement, an environmental non-governmental organization focused on planting trees, environmental conservation, and women's rights.",
+    "wikipediaSlug": "Wangar%C4%A9_Maathai",
+    "image": "Wangari_Maathai_in_2001.jpg",
+    "imageRepo": "commons",
+    "pageViews": 13233
   }
 ]

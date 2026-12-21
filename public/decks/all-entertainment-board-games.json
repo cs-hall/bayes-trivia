@@ -8,7 +8,7 @@
     "wikipediaSlug": "Mahjong",
     "image": "Mahjong_game.jpg",
     "imageRepo": "commons",
-    "pageViews": 91402
+    "pageViews": 91317
   },
   {
     "qid": "Q17243",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Monopoly_(game)",
     "image": "Monopoly_board_on_white_bg.jpg",
     "imageRepo": "commons",
-    "pageViews": 65651
+    "pageViews": 58258
   },
   {
     "qid": "Q1030283",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Ludo",
     "image": "Ludo-3.jpg",
     "imageRepo": "commons",
-    "pageViews": 28643
+    "pageViews": 24750
   },
   {
     "qid": "Q17271",
@@ -41,7 +41,18 @@
     "wikipediaSlug": "Catan",
     "image": "Catan-2015-boxart.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 24083
+    "pageViews": 23222
+  },
+  {
+    "qid": "Q17245",
+    "title": "‘Cluedo’ is released",
+    "subtitle": "Board game by Miro Company",
+    "year": 1949,
+    "fact": "Cluedo, known as Clue in North America, is a murder mystery game for three to six players that was devised in 1943 by British board game designer Anthony E.",
+    "wikipediaSlug": "Cluedo",
+    "image": "Cluedo_Clue_pack_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 21317
   },
   {
     "qid": "Q170436",
@@ -55,17 +66,6 @@
     "pageViews": 21237
   },
   {
-    "qid": "Q17245",
-    "title": "‘Cluedo’ is released",
-    "subtitle": "Board game by Miro Company",
-    "year": 1949,
-    "fact": "Cluedo, known as Clue in North America, is a murder mystery game for three to six players that was devised in 1943 by British board game designer Anthony E.",
-    "wikipediaSlug": "Cluedo",
-    "image": "Cluedo_Clue_pack_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 20929
-  },
-  {
     "qid": "Q12541",
     "title": "‘Risk’ is released",
     "subtitle": "Board game by Hasbro",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Risk_(game)",
     "image": "Amsterdam_-_Risk_players_-_1136_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 19070
+    "pageViews": 17825
   },
   {
     "qid": "Q953491",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Battleship_(game)",
     "image": "Hra_námořní_bitva_(1).jpg",
     "imageRepo": "commons",
-    "pageViews": 16013
+    "pageViews": 14409
   },
   {
     "qid": "Q17286",
@@ -96,18 +96,7 @@
     "wikipediaSlug": "Mastermind_(board_game)",
     "image": "Mastermind.jpg",
     "imageRepo": "commons",
-    "pageViews": 14311
-  },
-  {
-    "qid": "Q1319521",
-    "title": "‘The Game of Life’ is released",
-    "subtitle": "Board game by Winning Moves",
-    "year": 1960,
-    "fact": "The Game of Life, also known simply as Life, is a board game originally created in 1860 by Milton Bradley as The Checkered Game of Life, the first ever board game for his own company, the Milton Bradley Company.",
-    "wikipediaSlug": "The_Game_of_Life",
-    "image": "The_Game_of_Life_人生ゲーム_DSCF2280.jpg",
-    "imageRepo": "commons",
-    "pageViews": 13462
+    "pageViews": 13966
   },
   {
     "qid": "Q228308",
@@ -118,7 +107,18 @@
     "wikipediaSlug": "Ticket_to_Ride_(board_game)",
     "image": "Ticket_to_Ride_Board_Game_Box_EN.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 12619
+    "pageViews": 13178
+  },
+  {
+    "qid": "Q1319521",
+    "title": "‘The Game of Life’ is released",
+    "subtitle": "Board game by Winning Moves",
+    "year": 1960,
+    "fact": "The Game of Life, also known simply as Life, is a board game originally created in 1860 by Milton Bradley as The Checkered Game of Life, the first ever board game for his own company, the Milton Bradley Company.",
+    "wikipediaSlug": "The_Game_of_Life",
+    "image": "The_Game_of_Life_人生ゲーム_DSCF2280.jpg",
+    "imageRepo": "commons",
+    "pageViews": 12536
   },
   {
     "qid": "Q1871",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Diplomacy_(game)",
     "image": "Diplomacy_box_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 11902
+    "pageViews": 10474
   },
   {
     "qid": "Q25203543",
@@ -140,7 +140,7 @@
     "wikipediaSlug": "Codenames_(board_game)",
     "image": "Codenames_board_game.jpg",
     "imageRepo": "commons",
-    "pageViews": 11414
+    "pageViews": 10452
   },
   {
     "qid": "Q17250",
@@ -151,18 +151,18 @@
     "wikipediaSlug": "Trivial_Pursuit",
     "image": "Trivial_pursuit_classic_edition_cover.jpg",
     "imageRepo": "commons",
-    "pageViews": 7979
+    "pageViews": 8694
   },
   {
-    "qid": "Q1658898",
-    "title": "‘Illuminati’ is released",
-    "subtitle": "Board game by Steve Jackson Games",
-    "year": 1982,
-    "fact": "Illuminati is a card game made by Steve Jackson Games (SJG), inspired by the 1975 book series The Illuminatus!",
-    "wikipediaSlug": "Illuminati_(game)",
-    "image": "Illuminati2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 7650
+    "qid": "Q65784798",
+    "title": "‘Wingspan’ is released",
+    "subtitle": "Board game by Feuerland Spiele",
+    "year": 2019,
+    "fact": "Wingspan is a board game designed by Elizabeth Hargrave and published by Stonemaier Games in 2019.",
+    "wikipediaSlug": "Wingspan_(board_game)",
+    "image": "3d-wingspan-768x752.png",
+    "imageRepo": "enwiki",
+    "pageViews": 7105
   },
   {
     "qid": "Q2610927",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "Guess_Who%3F",
     "image": "Guess_who_game_logo.png",
     "imageRepo": "commons",
-    "pageViews": 6855
+    "pageViews": 7013
   },
   {
     "qid": "Q792553",
@@ -184,18 +184,7 @@
     "wikipediaSlug": "Axis_%26_Allies",
     "image": "Axis_n_allies_europe_(356614157).jpg",
     "imageRepo": "commons",
-    "pageViews": 6728
-  },
-  {
-    "qid": "Q844874",
-    "title": "‘Hex’ is released",
-    "subtitle": "Board game by Parker Brothers",
-    "year": 1940,
-    "fact": "Hex is a two-player abstract strategy board game in which players attempt to connect opposite sides of a rhombus-shaped board made of hexagonal cells.",
-    "wikipediaSlug": "Hex_(board_game)",
-    "image": "Hex-board-11x11-(2).svg",
-    "imageRepo": "commons",
-    "pageViews": 6499
+    "pageViews": 6636
   },
   {
     "qid": "Q1464572",
@@ -217,29 +206,29 @@
     "wikipediaSlug": "Twister_(game)",
     "image": "E3_2011_-_IndieCade_Twister_race_(5831107414).jpg",
     "imageRepo": "commons",
-    "pageViews": 5838
+    "pageViews": 6009
   },
   {
-    "qid": "Q65784798",
-    "title": "‘Wingspan’ is released",
-    "subtitle": "Board game by Feuerland Spiele",
-    "year": 2019,
-    "fact": "Wingspan is a board game designed by Elizabeth Hargrave and published by Stonemaier Games in 2019.",
-    "wikipediaSlug": "Wingspan_(board_game)",
-    "image": "3d-wingspan-768x752.png",
-    "imageRepo": "enwiki",
-    "pageViews": 5836
+    "qid": "Q1658898",
+    "title": "‘Illuminati’ is released",
+    "subtitle": "Board game by Steve Jackson Games",
+    "year": 1982,
+    "fact": "Illuminati is a card game made by Steve Jackson Games (SJG), inspired by the 1975 book series The Illuminatus!",
+    "wikipediaSlug": "Illuminati_(game)",
+    "image": "Illuminati2.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5831
   },
   {
-    "qid": "Q1700560",
-    "title": "‘Blood Bowl’ is released",
-    "subtitle": "Board game by Games Workshop",
-    "year": 1987,
-    "fact": "Blood Bowl is a miniatures board game created by Jervis Johnson for the British games company Games Workshop as a parody of American football.",
-    "wikipediaSlug": "Blood_Bowl",
-    "image": "Blood_Bowl_cover_photo.JPG",
-    "imageRepo": "enwiki",
-    "pageViews": 4947
+    "qid": "Q844874",
+    "title": "‘Hex’ is released",
+    "subtitle": "Board game by Parker Brothers",
+    "year": 1940,
+    "fact": "Hex is a two-player abstract strategy board game in which players attempt to connect opposite sides of a rhombus-shaped board made of hexagonal cells.",
+    "wikipediaSlug": "Hex_(board_game)",
+    "image": "Hex-board-11x11-(2).svg",
+    "imageRepo": "commons",
+    "pageViews": 5255
   },
   {
     "qid": "Q36719002",
@@ -250,7 +239,7 @@
     "wikipediaSlug": "Scythe_(board_game)",
     "image": "Scythe_boxart.png",
     "imageRepo": "enwiki",
-    "pageViews": 4908
+    "pageViews": 4900
   },
   {
     "qid": "Q545129",
@@ -261,7 +250,18 @@
     "wikipediaSlug": "Mensch_%C3%A4rgere_Dich_nicht",
     "image": "MenschÄrgereDichNicht_Germany1929_front.jpg",
     "imageRepo": "commons",
-    "pageViews": 4237
+    "pageViews": 4566
+  },
+  {
+    "qid": "Q1700560",
+    "title": "‘Blood Bowl’ is released",
+    "subtitle": "Board game by Games Workshop",
+    "year": 1987,
+    "fact": "Blood Bowl is a miniatures board game created by Jervis Johnson for the British games company Games Workshop as a parody of American football.",
+    "wikipediaSlug": "Blood_Bowl",
+    "image": "Blood_Bowl_cover_photo.JPG",
+    "imageRepo": "enwiki",
+    "pageViews": 4558
   },
   {
     "qid": "Q531592",
@@ -272,7 +272,7 @@
     "wikipediaSlug": "Pandemic_(board_game)",
     "image": "Pandemic_game.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 4220
+    "pageViews": 4356
   },
   {
     "qid": "Q17276",
@@ -305,18 +305,7 @@
     "wikipediaSlug": "Talisman_(board_game)",
     "image": "TalismanCover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 3065
-  },
-  {
-    "qid": "Q591813",
-    "title": "‘Mordheim’ is released",
-    "subtitle": "Board game by",
-    "year": 1999,
-    "fact": "Mordheim is a tabletop game published by Games Workshop in 1999.",
-    "wikipediaSlug": "Mordheim",
-    "image": "Mordheim.gif",
-    "imageRepo": "enwiki",
-    "pageViews": 2631
+    "pageViews": 3076
   },
   {
     "qid": "Q540081",
@@ -327,7 +316,7 @@
     "wikipediaSlug": "Blokus",
     "image": "Blokus_board_game.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2463
+    "pageViews": 2906
   },
   {
     "qid": "Q597760",
@@ -338,7 +327,18 @@
     "wikipediaSlug": "Arkham_Horror",
     "image": "Arkham_Horror_revised_box.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2336
+    "pageViews": 2808
+  },
+  {
+    "qid": "Q591813",
+    "title": "‘Mordheim’ is released",
+    "subtitle": "Board game by",
+    "year": 1999,
+    "fact": "Mordheim is a tabletop game published by Games Workshop in 1999.",
+    "wikipediaSlug": "Mordheim",
+    "image": "Mordheim.gif",
+    "imageRepo": "enwiki",
+    "pageViews": 2363
   },
   {
     "qid": "Q670945",
@@ -349,7 +349,7 @@
     "wikipediaSlug": "Scotland_Yard_(board_game)",
     "image": "Scotland_Yard_game_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 2167
+    "pageViews": 2223
   },
   {
     "qid": "Q396644",
@@ -360,7 +360,7 @@
     "wikipediaSlug": "Agricola_(board_game)",
     "image": "Agricola_game.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 2055
+    "pageViews": 2118
   },
   {
     "qid": "Q17247",
@@ -371,7 +371,7 @@
     "wikipediaSlug": "Abalone_(board_game)",
     "image": "Abalone_Boardgame.jpg",
     "imageRepo": "commons",
-    "pageViews": 1751
+    "pageViews": 2028
   },
   {
     "qid": "Q527125",
@@ -382,40 +382,7 @@
     "wikipediaSlug": "Quarto_(board_game)",
     "image": "QuartoSpiel.JPG",
     "imageRepo": "commons",
-    "pageViews": 1694
-  },
-  {
-    "qid": "Q1457040",
-    "title": "‘Puerto Rico’ is released",
-    "subtitle": "Board game by Rio Grande Games",
-    "year": 2002,
-    "fact": "Puerto Rico is a Euro-style board game designed by German designer Andreas Seyfarth and published in 2002 in a German-language edition by Alea.",
-    "wikipediaSlug": "Puerto_Rico_(board_game)",
-    "image": "Puerto_Rico_game.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 1571
-  },
-  {
-    "qid": "Q1073027",
-    "title": "‘Tantrix’ is released",
-    "subtitle": "Board game by Gigamic",
-    "year": 1991,
-    "fact": "Tantrix is a hexagonal tile-based abstract game invented by Mike McManaway from New Zealand.",
-    "wikipediaSlug": "Tantrix",
-    "image": "TantrixBagandTiles200.gif",
-    "imageRepo": "commons",
-    "pageViews": 1426
-  },
-  {
-    "qid": "Q1571026",
-    "title": "‘Small World’ is released",
-    "subtitle": "Board game by",
-    "year": 2009,
-    "fact": "Small World is a board game designed by Philippe Keyaerts, Illustrated by Miguel Coimbra and Cyrille Daujean as graphic designer, and published by Days of Wonder in 2009.",
-    "wikipediaSlug": "Small_World_(board_game)",
-    "image": "Small_World_in_Fiskars.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1419
+    "pageViews": 1691
   },
   {
     "qid": "Q1474394",
@@ -426,7 +393,29 @@
     "wikipediaSlug": "Power_Grid",
     "image": "PGbox_cover_cropped.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 1389
+    "pageViews": 1497
+  },
+  {
+    "qid": "Q1457040",
+    "title": "‘Puerto Rico’ is released",
+    "subtitle": "Board game by Rio Grande Games",
+    "year": 2002,
+    "fact": "Puerto Rico is a Euro-style board game designed by German designer Andreas Seyfarth and published in 2002 in a German-language edition by Alea.",
+    "wikipediaSlug": "Puerto_Rico_(board_game)",
+    "image": "Puerto_Rico_game.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 1486
+  },
+  {
+    "qid": "Q1073027",
+    "title": "‘Tantrix’ is released",
+    "subtitle": "Board game by Gigamic",
+    "year": 1991,
+    "fact": "Tantrix is a hexagonal tile-based abstract game invented by Mike McManaway from New Zealand.",
+    "wikipediaSlug": "Tantrix",
+    "image": "TantrixBagandTiles200.gif",
+    "imageRepo": "commons",
+    "pageViews": 1275
   },
   {
     "qid": "Q494713",
@@ -437,7 +426,7 @@
     "wikipediaSlug": "GNU_Chess",
     "image": "Heckert_GNU_white.svg",
     "imageRepo": "enwiki",
-    "pageViews": 1098
+    "pageViews": 1168
   },
   {
     "qid": "Q1634851",
@@ -448,6 +437,17 @@
     "wikipediaSlug": "Luzhanqi",
     "image": "Luzhanqi.JPG",
     "imageRepo": "commons",
-    "pageViews": 1020
+    "pageViews": 1118
+  },
+  {
+    "qid": "Q1571026",
+    "title": "‘Small World’ is released",
+    "subtitle": "Board game by",
+    "year": 2009,
+    "fact": "Small World is a board game designed by Philippe Keyaerts, Illustrated by Miguel Coimbra and Cyrille Daujean as graphic designer, and published by Days of Wonder in 2009.",
+    "wikipediaSlug": "Small_World_(board_game)",
+    "image": "Small_World_in_Fiskars.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1075
   }
 ]

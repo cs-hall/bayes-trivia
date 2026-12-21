@@ -8,7 +8,7 @@
     "wikipediaSlug": "Saladin",
     "image": "Al-Nasir_I_Salah_al-Din_Yusuf_(Saladin)._AH_564-589_(1169-1193_CE)_Æ_Dirham_(30.1mm,_13.28_g,_6h)._Without_mint-name._Dated_AH_586_(AD_1190-91)._Sultan_sitting_facing,_cross-legged,_on_high-backed_throne_(obverse).jpg",
     "imageRepo": "commons",
-    "pageViews": 170884
+    "pageViews": 124728
   },
   {
     "qid": "Q293464",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Al-Kamil",
     "image": "Benozzo_Gozzoli_-_Scenes_from_the_Life_of_St_Francis,_Al-Kamil_detail_(Scene_10,_north_wall)_-_WGA10241.jpg",
     "imageRepo": "commons",
-    "pageViews": 4865
+    "pageViews": 4322
   },
   {
     "qid": "Q285133",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Al-Adil_I",
     "image": "Al_Adil_Sayf_al_Din_Abu_Bakr_Muhammad_I._As_Governor_in_Mesopotamia,_1194-1199._Mayafariqin_mint._Dated_AH_591_(1194-1195_AD).jpg",
     "imageRepo": "commons",
-    "pageViews": 4685
+    "pageViews": 4009
   },
   {
     "qid": "Q249058",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Al-Aziz_Uthman",
     "image": "Dinastia_ayyubide,_monete_in_oro_di_imad_al-din_uthman,_1193-1198_ca.,_01.jpg",
     "imageRepo": "commons",
-    "pageViews": 3998
+    "pageViews": 3125
   },
   {
     "qid": "Q293559",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "As-Salih_Ayyub",
     "image": "Malik_Salih_Ayyub_(detail),_Prince_of_Damascus_and_great-nephew_of_Saladin,_conversing_with_Dervishes_he_has_met_at_the_Mosque._(The_Pleasure_Garden,_by_Sadi_of_Shiraz._Bokhara,_1555._Bib._Nat.,_Paris.).jpg",
     "imageRepo": "commons",
-    "pageViews": 3301
+    "pageViews": 2950
   },
   {
     "qid": "Q327189",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Al-Muazzam_Turanshah",
     "image": "AssassinationOfTuranShah_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 2477
+    "pageViews": 2207
   },
   {
     "qid": "Q294031",
@@ -74,17 +74,6 @@
     "wikipediaSlug": "Al-Mansur_Nasir_al-Din_Muhammad",
     "image": "AV_dinar_of_al-Malik_al-Mansur_Nasir_al-Din_Muhammad,_struck_in_Alexandria,_AH_595_(3).jpg",
     "imageRepo": "commons",
-    "pageViews": 1530
-  },
-  {
-    "qid": "Q294314",
-    "title": "Al-Adil II becomes Ayyubid sultan",
-    "subtitle": null,
-    "year": 1238,
-    "fact": "Al-Malik al-ʿĀdil Sayf ad-Dīn Abū Bakr ibn Nāṣir ad-Dīn Muḥammad was the Ayyubid Sultan of Egypt from 1238 to 1240.",
-    "wikipediaSlug": "Al-Adil_II",
-    "image": "Basin_of_al-Adil_II_Louvre_OA5991.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1081
+    "pageViews": 1269
   }
 ]

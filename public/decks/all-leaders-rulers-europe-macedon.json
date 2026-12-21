@@ -8,7 +8,7 @@
     "wikipediaSlug": "Alexander_the_Great",
     "image": "Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 372082
+    "pageViews": 306254
   },
   {
     "qid": "Q130650",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Philip_II_of_Macedon",
     "image": "Phillip_II,_king_of_Macedonia,_Roman_copy_of_Greek_original,_Ny_Carlsberg_Glyptotek,_Copenhagen_(36420294055).jpg",
     "imageRepo": "commons",
-    "pageViews": 45172
+    "pageViews": 37684
   },
   {
     "qid": "Q172353",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Pyrrhus_of_Epirus",
     "image": "Pyrrhus_MAN_Napoli_Inv6150_n03.jpg",
     "imageRepo": "commons",
-    "pageViews": 30554
+    "pageViews": 30804
   },
   {
     "qid": "Q207847",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Alexander_IV_of_Macedon",
     "image": "Alexandros_IV_Aigos_Budge.png",
     "imageRepo": "commons",
-    "pageViews": 20693
-  },
-  {
-    "qid": "Q295530",
-    "title": "Philip III of Macedon becomes king of Macedonia",
-    "subtitle": null,
-    "year": -322,
-    "fact": "Philip III Arrhidaeus was king of the ancient Greek kingdom of Macedonia from 323 until his execution in 317 BC.",
-    "wikipediaSlug": "Philip_III_of_Macedon",
-    "image": "Gold_coin_of_Philip_III_Arrhidaios_struck_at_the_Babylon_mint_under_Archon,_Dokimos,_or_Seleukos_I.jpg",
-    "imageRepo": "commons",
-    "pageViews": 13052
+    "pageViews": 18346
   },
   {
     "qid": "Q207183",
@@ -63,7 +52,18 @@
     "wikipediaSlug": "Cassander",
     "image": "Kassander316BC.jpg",
     "imageRepo": "commons",
-    "pageViews": 12836
+    "pageViews": 13180
+  },
+  {
+    "qid": "Q295530",
+    "title": "Philip III of Macedon becomes king of Macedonia",
+    "subtitle": null,
+    "year": -322,
+    "fact": "Philip III Arrhidaeus was king of the ancient Greek kingdom of Macedonia from 323 until his execution in 317 BC.",
+    "wikipediaSlug": "Philip_III_of_Macedon",
+    "image": "Gold_coin_of_Philip_III_Arrhidaios_struck_at_the_Babylon_mint_under_Archon,_Dokimos,_or_Seleukos_I.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11036
   },
   {
     "qid": "Q32133",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Lysimachus",
     "image": "Lisymachus,_marble_-_Ephesus_Museum.JPG",
     "imageRepo": "commons",
-    "pageViews": 7575
+    "pageViews": 7437
   },
   {
     "qid": "Q237248",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Philip_V_of_Macedon",
     "image": "Bust_of_Philip_V_of_Macedon_in_Palazzo_Massimo_(Rome).jpg",
     "imageRepo": "commons",
-    "pageViews": 5884
+    "pageViews": 5310
   },
   {
     "qid": "Q207363",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Perseus_of_Macedon",
     "image": "Perseus_of_Macedon_coin_cropped.png",
     "imageRepo": "commons",
-    "pageViews": 4851
+    "pageViews": 4943
   },
   {
     "qid": "Q241386",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Antigonus_II_Gonatas",
     "image": "Monnaie_-_Tétradrachme,_argent,_Pella,_Macédoine,_Antigone_II_Gonatas_-_btv1b8500006s_(1_of_2).jpg",
     "imageRepo": "commons",
-    "pageViews": 4400
+    "pageViews": 4346
   },
   {
     "qid": "Q59734",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Amyntas_III_of_Macedon",
     "image": "Coin_of_Amyntas_III-161113.jpg",
     "imageRepo": "commons",
-    "pageViews": 3020
+    "pageViews": 2980
   },
   {
     "qid": "Q347144",
@@ -140,18 +140,7 @@
     "wikipediaSlug": "Philip_IV_of_Macedon",
     "image": "Philip_IV_of_Macedon_copper_coin;_struck_c._297–296_BC.png",
     "imageRepo": "commons",
-    "pageViews": 2435
-  },
-  {
-    "qid": "Q313883",
-    "title": "Alexandros II of Macedon becomes king of Macedonia",
-    "subtitle": null,
-    "year": -369,
-    "fact": "Alexander II was king of the ancient Greek kingdom of Macedon from around 370 BC until his death in 368 BC.",
-    "wikipediaSlug": "Alexander_II_of_Macedon",
-    "image": "Alexander_II_of_Macedon_bronze_coin.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2276
+    "pageViews": 2289
   },
   {
     "qid": "Q108816",
@@ -162,7 +151,18 @@
     "wikipediaSlug": "Antigonus_III_Doson",
     "image": "Antigonus_Doson.jpg",
     "imageRepo": "commons",
-    "pageViews": 2138
+    "pageViews": 2178
+  },
+  {
+    "qid": "Q313883",
+    "title": "Alexandros II of Macedon becomes king of Macedonia",
+    "subtitle": null,
+    "year": -369,
+    "fact": "Alexander II was king of the ancient Greek kingdom of Macedon from around 370 BC until his death in 368 BC.",
+    "wikipediaSlug": "Alexander_II_of_Macedon",
+    "image": "Alexander_II_of_Macedon_bronze_coin.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2161
   },
   {
     "qid": "Q318466",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "Perdiccas_III_of_Macedon",
     "image": "Coin_of_Perdikkas_III._365-359_BCE.jpg",
     "imageRepo": "commons",
-    "pageViews": 2086
+    "pageViews": 1974
   },
   {
     "qid": "Q299387",
@@ -184,7 +184,7 @@
     "wikipediaSlug": "Ptolemy_Ceraunus",
     "image": "Stater_of_Ptolemy_Keraunos.jpg",
     "imageRepo": "commons",
-    "pageViews": 1836
+    "pageViews": 1866
   },
   {
     "qid": "Q313847",

@@ -8,29 +8,7 @@
     "wikipediaSlug": "Python_(programming_language)",
     "image": "Python-logo-notext.svg",
     "imageRepo": "commons",
-    "pageViews": 348902
-  },
-  {
-    "qid": "Q251",
-    "title": "Java is created",
-    "subtitle": "Programming or computer language",
-    "year": 1995,
-    "fact": "Java is a high-level, general-purpose, memory-safe, object-oriented programming language.",
-    "wikipediaSlug": "Java_(programming_language)",
-    "image": "Java_programming_language_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 308529
-  },
-  {
-    "qid": "Q275131",
-    "title": "Scratch is created",
-    "subtitle": "Programming or computer language",
-    "year": 2003,
-    "fact": "Scratch is a high-level, block-based visual programming language and website aimed primarily at children as an educational tool, with a target audience of ages 5 to 16.",
-    "wikipediaSlug": "Scratch_(programming_language)",
-    "image": "Scratch_editor_screenshot.png",
-    "imageRepo": "commons",
-    "pageViews": 102056
+    "pageViews": 269902
   },
   {
     "qid": "Q2005",
@@ -41,7 +19,7 @@
     "wikipediaSlug": "JavaScript",
     "image": "Logo_of_TC39.svg",
     "imageRepo": "commons",
-    "pageViews": 96765
+    "pageViews": 105243
   },
   {
     "qid": "Q206904",
@@ -52,7 +30,18 @@
     "wikipediaSlug": "R_(programming_language)",
     "image": "R_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 83008
+    "pageViews": 77932
+  },
+  {
+    "qid": "Q251",
+    "title": "Java is created",
+    "subtitle": "Programming or computer language",
+    "year": 1995,
+    "fact": "Java is a high-level, general-purpose, memory-safe, object-oriented programming language.",
+    "wikipediaSlug": "Java_(programming_language)",
+    "image": "Java_programming_language_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 71392
   },
   {
     "qid": "Q37227",
@@ -63,7 +52,18 @@
     "wikipediaSlug": "Go_(programming_language)",
     "image": "Go_Logo_Blue.svg",
     "imageRepo": "commons",
-    "pageViews": 73776
+    "pageViews": 69695
+  },
+  {
+    "qid": "Q275131",
+    "title": "Scratch is created",
+    "subtitle": "Programming or computer language",
+    "year": 2003,
+    "fact": "Scratch is a high-level, block-based visual programming language and website aimed primarily at children as an educational tool, with a target audience of ages 5 to 16.",
+    "wikipediaSlug": "Scratch_(programming_language)",
+    "image": "Scratch_editor_screenshot.png",
+    "imageRepo": "commons",
+    "pageViews": 52201
   },
   {
     "qid": "Q165436",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Assembly_language",
     "image": "Motorola_6800_Assembly_Language.png",
     "imageRepo": "commons",
-    "pageViews": 43613
+    "pageViews": 42727
   },
   {
     "qid": "Q59",
@@ -85,29 +85,7 @@
     "wikipediaSlug": "PHP",
     "image": "PHP-logo.svg",
     "imageRepo": "commons",
-    "pageViews": 40337
-  },
-  {
-    "qid": "Q978185",
-    "title": "TypeScript is created",
-    "subtitle": "Programming or computer language",
-    "year": 2012,
-    "fact": "TypeScript (TS) is a high-level programming language that adds static typing with optional type annotations to JavaScript.",
-    "wikipediaSlug": "TypeScript",
-    "image": "Typescript.svg",
-    "imageRepo": "commons",
-    "pageViews": 39967
-  },
-  {
-    "qid": "Q2115",
-    "title": "XML is created",
-    "subtitle": "Programming or computer language",
-    "year": 1998,
-    "fact": "Extensible Markup Language (XML) is a markup language and file format for storing, transmitting, and reconstructing data.",
-    "wikipediaSlug": "XML",
-    "image": "Extensible_Markup_Language_(XML)_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 39253
+    "pageViews": 41955
   },
   {
     "qid": "Q46441",
@@ -118,7 +96,29 @@
     "wikipediaSlug": "CSS",
     "image": "Official_CSS_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 37339
+    "pageViews": 37317
+  },
+  {
+    "qid": "Q2115",
+    "title": "XML is created",
+    "subtitle": "Programming or computer language",
+    "year": 1998,
+    "fact": "Extensible Markup Language (XML) is a markup language and file format for storing, transmitting, and reconstructing data.",
+    "wikipediaSlug": "XML",
+    "image": "Extensible_Markup_Language_(XML)_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 36489
+  },
+  {
+    "qid": "Q978185",
+    "title": "TypeScript is created",
+    "subtitle": "Programming or computer language",
+    "year": 2012,
+    "fact": "TypeScript (TS) is a high-level programming language that adds static typing with optional type annotations to JavaScript.",
+    "wikipediaSlug": "TypeScript",
+    "image": "Typescript.svg",
+    "imageRepo": "commons",
+    "pageViews": 32815
   },
   {
     "qid": "Q83303",
@@ -140,29 +140,7 @@
     "wikipediaSlug": "Brainfuck",
     "image": "BrainfuckHelloWorld.png",
     "imageRepo": "commons",
-    "pageViews": 28672
-  },
-  {
-    "qid": "Q169478",
-    "title": "MATLAB is created",
-    "subtitle": "Programming or computer language",
-    "year": 1984,
-    "fact": "MATLAB is a proprietary multi-paradigm programming language and numeric computing environment developed by MathWorks.",
-    "wikipediaSlug": "MATLAB",
-    "image": "Matlab_Logo.png",
-    "imageRepo": "commons",
-    "pageViews": 23034
-  },
-  {
-    "qid": "Q5362035",
-    "title": "Elixir is created",
-    "subtitle": "Programming or computer language",
-    "year": 2011,
-    "fact": "Elixir is a functional, concurrent, high-level general-purpose programming language that runs on the BEAM virtual machine, which is also used to implement the Erlang programming language.",
-    "wikipediaSlug": "Elixir_(programming_language)",
-    "image": "Elixir_logo_(light_background).svg",
-    "imageRepo": "commons",
-    "pageViews": 22577
+    "pageViews": 24985
   },
   {
     "qid": "Q207316",
@@ -173,7 +151,18 @@
     "wikipediaSlug": "Lua",
     "image": "Lua-Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 20130
+    "pageViews": 21531
+  },
+  {
+    "qid": "Q169478",
+    "title": "MATLAB is created",
+    "subtitle": "Programming or computer language",
+    "year": 1984,
+    "fact": "MATLAB is a proprietary multi-paradigm programming language and numeric computing environment developed by MathWorks.",
+    "wikipediaSlug": "MATLAB",
+    "image": "Matlab_Logo.png",
+    "imageRepo": "commons",
+    "pageViews": 19359
   },
   {
     "qid": "Q51885456",
@@ -184,7 +173,7 @@
     "wikipediaSlug": "Zig_(programming_language)",
     "image": "Zig_logo_2020.svg",
     "imageRepo": "commons",
-    "pageViews": 18038
+    "pageViews": 18399
   },
   {
     "qid": "Q2613697",
@@ -195,7 +184,18 @@
     "wikipediaSlug": "Julia_(programming_language)",
     "image": "Julia_Programming_Language_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 17528
+    "pageViews": 18121
+  },
+  {
+    "qid": "Q5301",
+    "title": "TeX is created",
+    "subtitle": "Programming or computer language",
+    "year": 1978,
+    "fact": "TeX, stylized as TeX, is a typesetting program that was designed and written by computer scientist and Stanford University professor Donald Knuth and first released in 1978.",
+    "wikipediaSlug": "TeX",
+    "image": "TeX_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 16378
   },
   {
     "qid": "Q20155677",
@@ -209,17 +209,6 @@
     "pageViews": 16299
   },
   {
-    "qid": "Q5301",
-    "title": "TeX is created",
-    "subtitle": "Programming or computer language",
-    "year": 1978,
-    "fact": "TeX, stylized as TeX, is a typesetting program that was designed and written by computer scientist and Stanford University professor Donald Knuth and first released in 1978.",
-    "wikipediaSlug": "TeX",
-    "image": "TeX_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 15652
-  },
-  {
     "qid": "Q648619",
     "title": "F# is created",
     "subtitle": "Programming or computer language",
@@ -228,7 +217,7 @@
     "wikipediaSlug": "F_Sharp_(programming_language)",
     "image": "F_Sharp_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 15573
+    "pageViews": 15987
   },
   {
     "qid": "Q235086",
@@ -239,7 +228,7 @@
     "wikipediaSlug": "Smalltalk",
     "image": "Smalltalk_Balloon.svg",
     "imageRepo": "commons",
-    "pageViews": 14338
+    "pageViews": 14587
   },
   {
     "qid": "Q460584",
@@ -250,18 +239,7 @@
     "wikipediaSlug": "Scala_(programming_language)",
     "image": "Scala-full-color.svg",
     "imageRepo": "commons",
-    "pageViews": 13321
-  },
-  {
-    "qid": "Q50077",
-    "title": "Visual Basic.NET is created",
-    "subtitle": "Programming or computer language",
-    "year": 2001,
-    "fact": "Visual Basic (VB), originally called Visual Basic.NET (VB.NET), is a multi-paradigm, object-oriented programming language developed by Microsoft and implemented on.NET, Mono, and the.NET Framework.",
-    "wikipediaSlug": "Visual_Basic_(.NET)",
-    "image": "VB.NET_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 11302
+    "pageViews": 12909
   },
   {
     "qid": "Q296187",
@@ -272,7 +250,7 @@
     "wikipediaSlug": "APL_(programming_language)",
     "image": "APL_(programming_language)_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 11220
+    "pageViews": 10690
   },
   {
     "qid": "Q375913",
@@ -283,7 +261,7 @@
     "wikipediaSlug": "WebGL",
     "image": "WebGL_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 10314
+    "pageViews": 10012
   },
   {
     "qid": "Q201436",
@@ -294,18 +272,18 @@
     "wikipediaSlug": "Logo_(programming_language)",
     "image": "KochTurtleAnim.gif",
     "imageRepo": "commons",
-    "pageViews": 10011
+    "pageViews": 9783
   },
   {
-    "qid": "Q681360",
-    "title": "OpenCL is created",
+    "qid": "Q5362035",
+    "title": "Elixir is created",
     "subtitle": "Programming or computer language",
-    "year": 2009,
-    "fact": "OpenCL is a framework for writing programs that execute across heterogeneous platforms consisting of central processing units (CPUs), graphics processing units (GPUs), digital signal processors (DSPs), field-programmable gate arrays (FPGAs) and other processors or hardware accelerators.",
-    "wikipediaSlug": "OpenCL",
-    "image": "OpenCL_logo.svg",
+    "year": 2011,
+    "fact": "Elixir is a functional, concurrent, high-level general-purpose programming language that runs on the BEAM virtual machine, which is also used to implement the Erlang programming language.",
+    "wikipediaSlug": "Elixir_(programming_language)",
+    "image": "Elixir_logo_(light_background).svg",
     "imageRepo": "commons",
-    "pageViews": 9615
+    "pageViews": 9746
   },
   {
     "qid": "Q2378",
@@ -316,18 +294,7 @@
     "wikipediaSlug": "Visual_Basic_(classic)",
     "image": "Visual_Basic_6.0_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 9043
-  },
-  {
-    "qid": "Q51798",
-    "title": "Clojure is created",
-    "subtitle": "Programming or computer language",
-    "year": 2007,
-    "fact": "Clojure is a dynamic and functional dialect of the programming language Lisp on the Java platform.",
-    "wikipediaSlug": "Clojure",
-    "image": "Clojure_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 8777
+    "pageViews": 9191
   },
   {
     "qid": "Q319268",
@@ -338,73 +305,40 @@
     "wikipediaSlug": "D_(programming_language)",
     "image": "D_Programming_Language_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 8571
+    "pageViews": 9106
   },
   {
-    "qid": "Q5288",
-    "title": "Tcl is created",
+    "qid": "Q50077",
+    "title": "Visual Basic.NET is created",
     "subtitle": "Programming or computer language",
-    "year": 1988,
-    "fact": "Tcl is a high-level, general-purpose, interpreted, dynamic programming language.",
-    "wikipediaSlug": "Tcl_(programming_language)",
-    "image": "Tcl9_logo.png",
+    "year": 2001,
+    "fact": "Visual Basic (VB), originally called Visual Basic.NET (VB.NET), is a multi-paradigm, object-oriented programming language developed by Microsoft and implemented on.NET, Mono, and the.NET Framework.",
+    "wikipediaSlug": "Visual_Basic_(.NET)",
+    "image": "VB.NET_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 8191
+    "pageViews": 8651
   },
   {
-    "qid": "Q849146",
-    "title": "Common Lisp is created",
+    "qid": "Q681360",
+    "title": "OpenCL is created",
     "subtitle": "Programming or computer language",
-    "year": 1984,
-    "fact": "Common Lisp (CL) is a dialect of the Lisp programming language, published in American National Standards Institute (ANSI) standard document ANSI INCITS 226-1994 (S2018).",
-    "wikipediaSlug": "Common_Lisp",
-    "image": "Lisp_logo.svg",
+    "year": 2009,
+    "fact": "OpenCL is a framework for writing programs that execute across heterogeneous platforms consisting of central processing units (CPUs), graphics processing units (GPUs), digital signal processors (DSPs), field-programmable gate arrays (FPGAs) and other processors or hardware accelerators.",
+    "wikipediaSlug": "OpenCL",
+    "image": "OpenCL_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 7829
+    "pageViews": 8468
   },
   {
-    "qid": "Q753868",
-    "title": "Visual FoxPro is created",
+    "qid": "Q51798",
+    "title": "Clojure is created",
     "subtitle": "Programming or computer language",
-    "year": 1984,
-    "fact": "Visual FoxPro is a programming language that was developed by Microsoft.",
-    "wikipediaSlug": "Visual_FoxPro",
-    "image": "VisualFoxProScreenshot.png",
-    "imageRepo": "enwiki",
-    "pageViews": 7514
-  },
-  {
-    "qid": "Q188436",
-    "title": "ALGOL is created",
-    "subtitle": "Programming or computer language",
-    "year": 1959,
-    "fact": "ALGOL is a family of imperative computer programming languages originally developed in 1958.",
-    "wikipediaSlug": "ALGOL",
-    "image": "1965_ALGOL-20_A_Language_Manual,_Fierst_et_al_-_cover.jpg",
+    "year": 2007,
+    "fact": "Clojure is a dynamic and functional dialect of the programming language Lisp on the Java platform.",
+    "wikipediaSlug": "Clojure",
+    "image": "Clojure_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 7220
-  },
-  {
-    "qid": "Q54871",
-    "title": "SPARQL is created",
-    "subtitle": "Programming or computer language",
-    "year": 2008,
-    "fact": "SPARQL is an RDF query language—that is, a semantic query language for databases—able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.",
-    "wikipediaSlug": "SPARQL",
-    "image": "Screenshot_Wikidata_Query_Service_October_2021.png",
-    "imageRepo": "commons",
-    "pageViews": 7042
-  },
-  {
-    "qid": "Q725401",
-    "title": "VisiCalc is created",
-    "subtitle": "Programming or computer language",
-    "year": 1978,
-    "fact": "VisiCalc is the first spreadsheet computer program for personal computers, originally released for the Apple II by VisiCorp on October 17, 1979.",
-    "wikipediaSlug": "VisiCalc",
-    "image": "Visicalc.png",
-    "imageRepo": "commons",
-    "pageViews": 6840
+    "pageViews": 8165
   },
   {
     "qid": "Q844595",
@@ -415,7 +349,51 @@
     "wikipediaSlug": "Bourne_shell",
     "image": "Version_7_UNIX_SIMH_PDP11_Kernels_Shell.png",
     "imageRepo": "commons",
-    "pageViews": 6663
+    "pageViews": 8066
+  },
+  {
+    "qid": "Q849146",
+    "title": "Common Lisp is created",
+    "subtitle": "Programming or computer language",
+    "year": 1984,
+    "fact": "Common Lisp (CL) is a dialect of the Lisp programming language, published in American National Standards Institute (ANSI) standard document ANSI INCITS 226-1994 (S2018).",
+    "wikipediaSlug": "Common_Lisp",
+    "image": "Lisp_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 7554
+  },
+  {
+    "qid": "Q725401",
+    "title": "VisiCalc is created",
+    "subtitle": "Programming or computer language",
+    "year": 1978,
+    "fact": "VisiCalc is the first spreadsheet computer program for personal computers, originally released for the Apple II by VisiCorp on October 17, 1979.",
+    "wikipediaSlug": "VisiCalc",
+    "image": "Visicalc.png",
+    "imageRepo": "commons",
+    "pageViews": 7185
+  },
+  {
+    "qid": "Q5288",
+    "title": "Tcl is created",
+    "subtitle": "Programming or computer language",
+    "year": 1988,
+    "fact": "Tcl is a high-level, general-purpose, interpreted, dynamic programming language.",
+    "wikipediaSlug": "Tcl_(programming_language)",
+    "image": "Tcl9_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 6808
+  },
+  {
+    "qid": "Q188436",
+    "title": "ALGOL is created",
+    "subtitle": "Programming or computer language",
+    "year": 1959,
+    "fact": "ALGOL is a family of imperative computer programming languages originally developed in 1958.",
+    "wikipediaSlug": "ALGOL",
+    "image": "1965_ALGOL-20_A_Language_Manual,_Fierst_et_al_-_cover.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6477
   },
   {
     "qid": "Q81294",
@@ -429,48 +407,15 @@
     "pageViews": 6327
   },
   {
-    "qid": "Q504453",
-    "title": "Apache Groovy is created",
+    "qid": "Q54871",
+    "title": "SPARQL is created",
     "subtitle": "Programming or computer language",
-    "year": 2003,
-    "fact": "Apache Groovy is a Java-syntax-compatible object-oriented programming language for the Java platform.",
-    "wikipediaSlug": "Apache_Groovy",
-    "image": "Groovy-logo.svg",
+    "year": 2008,
+    "fact": "SPARQL is an RDF query language—that is, a semantic query language for databases—able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.",
+    "wikipediaSlug": "SPARQL",
+    "image": "Screenshot_Wikidata_Query_Service_October_2021.png",
     "imageRepo": "commons",
-    "pageViews": 5976
-  },
-  {
-    "qid": "Q223679",
-    "title": "GNU Octave is created",
-    "subtitle": "Programming or computer language",
-    "year": 1988,
-    "fact": "GNU Octave is a scientific programming language for scientific computing and numerical computation.",
-    "wikipediaSlug": "GNU_Octave",
-    "image": "GNUOctave430.png",
-    "imageRepo": "commons",
-    "pageViews": 5706
-  },
-  {
-    "qid": "Q234657",
-    "title": "ActionScript is created",
-    "subtitle": "Programming or computer language",
-    "year": 1998,
-    "fact": "ActionScript is an object-oriented programming language originally developed by Macromedia Inc..",
-    "wikipediaSlug": "ActionScript",
-    "image": "ActionScript_icon.png",
-    "imageRepo": "enwiki",
-    "pageViews": 5582
-  },
-  {
-    "qid": "Q381247",
-    "title": "QBasic is created",
-    "subtitle": "Programming or computer language",
-    "year": 1991,
-    "fact": "QBasic is an integrated development environment (IDE) and interpreter for a variety of dialects of BASIC which are based on the QuickBASIC compiler and the QuickBASIC Interpreter.",
-    "wikipediaSlug": "QBasic",
-    "image": "QBasic_Opening_Screen.png",
-    "imageRepo": "enwiki",
-    "pageViews": 5467
+    "pageViews": 6276
   },
   {
     "qid": "Q212569",
@@ -481,18 +426,62 @@
     "wikipediaSlug": "Simula",
     "image": "Simula_-_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 4735
+    "pageViews": 5489
   },
   {
-    "qid": "Q1138939",
-    "title": "Vala is created",
+    "qid": "Q223679",
+    "title": "GNU Octave is created",
     "subtitle": "Programming or computer language",
-    "year": 2006,
-    "fact": "Vala is an object-oriented programming language with a self-hosting compiler that generates an intermediate representation in C source code and uses the GObject system.",
-    "wikipediaSlug": "Vala_(programming_language)",
-    "image": "Vala_Logo_New.svg",
+    "year": 1988,
+    "fact": "GNU Octave is a scientific programming language for scientific computing and numerical computation.",
+    "wikipediaSlug": "GNU_Octave",
+    "image": "GNUOctave430.png",
     "imageRepo": "commons",
-    "pageViews": 4640
+    "pageViews": 5154
+  },
+  {
+    "qid": "Q234657",
+    "title": "ActionScript is created",
+    "subtitle": "Programming or computer language",
+    "year": 1998,
+    "fact": "ActionScript is an object-oriented programming language originally developed by Macromedia Inc..",
+    "wikipediaSlug": "ActionScript",
+    "image": "ActionScript_icon.png",
+    "imageRepo": "enwiki",
+    "pageViews": 5084
+  },
+  {
+    "qid": "Q504453",
+    "title": "Apache Groovy is created",
+    "subtitle": "Programming or computer language",
+    "year": 2003,
+    "fact": "Apache Groovy is a Java-syntax-compatible object-oriented programming language for the Java platform.",
+    "wikipediaSlug": "Apache_Groovy",
+    "image": "Groovy-logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5083
+  },
+  {
+    "qid": "Q753868",
+    "title": "Visual FoxPro is created",
+    "subtitle": "Programming or computer language",
+    "year": 1984,
+    "fact": "Visual FoxPro is a programming language that was developed by Microsoft.",
+    "wikipediaSlug": "Visual_FoxPro",
+    "image": "VisualFoxProScreenshot.png",
+    "imageRepo": "enwiki",
+    "pageViews": 5050
+  },
+  {
+    "qid": "Q381247",
+    "title": "QBasic is created",
+    "subtitle": "Programming or computer language",
+    "year": 1991,
+    "fact": "QBasic is an integrated development environment (IDE) and interpreter for a variety of dialects of BASIC which are based on the QuickBASIC compiler and the QuickBASIC Interpreter.",
+    "wikipediaSlug": "QBasic",
+    "image": "QBasic_Opening_Screen.png",
+    "imageRepo": "enwiki",
+    "pageViews": 4647
   },
   {
     "qid": "Q139380",
@@ -503,7 +492,7 @@
     "wikipediaSlug": "Maple_(software)",
     "image": "Maple_2015_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 3785
+    "pageViews": 3606
   },
   {
     "qid": "Q1054365",
@@ -517,6 +506,17 @@
     "pageViews": 3582
   },
   {
+    "qid": "Q1138939",
+    "title": "Vala is created",
+    "subtitle": "Programming or computer language",
+    "year": 2006,
+    "fact": "Vala is an object-oriented programming language with a self-hosting compiler that generates an intermediate representation in C source code and uses the GObject system.",
+    "wikipediaSlug": "Vala_(programming_language)",
+    "image": "Vala_Logo_New.svg",
+    "imageRepo": "commons",
+    "pageViews": 3177
+  },
+  {
     "qid": "Q1133580",
     "title": "Mathcad is created",
     "subtitle": "Programming or computer language",
@@ -525,7 +525,18 @@
     "wikipediaSlug": "Mathcad",
     "image": "Top_right_Prime_screengrab.png",
     "imageRepo": "commons",
-    "pageViews": 3339
+    "pageViews": 3107
+  },
+  {
+    "qid": "Q286196",
+    "title": "Altair BASIC is created",
+    "subtitle": "Programming or computer language",
+    "year": 1975,
+    "fact": "Altair BASIC is a discontinued interpreter for the BASIC programming language that ran on the MITS Altair 8800 and subsequent S-100 bus computers.",
+    "wikipediaSlug": "Altair_BASIC",
+    "image": "Altair_Basic_Sign.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2799
   },
   {
     "qid": "Q685820",
@@ -539,28 +550,6 @@
     "pageViews": 2439
   },
   {
-    "qid": "Q286196",
-    "title": "Altair BASIC is created",
-    "subtitle": "Programming or computer language",
-    "year": 1975,
-    "fact": "Altair BASIC is a discontinued interpreter for the BASIC programming language that ran on the MITS Altair 8800 and subsequent S-100 bus computers.",
-    "wikipediaSlug": "Altair_BASIC",
-    "image": "Altair_Basic_Sign.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2284
-  },
-  {
-    "qid": "Q784845",
-    "title": "AutoIt is created",
-    "subtitle": "Programming or computer language",
-    "year": 1999,
-    "fact": "AutoIt is a freeware programming language for Microsoft Windows.",
-    "wikipediaSlug": "AutoIt",
-    "image": "AutoIT_example_script.png",
-    "imageRepo": "commons",
-    "pageViews": 2281
-  },
-  {
     "qid": "Q1572865",
     "title": "Sass is created",
     "subtitle": "Programming or computer language",
@@ -569,7 +558,7 @@
     "wikipediaSlug": "Sass_(style_sheet_language)",
     "image": "Sass_Logo_Color.svg",
     "imageRepo": "commons",
-    "pageViews": 2124
+    "pageViews": 1923
   },
   {
     "qid": "Q385970",
@@ -580,7 +569,7 @@
     "wikipediaSlug": "Apache_Ant",
     "image": "Apache-Ant-logo.svg",
     "imageRepo": "commons",
-    "pageViews": 1840
+    "pageViews": 1785
   },
   {
     "qid": "Q648124",
@@ -591,7 +580,18 @@
     "wikipediaSlug": "Gambas",
     "image": "Gambas-3.3.4-Xfce-Fedora16.png",
     "imageRepo": "commons",
-    "pageViews": 1648
+    "pageViews": 1755
+  },
+  {
+    "qid": "Q784845",
+    "title": "AutoIt is created",
+    "subtitle": "Programming or computer language",
+    "year": 1999,
+    "fact": "AutoIt is a freeware programming language for Microsoft Windows.",
+    "wikipediaSlug": "AutoIt",
+    "image": "AutoIT_example_script.png",
+    "imageRepo": "commons",
+    "pageViews": 1662
   },
   {
     "qid": "Q195929",
@@ -602,6 +602,6 @@
     "wikipediaSlug": "FreeBASIC",
     "image": "Fblogo.gif",
     "imageRepo": "commons",
-    "pageViews": 1508
+    "pageViews": 1543
   }
 ]

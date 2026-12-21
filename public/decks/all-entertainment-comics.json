@@ -8,7 +8,7 @@
     "wikipediaSlug": "One_Piece",
     "image": "One_Piece,_Volume_61_Cover_(Japanese).jpg",
     "imageRepo": "enwiki",
-    "pageViews": 571342
+    "pageViews": 179032
   },
   {
     "qid": "Q55522899",
@@ -19,29 +19,7 @@
     "wikipediaSlug": "Jujutsu_Kaisen",
     "image": "Jujutsu_kaisen.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 301703
-  },
-  {
-    "qid": "Q98642652",
-    "title": "‘Frieren’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2020,
-    "fact": "Frieren: Beyond Journey's End is a Japanese manga series written by Kanehito Yamada and illustrated by Tsukasa Abe.",
-    "wikipediaSlug": "Frieren",
-    "image": "Frieren_Beyond_Journey's_End.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 213267
-  },
-  {
-    "qid": "Q65240543",
-    "title": "‘Chainsaw Man’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2018,
-    "fact": "Chainsaw Man is a Japanese manga series written and illustrated by Tatsuki Fujimoto.",
-    "wikipediaSlug": "Chainsaw_Man",
-    "image": "Chainsawman.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 189941
+    "pageViews": 147734
   },
   {
     "qid": "Q586025",
@@ -52,7 +30,7 @@
     "wikipediaSlug": "Attack_on_Titan",
     "image": "Shingeki_no_Kyojin_manga_volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 164898
+    "pageViews": 141425
   },
   {
     "qid": "Q24862683",
@@ -63,29 +41,7 @@
     "wikipediaSlug": "Demon_Slayer:_Kimetsu_no_Yaiba",
     "image": "Demon_Slayer_-_Kimetsu_no_Yaiba,_volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 126839
-  },
-  {
-    "qid": "Q26971382",
-    "title": "‘Naruto’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1999,
-    "fact": "Naruto is a Japanese manga series written and illustrated by Masashi Kishimoto.",
-    "wikipediaSlug": "Naruto",
-    "image": "NarutoCoverTankobon1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 124768
-  },
-  {
-    "qid": "Q1834",
-    "title": "‘Death Note’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2003,
-    "fact": "Death Note is a Japanese manga series written by Tsugumi Ohba and illustrated by Takeshi Obata.",
-    "wikipediaSlug": "Death_Note",
-    "image": "Death_Note_Vol_1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 106830
+    "pageViews": 112805
   },
   {
     "qid": "Q696918",
@@ -96,29 +52,51 @@
     "wikipediaSlug": "JoJo%27s_Bizarre_Adventure",
     "image": "JoJo_no_Kimyou_na_Bouken_cover_-_vol1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 100887
+    "pageViews": 100440
   },
   {
-    "qid": "Q97310775",
-    "title": "‘Oshi no Ko’ begins",
+    "qid": "Q26971382",
+    "title": "‘Naruto’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1999,
+    "fact": "Naruto is a Japanese manga series written and illustrated by Masashi Kishimoto.",
+    "wikipediaSlug": "Naruto",
+    "image": "NarutoCoverTankobon1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 95364
+  },
+  {
+    "qid": "Q1834",
+    "title": "‘Death Note’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2003,
+    "fact": "Death Note is a Japanese manga series written by Tsugumi Ohba and illustrated by Takeshi Obata.",
+    "wikipediaSlug": "Death_Note",
+    "image": "Death_Note_Vol_1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 92359
+  },
+  {
+    "qid": "Q98642652",
+    "title": "‘Frieren’ begins",
     "subtitle": "Japanese manga series",
     "year": 2020,
-    "fact": "Oshi no Ko (【推しの子】) is a Japanese manga series written by Aka Akasaka and illustrated by Mengo Yokoyari.",
-    "wikipediaSlug": "Oshi_no_Ko",
-    "image": "Oshi_no_Ko_Volume_1.jpg",
+    "fact": "Frieren: Beyond Journey's End is a Japanese manga series written by Kanehito Yamada and illustrated by Tsukasa Abe.",
+    "wikipediaSlug": "Frieren",
+    "image": "Frieren_Beyond_Journey's_End.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 85771
+    "pageViews": 83996
   },
   {
-    "qid": "Q18047903",
-    "title": "‘My Hero Academia’ begins",
+    "qid": "Q65240543",
+    "title": "‘Chainsaw Man’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2014,
-    "fact": "My Hero Academia is a Japanese manga series written and illustrated by Kōhei Horikoshi.",
-    "wikipediaSlug": "My_Hero_Academia",
-    "image": "Boku_no_Hero_Academia_Volume_1.png",
+    "year": 2018,
+    "fact": "Chainsaw Man is a Japanese manga series written and illustrated by Tatsuki Fujimoto.",
+    "wikipediaSlug": "Chainsaw_Man",
+    "image": "Chainsawman.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 84280
+    "pageViews": 79405
   },
   {
     "qid": "Q18558978",
@@ -129,7 +107,18 @@
     "wikipediaSlug": "Berserk_(manga)",
     "image": "Berserk_vol01.png",
     "imageRepo": "enwiki",
-    "pageViews": 82228
+    "pageViews": 79218
+  },
+  {
+    "qid": "Q18047903",
+    "title": "‘My Hero Academia’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2014,
+    "fact": "My Hero Academia is a Japanese manga series written and illustrated by Kōhei Horikoshi.",
+    "wikipediaSlug": "My_Hero_Academia",
+    "image": "Boku_no_Hero_Academia_Volume_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 74720
   },
   {
     "qid": "Q696071",
@@ -140,95 +129,7 @@
     "wikipediaSlug": "Hunter_%C3%97_Hunter",
     "image": "Hunter_×_Hunter_vol._1.png",
     "imageRepo": "enwiki",
-    "pageViews": 77779
-  },
-  {
-    "qid": "Q30924292",
-    "title": "‘Beastars’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2016,
-    "fact": "Beastars is a Japanese manga series written and illustrated by Paru Itagaki.",
-    "wikipediaSlug": "Beastars",
-    "image": "BEASTARS,_volume_1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 74921
-  },
-  {
-    "qid": "Q20016948",
-    "title": "‘Delicious in Dungeon’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2015,
-    "fact": "Delicious in Dungeon, is a Japanese manga series written and illustrated by Ryoko Kui.",
-    "wikipediaSlug": "Delicious_in_Dungeon",
-    "image": "Dungeon_Meshi_cover.jpeg",
-    "imageRepo": "enwiki",
-    "pageViews": 74742
-  },
-  {
-    "qid": "Q235311",
-    "title": "‘Doraemon’ is published",
-    "subtitle": "Comic book by Fujiko F. Fujio",
-    "year": 1969,
-    "fact": "Doraemon (ドラえもん) is a Japanese manga series written and illustrated by Fujiko F.",
-    "wikipediaSlug": "Doraemon",
-    "image": "Doraemon_volume_1_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 64332
-  },
-  {
-    "qid": "Q1643098",
-    "title": "‘Sailor Moon’ is published",
-    "subtitle": "Comic book by Naoko Takeuchi",
-    "year": 1991,
-    "fact": "Sailor Moon is a Japanese manga series written and illustrated by Naoko Takeuchi.",
-    "wikipediaSlug": "Sailor_Moon",
-    "image": "SMVolume1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 61614
-  },
-  {
-    "qid": "Q65231576",
-    "title": "‘Spy × Family’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2019,
-    "fact": "Spy × Family is a Japanese web manga series written and illustrated by Tatsuya Endo.",
-    "wikipediaSlug": "Spy_%C3%97_Family",
-    "image": "Spy_Family_vol_1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 60015
-  },
-  {
-    "qid": "Q108069627",
-    "title": "‘Dandadan’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2021,
-    "fact": "Dandadan (ダンダダン), also written as Dan Da Dan, is a Japanese web manga series writen and illustrated by Yukinobu Tatsu.",
-    "wikipediaSlug": "Dandadan",
-    "image": "Dandadan_vol._1_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 59810
-  },
-  {
-    "qid": "Q189562",
-    "title": "‘Fullmetal Alchemist’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2001,
-    "fact": "Fullmetal Alchemist is a Japanese manga series written and illustrated by Hiromu Arakawa.",
-    "wikipediaSlug": "Fullmetal_Alchemist",
-    "image": "Fullmetal123.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 57967
-  },
-  {
-    "qid": "Q744536",
-    "title": "‘The Adventures of Tintin’ begins",
-    "subtitle": "Series of 24 comic albums by Belgian cartoonist Georges Remi",
-    "year": 1929,
-    "fact": "The Adventures of Tintin is a series of 24 comic albums created by Belgian cartoonist Hergé.",
-    "wikipediaSlug": "The_Adventures_of_Tintin",
-    "image": "Tintin-mainCast.png",
-    "imageRepo": "enwiki",
-    "pageViews": 56118
+    "pageViews": 73949
   },
   {
     "qid": "Q20638503",
@@ -239,7 +140,51 @@
     "wikipediaSlug": "Black_Clover",
     "image": "Black_Clover,_volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 50282
+    "pageViews": 56270
+  },
+  {
+    "qid": "Q189562",
+    "title": "‘Fullmetal Alchemist’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2001,
+    "fact": "Fullmetal Alchemist is a Japanese manga series written and illustrated by Hiromu Arakawa.",
+    "wikipediaSlug": "Fullmetal_Alchemist",
+    "image": "Fullmetal123.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 53699
+  },
+  {
+    "qid": "Q235311",
+    "title": "‘Doraemon’ is published",
+    "subtitle": "Comic book by Fujiko F. Fujio",
+    "year": 1969,
+    "fact": "Doraemon (ドラえもん) is a Japanese manga series written and illustrated by Fujiko F.",
+    "wikipediaSlug": "Doraemon",
+    "image": "Doraemon_volume_1_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 53691
+  },
+  {
+    "qid": "Q1643098",
+    "title": "‘Sailor Moon’ is published",
+    "subtitle": "Comic book by Naoko Takeuchi",
+    "year": 1991,
+    "fact": "Sailor Moon is a Japanese manga series written and illustrated by Naoko Takeuchi.",
+    "wikipediaSlug": "Sailor_Moon",
+    "image": "SMVolume1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 52853
+  },
+  {
+    "qid": "Q744536",
+    "title": "‘The Adventures of Tintin’ begins",
+    "subtitle": "Series of 24 comic albums by Belgian cartoonist Georges Remi",
+    "year": 1929,
+    "fact": "The Adventures of Tintin is a series of 24 comic albums created by Belgian cartoonist Hergé.",
+    "wikipediaSlug": "The_Adventures_of_Tintin",
+    "image": "Tintin-mainCast.png",
+    "imageRepo": "enwiki",
+    "pageViews": 50081
   },
   {
     "qid": "Q65235036",
@@ -253,37 +198,26 @@
     "pageViews": 49623
   },
   {
-    "qid": "Q11419997",
-    "title": "‘Your Lie in April’ begins",
+    "qid": "Q65231576",
+    "title": "‘Spy × Family’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2011,
-    "fact": "Your Lie in April is a Japanese romantic drama manga series written and illustrated by Naoshi Arakawa.",
-    "wikipediaSlug": "Your_Lie_in_April",
-    "image": "Your_Lie_in_April_Manga_cover.png",
+    "year": 2019,
+    "fact": "Spy × Family is a Japanese web manga series written and illustrated by Tatsuya Endo.",
+    "wikipediaSlug": "Spy_%C3%97_Family",
+    "image": "Spy_Family_vol_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 45540
+    "pageViews": 47211
   },
   {
-    "qid": "Q42490",
-    "title": "‘Asterix’ begins",
-    "subtitle": "Series of French comic books",
-    "year": 1959,
-    "fact": "Asterix is a French comic album series about a Gaulish village which, thanks to a magic potion that enhances strength, resists the forces of Julius Caesar's Roman Republic Army in the time after the Gallic Wars.",
-    "wikipediaSlug": "Asterix",
-    "image": "Asterix.svg",
-    "imageRepo": "commons",
-    "pageViews": 45432
-  },
-  {
-    "qid": "Q18335422",
-    "title": "‘Made in Abyss’ begins",
+    "qid": "Q20016948",
+    "title": "‘Delicious in Dungeon’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2012,
-    "fact": "Made in Abyss is a Japanese web manga series written and illustrated by Akihito Tsukushi.",
-    "wikipediaSlug": "Made_in_Abyss",
-    "image": "Made_in_Abyss_volume_1_cover.jpg",
+    "year": 2015,
+    "fact": "Delicious in Dungeon, is a Japanese manga series written and illustrated by Ryoko Kui.",
+    "wikipediaSlug": "Delicious_in_Dungeon",
+    "image": "Dungeon_Meshi_cover.jpeg",
     "imageRepo": "enwiki",
-    "pageViews": 44045
+    "pageViews": 46044
   },
   {
     "qid": "Q62414782",
@@ -294,51 +228,18 @@
     "wikipediaSlug": "Blue_Lock",
     "image": "Blue_Lock_manga_volume_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 43124
+    "pageViews": 45195
   },
   {
-    "qid": "Q120300",
-    "title": "‘Crayon Shin-chan’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1990,
-    "fact": "Crayon Shin-chan is a Japanese manga series written and illustrated by Yoshito Usui.",
-    "wikipediaSlug": "Crayon_Shin-chan",
-    "image": "Crayon_Shin-chan_vol_1_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 42895
-  },
-  {
-    "qid": "Q11102941",
-    "title": "‘Tokyo Ghoul’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2011,
-    "fact": "Tokyo Ghoul is a Japanese dark fantasy manga series written and illustrated by Sui Ishida.",
-    "wikipediaSlug": "Tokyo_Ghoul",
-    "image": "Tokyo_Ghoul_volume_1_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 41214
-  },
-  {
-    "qid": "Q326642",
-    "title": "‘Haikyu!!’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2012,
-    "fact": "Haikyu!!",
-    "wikipediaSlug": "Haikyu!!",
-    "image": "Haikyū_Volume_1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 40563
-  },
-  {
-    "qid": "Q715193",
-    "title": "‘Hajime no Ippo’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1989,
-    "fact": "Hajime no Ippo is a Japanese boxing-themed manga series written and illustrated by George Morikawa.",
-    "wikipediaSlug": "Hajime_no_Ippo",
-    "image": "Hajime_no_Ippo_1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 40356
+    "qid": "Q42490",
+    "title": "‘Asterix’ begins",
+    "subtitle": "Series of French comic books",
+    "year": 1959,
+    "fact": "Asterix is a French comic album series about a Gaulish village which, thanks to a magic potion that enhances strength, resists the forces of Julius Caesar's Roman Republic Army in the time after the Gallic Wars.",
+    "wikipediaSlug": "Asterix",
+    "image": "Asterix.svg",
+    "imageRepo": "commons",
+    "pageViews": 43723
   },
   {
     "qid": "Q128444",
@@ -349,40 +250,29 @@
     "wikipediaSlug": "Watchmen",
     "image": "Watchmen,_issue_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 40012
+    "pageViews": 42184
   },
   {
-    "qid": "Q28682687",
-    "title": "‘The Promised Neverland’ begins",
+    "qid": "Q108069627",
+    "title": "‘Dandadan’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2016,
-    "fact": "The Promised Neverland is a Japanese manga series written by Kaiu Shirai and illustrated by Posuka Demizu.",
-    "wikipediaSlug": "The_Promised_Neverland",
-    "image": "The_Promised_Neverland,_Volume_1.jpg",
+    "year": 2021,
+    "fact": "Dandadan (ダンダダン), also written as Dan Da Dan, is a Japanese web manga series writen and illustrated by Yukinobu Tatsu.",
+    "wikipediaSlug": "Dandadan",
+    "image": "Dandadan_vol._1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 39660
+    "pageViews": 41157
   },
   {
-    "qid": "Q63981675",
-    "title": "‘Tokyo Revengers’ begins",
+    "qid": "Q18335422",
+    "title": "‘Made in Abyss’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2017,
-    "fact": "Tokyo Revengers is a Japanese manga series written and illustrated by Ken Wakui.",
-    "wikipediaSlug": "Tokyo_Revengers",
-    "image": "Tokyo_Revengers_volume_1_cover.jpg",
+    "year": 2012,
+    "fact": "Made in Abyss is a Japanese web manga series written and illustrated by Akihito Tsukushi.",
+    "wikipediaSlug": "Made_in_Abyss",
+    "image": "Made_in_Abyss_volume_1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 39116
-  },
-  {
-    "qid": "Q537389",
-    "title": "‘Soul Eater’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2004,
-    "fact": "Soul Eater is a Japanese manga series written and illustrated by Atsushi Ohkubo.",
-    "wikipediaSlug": "Soul_Eater",
-    "image": "Soul_Eater_manga_volume_1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 39063
+    "pageViews": 40282
   },
   {
     "qid": "Q930990",
@@ -393,40 +283,18 @@
     "wikipediaSlug": "Vinland_Saga_(manga)",
     "image": "Vinland_Saga_volume_01_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 38611
+    "pageViews": 36617
   },
   {
-    "qid": "Q3853685",
-    "title": "‘Detective Conan’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1994,
-    "fact": "Case Closed, also officially known as Detective Conan, is a Japanese manga series written and illustrated by Gosho Aoyama.",
-    "wikipediaSlug": "Case_Closed",
-    "image": "Case_Closed_Volume_36.png",
+    "qid": "Q211035",
+    "title": "‘Calvin and Hobbes’ begins",
+    "subtitle": "Comic strip by Bill Watterson",
+    "year": 1985,
+    "fact": "Calvin and Hobbes is a daily American comic strip created by cartoonist Bill Watterson that was syndicated from November 18, 1985, to December 31, 1995.",
+    "wikipediaSlug": "Calvin_and_Hobbes",
+    "image": "Calvin_and_Hobbes_Original.png",
     "imageRepo": "enwiki",
-    "pageViews": 38503
-  },
-  {
-    "qid": "Q164883",
-    "title": "‘Initial D’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1995,
-    "fact": "Initial D is a Japanese street racing manga series written and illustrated by Shuichi Shigeno.",
-    "wikipediaSlug": "Initial_D",
-    "image": "InitialD_vol1_Cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 37674
-  },
-  {
-    "qid": "Q18225473",
-    "title": "‘Yu Yu Hakusho’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1990,
-    "fact": "YuYu Hakusho is a Japanese manga series written and illustrated by Yoshihiro Togashi.",
-    "wikipediaSlug": "YuYu_Hakusho",
-    "image": "YuYu_Hakusho_1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 37188
+    "pageViews": 36074
   },
   {
     "qid": "Q72533",
@@ -440,15 +308,59 @@
     "pageViews": 36049
   },
   {
-    "qid": "Q272015",
-    "title": "‘Ranma ½’ begins",
+    "qid": "Q326642",
+    "title": "‘Haikyu!!’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1987,
-    "fact": "Ranma ½ is a Japanese manga series written and illustrated by Rumiko Takahashi.",
-    "wikipediaSlug": "Ranma_%C2%BD",
-    "image": "Ranma1_2volume1.jpg",
+    "year": 2012,
+    "fact": "Haikyu!!",
+    "wikipediaSlug": "Haikyu!!",
+    "image": "Haikyū_Volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 35446
+    "pageViews": 35280
+  },
+  {
+    "qid": "Q3853685",
+    "title": "‘Detective Conan’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1994,
+    "fact": "Case Closed, also officially known as Detective Conan, is a Japanese manga series written and illustrated by Gosho Aoyama.",
+    "wikipediaSlug": "Case_Closed",
+    "image": "Case_Closed_Volume_36.png",
+    "imageRepo": "enwiki",
+    "pageViews": 35205
+  },
+  {
+    "qid": "Q97310775",
+    "title": "‘Oshi no Ko’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2020,
+    "fact": "Oshi no Ko (【推しの子】) is a Japanese manga series written by Aka Akasaka and illustrated by Mengo Yokoyari.",
+    "wikipediaSlug": "Oshi_no_Ko",
+    "image": "Oshi_no_Ko_Volume_1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 35090
+  },
+  {
+    "qid": "Q120300",
+    "title": "‘Crayon Shin-chan’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1990,
+    "fact": "Crayon Shin-chan is a Japanese manga series written and illustrated by Yoshito Usui.",
+    "wikipediaSlug": "Crayon_Shin-chan",
+    "image": "Crayon_Shin-chan_vol_1_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 35037
+  },
+  {
+    "qid": "Q11102941",
+    "title": "‘Tokyo Ghoul’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2011,
+    "fact": "Tokyo Ghoul is a Japanese dark fantasy manga series written and illustrated by Sui Ishida.",
+    "wikipediaSlug": "Tokyo_Ghoul",
+    "image": "Tokyo_Ghoul_volume_1_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 34677
   },
   {
     "qid": "Q38275959",
@@ -462,70 +374,48 @@
     "pageViews": 34519
   },
   {
-    "qid": "Q182056",
-    "title": "‘Inuyasha’ begins",
+    "qid": "Q18225473",
+    "title": "‘Yu Yu Hakusho’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1996,
-    "fact": "Inuyasha is a Japanese manga series written and illustrated by Rumiko Takahashi.",
-    "wikipediaSlug": "Inuyasha",
-    "image": "Inuyasha_1.png",
+    "year": 1990,
+    "fact": "YuYu Hakusho is a Japanese manga series written and illustrated by Yoshihiro Togashi.",
+    "wikipediaSlug": "YuYu_Hakusho",
+    "image": "YuYu_Hakusho_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 34389
+    "pageViews": 33303
   },
   {
-    "qid": "Q733498",
-    "title": "‘Fist of the North Star’ begins",
+    "qid": "Q63981675",
+    "title": "‘Tokyo Revengers’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1983,
-    "fact": "Fist of the North Star is a Japanese manga series written by Buronson and illustrated by Tetsuo Hara.",
-    "wikipediaSlug": "Fist_of_the_North_Star",
-    "image": "Fist_of_the_North_Star_1.png",
+    "year": 2017,
+    "fact": "Tokyo Revengers is a Japanese manga series written and illustrated by Ken Wakui.",
+    "wikipediaSlug": "Tokyo_Revengers",
+    "image": "Tokyo_Revengers_volume_1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 32746
+    "pageViews": 33216
   },
   {
-    "qid": "Q211035",
-    "title": "‘Calvin and Hobbes’ begins",
-    "subtitle": "Comic strip by Bill Watterson",
-    "year": 1985,
-    "fact": "Calvin and Hobbes is a daily American comic strip created by cartoonist Bill Watterson that was syndicated from November 18, 1985, to December 31, 1995.",
-    "wikipediaSlug": "Calvin_and_Hobbes",
-    "image": "Calvin_and_Hobbes_Original.png",
-    "imageRepo": "enwiki",
-    "pageViews": 32688
-  },
-  {
-    "qid": "Q308035",
-    "title": "‘XxxHolic’ begins",
+    "qid": "Q715193",
+    "title": "‘Hajime no Ippo’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2003,
-    "fact": "xxxHolic is a Japanese manga series written and illustrated by the manga group Clamp.",
-    "wikipediaSlug": "XxxHolic",
-    "image": "XxxHolic_vol1_Cover.jpg",
+    "year": 1989,
+    "fact": "Hajime no Ippo is a Japanese boxing-themed manga series written and illustrated by George Morikawa.",
+    "wikipediaSlug": "Hajime_no_Ippo",
+    "image": "Hajime_no_Ippo_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 31973
+    "pageViews": 32724
   },
   {
-    "qid": "Q18796",
-    "title": "‘Fairy Tail’ begins",
+    "qid": "Q164883",
+    "title": "‘Initial D’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2006,
-    "fact": "Fairy Tail is a Japanese manga series written and illustrated by Hiro Mashima.",
-    "wikipediaSlug": "Fairy_Tail",
-    "image": "FairyTail-Volume_1_Cover.jpg",
+    "year": 1995,
+    "fact": "Initial D is a Japanese street racing manga series written and illustrated by Shuichi Shigeno.",
+    "wikipediaSlug": "Initial_D",
+    "image": "InitialD_vol1_Cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 31956
-  },
-  {
-    "qid": "Q103411",
-    "title": "‘V for Vendetta’ begins",
-    "subtitle": "Graphic novel by Alan Moore and David Lloyd",
-    "year": 1980,
-    "fact": "V for Vendetta is a British graphic novel written by Alan Moore and illustrated by David Lloyd.",
-    "wikipediaSlug": "V_for_Vendetta",
-    "image": "V_for_vendettax.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 31907
+    "pageViews": 32646
   },
   {
     "qid": "Q55695988",
@@ -539,15 +429,37 @@
     "pageViews": 31605
   },
   {
-    "qid": "Q827099",
-    "title": "‘The Sandman’ begins",
-    "subtitle": "Comic series by Neil Gaiman",
-    "year": 1988,
-    "fact": "The Sandman is a dark fantasy comic book series written by Neil Gaiman and published by DC Comics.",
-    "wikipediaSlug": "The_Sandman_(comic_book)",
-    "image": "Sandman_no.1_(Modern_Age).comiccover.jpg",
+    "qid": "Q733498",
+    "title": "‘Fist of the North Star’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1983,
+    "fact": "Fist of the North Star is a Japanese manga series written by Buronson and illustrated by Tetsuo Hara.",
+    "wikipediaSlug": "Fist_of_the_North_Star",
+    "image": "Fist_of_the_North_Star_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 30165
+    "pageViews": 30420
+  },
+  {
+    "qid": "Q182056",
+    "title": "‘Inuyasha’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1996,
+    "fact": "Inuyasha is a Japanese manga series written and illustrated by Rumiko Takahashi.",
+    "wikipediaSlug": "Inuyasha",
+    "image": "Inuyasha_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 30395
+  },
+  {
+    "qid": "Q272015",
+    "title": "‘Ranma ½’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1987,
+    "fact": "Ranma ½ is a Japanese manga series written and illustrated by Rumiko Takahashi.",
+    "wikipediaSlug": "Ranma_%C2%BD",
+    "image": "Ranma1_2volume1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 29304
   },
   {
     "qid": "Q340181",
@@ -558,18 +470,29 @@
     "wikipediaSlug": "The_Walking_Dead_(comic_book)",
     "image": "WalkingDead1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 29160
+    "pageViews": 26997
   },
   {
-    "qid": "Q137475",
-    "title": "‘Lucky Luke’ begins",
-    "subtitle": "Belgian comics series by Morris",
-    "year": 1946,
-    "fact": "Lucky Luke is a Western comic album series created by Belgian cartoonist Morris in 1946.",
-    "wikipediaSlug": "Lucky_Luke",
-    "image": "LuckyLuke2.png",
+    "qid": "Q18796",
+    "title": "‘Fairy Tail’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2006,
+    "fact": "Fairy Tail is a Japanese manga series written and illustrated by Hiro Mashima.",
+    "wikipediaSlug": "Fairy_Tail",
+    "image": "FairyTail-Volume_1_Cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 29002
+    "pageViews": 26193
+  },
+  {
+    "qid": "Q827099",
+    "title": "‘The Sandman’ begins",
+    "subtitle": "Comic series by Neil Gaiman",
+    "year": 1988,
+    "fact": "The Sandman is a dark fantasy comic book series written by Neil Gaiman and published by DC Comics.",
+    "wikipediaSlug": "The_Sandman_(comic_book)",
+    "image": "Sandman_no.1_(Modern_Age).comiccover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 25804
   },
   {
     "qid": "Q673036",
@@ -580,40 +503,40 @@
     "wikipediaSlug": "Astro_Boy",
     "image": "Astro_Boy-08.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 27752
+    "pageViews": 25057
   },
   {
-    "qid": "Q9048543",
-    "title": "‘The Seven Deadly Sins’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2012,
-    "fact": "The Seven Deadly Sins is a Japanese fantasy manga series written and illustrated by Nakaba Suzuki.",
-    "wikipediaSlug": "The_Seven_Deadly_Sins_(manga)",
-    "image": "Nanatsu_no_Taizai_Volume_1.png",
+    "qid": "Q103411",
+    "title": "‘V for Vendetta’ begins",
+    "subtitle": "Graphic novel by Alan Moore and David Lloyd",
+    "year": 1980,
+    "fact": "V for Vendetta is a British graphic novel written by Alan Moore and illustrated by David Lloyd.",
+    "wikipediaSlug": "V_for_Vendetta",
+    "image": "V_for_vendettax.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 27692
+    "pageViews": 24664
   },
   {
-    "qid": "Q327773",
-    "title": "‘Ouran High School Host Club’ begins",
+    "qid": "Q28682687",
+    "title": "‘The Promised Neverland’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2002,
-    "fact": "Ouran High School Host Club is a Japanese romantic comedy manga series written and illustrated by Bisco Hatori.",
-    "wikipediaSlug": "Ouran_High_School_Host_Club",
-    "image": "Ouran_High_School_Vol_1_cover.jpg",
+    "year": 2016,
+    "fact": "The Promised Neverland is a Japanese manga series written by Kaiu Shirai and illustrated by Posuka Demizu.",
+    "wikipediaSlug": "The_Promised_Neverland",
+    "image": "The_Promised_Neverland,_Volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 26856
+    "pageViews": 24233
   },
   {
-    "qid": "Q49182",
-    "title": "‘Cardcaptor Sakura’ begins",
+    "qid": "Q38277250",
+    "title": "‘The Quintessential Quintuplets’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1996,
-    "fact": "Cardcaptor Sakura, abbreviated as CCS, is a Japanese manga series written and illustrated by the manga group Clamp.",
-    "wikipediaSlug": "Cardcaptor_Sakura",
-    "image": "Cardcaptor_Sakura_vol1_cover.jpg",
+    "year": 2017,
+    "fact": "The Quintessential Quintuplets is a Japanese manga series written and illustrated by Negi Haruba.",
+    "wikipediaSlug": "The_Quintessential_Quintuplets",
+    "image": "The_Quintessential_Quintuplets_volume_1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 24489
+    "pageViews": 24162
   },
   {
     "qid": "Q3277067",
@@ -627,114 +550,59 @@
     "pageViews": 24047
   },
   {
-    "qid": "Q1525793",
-    "title": "‘Akame ga Kill!’ begins",
+    "qid": "Q49182",
+    "title": "‘Cardcaptor Sakura’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2010,
-    "fact": "Akame ga Kill!",
-    "wikipediaSlug": "Akame_ga_Kill!",
-    "image": "Akame_ga_Kill_volume_1_cover.jpg",
+    "year": 1996,
+    "fact": "Cardcaptor Sakura, abbreviated as CCS, is a Japanese manga series written and illustrated by the manga group Clamp.",
+    "wikipediaSlug": "Cardcaptor_Sakura",
+    "image": "Cardcaptor_Sakura_vol1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 24030
+    "pageViews": 23634
   },
   {
-    "qid": "Q223155",
-    "title": "‘Hellsing’ begins",
+    "qid": "Q537389",
+    "title": "‘Soul Eater’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1997,
-    "fact": "Hellsing is a Japanese manga series written and illustrated by Kouta Hirano.",
-    "wikipediaSlug": "Hellsing",
-    "image": "Hellsing_1.png",
+    "year": 2004,
+    "fact": "Soul Eater is a Japanese manga series written and illustrated by Atsushi Ohkubo.",
+    "wikipediaSlug": "Soul_Eater",
+    "image": "Soul_Eater_manga_volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 23686
+    "pageViews": 23256
   },
   {
-    "qid": "Q696302",
-    "title": "‘Black Butler’ begins",
+    "qid": "Q11419997",
+    "title": "‘Your Lie in April’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2006,
-    "fact": "Black Butler is a Japanese manga series written and illustrated by Yana Toboso.",
-    "wikipediaSlug": "Black_Butler",
-    "image": "Black_Butler_1.png",
+    "year": 2011,
+    "fact": "Your Lie in April is a Japanese romantic drama manga series written and illustrated by Naoshi Arakawa.",
+    "wikipediaSlug": "Your_Lie_in_April",
+    "image": "Your_Lie_in_April_Manga_cover.png",
     "imageRepo": "enwiki",
-    "pageViews": 23462
+    "pageViews": 22699
   },
   {
-    "qid": "Q714760",
-    "title": "‘Slam Dunk’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1990,
-    "fact": "Slam Dunk is a Japanese sports manga series written and illustrated by Takehiko Inoue.",
-    "wikipediaSlug": "Slam_Dunk_(manga)",
-    "image": "Slam_Dunk_(manga)_1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 23296
-  },
-  {
-    "qid": "Q647486",
-    "title": "‘Captain Tsubasa’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1981,
-    "fact": "Captain Tsubasa is a Japanese manga series written and illustrated by Yōichi Takahashi.",
-    "wikipediaSlug": "Captain_Tsubasa",
-    "image": "Captain_Tsubasa_1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 22880
-  },
-  {
-    "qid": "Q214771",
-    "title": "‘Elfen Lied’ begins",
+    "qid": "Q327773",
+    "title": "‘Ouran High School Host Club’ begins",
     "subtitle": "Japanese manga series",
     "year": 2002,
-    "fact": "Elfen Lied is a Japanese manga series written and illustrated by Lynn Okamoto.",
-    "wikipediaSlug": "Elfen_Lied",
-    "image": "Elfen_Lied_manga_volume_1.jpg",
+    "fact": "Ouran High School Host Club is a Japanese romantic comedy manga series written and illustrated by Bisco Hatori.",
+    "wikipediaSlug": "Ouran_High_School_Host_Club",
+    "image": "Ouran_High_School_Vol_1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 21682
+    "pageViews": 22386
   },
   {
-    "qid": "Q216204",
-    "title": "‘Fruits Basket’ begins",
+    "qid": "Q308035",
+    "title": "‘XxxHolic’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1998,
-    "fact": "Fruits Basket, sometimes abbreviated Furuba or Fruba (フルバ), is a Japanese manga series written and illustrated by Natsuki Takaya.",
-    "wikipediaSlug": "Fruits_Basket",
-    "image": "Fruits_Basket_manga.jpg",
+    "year": 2003,
+    "fact": "xxxHolic is a Japanese manga series written and illustrated by the manga group Clamp.",
+    "wikipediaSlug": "XxxHolic",
+    "image": "XxxHolic_vol1_Cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 21440
-  },
-  {
-    "qid": "Q275956",
-    "title": "‘Saint Seiya’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1986,
-    "fact": "Saint Seiya, also known as Saint Seiya: Knights of the Zodiac or simply Knights of the Zodiac, is a Japanese manga series written and illustrated by Masami Kurumada.",
-    "wikipediaSlug": "Saint_Seiya",
-    "image": "Saint_Seiya_1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 21211
-  },
-  {
-    "qid": "Q38277250",
-    "title": "‘The Quintessential Quintuplets’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2017,
-    "fact": "The Quintessential Quintuplets is a Japanese manga series written and illustrated by Negi Haruba.",
-    "wikipediaSlug": "The_Quintessential_Quintuplets",
-    "image": "The_Quintessential_Quintuplets_volume_1_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 20979
-  },
-  {
-    "qid": "Q423652",
-    "title": "‘Black Lagoon’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2002,
-    "fact": "Black Lagoon is a Japanese manga series written and illustrated by Rei Hiroe.",
-    "wikipediaSlug": "Black_Lagoon",
-    "image": "Black_Lagoon_01.png",
-    "imageRepo": "enwiki",
-    "pageViews": 20851
+    "pageViews": 21922
   },
   {
     "qid": "Q1058984",
@@ -745,7 +613,95 @@
     "wikipediaSlug": "Kingdom_(manga)",
     "image": "Kingdom_(manga)_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 19439
+    "pageViews": 21659
+  },
+  {
+    "qid": "Q223155",
+    "title": "‘Hellsing’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1997,
+    "fact": "Hellsing is a Japanese manga series written and illustrated by Kouta Hirano.",
+    "wikipediaSlug": "Hellsing",
+    "image": "Hellsing_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 21331
+  },
+  {
+    "qid": "Q216204",
+    "title": "‘Fruits Basket’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1998,
+    "fact": "Fruits Basket, sometimes abbreviated Furuba or Fruba (フルバ), is a Japanese manga series written and illustrated by Natsuki Takaya.",
+    "wikipediaSlug": "Fruits_Basket",
+    "image": "Fruits_Basket_manga.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 21161
+  },
+  {
+    "qid": "Q214771",
+    "title": "‘Elfen Lied’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2002,
+    "fact": "Elfen Lied is a Japanese manga series written and illustrated by Lynn Okamoto.",
+    "wikipediaSlug": "Elfen_Lied",
+    "image": "Elfen_Lied_manga_volume_1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 20963
+  },
+  {
+    "qid": "Q696302",
+    "title": "‘Black Butler’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2006,
+    "fact": "Black Butler is a Japanese manga series written and illustrated by Yana Toboso.",
+    "wikipediaSlug": "Black_Butler",
+    "image": "Black_Butler_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 20791
+  },
+  {
+    "qid": "Q1525793",
+    "title": "‘Akame ga Kill!’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2010,
+    "fact": "Akame ga Kill!",
+    "wikipediaSlug": "Akame_ga_Kill!",
+    "image": "Akame_ga_Kill_volume_1_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 20564
+  },
+  {
+    "qid": "Q647486",
+    "title": "‘Captain Tsubasa’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1981,
+    "fact": "Captain Tsubasa is a Japanese manga series written and illustrated by Yōichi Takahashi.",
+    "wikipediaSlug": "Captain_Tsubasa",
+    "image": "Captain_Tsubasa_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 20551
+  },
+  {
+    "qid": "Q714760",
+    "title": "‘Slam Dunk’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1990,
+    "fact": "Slam Dunk is a Japanese sports manga series written and illustrated by Takehiko Inoue.",
+    "wikipediaSlug": "Slam_Dunk_(manga)",
+    "image": "Slam_Dunk_(manga)_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 20379
+  },
+  {
+    "qid": "Q137475",
+    "title": "‘Lucky Luke’ begins",
+    "subtitle": "Belgian comics series by Morris",
+    "year": 1946,
+    "fact": "Lucky Luke is a Western comic album series created by Belgian cartoonist Morris in 1946.",
+    "wikipediaSlug": "Lucky_Luke",
+    "image": "LuckyLuke2.png",
+    "imageRepo": "enwiki",
+    "pageViews": 19118
   },
   {
     "qid": "Q80873",
@@ -756,73 +712,18 @@
     "wikipediaSlug": "Azumanga_Daioh",
     "image": "AzumangaDaioh-vol1cover-jp.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 19347
+    "pageViews": 18929
   },
   {
-    "qid": "Q495919",
-    "title": "‘Blue Exorcist’ begins",
+    "qid": "Q423652",
+    "title": "‘Black Lagoon’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2009,
-    "fact": "Blue Exorcist is a Japanese manga series written and illustrated by Kazue Kato.",
-    "wikipediaSlug": "Blue_Exorcist",
-    "image": "Blue_Exorcist_vol_1.png",
+    "year": 2002,
+    "fact": "Black Lagoon is a Japanese manga series written and illustrated by Rei Hiroe.",
+    "wikipediaSlug": "Black_Lagoon",
+    "image": "Black_Lagoon_01.png",
     "imageRepo": "enwiki",
-    "pageViews": 18779
-  },
-  {
-    "qid": "Q4347",
-    "title": "‘Barefoot Gen’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1973,
-    "fact": "Barefoot Gen is a Japanese historical manga series written and illustrated by Keiji Nakazawa, loosely based on Nakazawa's experiences as a survivor of the Hiroshima atomic bombing.",
-    "wikipediaSlug": "Barefoot_Gen",
-    "image": "Barefoot_Gen_volume_one.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 17940
-  },
-  {
-    "qid": "Q715723",
-    "title": "‘Urusei Yatsura’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1978,
-    "fact": "Urusei Yatsura (うる星やつら) is a Japanese manga series written and illustrated by Rumiko Takahashi.",
-    "wikipediaSlug": "Urusei_Yatsura",
-    "image": "Urusei_Yatsura_volume_1_tankobon_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 17810
-  },
-  {
-    "qid": "Q11606274",
-    "title": "‘Seraph of the End’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2012,
-    "fact": "Seraph of the End is a Japanese dark fantasy manga series.",
-    "wikipediaSlug": "Seraph_of_the_End",
-    "image": "Seraph_of_the_End.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 17721
-  },
-  {
-    "qid": "Q830771",
-    "title": "‘Highschool of the Dead’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2006,
-    "fact": "Highschool of the Dead, known in Japan as Apocalyptic Academy: Highschool of the Dead, is a Japanese manga series written by Daisuke Satō and illustrated by Shōji Satō.",
-    "wikipediaSlug": "Highschool_of_the_Dead",
-    "image": "Highschool_of_the_Dead_volume_1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 17419
-  },
-  {
-    "qid": "Q945730",
-    "title": "‘Parasyte’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1989,
-    "fact": "Parasyte is a Japanese science fiction horror manga series written and illustrated by Hitoshi Iwaaki.",
-    "wikipediaSlug": "Parasyte",
-    "image": "Parasyte_4.png",
-    "imageRepo": "enwiki",
-    "pageViews": 17058
+    "pageViews": 18896
   },
   {
     "qid": "Q91486",
@@ -833,51 +734,7 @@
     "wikipediaSlug": "Akira_(manga)",
     "image": "Akira_Volume_1_Cover_Japanese_Version_(Manga).jpg",
     "imageRepo": "enwiki",
-    "pageViews": 17036
-  },
-  {
-    "qid": "Q482715",
-    "title": "‘Kuroko's Basketball’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2009,
-    "fact": "Kuroko's Basketball is a Japanese sports manga series written and illustrated by Tadatoshi Fujimaki.",
-    "wikipediaSlug": "Kuroko%27s_Basketball",
-    "image": "Kuroko_no_Basuke_Cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 16932
-  },
-  {
-    "qid": "Q1057617",
-    "title": "‘Gantz’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2000,
-    "fact": "Gantz is a Japanese manga series written and illustrated by Hiroya Oku.",
-    "wikipediaSlug": "Gantz",
-    "image": "Gantz_vol._1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 16725
-  },
-  {
-    "qid": "Q11377464",
-    "title": "‘Alice in Borderland’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2010,
-    "fact": "Alice in Borderland is a Japanese manga series written and illustrated by Haro Aso.",
-    "wikipediaSlug": "Alice_in_Borderland",
-    "image": "Alice_in_Borderland_cover.jpeg",
-    "imageRepo": "enwiki",
-    "pageViews": 16410
-  },
-  {
-    "qid": "Q494357",
-    "title": "‘Future Diary’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2006,
-    "fact": "Future Diary is a Japanese manga series written and illustrated by Sakae Esuno.",
-    "wikipediaSlug": "Future_Diary",
-    "image": "Mirainikkicover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 16231
+    "pageViews": 18314
   },
   {
     "qid": "Q91458",
@@ -888,18 +745,106 @@
     "wikipediaSlug": "20th_Century_Boys",
     "image": "20thcenturyboys01.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 16184
+    "pageViews": 18130
   },
   {
-    "qid": "Q482482",
-    "title": "‘K-On!’ begins",
+    "qid": "Q275956",
+    "title": "‘Saint Seiya’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2007,
-    "fact": "K-On!",
-    "wikipediaSlug": "K-On!",
-    "image": "K-On!_manga_volume_1_cover.jpg",
+    "year": 1986,
+    "fact": "Saint Seiya, also known as Saint Seiya: Knights of the Zodiac or simply Knights of the Zodiac, is a Japanese manga series written and illustrated by Masami Kurumada.",
+    "wikipediaSlug": "Saint_Seiya",
+    "image": "Saint_Seiya_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 15963
+    "pageViews": 18076
+  },
+  {
+    "qid": "Q830771",
+    "title": "‘Highschool of the Dead’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2006,
+    "fact": "Highschool of the Dead, known in Japan as Apocalyptic Academy: Highschool of the Dead, is a Japanese manga series written by Daisuke Satō and illustrated by Shōji Satō.",
+    "wikipediaSlug": "Highschool_of_the_Dead",
+    "image": "Highschool_of_the_Dead_volume_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 17370
+  },
+  {
+    "qid": "Q1057617",
+    "title": "‘Gantz’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2000,
+    "fact": "Gantz is a Japanese manga series written and illustrated by Hiroya Oku.",
+    "wikipediaSlug": "Gantz",
+    "image": "Gantz_vol._1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 16971
+  },
+  {
+    "qid": "Q11606274",
+    "title": "‘Seraph of the End’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2012,
+    "fact": "Seraph of the End is a Japanese dark fantasy manga series.",
+    "wikipediaSlug": "Seraph_of_the_End",
+    "image": "Seraph_of_the_End.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 16805
+  },
+  {
+    "qid": "Q30924292",
+    "title": "‘Beastars’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2016,
+    "fact": "Beastars is a Japanese manga series written and illustrated by Paru Itagaki.",
+    "wikipediaSlug": "Beastars",
+    "image": "BEASTARS,_volume_1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 16783
+  },
+  {
+    "qid": "Q495919",
+    "title": "‘Blue Exorcist’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2009,
+    "fact": "Blue Exorcist is a Japanese manga series written and illustrated by Kazue Kato.",
+    "wikipediaSlug": "Blue_Exorcist",
+    "image": "Blue_Exorcist_vol_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 16659
+  },
+  {
+    "qid": "Q945730",
+    "title": "‘Parasyte’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1989,
+    "fact": "Parasyte is a Japanese science fiction horror manga series written and illustrated by Hitoshi Iwaaki.",
+    "wikipediaSlug": "Parasyte",
+    "image": "Parasyte_4.png",
+    "imageRepo": "enwiki",
+    "pageViews": 16639
+  },
+  {
+    "qid": "Q715723",
+    "title": "‘Urusei Yatsura’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1978,
+    "fact": "Urusei Yatsura (うる星やつら) is a Japanese manga series written and illustrated by Rumiko Takahashi.",
+    "wikipediaSlug": "Urusei_Yatsura",
+    "image": "Urusei_Yatsura_volume_1_tankobon_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 16210
+  },
+  {
+    "qid": "Q696236",
+    "title": "‘Magic Knight Rayearth’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1993,
+    "fact": "Magic Knight Rayearth is a Japanese manga series written and illustrated by Clamp.",
+    "wikipediaSlug": "Magic_Knight_Rayearth",
+    "image": "MagicKnightRayearth.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 15825
   },
   {
     "qid": "Q699631",
@@ -910,29 +855,51 @@
     "wikipediaSlug": "The_Rose_of_Versailles",
     "image": "The_Rose_of_Versailles_Volume_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 15900
+    "pageViews": 15471
   },
   {
-    "qid": "Q726431",
-    "title": "‘Dilbert’ begins",
-    "subtitle": "American comic strip",
-    "year": 1989,
-    "fact": "Dilbert is an American comic strip which was written and illustrated by Scott Adams, first published on April 16, 1989.",
-    "wikipediaSlug": "Dilbert",
-    "image": "Dilbert-20050910.png",
-    "imageRepo": "enwiki",
-    "pageViews": 15721
-  },
-  {
-    "qid": "Q22123892",
-    "title": "‘Cells at Work!’ begins",
+    "qid": "Q9048543",
+    "title": "‘The Seven Deadly Sins’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2015,
-    "fact": "Cells at Work!",
-    "wikipediaSlug": "Cells_at_Work!",
-    "image": "Cells_at_Work_v1_cover.jpg",
+    "year": 2012,
+    "fact": "The Seven Deadly Sins is a Japanese fantasy manga series written and illustrated by Nakaba Suzuki.",
+    "wikipediaSlug": "The_Seven_Deadly_Sins_(manga)",
+    "image": "Nanatsu_no_Taizai_Volume_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 14341
+    "pageViews": 15390
+  },
+  {
+    "qid": "Q482715",
+    "title": "‘Kuroko's Basketball’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2009,
+    "fact": "Kuroko's Basketball is a Japanese sports manga series written and illustrated by Tadatoshi Fujimaki.",
+    "wikipediaSlug": "Kuroko%27s_Basketball",
+    "image": "Kuroko_no_Basuke_Cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 15120
+  },
+  {
+    "qid": "Q482482",
+    "title": "‘K-On!’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2007,
+    "fact": "K-On!",
+    "wikipediaSlug": "K-On!",
+    "image": "K-On!_manga_volume_1_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 14960
+  },
+  {
+    "qid": "Q494357",
+    "title": "‘Future Diary’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2006,
+    "fact": "Future Diary is a Japanese manga series written and illustrated by Sakae Esuno.",
+    "wikipediaSlug": "Future_Diary",
+    "image": "Mirainikkicover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 14886
   },
   {
     "qid": "Q13915",
@@ -946,17 +913,6 @@
     "pageViews": 14225
   },
   {
-    "qid": "Q714064",
-    "title": "‘City Hunter’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1985,
-    "fact": "City Hunter is a Japanese manga series written and illustrated by Tsukasa Hojo.",
-    "wikipediaSlug": "City_Hunter",
-    "image": "City_Hunter_1.png",
-    "imageRepo": "enwiki",
-    "pageViews": 14077
-  },
-  {
     "qid": "Q1055370",
     "title": "‘Mushishi’ begins",
     "subtitle": "Japanese manga series",
@@ -965,18 +921,18 @@
     "wikipediaSlug": "Mushishi",
     "image": "Mushishi,_Volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 14038
+    "pageViews": 14217
   },
   {
-    "qid": "Q11147846",
-    "title": "‘Noragami’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2010,
-    "fact": "Noragami: Stray God is a Japanese manga series written and illustrated by the manga artist duo Adachitoka.",
-    "wikipediaSlug": "Noragami",
-    "image": "Noragami_1.png",
+    "qid": "Q726431",
+    "title": "‘Dilbert’ begins",
+    "subtitle": "American comic strip",
+    "year": 1989,
+    "fact": "Dilbert is an American comic strip which was written and illustrated by Scott Adams, first published on April 16, 1989.",
+    "wikipediaSlug": "Dilbert",
+    "image": "Dilbert-20050910.png",
     "imageRepo": "enwiki",
-    "pageViews": 13772
+    "pageViews": 13938
   },
   {
     "qid": "Q170019",
@@ -998,29 +954,7 @@
     "wikipediaSlug": "Battle_Angel_Alita",
     "image": "Battle_Angel_Alita_vol01.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 13537
-  },
-  {
-    "qid": "Q696236",
-    "title": "‘Magic Knight Rayearth’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1993,
-    "fact": "Magic Knight Rayearth is a Japanese manga series written and illustrated by Clamp.",
-    "wikipediaSlug": "Magic_Knight_Rayearth",
-    "image": "MagicKnightRayearth.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 13137
-  },
-  {
-    "qid": "Q701050",
-    "title": "‘Chibi Maruko-chan’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1986,
-    "fact": "Chibi Maruko-chan is a manga series written and illustrated by Momoko Sakura.",
-    "wikipediaSlug": "Chibi_Maruko-chan",
-    "image": "Chibi_maruko-chan_comic_no_1_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 12878
+    "pageViews": 13739
   },
   {
     "qid": "Q839091",
@@ -1031,51 +965,51 @@
     "wikipediaSlug": "Lucky_Star_(manga)",
     "image": "Lucky_Star_vol_1_manga_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 12870
+    "pageViews": 13507
   },
   {
-    "qid": "Q219610",
-    "title": "‘Shaman King’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1998,
-    "fact": "Shaman King is a Japanese manga series written and illustrated by Hiroyuki Takei.",
-    "wikipediaSlug": "Shaman_King",
-    "image": "Shaman_King_vol._32.png",
+    "qid": "Q1799866",
+    "title": "‘Detective Comics’ begins",
+    "subtitle": "Title used for two American comic book series",
+    "year": 1937,
+    "fact": "Detective Comics is an American comic book series published by Detective Comics, later shortened to DC Comics.",
+    "wikipediaSlug": "Detective_Comics",
+    "image": "Detective_Comics_27_(May_1939).png",
     "imageRepo": "enwiki",
-    "pageViews": 12741
+    "pageViews": 13161
   },
   {
-    "qid": "Q761921",
-    "title": "‘Magi: The Labyrinth of Magic’ begins",
+    "qid": "Q714064",
+    "title": "‘City Hunter’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2009,
-    "fact": "Magi: The Labyrinth of Magic is a Japanese manga series written and illustrated by Shinobu Ohtaka.",
-    "wikipediaSlug": "Magi:_The_Labyrinth_of_Magic",
-    "image": "MagiCover01.png",
+    "year": 1985,
+    "fact": "City Hunter is a Japanese manga series written and illustrated by Tsukasa Hojo.",
+    "wikipediaSlug": "City_Hunter",
+    "image": "City_Hunter_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 12272
+    "pageViews": 12623
   },
   {
-    "qid": "Q476230",
-    "title": "‘Claymore’ begins",
+    "qid": "Q22123892",
+    "title": "‘Cells at Work!’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2007,
-    "fact": "Claymore is a Japanese dark fantasy manga series written and illustrated by Norihiro Yagi.",
-    "wikipediaSlug": "Claymore_(manga)",
-    "image": "ClaymoreCoverTankobon1.jpg",
+    "year": 2015,
+    "fact": "Cells at Work!",
+    "wikipediaSlug": "Cells_at_Work!",
+    "image": "Cells_at_Work_v1_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 12238
+  },
+  {
+    "qid": "Q4347",
+    "title": "‘Barefoot Gen’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1973,
+    "fact": "Barefoot Gen is a Japanese historical manga series written and illustrated by Keiji Nakazawa, loosely based on Nakazawa's experiences as a survivor of the Hiroshima atomic bombing.",
+    "wikipediaSlug": "Barefoot_Gen",
+    "image": "Barefoot_Gen_volume_one.jpg",
     "imageRepo": "enwiki",
     "pageViews": 12110
-  },
-  {
-    "qid": "Q392125",
-    "title": "‘Tokyo Mew Mew’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2000,
-    "fact": "Tokyo Mew Mew is a Japanese manga series created and illustrated by Mia Ikumi and written by Reiko Yoshida.",
-    "wikipediaSlug": "Tokyo_Mew_Mew",
-    "image": "Mewmew.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 11832
   },
   {
     "qid": "Q723727",
@@ -1089,6 +1023,72 @@
     "pageViews": 11630
   },
   {
+    "qid": "Q11147846",
+    "title": "‘Noragami’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2010,
+    "fact": "Noragami: Stray God is a Japanese manga series written and illustrated by the manga artist duo Adachitoka.",
+    "wikipediaSlug": "Noragami",
+    "image": "Noragami_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 11579
+  },
+  {
+    "qid": "Q11377464",
+    "title": "‘Alice in Borderland’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2010,
+    "fact": "Alice in Borderland is a Japanese manga series written and illustrated by Haro Aso.",
+    "wikipediaSlug": "Alice_in_Borderland",
+    "image": "Alice_in_Borderland_cover.jpeg",
+    "imageRepo": "enwiki",
+    "pageViews": 11331
+  },
+  {
+    "qid": "Q476230",
+    "title": "‘Claymore’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2007,
+    "fact": "Claymore is a Japanese dark fantasy manga series written and illustrated by Norihiro Yagi.",
+    "wikipediaSlug": "Claymore_(manga)",
+    "image": "ClaymoreCoverTankobon1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 11313
+  },
+  {
+    "qid": "Q761921",
+    "title": "‘Magi: The Labyrinth of Magic’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2009,
+    "fact": "Magi: The Labyrinth of Magic is a Japanese manga series written and illustrated by Shinobu Ohtaka.",
+    "wikipediaSlug": "Magi:_The_Labyrinth_of_Magic",
+    "image": "MagiCover01.png",
+    "imageRepo": "enwiki",
+    "pageViews": 11253
+  },
+  {
+    "qid": "Q219610",
+    "title": "‘Shaman King’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1998,
+    "fact": "Shaman King is a Japanese manga series written and illustrated by Hiroyuki Takei.",
+    "wikipediaSlug": "Shaman_King",
+    "image": "Shaman_King_vol._32.png",
+    "imageRepo": "enwiki",
+    "pageViews": 11175
+  },
+  {
+    "qid": "Q701050",
+    "title": "‘Chibi Maruko-chan’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1986,
+    "fact": "Chibi Maruko-chan is a manga series written and illustrated by Momoko Sakura.",
+    "wikipediaSlug": "Chibi_Maruko-chan",
+    "image": "Chibi_maruko-chan_comic_no_1_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 10867
+  },
+  {
     "qid": "Q221369",
     "title": "‘Chobits’ begins",
     "subtitle": "Japanese manga series",
@@ -1097,51 +1097,18 @@
     "wikipediaSlug": "Chobits",
     "image": "Chobits_volume_1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 11580
+    "pageViews": 10532
   },
   {
-    "qid": "Q1799866",
-    "title": "‘Detective Comics’ begins",
-    "subtitle": "Title used for two American comic book series",
-    "year": 1937,
-    "fact": "Detective Comics is an American comic book series published by Detective Comics, later shortened to DC Comics.",
-    "wikipediaSlug": "Detective_Comics",
-    "image": "Detective_Comics_27_(May_1939).png",
-    "imageRepo": "enwiki",
-    "pageViews": 10526
-  },
-  {
-    "qid": "Q582763",
-    "title": "‘Hikaru no Go’ begins",
+    "qid": "Q392125",
+    "title": "‘Tokyo Mew Mew’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1999,
-    "fact": "Hikaru no Go is a Japanese manga series based on the board game Go, written by Yumi Hotta and illustrated by Takeshi Obata.",
-    "wikipediaSlug": "Hikaru_no_Go",
-    "image": "Hikaru_no_Go_1.png",
+    "year": 2000,
+    "fact": "Tokyo Mew Mew is a Japanese manga series created and illustrated by Mia Ikumi and written by Reiko Yoshida.",
+    "wikipediaSlug": "Tokyo_Mew_Mew",
+    "image": "Mewmew.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 10387
-  },
-  {
-    "qid": "Q501456",
-    "title": "‘W.I.T.C.H.’ begins",
-    "subtitle": "Italian fantasy comics series",
-    "year": 2001,
-    "fact": "W.I.T.C.H. is an Italian fantasy Disney comics series created by Elisabetta Gnone, Alessandro Barbucci, and Barbara Canepa.",
-    "wikipediaSlug": "W.I.T.C.H.",
-    "image": "WITCHposter.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 10019
-  },
-  {
-    "qid": "Q531298",
-    "title": "‘Zatch Bell!’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2001,
-    "fact": "Zatch Bell!, known in Japan as Konjiki no Gash!!, is a Japanese manga series written and illustrated by Makoto Raiku.",
-    "wikipediaSlug": "Zatch_Bell!",
-    "image": "Gash_Bel.png",
-    "imageRepo": "enwiki",
-    "pageViews": 9875
+    "pageViews": 10049
   },
   {
     "qid": "Q862850",
@@ -1155,26 +1122,26 @@
     "pageViews": 9616
   },
   {
-    "qid": "Q11611205",
-    "title": "‘A Silent Voice’ begins",
+    "qid": "Q531298",
+    "title": "‘Zatch Bell!’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2013,
-    "fact": "A Silent Voice is a Japanese manga series written and illustrated by Yoshitoki Ōima.",
-    "wikipediaSlug": "A_Silent_Voice_(manga)",
-    "image": "Koe_no_Katachi,_Volume_1.jpg",
+    "year": 2001,
+    "fact": "Zatch Bell!, known in Japan as Konjiki no Gash!!, is a Japanese manga series written and illustrated by Makoto Raiku.",
+    "wikipediaSlug": "Zatch_Bell!",
+    "image": "Gash_Bel.png",
     "imageRepo": "enwiki",
-    "pageViews": 9498
+    "pageViews": 9292
   },
   {
-    "qid": "Q270595",
-    "title": "‘Vampire Knight’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2004,
-    "fact": "Vampire Knight is a Japanese manga series written by Matsuri Hino.",
-    "wikipediaSlug": "Vampire_Knight",
-    "image": "Vampire_Knight,_Volume_1.jpg",
+    "qid": "Q501456",
+    "title": "‘W.I.T.C.H.’ begins",
+    "subtitle": "Italian fantasy comics series",
+    "year": 2001,
+    "fact": "W.I.T.C.H. is an Italian fantasy Disney comics series created by Elisabetta Gnone, Alessandro Barbucci, and Barbara Canepa.",
+    "wikipediaSlug": "W.I.T.C.H.",
+    "image": "WITCHposter.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 9240
+    "pageViews": 9288
   },
   {
     "qid": "Q696210",
@@ -1185,40 +1152,18 @@
     "wikipediaSlug": "Fushigi_Y%C3%BBgi",
     "image": "Fushigi_Yugi,_Japanese_Volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 8787
+    "pageViews": 8616
   },
   {
-    "qid": "Q804555",
-    "title": "‘Bakuman’ begins",
+    "qid": "Q582630",
+    "title": "‘Sgt. Frog’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2008,
-    "fact": "Bakuman is a Japanese manga series written by Tsugumi Ohba and illustrated by Takeshi Obata, the same creative team responsible for Death Note.",
-    "wikipediaSlug": "Bakuman",
-    "image": "Bakuman_Vol_1_Cover.jpg",
+    "year": 1999,
+    "fact": "Sgt.",
+    "wikipediaSlug": "Sgt._Frog",
+    "image": "Kerorotankobon1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 8607
-  },
-  {
-    "qid": "Q862351",
-    "title": "‘Maison Ikkoku’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1980,
-    "fact": "Maison Ikkoku is a Japanese manga series written and illustrated by Rumiko Takahashi.",
-    "wikipediaSlug": "Maison_Ikkoku",
-    "image": "Maison_Ikkoku_Volume_1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 8490
-  },
-  {
-    "qid": "Q275953",
-    "title": "‘Mermaid Melody Pichi Pichi Pitch’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 2002,
-    "fact": "Pichi Pichi Pitch is a Japanese manga series created and illustrated by Pink Hanamori and written by Michiko Yokote.",
-    "wikipediaSlug": "Mermaid_Melody_Pichi_Pichi_Pitch",
-    "image": "Pichi_Pichi_Pitch_manga_vol_1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 8458
+    "pageViews": 8505
   },
   {
     "qid": "Q95063",
@@ -1232,15 +1177,48 @@
     "pageViews": 8395
   },
   {
-    "qid": "Q322613",
-    "title": "‘Love Hina’ begins",
+    "qid": "Q804555",
+    "title": "‘Bakuman’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1998,
-    "fact": "Love Hina is a Japanese manga series written and illustrated by Ken Akamatsu.",
-    "wikipediaSlug": "Love_Hina",
-    "image": "Love_Hina_volume_1.jpg",
+    "year": 2008,
+    "fact": "Bakuman is a Japanese manga series written by Tsugumi Ohba and illustrated by Takeshi Obata, the same creative team responsible for Death Note.",
+    "wikipediaSlug": "Bakuman",
+    "image": "Bakuman_Vol_1_Cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 8357
+    "pageViews": 8382
+  },
+  {
+    "qid": "Q582763",
+    "title": "‘Hikaru no Go’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1999,
+    "fact": "Hikaru no Go is a Japanese manga series based on the board game Go, written by Yumi Hotta and illustrated by Takeshi Obata.",
+    "wikipediaSlug": "Hikaru_no_Go",
+    "image": "Hikaru_no_Go_1.png",
+    "imageRepo": "enwiki",
+    "pageViews": 8291
+  },
+  {
+    "qid": "Q270595",
+    "title": "‘Vampire Knight’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2004,
+    "fact": "Vampire Knight is a Japanese manga series written by Matsuri Hino.",
+    "wikipediaSlug": "Vampire_Knight",
+    "image": "Vampire_Knight,_Volume_1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 8236
+  },
+  {
+    "qid": "Q862351",
+    "title": "‘Maison Ikkoku’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1980,
+    "fact": "Maison Ikkoku is a Japanese manga series written and illustrated by Rumiko Takahashi.",
+    "wikipediaSlug": "Maison_Ikkoku",
+    "image": "Maison_Ikkoku_Volume_1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 8129
   },
   {
     "qid": "Q706167",
@@ -1251,29 +1229,7 @@
     "wikipediaSlug": "The_Prince_of_Tennis",
     "image": "Prince_of_Tennis_Volume_01.JPG",
     "imageRepo": "enwiki",
-    "pageViews": 7573
-  },
-  {
-    "qid": "Q582630",
-    "title": "‘Sgt. Frog’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1999,
-    "fact": "Sgt.",
-    "wikipediaSlug": "Sgt._Frog",
-    "image": "Kerorotankobon1.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 7318
-  },
-  {
-    "qid": "Q467681",
-    "title": "‘Oh My Goddess!’ begins",
-    "subtitle": "Japanese manga series",
-    "year": 1988,
-    "fact": "Oh My Goddess!, or Ah!",
-    "wikipediaSlug": "Oh_My_Goddess!",
-    "image": "Oh_My_Goddess_Manga_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 7243
+    "pageViews": 7983
   },
   {
     "qid": "Q12116",
@@ -1284,29 +1240,51 @@
     "wikipediaSlug": "Corto_Maltese",
     "image": "Corto_Maltese-comics_series.png",
     "imageRepo": "enwiki",
-    "pageViews": 7217
+    "pageViews": 7581
   },
   {
-    "qid": "Q1813828",
-    "title": "‘Oruchuban Ebichu’ begins",
+    "qid": "Q467681",
+    "title": "‘Oh My Goddess!’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1990,
-    "fact": "Oruchuban Ebichu (おるちゅばんエビちゅ) is a Japanese manga series by Risa Itō that was published by Futabasha Publishers.",
-    "wikipediaSlug": "Oruchuban_Ebichu",
-    "image": "EbichuDVD.jpg",
+    "year": 1988,
+    "fact": "Oh My Goddess!, or Ah!",
+    "wikipediaSlug": "Oh_My_Goddess!",
+    "image": "Oh_My_Goddess_Manga_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 6198
+    "pageViews": 7221
   },
   {
-    "qid": "Q642944",
-    "title": "‘Negima! Magister Negi Magi’ begins",
+    "qid": "Q322613",
+    "title": "‘Love Hina’ begins",
     "subtitle": "Japanese manga series",
-    "year": 2003,
-    "fact": "Negima!",
-    "wikipediaSlug": "Negima!_Magister_Negi_Magi",
-    "image": "Negima!_Magister_Negi_Magi_1.png",
+    "year": 1998,
+    "fact": "Love Hina is a Japanese manga series written and illustrated by Ken Akamatsu.",
+    "wikipediaSlug": "Love_Hina",
+    "image": "Love_Hina_volume_1.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 5666
+    "pageViews": 6946
+  },
+  {
+    "qid": "Q11611205",
+    "title": "‘A Silent Voice’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2013,
+    "fact": "A Silent Voice is a Japanese manga series written and illustrated by Yoshitoki Ōima.",
+    "wikipediaSlug": "A_Silent_Voice_(manga)",
+    "image": "Koe_no_Katachi,_Volume_1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 6430
+  },
+  {
+    "qid": "Q275953",
+    "title": "‘Mermaid Melody Pichi Pichi Pitch’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 2002,
+    "fact": "Pichi Pichi Pitch is a Japanese manga series created and illustrated by Pink Hanamori and written by Michiko Yokote.",
+    "wikipediaSlug": "Mermaid_Melody_Pichi_Pichi_Pitch",
+    "image": "Pichi_Pichi_Pitch_manga_vol_1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 5751
   },
   {
     "qid": "Q1046959",
@@ -1317,18 +1295,29 @@
     "wikipediaSlug": "Nodame_Cantabile",
     "image": "Nodame_Cantabile_Vol.1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 5417
+    "pageViews": 5388
   },
   {
-    "qid": "Q113329",
-    "title": "‘Magic Kaito’ begins",
+    "qid": "Q642944",
+    "title": "‘Negima! Magister Negi Magi’ begins",
     "subtitle": "Japanese manga series",
-    "year": 1987,
-    "fact": "Magic Kaito is a Japanese manga series written and illustrated by Gosho Aoyama.",
-    "wikipediaSlug": "Magic_Kaito",
-    "image": "MagicKaito1.jpg",
+    "year": 2003,
+    "fact": "Negima!",
+    "wikipediaSlug": "Negima!_Magister_Negi_Magi",
+    "image": "Negima!_Magister_Negi_Magi_1.png",
     "imageRepo": "enwiki",
-    "pageViews": 4732
+    "pageViews": 5340
+  },
+  {
+    "qid": "Q1813828",
+    "title": "‘Oruchuban Ebichu’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1990,
+    "fact": "Oruchuban Ebichu (おるちゅばんエビちゅ) is a Japanese manga series by Risa Itō that was published by Futabasha Publishers.",
+    "wikipediaSlug": "Oruchuban_Ebichu",
+    "image": "EbichuDVD.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4745
   },
   {
     "qid": "Q137308",
@@ -1339,7 +1328,7 @@
     "wikipediaSlug": "Blueberry_(comics)",
     "image": "Blueberry_Giraud.png",
     "imageRepo": "enwiki",
-    "pageViews": 4577
+    "pageViews": 4582
   },
   {
     "qid": "Q482472",
@@ -1350,7 +1339,18 @@
     "wikipediaSlug": "School_Rumble",
     "image": "School_Rumble_13.png",
     "imageRepo": "enwiki",
-    "pageViews": 4082
+    "pageViews": 4234
+  },
+  {
+    "qid": "Q113329",
+    "title": "‘Magic Kaito’ begins",
+    "subtitle": "Japanese manga series",
+    "year": 1987,
+    "fact": "Magic Kaito is a Japanese manga series written and illustrated by Gosho Aoyama.",
+    "wikipediaSlug": "Magic_Kaito",
+    "image": "MagicKaito1.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 4018
   },
   {
     "qid": "Q282464",
@@ -1361,18 +1361,7 @@
     "wikipediaSlug": "Basilisk_(manga)",
     "image": "Basilisk_vol1_cover.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 3548
-  },
-  {
-    "qid": "Q737153",
-    "title": "‘Gaston’ begins",
-    "subtitle": "Comic strip series",
-    "year": 1957,
-    "fact": "Gaston is a Belgian gag-a-day comic strip created in 1957 by the Belgian cartoonist André Franquin in the Franco-Belgian comics magazine Spirou.",
-    "wikipediaSlug": "Gaston_(comics)",
-    "image": "Gaston_Lagaffe-comics_series.png",
-    "imageRepo": "enwiki",
-    "pageViews": 3057
+    "pageViews": 3420
   },
   {
     "qid": "Q1130014",
@@ -1383,6 +1372,17 @@
     "wikipediaSlug": "Spirou_%26_Fantasio",
     "image": "Spirou-ensemble.png",
     "imageRepo": "enwiki",
-    "pageViews": 3054
+    "pageViews": 3174
+  },
+  {
+    "qid": "Q737153",
+    "title": "‘Gaston’ begins",
+    "subtitle": "Comic strip series",
+    "year": 1957,
+    "fact": "Gaston is a Belgian gag-a-day comic strip created in 1957 by the Belgian cartoonist André Franquin in the Franco-Belgian comics magazine Spirou.",
+    "wikipediaSlug": "Gaston_(comics)",
+    "image": "Gaston_Lagaffe-comics_series.png",
+    "imageRepo": "enwiki",
+    "pageViews": 2873
   }
 ]

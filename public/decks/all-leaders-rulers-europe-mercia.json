@@ -8,7 +8,7 @@
     "wikipediaSlug": "Ecgberht,_King_of_Wessex",
     "image": "Egbert_-_MS_Royal_14_B_V.jpg",
     "imageRepo": "commons",
-    "pageViews": 24027
+    "pageViews": 23121
   },
   {
     "qid": "Q192925",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Offa_of_Mercia",
     "image": "Offa,_King_of_Mercia,_silver_penny;_(obverse).png",
     "imageRepo": "commons",
-    "pageViews": 9086
+    "pageViews": 9622
   },
   {
     "qid": "Q332123",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Penda_of_Mercia",
     "image": "Penda_of_Mercia.jpg",
     "imageRepo": "commons",
-    "pageViews": 5410
+    "pageViews": 6164
   },
   {
     "qid": "Q272148",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "%C3%86thelbald_of_Mercia",
     "image": "The_Repton_Stone-_detail.JPG",
     "imageRepo": "commons",
-    "pageViews": 2187
+    "pageViews": 2312
   },
   {
     "qid": "Q762675",
@@ -63,18 +63,7 @@
     "wikipediaSlug": "Coenwulf_of_Mercia",
     "image": "Coenwulf,_King_of_Mercia,_gold_mancus;_struck_796–821_AD_(obverse).png",
     "imageRepo": "commons",
-    "pageViews": 2025
-  },
-  {
-    "qid": "Q852077",
-    "title": "Burgred of Mercia becomes King of Mercia",
-    "subtitle": null,
-    "year": 852,
-    "fact": "Burgred was an Anglo-Saxon king of Mercia from 852 to 874.",
-    "wikipediaSlug": "Burgred_of_Mercia",
-    "image": "Burgred,_King_of_Mercia,_silver_penny_(phase_IIb);_struck_866–868∕870_AD_(obverse).jpg",
-    "imageRepo": "commons",
-    "pageViews": 1885
+    "pageViews": 2116
   },
   {
     "qid": "Q272212",
@@ -85,7 +74,18 @@
     "wikipediaSlug": "%C3%86thelred_of_Mercia",
     "image": "St_John's_Church,_Chester_-_Westfenster_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 1822
+    "pageViews": 1856
+  },
+  {
+    "qid": "Q852077",
+    "title": "Burgred of Mercia becomes King of Mercia",
+    "subtitle": null,
+    "year": 852,
+    "fact": "Burgred was an Anglo-Saxon king of Mercia from 852 to 874.",
+    "wikipediaSlug": "Burgred_of_Mercia",
+    "image": "Burgred,_King_of_Mercia,_silver_penny_(phase_IIb);_struck_866–868∕870_AD_(obverse).jpg",
+    "imageRepo": "commons",
+    "pageViews": 1817
   },
   {
     "qid": "Q164499",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Beornwulf_of_Mercia",
     "image": "Beornwulf,_King_of_Mercia,_silver_penny_(group_I);_struck_823–825_AD_(obverse).png",
     "imageRepo": "commons",
-    "pageViews": 1687
+    "pageViews": 1662
   },
   {
     "qid": "Q888634",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Ceolwulf_I_of_Mercia",
     "image": "Ceolwulf_I,_King_of_Mercia,_silver_penny;_struck_821–823_AD_(obverse).png",
     "imageRepo": "commons",
-    "pageViews": 1389
+    "pageViews": 1313
   },
   {
     "qid": "Q518935",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Wiglaf_of_Mercia",
     "image": "Wiglaf,_King_of_Mercia,_silver_penny_(first_reign);_struck_827–829_AD_(obverse).jpg",
     "imageRepo": "commons",
-    "pageViews": 1354
+    "pageViews": 1299
   },
   {
     "qid": "Q727889",
@@ -140,6 +140,6 @@
     "wikipediaSlug": "Ecgfrith_of_Mercia",
     "image": "Ecgfrith_of_Mercia_-_Cotton_MS_Nero_D_VII_f._4r.png",
     "imageRepo": "commons",
-    "pageViews": 1188
+    "pageViews": 1165
   }
 ]

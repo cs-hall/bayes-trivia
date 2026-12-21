@@ -8,7 +8,7 @@
     "wikipediaSlug": "Sanae_Takaichi",
     "image": "Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg",
     "imageRepo": "commons",
-    "pageViews": 283354
+    "pageViews": 108681
   },
   {
     "qid": "Q132345",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Shinzo_Abe",
     "image": "Shinzō_Abe_20120501.jpg",
     "imageRepo": "commons",
-    "pageViews": 98918
+    "pageViews": 72048
   },
   {
     "qid": "Q160847",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Hideki_Tojo",
     "image": "Hideki_Tojo_Portrait_1941_(3x4_cropped)(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 67641
+    "pageViews": 58534
   },
   {
     "qid": "Q1335527",
@@ -41,29 +41,7 @@
     "wikipediaSlug": "Shigeru_Ishiba",
     "image": "Ishiba_Shigeru_20241001_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 31549
-  },
-  {
-    "qid": "Q333589",
-    "title": "Ichirō Hatoyama becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1954,
-    "fact": "Ichirō Hatoyama was a Japanese politician who served as prime minister of Japan from 1954 to 1956.",
-    "wikipediaSlug": "Ichir%C5%8D_Hatoyama",
-    "image": "Hatoyama_Ichirō.jpg",
-    "imageRepo": "commons",
-    "pageViews": 17555
-  },
-  {
-    "qid": "Q122465",
-    "title": "Yoshihide Suga becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 2020,
-    "fact": "Yoshihide Suga is a Japanese former politician who served as Prime Minister of Japan from 2020 to 2021.",
-    "wikipediaSlug": "Yoshihide_Suga",
-    "image": "Yoshihide_Suga_20200924.jpg",
-    "imageRepo": "commons",
-    "pageViews": 16896
+    "pageViews": 20537
   },
   {
     "qid": "Q315594",
@@ -74,7 +52,7 @@
     "wikipediaSlug": "Fumimaro_Konoe",
     "image": "Fumimaro_Konoe_(cropped)(b).jpg",
     "imageRepo": "commons",
-    "pageViews": 14688
+    "pageViews": 14997
   },
   {
     "qid": "Q174971",
@@ -85,18 +63,7 @@
     "wikipediaSlug": "It%C5%8D_Hirobumi",
     "image": "ITŌ_Hirobumi.jpg",
     "imageRepo": "commons",
-    "pageViews": 14546
-  },
-  {
-    "qid": "Q301804",
-    "title": "Shigeru Yoshida becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1946,
-    "fact": "Shigeru Yoshida was a Japanese diplomat and politician who served as prime minister of Japan from 1946 to 1947 and again from 1948 to 1954, serving through most of the country's occupation after World War II.",
-    "wikipediaSlug": "Shigeru_Yoshida",
-    "image": "Yoshida_Shigeru_ca._1950.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14450
+    "pageViews": 13331
   },
   {
     "qid": "Q130852",
@@ -107,7 +74,29 @@
     "wikipediaSlug": "Junichiro_Koizumi",
     "image": "Junichiro_Koizumi_20010426_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 12575
+    "pageViews": 12877
+  },
+  {
+    "qid": "Q333589",
+    "title": "Ichirō Hatoyama becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1954,
+    "fact": "Ichirō Hatoyama was a Japanese politician who served as prime minister of Japan from 1954 to 1956.",
+    "wikipediaSlug": "Ichir%C5%8D_Hatoyama",
+    "image": "Hatoyama_Ichirō.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11612
+  },
+  {
+    "qid": "Q122465",
+    "title": "Yoshihide Suga becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 2020,
+    "fact": "Yoshihide Suga is a Japanese former politician who served as Prime Minister of Japan from 2020 to 2021.",
+    "wikipediaSlug": "Yoshihide_Suga",
+    "image": "Yoshihide_Suga_20200924.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11492
   },
   {
     "qid": "Q315572",
@@ -118,7 +107,18 @@
     "wikipediaSlug": "Nobusuke_Kishi",
     "image": "Nobusuke_Kishi_portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 11356
+    "pageViews": 10929
+  },
+  {
+    "qid": "Q301804",
+    "title": "Shigeru Yoshida becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1946,
+    "fact": "Shigeru Yoshida was a Japanese diplomat and politician who served as prime minister of Japan from 1946 to 1947 and again from 1948 to 1954, serving through most of the country's occupation after World War II.",
+    "wikipediaSlug": "Shigeru_Yoshida",
+    "image": "Yoshida_Shigeru_ca._1950.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9898
   },
   {
     "qid": "Q132596",
@@ -129,29 +129,7 @@
     "wikipediaSlug": "Tar%C5%8D_As%C5%8D",
     "image": "Tarō_Asō_20170920_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 10725
-  },
-  {
-    "qid": "Q47846",
-    "title": "Naoto Kan becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 2010,
-    "fact": "Naoto Kan is a Japanese former politician who served as Prime Minister of Japan and President of the Democratic Party of Japan (DPJ) from June 2010 to September 2011.",
-    "wikipediaSlug": "Naoto_Kan",
-    "image": "Naoto_Kan_20071221.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10584
-  },
-  {
-    "qid": "Q57647",
-    "title": "Yoshihiko Noda becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 2011,
-    "fact": "Yoshihiko Noda is a Japanese politician who served as the Prime Minister of Japan from 2011 to 2012.",
-    "wikipediaSlug": "Yoshihiko_Noda",
-    "image": "Yoshihiko_Noda_20110902.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10318
+    "pageViews": 9793
   },
   {
     "qid": "Q315717",
@@ -162,7 +140,7 @@
     "wikipediaSlug": "Prince_Naruhiko_Higashikuni",
     "image": "HIGASHIKUNI_Naruhiko.jpg",
     "imageRepo": "commons",
-    "pageViews": 8418
+    "pageViews": 8876
   },
   {
     "qid": "Q131077",
@@ -173,7 +151,18 @@
     "wikipediaSlug": "Yukio_Hatoyama",
     "image": "Hatoyama_Yukio.jpg",
     "imageRepo": "commons",
-    "pageViews": 8216
+    "pageViews": 6954
+  },
+  {
+    "qid": "Q57647",
+    "title": "Yoshihiko Noda becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 2011,
+    "fact": "Yoshihiko Noda is a Japanese politician who served as the Prime Minister of Japan from 2011 to 2012.",
+    "wikipediaSlug": "Yoshihiko_Noda",
+    "image": "Yoshihiko_Noda_20110902.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6650
   },
   {
     "qid": "Q335198",
@@ -184,7 +173,7 @@
     "wikipediaSlug": "Kantar%C5%8D_Suzuki",
     "image": "Kantaro_Suzuki_suit.jpg",
     "imageRepo": "commons",
-    "pageViews": 6379
+    "pageViews": 6363
   },
   {
     "qid": "Q297636",
@@ -195,18 +184,18 @@
     "wikipediaSlug": "Yamagata_Aritomo",
     "image": "Yamagata_Aritomo_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 6191
+    "pageViews": 6356
   },
   {
-    "qid": "Q310126",
-    "title": "Tomiichi Murayama becomes prime minister of Japan",
+    "qid": "Q47846",
+    "title": "Naoto Kan becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1994,
-    "fact": "Tomiichi Murayama was a Japanese politician who served as Prime Minister of Japan from 1994 to 1996.",
-    "wikipediaSlug": "Tomiichi_Murayama",
-    "image": "Tomiichi_Murayama_19940630.jpg",
+    "year": 2010,
+    "fact": "Naoto Kan is a Japanese former politician who served as Prime Minister of Japan and President of the Democratic Party of Japan (DPJ) from June 2010 to September 2011.",
+    "wikipediaSlug": "Naoto_Kan",
+    "image": "Naoto_Kan_20071221.jpg",
     "imageRepo": "commons",
-    "pageViews": 5813
+    "pageViews": 5871
   },
   {
     "qid": "Q315549",
@@ -220,6 +209,17 @@
     "pageViews": 5787
   },
   {
+    "qid": "Q310126",
+    "title": "Tomiichi Murayama becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1994,
+    "fact": "Tomiichi Murayama was a Japanese politician who served as Prime Minister of Japan from 1994 to 1996.",
+    "wikipediaSlug": "Tomiichi_Murayama",
+    "image": "Tomiichi_Murayama_19940630.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5678
+  },
+  {
     "qid": "Q315555",
     "title": "Morihiro Hosokawa becomes prime minister of Japan",
     "subtitle": null,
@@ -228,7 +228,7 @@
     "wikipediaSlug": "Morihiro_Hosokawa",
     "image": "Morihiro_Hosokawa_19930809.jpg",
     "imageRepo": "commons",
-    "pageViews": 5201
+    "pageViews": 5618
   },
   {
     "qid": "Q297644",
@@ -239,18 +239,7 @@
     "wikipediaSlug": "Kakuei_Tanaka",
     "image": "Kakuei_Tanaka_19720707.jpg",
     "imageRepo": "commons",
-    "pageViews": 5074
-  },
-  {
-    "qid": "Q101137",
-    "title": "Yasuo Fukuda becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 2007,
-    "fact": "Yasuo Fukuda is a Japanese former politician who served as Prime Minister of Japan from 2007 to 2008.",
-    "wikipediaSlug": "Yasuo_Fukuda",
-    "image": "Yasuo_Fukuda_200709.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4925
+    "pageViews": 5230
   },
   {
     "qid": "Q179871",
@@ -261,18 +250,18 @@
     "wikipediaSlug": "Eisaku_Sat%C5%8D",
     "image": "Eisaku_Sato_cropped_1_Eisaku_Sato_19641109.jpg",
     "imageRepo": "commons",
-    "pageViews": 4795
+    "pageViews": 4961
   },
   {
-    "qid": "Q354687",
-    "title": "Inukai Tsuyoshi becomes prime minister of Japan",
+    "qid": "Q101137",
+    "title": "Yasuo Fukuda becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1931,
-    "fact": "Inukai Tsuyoshi was a Japanese statesman who served as prime minister of Japan from 1931 to his assassination in 1932.",
-    "wikipediaSlug": "Inukai_Tsuyoshi",
-    "image": "Inukai_Tsuyoshi.jpg",
+    "year": 2007,
+    "fact": "Yasuo Fukuda is a Japanese former politician who served as Prime Minister of Japan from 2007 to 2008.",
+    "wikipediaSlug": "Yasuo_Fukuda",
+    "image": "Yasuo_Fukuda_200709.jpg",
     "imageRepo": "commons",
-    "pageViews": 4629
+    "pageViews": 4654
   },
   {
     "qid": "Q250828",
@@ -283,18 +272,18 @@
     "wikipediaSlug": "Yasuhiro_Nakasone",
     "image": "Yasuhiro_Nakasone_19821127.jpg",
     "imageRepo": "commons",
-    "pageViews": 4613
+    "pageViews": 4525
   },
   {
-    "qid": "Q351652",
-    "title": "Kōki Hirota becomes prime minister of Japan",
+    "qid": "Q354687",
+    "title": "Inukai Tsuyoshi becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1936,
-    "fact": "Kōki Hirota was a Japanese diplomat and politician who served as prime minister of Japan from 1936 to 1937.",
-    "wikipediaSlug": "K%C5%8Dki_Hirota",
-    "image": "Kohki_Hirota_suit_cropped.jpg",
+    "year": 1931,
+    "fact": "Inukai Tsuyoshi was a Japanese statesman who served as prime minister of Japan from 1931 to his assassination in 1932.",
+    "wikipediaSlug": "Inukai_Tsuyoshi",
+    "image": "Inukai_Tsuyoshi.jpg",
     "imageRepo": "commons",
-    "pageViews": 4536
+    "pageViews": 4485
   },
   {
     "qid": "Q233499",
@@ -308,59 +297,26 @@
     "pageViews": 4149
   },
   {
-    "qid": "Q315553",
-    "title": "Hara Takashi becomes prime minister of Japan",
+    "qid": "Q351652",
+    "title": "Kōki Hirota becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1918,
-    "fact": "Hara Takashi, informally known as Hara Kei, was a Japanese politician who served as the Prime Minister of Japan from 1918 until his assassination.",
-    "wikipediaSlug": "Hara_Takashi",
-    "image": "Takashi_Hara_formal.jpg",
+    "year": 1936,
+    "fact": "Kōki Hirota was a Japanese diplomat and politician who served as prime minister of Japan from 1936 to 1937.",
+    "wikipediaSlug": "K%C5%8Dki_Hirota",
+    "image": "Kohki_Hirota_suit_cropped.jpg",
     "imageRepo": "commons",
-    "pageViews": 3917
+    "pageViews": 3930
   },
   {
-    "qid": "Q315565",
-    "title": "Kiichi Miyazawa becomes prime minister of Japan",
+    "qid": "Q299142",
+    "title": "Hayato Ikeda becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1991,
-    "fact": "Kiichi Miyazawa was a Japanese politician who served as prime minister of Japan from 1991 to 1993.",
-    "wikipediaSlug": "Kiichi_Miyazawa",
-    "image": "Kiichi_Miyazawa_19911105.jpg",
+    "year": 1960,
+    "fact": "Hayato Ikeda was a Japanese politician who served as prime minister of Japan from 1960 to 1964.",
+    "wikipediaSlug": "Hayato_Ikeda",
+    "image": "Hayato_Ikeda_1962_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 3621
-  },
-  {
-    "qid": "Q41556",
-    "title": "Yamamoto Gonnohyōe becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1913,
-    "fact": "Yamamoto Gonbē, also called Gonnohyōe, was an admiral in the Imperial Japanese Navy and twice Prime Minister of Japan from 1913 to 1914 and again from 1923 to 1924.",
-    "wikipediaSlug": "Yamamoto_Gonnohy%C5%8De",
-    "image": "Yamamoto_Gonnohyoe_2(b).jpg",
-    "imageRepo": "commons",
-    "pageViews": 3581
-  },
-  {
-    "qid": "Q309374",
-    "title": "Ryutaro Hashimoto becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1996,
-    "fact": "Ryutaro Hashimoto was a Japanese politician who served as prime minister of Japan from 1996 to 1998.",
-    "wikipediaSlug": "Ryutaro_Hashimoto",
-    "image": "Ryutaro_Hashimoto_19960111.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3534
-  },
-  {
-    "qid": "Q315574",
-    "title": "Nobuyuki Abe becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1939,
-    "fact": "General Nobuyuki Abe was a general in the Imperial Japanese Army, Prime Minister of Japan, and the last Governor-General of Korea.",
-    "wikipediaSlug": "Nobuyuki_Abe",
-    "image": "Nobuyuki_Abe_formal_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 3528
+    "pageViews": 3548
   },
   {
     "qid": "Q335191",
@@ -374,37 +330,26 @@
     "pageViews": 3441
   },
   {
-    "qid": "Q299142",
-    "title": "Hayato Ikeda becomes prime minister of Japan",
+    "qid": "Q315565",
+    "title": "Kiichi Miyazawa becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1960,
-    "fact": "Hayato Ikeda was a Japanese politician who served as prime minister of Japan from 1960 to 1964.",
-    "wikipediaSlug": "Hayato_Ikeda",
-    "image": "Hayato_Ikeda_1962_(cropped).jpg",
+    "year": 1991,
+    "fact": "Kiichi Miyazawa was a Japanese politician who served as prime minister of Japan from 1991 to 1993.",
+    "wikipediaSlug": "Kiichi_Miyazawa",
+    "image": "Kiichi_Miyazawa_19911105.jpg",
     "imageRepo": "commons",
-    "pageViews": 3410
+    "pageViews": 3387
   },
   {
-    "qid": "Q159048",
-    "title": "Katsura Tarō becomes prime minister of Japan",
+    "qid": "Q309374",
+    "title": "Ryutaro Hashimoto becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1901,
-    "fact": "Prince Katsura Tarō was a Japanese statesman and general who served as prime minister of Japan from 1901 to 1906, from 1908 to 1911, and from 1912 to 1913.",
-    "wikipediaSlug": "Katsura_Tar%C5%8D",
-    "image": "11_KatsuraT.jpg",
+    "year": 1996,
+    "fact": "Ryutaro Hashimoto was a Japanese politician who served as prime minister of Japan from 1996 to 1998.",
+    "wikipediaSlug": "Ryutaro_Hashimoto",
+    "image": "Ryutaro_Hashimoto_19960111.jpg",
     "imageRepo": "commons",
-    "pageViews": 3404
-  },
-  {
-    "qid": "Q715231",
-    "title": "Mitsumasa Yonai becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1940,
-    "fact": "Mitsumasa Yonai was a Japanese navy officer and politician.",
-    "wikipediaSlug": "Mitsumasa_Yonai",
-    "image": "Mitsumasa_yonai.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3342
+    "pageViews": 3313
   },
   {
     "qid": "Q297628",
@@ -415,7 +360,7 @@
     "wikipediaSlug": "Saionji_Kinmochi",
     "image": "Marquis_Kimmochi_Saionji_(cropped)(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 3167
+    "pageViews": 3256
   },
   {
     "qid": "Q315842",
@@ -426,7 +371,29 @@
     "wikipediaSlug": "Takahashi_Korekiyo",
     "image": "Korekiyo_Takahashi_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 3119
+    "pageViews": 3175
+  },
+  {
+    "qid": "Q715231",
+    "title": "Mitsumasa Yonai becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1940,
+    "fact": "Mitsumasa Yonai was a Japanese navy officer and politician.",
+    "wikipediaSlug": "Mitsumasa_Yonai",
+    "image": "Mitsumasa_yonai.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3120
+  },
+  {
+    "qid": "Q315553",
+    "title": "Hara Takashi becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1918,
+    "fact": "Hara Takashi, informally known as Hara Kei, was a Japanese politician who served as the Prime Minister of Japan from 1918 until his assassination.",
+    "wikipediaSlug": "Hara_Takashi",
+    "image": "Takashi_Hara_formal.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3112
   },
   {
     "qid": "Q315561",
@@ -437,51 +404,18 @@
     "wikipediaSlug": "Noboru_Takeshita",
     "image": "Noboru_Takeshita_19871106.jpg",
     "imageRepo": "commons",
-    "pageViews": 3053
+    "pageViews": 3006
   },
   {
-    "qid": "Q313339",
-    "title": "Keizō Obuchi becomes prime minister of Japan",
+    "qid": "Q315574",
+    "title": "Nobuyuki Abe becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1998,
-    "fact": "Keizō Obuchi was a Japanese politician who served as prime minister of Japan from 1998 to 2000.",
-    "wikipediaSlug": "Keiz%C5%8D_Obuchi",
-    "image": "Keizo_Obuchi_19980730.jpg",
+    "year": 1939,
+    "fact": "General Nobuyuki Abe was a general in the Imperial Japanese Army, Prime Minister of Japan, and the last Governor-General of Korea.",
+    "wikipediaSlug": "Nobuyuki_Abe",
+    "image": "Nobuyuki_Abe_formal_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 2973
-  },
-  {
-    "qid": "Q335188",
-    "title": "Saitō Makoto becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1932,
-    "fact": "Viscount Saitō Makoto was a Japanese admiral and politician who was prime minister of Japan from 1932 to 1934.",
-    "wikipediaSlug": "Sait%C5%8D_Makoto",
-    "image": "Makoto_Saitō_(cropped)(b).jpg",
-    "imageRepo": "commons",
-    "pageViews": 2896
-  },
-  {
-    "qid": "Q351656",
-    "title": "Tanzan Ishibashi becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1956,
-    "fact": "Tanzan Ishibashi was a Japanese journalist and politician who served as prime minister of Japan from 1956 to 1957.",
-    "wikipediaSlug": "Tanzan_Ishibashi",
-    "image": "Tanzan_Ishibashi_portrait.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2842
-  },
-  {
-    "qid": "Q335194",
-    "title": "Tetsu Katayama becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1947,
-    "fact": "Tetsu Katayama was a Japanese politician who served as prime minister of Japan from 1947 to 1948.",
-    "wikipediaSlug": "Tetsu_Katayama",
-    "image": "片山哲.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2842
+    "pageViews": 2970
   },
   {
     "qid": "Q243141",
@@ -492,18 +426,29 @@
     "wikipediaSlug": "%C5%8Ckuma_Shigenobu",
     "image": "Shigenobu_Okuma_2_(cropped).JPG",
     "imageRepo": "commons",
-    "pageViews": 2789
+    "pageViews": 2964
   },
   {
-    "qid": "Q714951",
-    "title": "Keisuke Okada becomes prime minister of Japan",
+    "qid": "Q335194",
+    "title": "Tetsu Katayama becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1934,
-    "fact": "Keisuke Okada was a Japanese admiral and statesman who served as Prime Minister of Japan from 1934 to 1936.",
-    "wikipediaSlug": "Keisuke_Okada",
-    "image": "Keisuke_Okada_2.jpg",
+    "year": 1947,
+    "fact": "Tetsu Katayama was a Japanese politician who served as prime minister of Japan from 1947 to 1948.",
+    "wikipediaSlug": "Tetsu_Katayama",
+    "image": "片山哲.jpg",
     "imageRepo": "commons",
-    "pageViews": 2784
+    "pageViews": 2961
+  },
+  {
+    "qid": "Q313339",
+    "title": "Keizō Obuchi becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1998,
+    "fact": "Keizō Obuchi was a Japanese politician who served as prime minister of Japan from 1998 to 2000.",
+    "wikipediaSlug": "Keiz%C5%8D_Obuchi",
+    "image": "Keizo_Obuchi_19980730.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2934
   },
   {
     "qid": "Q315559",
@@ -514,7 +459,29 @@
     "wikipediaSlug": "Terauchi_Masatake",
     "image": "Masatake_Terauchi_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 2699
+    "pageViews": 2875
+  },
+  {
+    "qid": "Q159048",
+    "title": "Katsura Tarō becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1901,
+    "fact": "Prince Katsura Tarō was a Japanese statesman and general who served as prime minister of Japan from 1901 to 1906, from 1908 to 1911, and from 1912 to 1913.",
+    "wikipediaSlug": "Katsura_Tar%C5%8D",
+    "image": "11_KatsuraT.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2867
+  },
+  {
+    "qid": "Q41556",
+    "title": "Yamamoto Gonnohyōe becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1913,
+    "fact": "Yamamoto Gonbē, also called Gonnohyōe, was an admiral in the Imperial Japanese Navy and twice Prime Minister of Japan from 1913 to 1914 and again from 1923 to 1924.",
+    "wikipediaSlug": "Yamamoto_Gonnohy%C5%8De",
+    "image": "Yamamoto_Gonnohyoe_2(b).jpg",
+    "imageRepo": "commons",
+    "pageViews": 2759
   },
   {
     "qid": "Q315584",
@@ -525,7 +492,18 @@
     "wikipediaSlug": "Takeo_Fukuda",
     "image": "Takeo_Fukuda_19761224.jpg",
     "imageRepo": "commons",
-    "pageViews": 2462
+    "pageViews": 2753
+  },
+  {
+    "qid": "Q335188",
+    "title": "Saitō Makoto becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1932,
+    "fact": "Viscount Saitō Makoto was a Japanese admiral and politician who was prime minister of Japan from 1932 to 1934.",
+    "wikipediaSlug": "Sait%C5%8D_Makoto",
+    "image": "Makoto_Saitō_(cropped)(b).jpg",
+    "imageRepo": "commons",
+    "pageViews": 2656
   },
   {
     "qid": "Q317675",
@@ -536,18 +514,7 @@
     "wikipediaSlug": "Takeo_Miki",
     "image": "Takeo_Miki_19741209.jpg",
     "imageRepo": "commons",
-    "pageViews": 2447
-  },
-  {
-    "qid": "Q315579",
-    "title": "Toshiki Kaifu becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1989,
-    "fact": "Toshiki Kaifu was a Japanese politician who served as prime minister of Japan from 1989 to 1991.",
-    "wikipediaSlug": "Toshiki_Kaifu",
-    "image": "Toshiki_Kaifu_19890810.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2355
+    "pageViews": 2617
   },
   {
     "qid": "Q379996",
@@ -558,18 +525,18 @@
     "wikipediaSlug": "Hiranuma_Kiichir%C5%8D",
     "image": "Hiranuma_Kiichiro_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 2284
+    "pageViews": 2521
   },
   {
-    "qid": "Q315568",
-    "title": "Masayoshi Ōhira becomes prime minister of Japan",
+    "qid": "Q315579",
+    "title": "Toshiki Kaifu becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1978,
-    "fact": "Masayoshi Ōhira was a Japanese politician who served as prime minister of Japan from 1978 until his death in 1980.",
-    "wikipediaSlug": "Masayoshi_%C5%8Chira",
-    "image": "Masayoshi_Ohira_19790120.jpg",
+    "year": 1989,
+    "fact": "Toshiki Kaifu was a Japanese politician who served as prime minister of Japan from 1989 to 1991.",
+    "wikipediaSlug": "Toshiki_Kaifu",
+    "image": "Toshiki_Kaifu_19890810.jpg",
     "imageRepo": "commons",
-    "pageViews": 2277
+    "pageViews": 2395
   },
   {
     "qid": "Q315720",
@@ -580,29 +547,18 @@
     "wikipediaSlug": "Tsutomu_Hata",
     "image": "Tsutomu_Hata_19940428.jpg",
     "imageRepo": "commons",
-    "pageViews": 2185
+    "pageViews": 2181
   },
   {
-    "qid": "Q335177",
-    "title": "Wakatsuki Reijirō becomes prime minister of Japan",
+    "qid": "Q315568",
+    "title": "Masayoshi Ōhira becomes prime minister of Japan",
     "subtitle": null,
-    "year": 1926,
-    "fact": "Baron Wakatsuki Reijirō, was a Japanese politician who twice served as Prime Minister of Japan from 1926 to 1927, and again in 1931.",
-    "wikipediaSlug": "Wakatsuki_Reijir%C5%8D",
-    "image": "Reijiro_Wakatsuki.jpg",
+    "year": 1978,
+    "fact": "Masayoshi Ōhira was a Japanese politician who served as prime minister of Japan from 1978 until his death in 1980.",
+    "wikipediaSlug": "Masayoshi_%C5%8Chira",
+    "image": "Masayoshi_Ohira_19790120.jpg",
     "imageRepo": "commons",
-    "pageViews": 2149
-  },
-  {
-    "qid": "Q351665",
-    "title": "Senjūrō Hayashi becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1937,
-    "fact": "Senjūrō Hayashi was a Japanese politician and general.",
-    "wikipediaSlug": "Senj%C5%ABr%C5%8D_Hayashi",
-    "image": "Senjūrō_Hayashi_as_Prime_Minister.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2006
+    "pageViews": 2126
   },
   {
     "qid": "Q315551",
@@ -613,7 +569,7 @@
     "wikipediaSlug": "Zenk%C5%8D_Suzuki",
     "image": "Zenkō_Suzuki_19800717.jpg",
     "imageRepo": "commons",
-    "pageViews": 1954
+    "pageViews": 1988
   },
   {
     "qid": "Q714049",
@@ -624,7 +580,18 @@
     "wikipediaSlug": "Kuroda_Kiyotaka",
     "image": "Kiyotaka_Kuroda_formal.jpg",
     "imageRepo": "commons",
-    "pageViews": 1822
+    "pageViews": 1986
+  },
+  {
+    "qid": "Q351665",
+    "title": "Senjūrō Hayashi becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1937,
+    "fact": "Senjūrō Hayashi was a Japanese politician and general.",
+    "wikipediaSlug": "Senj%C5%ABr%C5%8D_Hayashi",
+    "image": "Senjūrō_Hayashi_as_Prime_Minister.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1939
   },
   {
     "qid": "Q315591",
@@ -635,7 +602,29 @@
     "wikipediaSlug": "S%C5%8Dsuke_Uno",
     "image": "Sosuke_Uno_19890603.jpg",
     "imageRepo": "commons",
-    "pageViews": 1737
+    "pageViews": 1908
+  },
+  {
+    "qid": "Q335177",
+    "title": "Wakatsuki Reijirō becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1926,
+    "fact": "Baron Wakatsuki Reijirō, was a Japanese politician who twice served as Prime Minister of Japan from 1926 to 1927, and again in 1931.",
+    "wikipediaSlug": "Wakatsuki_Reijir%C5%8D",
+    "image": "Reijiro_Wakatsuki.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1863
+  },
+  {
+    "qid": "Q351656",
+    "title": "Tanzan Ishibashi becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1956,
+    "fact": "Tanzan Ishibashi was a Japanese journalist and politician who served as prime minister of Japan from 1956 to 1957.",
+    "wikipediaSlug": "Tanzan_Ishibashi",
+    "image": "Tanzan_Ishibashi_portrait.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1856
   },
   {
     "qid": "Q145416",
@@ -646,7 +635,7 @@
     "wikipediaSlug": "Tanaka_Giichi",
     "image": "Tanaka_Giichi.jpg",
     "imageRepo": "commons",
-    "pageViews": 1718
+    "pageViews": 1656
   },
   {
     "qid": "Q351661",
@@ -657,7 +646,7 @@
     "wikipediaSlug": "Hamaguchi_Osachi",
     "image": "Osachi_Hamaguchi_posing.jpg",
     "imageRepo": "commons",
-    "pageViews": 1447
+    "pageViews": 1524
   },
   {
     "qid": "Q714039",
@@ -668,7 +657,7 @@
     "wikipediaSlug": "Matsukata_Masayoshi",
     "image": "4_MatsukataM.jpg",
     "imageRepo": "commons",
-    "pageViews": 1429
+    "pageViews": 1483
   },
   {
     "qid": "Q315725",
@@ -679,7 +668,7 @@
     "wikipediaSlug": "Hitoshi_Ashida",
     "image": "Hitoshi_Ashida.jpg",
     "imageRepo": "commons",
-    "pageViews": 1428
+    "pageViews": 1473
   },
   {
     "qid": "Q315563",
@@ -690,7 +679,7 @@
     "wikipediaSlug": "Kat%C5%8D_Takaaki",
     "image": "Kato_takaaki_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 1368
+    "pageViews": 1336
   },
   {
     "qid": "Q335203",
@@ -704,6 +693,17 @@
     "pageViews": 1296
   },
   {
+    "qid": "Q714951",
+    "title": "Keisuke Okada becomes prime minister of Japan",
+    "subtitle": null,
+    "year": 1934,
+    "fact": "Keisuke Okada was a Japanese admiral and statesman who served as Prime Minister of Japan from 1934 to 1936.",
+    "wikipediaSlug": "Keisuke_Okada",
+    "image": "Keisuke_Okada_2.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1105
+  },
+  {
     "qid": "Q516646",
     "title": "Sanjō Sanetomi becomes prime minister of Japan",
     "subtitle": null,
@@ -713,16 +713,5 @@
     "image": "Sanetomi_Sanjo_formal.jpg",
     "imageRepo": "commons",
     "pageViews": 1095
-  },
-  {
-    "qid": "Q381739",
-    "title": "Kiyoura Keigo becomes prime minister of Japan",
-    "subtitle": null,
-    "year": 1924,
-    "fact": "Count Kiyoura Keigo was a Japanese politician.",
-    "wikipediaSlug": "Kiyoura_Keigo",
-    "image": "Kiyoura_Keigo_2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1067
   }
 ]

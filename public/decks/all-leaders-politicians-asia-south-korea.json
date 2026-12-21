@@ -8,7 +8,7 @@
     "wikipediaSlug": "Lee_Jae_Myung",
     "image": "President_Lee_Jae-myung_2025_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 69283
+    "pageViews": 59462
   },
   {
     "qid": "Q16090635",
@@ -19,18 +19,7 @@
     "wikipediaSlug": "Yoon_Suk_Yeol",
     "image": "South_Korea_President_Yoon_Suk_Yeol_portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 58016
-  },
-  {
-    "qid": "Q171684",
-    "title": "Syngman Rhee becomes president of South Korea",
-    "subtitle": null,
-    "year": 1948,
-    "fact": "Syngman Rhee, also known by his art name Unam, was a South Korean politician who served as the first president of South Korea from 1948 until his resignation in 1960.",
-    "wikipediaSlug": "Syngman_Rhee",
-    "image": "Rhee_Syng-Man_in_1948.jpg",
-    "imageRepo": "commons",
-    "pageViews": 43158
+    "pageViews": 50083
   },
   {
     "qid": "Q14356",
@@ -44,26 +33,15 @@
     "pageViews": 40080
   },
   {
-    "qid": "Q138048",
-    "title": "Park Geun-hye becomes president of South Korea",
+    "qid": "Q171684",
+    "title": "Syngman Rhee becomes president of South Korea",
     "subtitle": null,
-    "year": 2013,
-    "fact": "Park Geun-hye is a South Korean politician who served as the 11th president of South Korea from 2013 until her removal from office in 2017.",
-    "wikipediaSlug": "Park_Geun-hye",
-    "image": "Park_Geun-hye_presidential_portrait.png",
+    "year": 1948,
+    "fact": "Syngman Rhee, also known by his art name Unam, was a South Korean politician who served as the first president of South Korea from 1948 until his resignation in 1960.",
+    "wikipediaSlug": "Syngman_Rhee",
+    "image": "Rhee_Syng-Man_in_1948.jpg",
     "imageRepo": "commons",
-    "pageViews": 25022
-  },
-  {
-    "qid": "Q21001",
-    "title": "Moon Jae-in becomes president of South Korea",
-    "subtitle": null,
-    "year": 2017,
-    "fact": "Moon Jae-in is a South Korean politician and lawyer who served as the 12th president of South Korea from 2017 to 2022.",
-    "wikipediaSlug": "Moon_Jae-in",
-    "image": "Moon_Jae-in_May_2017.jpg",
-    "imageRepo": "commons",
-    "pageViews": 25012
+    "pageViews": 32983
   },
   {
     "qid": "Q14362",
@@ -74,7 +52,29 @@
     "wikipediaSlug": "Chun_Doo-hwan",
     "image": "Chun_Doo-hwan_(전두환)_Presidential_Portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 22898
+    "pageViews": 30474
+  },
+  {
+    "qid": "Q21001",
+    "title": "Moon Jae-in becomes president of South Korea",
+    "subtitle": null,
+    "year": 2017,
+    "fact": "Moon Jae-in is a South Korean politician and lawyer who served as the 12th president of South Korea from 2017 to 2022.",
+    "wikipediaSlug": "Moon_Jae-in",
+    "image": "Moon_Jae-in_May_2017.jpg",
+    "imageRepo": "commons",
+    "pageViews": 23712
+  },
+  {
+    "qid": "Q138048",
+    "title": "Park Geun-hye becomes president of South Korea",
+    "subtitle": null,
+    "year": 2013,
+    "fact": "Park Geun-hye is a South Korean politician who served as the 11th president of South Korea from 2013 until her removal from office in 2017.",
+    "wikipediaSlug": "Park_Geun-hye",
+    "image": "Park_Geun-hye_presidential_portrait.png",
+    "imageRepo": "commons",
+    "pageViews": 22144
   },
   {
     "qid": "Q45785",
@@ -86,6 +86,17 @@
     "image": "Kim_Dae-jung_presidential_portrait.jpg",
     "imageRepo": "commons",
     "pageViews": 15720
+  },
+  {
+    "qid": "Q242651",
+    "title": "Roh Tae-woo becomes president of South Korea",
+    "subtitle": null,
+    "year": 1988,
+    "fact": "Roh Tae-woo was a South Korean army general and politician who served as the sixth president of South Korea from 1988 to 1993.",
+    "wikipediaSlug": "Roh_Tae-woo",
+    "image": "Roh_Tae-woo_(노태우_)_Presidential_Potraits.jpg",
+    "imageRepo": "commons",
+    "pageViews": 13051
   },
   {
     "qid": "Q14345",
@@ -107,18 +118,7 @@
     "wikipediaSlug": "Lee_Myung-bak",
     "image": "Lee_Myung-bak_presidential_portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 10825
-  },
-  {
-    "qid": "Q242651",
-    "title": "Roh Tae-woo becomes president of South Korea",
-    "subtitle": null,
-    "year": 1988,
-    "fact": "Roh Tae-woo was a South Korean army general and politician who served as the sixth president of South Korea from 1988 to 1993.",
-    "wikipediaSlug": "Roh_Tae-woo",
-    "image": "Roh_Tae-woo_(노태우_)_Presidential_Potraits.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10562
+    "pageViews": 10733
   },
   {
     "qid": "Q165210",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Kim_Young-sam",
     "image": "Kim_Young-sam_presidential_portrait_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 7420
+    "pageViews": 8404
   },
   {
     "qid": "Q192049",
@@ -140,6 +140,6 @@
     "wikipediaSlug": "Yun_Po-sun",
     "image": "윤보선_대통령_존영2_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 5283
+    "pageViews": 5157
   }
 ]

@@ -8,7 +8,7 @@
     "wikipediaSlug": "Barbie",
     "image": "Barbie_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 63644
+    "pageViews": 48926
   },
   {
     "qid": "Q1071312",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "My_Little_Pony",
     "image": "My_little_pony_logo22.svg",
     "imageRepo": "commons",
-    "pageViews": 45810
+    "pageViews": 42579
   },
   {
     "qid": "Q1063109",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Beyblade",
     "image": "Beyblade_Dran_Sword_3-60F.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 25817
+    "pageViews": 26142
   },
   {
     "qid": "Q1368825",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Magic_8_Ball",
     "image": "Magic8ball.jpg",
     "imageRepo": "commons",
-    "pageViews": 18497
+    "pageViews": 16924
   },
   {
     "qid": "Q844684",
@@ -52,18 +52,7 @@
     "wikipediaSlug": "Bratz",
     "image": "Bratz_2020_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 16136
-  },
-  {
-    "qid": "Q932209",
-    "title": "Furby debuts",
-    "subtitle": "Toy from Hasbro",
-    "year": 1998,
-    "fact": "Furby is an American electronic robotic toy created by Tiger Electronics – a subsidiary of Hasbro.",
-    "wikipediaSlug": "Furby",
-    "image": "Furby_brand_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 14433
+    "pageViews": 15748
   },
   {
     "qid": "Q549344",
@@ -74,29 +63,18 @@
     "wikipediaSlug": "Mr._Potato_Head",
     "image": "Santa_Claus_Parade_(4107912568).jpg",
     "imageRepo": "commons",
-    "pageViews": 13735
+    "pageViews": 13677
   },
   {
-    "qid": "Q860544",
-    "title": "Lilli doll debuts",
-    "subtitle": "Toy from Elastolin",
-    "year": 1955,
-    "fact": "The Bild Lilli doll was a West German line of fashion doll launched by Greiner & Hausser GmbH on August 12, 1955 and produced until 1964.",
-    "wikipediaSlug": "Bild_Lilli_doll",
-    "image": "Bild-Lilli.jpg",
+    "qid": "Q932209",
+    "title": "Furby debuts",
+    "subtitle": "Toy from Hasbro",
+    "year": 1998,
+    "fact": "Furby is an American electronic robotic toy created by Tiger Electronics – a subsidiary of Hasbro.",
+    "wikipediaSlug": "Furby",
+    "image": "Furby_brand_logo.png",
     "imageRepo": "commons",
-    "pageViews": 9331
-  },
-  {
-    "qid": "Q1183277",
-    "title": "Meccano debuts",
-    "subtitle": "Toy from Meccano Ltd",
-    "year": 1901,
-    "fact": "Meccano is a British brand of construction set created in 1901 by Frank Hornby in Liverpool, England.",
-    "wikipediaSlug": "Meccano",
-    "image": "Munich_-_Deutsches_Museum_-_07-0647.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6788
+    "pageViews": 13480
   },
   {
     "qid": "Q1370972",
@@ -107,18 +85,29 @@
     "wikipediaSlug": "Etch_A_Sketch",
     "image": "Taj_Mahal_drawing_on_an_Etch-A-Sketch.jpg",
     "imageRepo": "commons",
-    "pageViews": 6723
+    "pageViews": 7502
   },
   {
-    "qid": "Q574494",
-    "title": "Blythe debuts",
-    "subtitle": "Toy from Kenner Products",
-    "year": 1972,
-    "fact": "Blythe is a fashion doll, about 28 cm (11 inch) tall, with an oversized head and large eyes that change color with the pull of a string.",
-    "wikipediaSlug": "Blythe_(doll)",
-    "image": "Blythe_doll-en.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 6534
+    "qid": "Q860544",
+    "title": "Lilli doll debuts",
+    "subtitle": "Toy from Elastolin",
+    "year": 1955,
+    "fact": "The Bild Lilli doll was a West German line of fashion doll launched by Greiner & Hausser GmbH on August 12, 1955 and produced until 1964.",
+    "wikipediaSlug": "Bild_Lilli_doll",
+    "image": "Bild-Lilli.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7353
+  },
+  {
+    "qid": "Q1183277",
+    "title": "Meccano debuts",
+    "subtitle": "Toy from Meccano Ltd",
+    "year": 1901,
+    "fact": "Meccano is a British brand of construction set created in 1901 by Frank Hornby in Liverpool, England.",
+    "wikipediaSlug": "Meccano",
+    "image": "Munich_-_Deutsches_Museum_-_07-0647.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7332
   },
   {
     "qid": "Q2292505",
@@ -129,7 +118,18 @@
     "wikipediaSlug": "Action_Man",
     "image": "Action_man_toyline_logo.png",
     "imageRepo": "commons",
-    "pageViews": 5920
+    "pageViews": 6264
+  },
+  {
+    "qid": "Q574494",
+    "title": "Blythe debuts",
+    "subtitle": "Toy from Kenner Products",
+    "year": 1972,
+    "fact": "Blythe is a fashion doll, about 28 cm (11 inch) tall, with an oversized head and large eyes that change color with the pull of a string.",
+    "wikipediaSlug": "Blythe_(doll)",
+    "image": "Blythe_doll-en.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 5151
   },
   {
     "qid": "Q2004372",
@@ -140,7 +140,7 @@
     "wikipediaSlug": "Slime_(toy)",
     "image": "Pouring_Slime.JPG",
     "imageRepo": "commons",
-    "pageViews": 5180
+    "pageViews": 4327
   },
   {
     "qid": "Q1929993",
@@ -162,7 +162,7 @@
     "wikipediaSlug": "Marvel_Legends",
     "image": "Marvel_legends_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 3096
+    "pageViews": 3573
   },
   {
     "qid": "Q2734806",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "Pound_Puppies",
     "image": "Pound_Puppies.png",
     "imageRepo": "enwiki",
-    "pageViews": 2750
+    "pageViews": 3266
   },
   {
     "qid": "Q2631239",
@@ -184,7 +184,7 @@
     "wikipediaSlug": "ZhuZhu_Pets",
     "image": "ZhuZhu_Pets_2017_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 2147
+    "pageViews": 2222
   },
   {
     "qid": "Q5512057",
@@ -195,7 +195,7 @@
     "wikipediaSlug": "G.I._Joe_Extreme",
     "image": "G.I._Joe_Extreme_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 1890
+    "pageViews": 1851
   },
   {
     "qid": "Q24864451",
@@ -206,7 +206,7 @@
     "wikipediaSlug": "Frame_Arms_Girl",
     "image": "Framearmgirlsmanga.jpeg",
     "imageRepo": "enwiki",
-    "pageViews": 1712
+    "pageViews": 1591
   },
   {
     "qid": "Q1473725",
@@ -217,7 +217,7 @@
     "wikipediaSlug": "Fulla_(doll)",
     "image": "Fullapicture.JPG",
     "imageRepo": "enwiki",
-    "pageViews": 1478
+    "pageViews": 1427
   },
   {
     "qid": "Q307650",
@@ -228,6 +228,6 @@
     "wikipediaSlug": "Figma_(toy)",
     "image": "Figma_Series_Logo.jpg",
     "imageRepo": "commons",
-    "pageViews": 1093
+    "pageViews": 1184
   }
 ]

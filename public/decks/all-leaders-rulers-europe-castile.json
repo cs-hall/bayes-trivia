@@ -8,7 +8,7 @@
     "wikipediaSlug": "Charles_V,_Holy_Roman_Emperor",
     "image": "Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500–1558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg",
     "imageRepo": "commons",
-    "pageViews": 99032
+    "pageViews": 100436
   },
   {
     "qid": "Q36174",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Charles_II_of_Spain",
     "image": "Juan_de_Miranda_Carreno_002.jpg",
     "imageRepo": "commons",
-    "pageViews": 97899
+    "pageViews": 84923
   },
   {
     "qid": "Q34417",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Isabella_I_of_Castile",
     "image": "IsabellaofCastile03.jpg",
     "imageRepo": "commons",
-    "pageViews": 60574
+    "pageViews": 56728
   },
   {
     "qid": "Q170467",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Philip_V_of_Spain",
     "image": "Philip_V_of_Spain.jpg",
     "imageRepo": "commons",
-    "pageViews": 44523
+    "pageViews": 44026
   },
   {
     "qid": "Q171136",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Joanna_of_Castile",
     "image": "Juan_de_Flandes_003.jpg",
     "imageRepo": "commons",
-    "pageViews": 38926
+    "pageViews": 37084
   },
   {
     "qid": "Q691402",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Philip_IV_of_Spain",
     "image": "Philip_IV_of_Spain_-_Velázquez_1644.jpg",
     "imageRepo": "commons",
-    "pageViews": 37366
+    "pageViews": 35354
   },
   {
     "qid": "Q34464",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Philip_III_of_Spain",
     "image": "Felipe_III_de_España.jpg",
     "imageRepo": "commons",
-    "pageViews": 27713
+    "pageViews": 26849
   },
   {
     "qid": "Q310963",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Peter_of_Castile",
     "image": "Monnaie_-_Espagne,_Castille_et_Leon,_Pierre_I,_dobla,_Séville_-_btv1b11335305r_(1_of_2).jpg",
     "imageRepo": "commons",
-    "pageViews": 12944
+    "pageViews": 10387
   },
   {
     "qid": "Q243122",
@@ -107,18 +107,7 @@
     "wikipediaSlug": "Ferdinand_III_of_Castile",
     "image": "Fernando_III_de_Castilla_02.jpg",
     "imageRepo": "commons",
-    "pageViews": 10404
-  },
-  {
-    "qid": "Q262363",
-    "title": "Henry II of Castile becomes King of Castile and Leon",
-    "subtitle": null,
-    "year": 1369,
-    "fact": "Henry II, called Henry of Trastámara or the Fratricidal, was the first King of Castile and León from the House of Trastámara.",
-    "wikipediaSlug": "Henry_II_of_Castile",
-    "image": "Enrique_II_de_Castilla.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10153
+    "pageViews": 10097
   },
   {
     "qid": "Q47595",
@@ -129,7 +118,18 @@
     "wikipediaSlug": "Alfonso_X_of_Castile",
     "image": "Alfonso_X_el_Sabio_en_El_libro_de_los_juegos.jpg",
     "imageRepo": "commons",
-    "pageViews": 8326
+    "pageViews": 7858
+  },
+  {
+    "qid": "Q262363",
+    "title": "Henry II of Castile becomes King of Castile and Leon",
+    "subtitle": null,
+    "year": 1369,
+    "fact": "Henry II, called Henry of Trastámara or the Fratricidal, was the first King of Castile and León from the House of Trastámara.",
+    "wikipediaSlug": "Henry_II_of_Castile",
+    "image": "Enrique_II_de_Castilla.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7805
   },
   {
     "qid": "Q310918",
@@ -143,17 +143,6 @@
     "pageViews": 7622
   },
   {
-    "qid": "Q298808",
-    "title": "Alfonso XI of Castile and Leon becomes King of Castile and Leon",
-    "subtitle": null,
-    "year": 1312,
-    "fact": "Alfonso XI, called the Avenger, was King of Castile and León.",
-    "wikipediaSlug": "Alfonso_XI_of_Castile",
-    "image": "Libro_de_la_Coronación_de_los_Reyes_de_Castilla--2_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 7204
-  },
-  {
     "qid": "Q297278",
     "title": "John II of Castile becomes King of Castile and Leon",
     "subtitle": null,
@@ -162,7 +151,18 @@
     "wikipediaSlug": "John_II_of_Castile",
     "image": "Burgos_-_Cartuja_de_Miraflores_-_Tumba_de_Juan_II_de_Castilla.jpg",
     "imageRepo": "commons",
-    "pageViews": 6569
+    "pageViews": 6491
+  },
+  {
+    "qid": "Q298808",
+    "title": "Alfonso XI of Castile and Leon becomes King of Castile and Leon",
+    "subtitle": null,
+    "year": 1312,
+    "fact": "Alfonso XI, called the Avenger, was King of Castile and León.",
+    "wikipediaSlug": "Alfonso_XI_of_Castile",
+    "image": "Libro_de_la_Coronación_de_los_Reyes_de_Castilla--2_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 6241
   },
   {
     "qid": "Q310421",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "John_I_of_Castile",
     "image": "(Juan_I)_Virgen_de_Tobed_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 6529
+    "pageViews": 5811
   },
   {
     "qid": "Q312104",
@@ -184,7 +184,7 @@
     "wikipediaSlug": "Henry_III_of_Castile",
     "image": "Henry_III_Rex.jpg",
     "imageRepo": "commons",
-    "pageViews": 6012
+    "pageViews": 4887
   },
   {
     "qid": "Q312110",
@@ -195,7 +195,7 @@
     "wikipediaSlug": "Sancho_IV_of_Castile",
     "image": "Sancho_IV_de_Castilla_02.jpg",
     "imageRepo": "commons",
-    "pageViews": 3278
+    "pageViews": 3365
   },
   {
     "qid": "Q316859",
@@ -206,7 +206,7 @@
     "wikipediaSlug": "Ferdinand_IV_of_Castile",
     "image": "Fernando_IV_de_Castela_-_Compendio_de_crónicas_de_reyes_(Biblioteca_Nacional_de_España).png",
     "imageRepo": "commons",
-    "pageViews": 3066
+    "pageViews": 3090
   },
   {
     "qid": "Q559279",
@@ -217,6 +217,6 @@
     "wikipediaSlug": "Alfonso,_Prince_of_Asturias_(1453%E2%80%931468)",
     "image": "Cartuja_de_Miraflores_(Burgos)_-_Tumba_de_Alfonso_de_Castilla_-_Detalle.jpg",
     "imageRepo": "commons",
-    "pageViews": 1289
+    "pageViews": 1309
   }
 ]

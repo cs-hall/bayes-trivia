@@ -8,7 +8,7 @@
     "wikipediaSlug": "Charles_V,_Holy_Roman_Emperor",
     "image": "Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500–1558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg",
     "imageRepo": "commons",
-    "pageViews": 99032
+    "pageViews": 100436
   },
   {
     "qid": "Q36174",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Charles_II_of_Spain",
     "image": "Juan_de_Miranda_Carreno_002.jpg",
     "imageRepo": "commons",
-    "pageViews": 97899
+    "pageViews": 84923
   },
   {
     "qid": "Q34417",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Philip_V_of_Spain",
     "image": "Philip_V_of_Spain.jpg",
     "imageRepo": "commons",
-    "pageViews": 44523
-  },
-  {
-    "qid": "Q691402",
-    "title": "Philip IV of Spain becomes king of the Crown of Aragon",
-    "subtitle": null,
-    "year": 1621,
-    "fact": "Philip IV, also called the Planet King, was King of Spain from 1621 to his death and King of Portugal from 1621 to 1640.",
-    "wikipediaSlug": "Philip_IV_of_Spain",
-    "image": "Philip_IV_of_Spain_-_Velázquez_1644.jpg",
-    "imageRepo": "commons",
-    "pageViews": 37366
+    "pageViews": 44026
   },
   {
     "qid": "Q12860",
@@ -63,18 +52,18 @@
     "wikipediaSlug": "Ferdinand_II_of_Aragon",
     "image": "Michel_Sittow_004.jpg",
     "imageRepo": "commons",
-    "pageViews": 35835
+    "pageViews": 35677
   },
   {
-    "qid": "Q34464",
-    "title": "Philip III of Spain becomes king of the Crown of Aragon",
+    "qid": "Q691402",
+    "title": "Philip IV of Spain becomes king of the Crown of Aragon",
     "subtitle": null,
-    "year": 1598,
-    "fact": "Philip III was King of Spain and Portugal during the period known as the Iberian Union, reigning from 1598 until his death in 1621.",
-    "wikipediaSlug": "Philip_III_of_Spain",
-    "image": "Felipe_III_de_España.jpg",
+    "year": 1621,
+    "fact": "Philip IV, also called the Planet King, was King of Spain from 1621 to his death and King of Portugal from 1621 to 1640.",
+    "wikipediaSlug": "Philip_IV_of_Spain",
+    "image": "Philip_IV_of_Spain_-_Velázquez_1644.jpg",
     "imageRepo": "commons",
-    "pageViews": 27713
+    "pageViews": 35354
   },
   {
     "qid": "Q150665",
@@ -85,7 +74,18 @@
     "wikipediaSlug": "Charles_VI,_Holy_Roman_Emperor",
     "image": "Johann_Gottfried_Auerbach_004.jpg",
     "imageRepo": "commons",
-    "pageViews": 26307
+    "pageViews": 28371
+  },
+  {
+    "qid": "Q34464",
+    "title": "Philip III of Spain becomes king of the Crown of Aragon",
+    "subtitle": null,
+    "year": 1598,
+    "fact": "Philip III was King of Spain and Portugal during the period known as the Iberian Union, reigning from 1598 until his death in 1621.",
+    "wikipediaSlug": "Philip_III_of_Spain",
+    "image": "Felipe_III_de_España.jpg",
+    "imageRepo": "commons",
+    "pageViews": 26849
   },
   {
     "qid": "Q212052",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "James_I_of_Aragon",
     "image": "Jaime_I_de_Aragón.jpg",
     "imageRepo": "commons",
-    "pageViews": 8093
+    "pageViews": 9052
   },
   {
     "qid": "Q312304",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Alfonso_V_of_Aragon",
     "image": "SOAOTO_-_Folio_059R.jpg",
     "imageRepo": "commons",
-    "pageViews": 6082
+    "pageViews": 6141
   },
   {
     "qid": "Q47412",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Ferdinand_I_of_Aragon",
     "image": "Ferran_d'Antequera_al_retaule_Sancho_de_Rojas_(detall).jpg",
     "imageRepo": "commons",
-    "pageViews": 5445
+    "pageViews": 5387
   },
   {
     "qid": "Q312328",
@@ -129,40 +129,7 @@
     "wikipediaSlug": "John_II_of_Aragon",
     "image": "SOAOTO_-_Folio_067R_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 4981
-  },
-  {
-    "qid": "Q312735",
-    "title": "James II of Aragon becomes king of the Crown of Aragon",
-    "subtitle": null,
-    "year": 1291,
-    "fact": "James II, called the Just, was the King of Aragon and Valencia and Count of Barcelona from 1291 to 1327.",
-    "wikipediaSlug": "James_II_of_Aragon",
-    "image": "Jacques_2_d'aragon.png",
-    "imageRepo": "commons",
-    "pageViews": 3553
-  },
-  {
-    "qid": "Q299156",
-    "title": "Alfonso II of Aragon becomes king of the Crown of Aragon",
-    "subtitle": null,
-    "year": 1164,
-    "fact": "Alfonso II, called the Chaste or the Troubadour, was the King of Aragon and, as Alfons I, the Count of Barcelona from 1164 until his death.",
-    "wikipediaSlug": "Alfonso_II_of_Aragon",
-    "image": "Alfonso_II_de_Aragón_from_Liber_feudorum_maior.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3296
-  },
-  {
-    "qid": "Q336823",
-    "title": "Peter IV of Aragon becomes king of the Crown of Aragon",
-    "subtitle": null,
-    "year": 1336,
-    "fact": "Peter IV, called the Ceremonious, was from 1336 until his death the king of Aragon, Sardinia-Corsica, and Valencia, and count of Barcelona.",
-    "wikipediaSlug": "Peter_IV_of_Aragon",
-    "image": "Jaume_Mateu_-_Peter_IV_the_Ceremonious_-_Google_Art_Project.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3288
+    "pageViews": 5338
   },
   {
     "qid": "Q332681",
@@ -173,7 +140,40 @@
     "wikipediaSlug": "Martin_of_Aragon",
     "image": "Marti_l'humà.jpg",
     "imageRepo": "commons",
-    "pageViews": 3269
+    "pageViews": 4078
+  },
+  {
+    "qid": "Q312735",
+    "title": "James II of Aragon becomes king of the Crown of Aragon",
+    "subtitle": null,
+    "year": 1291,
+    "fact": "James II, called the Just, was the King of Aragon and Valencia and Count of Barcelona from 1291 to 1327.",
+    "wikipediaSlug": "James_II_of_Aragon",
+    "image": "Jacques_2_d'aragon.png",
+    "imageRepo": "commons",
+    "pageViews": 3599
+  },
+  {
+    "qid": "Q299156",
+    "title": "Alfonso II of Aragon becomes king of the Crown of Aragon",
+    "subtitle": null,
+    "year": 1164,
+    "fact": "Alfonso II, called the Chaste or the Troubadour, was the King of Aragon and, as Alfons I, the Count of Barcelona from 1164 until his death.",
+    "wikipediaSlug": "Alfonso_II_of_Aragon",
+    "image": "Alfonso_II_de_Aragón_from_Liber_feudorum_maior.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3531
+  },
+  {
+    "qid": "Q336823",
+    "title": "Peter IV of Aragon becomes king of the Crown of Aragon",
+    "subtitle": null,
+    "year": 1336,
+    "fact": "Peter IV, called the Ceremonious, was from 1336 until his death the king of Aragon, Sardinia-Corsica, and Valencia, and count of Barcelona.",
+    "wikipediaSlug": "Peter_IV_of_Aragon",
+    "image": "Jaume_Mateu_-_Peter_IV_the_Ceremonious_-_Google_Art_Project.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3431
   },
   {
     "qid": "Q315058",
@@ -184,7 +184,18 @@
     "wikipediaSlug": "Peter_II_of_Aragon",
     "image": "Pedro_II_de_Aragón_entero.jpg",
     "imageRepo": "commons",
-    "pageViews": 2753
+    "pageViews": 3121
+  },
+  {
+    "qid": "Q380088",
+    "title": "Alfonso IV of Aragon becomes king of the Crown of Aragon",
+    "subtitle": null,
+    "year": 1327,
+    "fact": "Alfonso IV, called the Kind, was King of Aragon and Count of Barcelona from 1327 to his death.",
+    "wikipediaSlug": "Alfonso_IV_of_Aragon",
+    "image": "Monnaie_-_Espagne,_Catalogne,_Alphonse_III,_gros,_Barcelone_-_btv1b11335431k_(1_of_2).jpg",
+    "imageRepo": "commons",
+    "pageViews": 1863
   },
   {
     "qid": "Q358374",
@@ -198,17 +209,6 @@
     "pageViews": 1783
   },
   {
-    "qid": "Q380088",
-    "title": "Alfonso IV of Aragon becomes king of the Crown of Aragon",
-    "subtitle": null,
-    "year": 1327,
-    "fact": "Alfonso IV, called the Kind, was King of Aragon and Count of Barcelona from 1327 to his death.",
-    "wikipediaSlug": "Alfonso_IV_of_Aragon",
-    "image": "Monnaie_-_Espagne,_Catalogne,_Alphonse_III,_gros,_Barcelone_-_btv1b11335431k_(1_of_2).jpg",
-    "imageRepo": "commons",
-    "pageViews": 1778
-  },
-  {
     "qid": "Q336855",
     "title": "Alfonso III of Aragon becomes king of the Crown of Aragon",
     "subtitle": null,
@@ -217,6 +217,6 @@
     "wikipediaSlug": "Alfonso_III_of_Aragon",
     "image": "Alfons_III_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 1110
+    "pageViews": 1206
   }
 ]

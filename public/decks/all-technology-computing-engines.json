@@ -8,7 +8,7 @@
     "wikipediaSlug": "Godot_(game_engine)",
     "image": "Godot_4.6.png",
     "imageRepo": "commons",
-    "pageViews": 34624
+    "pageViews": 29313
   },
   {
     "qid": "Q13156652",
@@ -19,18 +19,7 @@
     "wikipediaSlug": "Unreal_Engine_4",
     "image": "Unreal_Engine_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 12452
-  },
-  {
-    "qid": "Q27954518",
-    "title": "‘Decima’ is released",
-    "subtitle": "Game engine by Guerrilla Games",
-    "year": 2013,
-    "fact": "Decima is a proprietary game engine made by Guerrilla Games and released in November 2013, that includes tools and features like artificial intelligence and game physics.",
-    "wikipediaSlug": "Decima_(game_engine)",
-    "image": "Horizon_Zero_Dawn_gameplay.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 12309
+    "pageViews": 12045
   },
   {
     "qid": "Q13156651",
@@ -41,6 +30,17 @@
     "wikipediaSlug": "Unreal_Engine_3",
     "image": "Unreal_Engine_3_Logo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 7480
+    "pageViews": 7831
+  },
+  {
+    "qid": "Q27954518",
+    "title": "‘Decima’ is released",
+    "subtitle": "Game engine by Guerrilla Games",
+    "year": 2013,
+    "fact": "Decima is a proprietary game engine made by Guerrilla Games and released in November 2013, that includes tools and features like artificial intelligence and game physics.",
+    "wikipediaSlug": "Decima_(game_engine)",
+    "image": "Horizon_Zero_Dawn_gameplay.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 7477
   }
 ]

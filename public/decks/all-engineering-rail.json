@@ -1,16 +1,5 @@
 [
   {
-    "qid": "Q1753108",
-    "title": "First Transcontinental Railroad opens",
-    "subtitle": "Rail line in the United States",
-    "year": 1869,
-    "fact": "America's first transcontinental railroad was a 1,911-mile (3,075 km) continuous railroad line built between 1863 and 1869 that connected the existing eastern U.S. rail network at Council Bluffs, Iowa, with the Pacific coast at the Oakland Long Wharf on San Francisco Bay.",
-    "wikipediaSlug": "First_transcontinental_railroad",
-    "image": "East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
-    "imageRepo": "commons",
-    "pageViews": 28826
-  },
-  {
     "qid": "Q58767",
     "title": "Trans-Siberian railway opens",
     "subtitle": "Rail line in Russia",
@@ -19,29 +8,18 @@
     "wikipediaSlug": "Trans-Siberian_Railway",
     "image": "VL_85-022_container_train.jpg",
     "imageRepo": "commons",
-    "pageViews": 26998
+    "pageViews": 27810
   },
   {
-    "qid": "Q693036",
-    "title": "Yamanote Line opens",
-    "subtitle": "Rail line in Tokyo, Japan",
-    "year": 1885,
-    "fact": "The Yamanote Line is a railway loop service in Tokyo, Japan, operated by the East Japan Railway Company.",
-    "wikipediaSlug": "Yamanote_Line",
-    "image": "Yamanote-Line-E235.jpg",
+    "qid": "Q1753108",
+    "title": "First Transcontinental Railroad opens",
+    "subtitle": "Rail line in the United States",
+    "year": 1869,
+    "fact": "America's first transcontinental railroad was a 1,911-mile (3,075 km) continuous railroad line built between 1863 and 1869 that connected the existing eastern U.S. rail network at Council Bluffs, Iowa, with the Pacific coast at the Oakland Long Wharf on San Francisco Bay.",
+    "wikipediaSlug": "First_transcontinental_railroad",
+    "image": "East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad_-_Restoration.jpg",
     "imageRepo": "commons",
-    "pageViews": 19623
-  },
-  {
-    "qid": "Q216360",
-    "title": "Docklands Light Railway opens",
-    "subtitle": "Rail line in Greater London, United Kingdom",
-    "year": 1987,
-    "fact": "The Docklands Light Railway (DLR) is an automated light metro system primarily serving the redeveloped Docklands area of London and providing a direct connection between London's two major financial districts, Canary Wharf and the City of London.",
-    "wikipediaSlug": "Docklands_Light_Railway",
-    "image": "DLR_roundel.svg",
-    "imageRepo": "commons",
-    "pageViews": 17468
+    "pageViews": 26191
   },
   {
     "qid": "Q843869",
@@ -55,6 +33,17 @@
     "pageViews": 17109
   },
   {
+    "qid": "Q693036",
+    "title": "Yamanote Line opens",
+    "subtitle": "Rail line in Tokyo, Japan",
+    "year": 1885,
+    "fact": "The Yamanote Line is a railway loop service in Tokyo, Japan, operated by the East Japan Railway Company.",
+    "wikipediaSlug": "Yamanote_Line",
+    "image": "Yamanote-Line-E235.jpg",
+    "imageRepo": "commons",
+    "pageViews": 16986
+  },
+  {
     "qid": "Q11718",
     "title": "Burma Railway opens",
     "subtitle": "Rail line in Ban Pong, Thailand",
@@ -63,7 +52,18 @@
     "wikipediaSlug": "Burma_Railway",
     "image": "Bridge_on_the_River_Kwai_-_tourist_plaza.JPG",
     "imageRepo": "commons",
-    "pageViews": 16435
+    "pageViews": 15713
+  },
+  {
+    "qid": "Q216360",
+    "title": "Docklands Light Railway opens",
+    "subtitle": "Rail line in Greater London, United Kingdom",
+    "year": 1987,
+    "fact": "The Docklands Light Railway (DLR) is an automated light metro system primarily serving the redeveloped Docklands area of London and providing a direct connection between London's two major financial districts, Canary Wharf and the City of London.",
+    "wikipediaSlug": "Docklands_Light_Railway",
+    "image": "DLR_roundel.svg",
+    "imageRepo": "commons",
+    "pageViews": 15644
   },
   {
     "qid": "Q769591",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Shanghai_maglev_train",
     "image": "A_maglev_train_coming_out,_Pudong_International_Airport,_Shanghai.jpg",
     "imageRepo": "commons",
-    "pageViews": 14097
+    "pageViews": 14477
   },
   {
     "qid": "Q277604",
@@ -85,18 +85,7 @@
     "wikipediaSlug": "High_Speed_1",
     "image": "London_St._Pancras_Highspeed_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 13263
-  },
-  {
-    "qid": "Q214793",
-    "title": "Northern line opens",
-    "subtitle": "Rail line in London Borough of Wandsworth, United Kingdom",
-    "year": 1890,
-    "fact": "The Northern line is a London Underground line that runs between North London and South London.",
-    "wikipediaSlug": "Northern_line",
-    "image": "Northern_line_tube_stock_at_Stockwell,_July_2024.jpg",
-    "imageRepo": "commons",
-    "pageViews": 13015
+    "pageViews": 13594
   },
   {
     "qid": "Q660895",
@@ -107,7 +96,18 @@
     "wikipediaSlug": "Tokaido_Shinkansen",
     "image": "Series-N700S-J2.jpg",
     "imageRepo": "commons",
-    "pageViews": 12449
+    "pageViews": 12647
+  },
+  {
+    "qid": "Q214793",
+    "title": "Northern line opens",
+    "subtitle": "Rail line in London Borough of Wandsworth, United Kingdom",
+    "year": 1890,
+    "fact": "The Northern line is a London Underground line that runs between North London and South London.",
+    "wikipediaSlug": "Northern_line",
+    "image": "Northern_line_tube_stock_at_Stockwell,_July_2024.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11983
   },
   {
     "qid": "Q207689",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Piccadilly_line",
     "image": "1973ts_trains_at_Rayners_Lane.jpg",
     "imageRepo": "commons",
-    "pageViews": 11933
+    "pageViews": 11592
   },
   {
     "qid": "Q961290",
@@ -151,18 +151,7 @@
     "wikipediaSlug": "Bakerloo_line",
     "image": "1972_stock_at_queens_park.JPG",
     "imageRepo": "commons",
-    "pageViews": 9437
-  },
-  {
-    "qid": "Q205355",
-    "title": "Central line opens",
-    "subtitle": "Rail line in London, United Kingdom",
-    "year": 1900,
-    "fact": "The Central line is a London Underground line that runs between West Ruislip or Ealing Broadway in the west, and Epping or Woodford via Hainault in the north-east, via the West End, the City, and the East End.",
-    "wikipediaSlug": "Central_line_(London_Underground)",
-    "image": "London_Underground_1992_Stock_at_Theydon_Bois_by_tompagenet.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8960
+    "pageViews": 9156
   },
   {
     "qid": "Q19891",
@@ -173,7 +162,18 @@
     "wikipediaSlug": "Metropolitan_line",
     "image": "LUL-S-Stock-arrives-Croxley.jpg",
     "imageRepo": "commons",
-    "pageViews": 8780
+    "pageViews": 8535
+  },
+  {
+    "qid": "Q205355",
+    "title": "Central line opens",
+    "subtitle": "Rail line in London, United Kingdom",
+    "year": 1900,
+    "fact": "The Central line is a London Underground line that runs between West Ruislip or Ealing Broadway in the west, and Epping or Woodford via Hainault in the north-east, via the West End, the City, and the East End.",
+    "wikipediaSlug": "Central_line_(London_Underground)",
+    "image": "London_Underground_1992_Stock_at_Theydon_Bois_by_tompagenet.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8100
   },
   {
     "qid": "Q211265",
@@ -184,128 +184,7 @@
     "wikipediaSlug": "District_line",
     "image": "London_Underground_S7_Stock_21360_on_District_Line,_Wimbledon_(16081398792).jpg",
     "imageRepo": "commons",
-    "pageViews": 8660
-  },
-  {
-    "qid": "Q924225",
-    "title": "Hejaz Railway opens",
-    "subtitle": "Rail line in Saudi Arabia",
-    "year": 1908,
-    "fact": "The Hejaz railway was a narrow-gauge railway that ran from Damascus to Medina, through the Hejaz region of modern-day Saudi Arabia, with a branch line to Haifa on the Mediterranean Sea.",
-    "wikipediaSlug": "Hejaz_railway",
-    "image": "Damascus_Hejaz_railway_station_7615.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8497
-  },
-  {
-    "qid": "Q806501",
-    "title": "BTS Skytrain opens",
-    "subtitle": "Rail line in Bangkok, Thailand",
-    "year": 1999,
-    "fact": "The Bangkok Mass Transit System, commonly known as the BTS Skytrain, is an elevated rapid transit system in Bangkok, Thailand.",
-    "wikipediaSlug": "BTS_Skytrain",
-    "image": "Bangkok_BTS_01.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8101
-  },
-  {
-    "qid": "Q210321",
-    "title": "Circle line opens",
-    "subtitle": "Rail line in London, United Kingdom",
-    "year": 1863,
-    "fact": "The Circle line is a spiral-shaped London Underground line, running from Hammersmith in the west to Edgware Road and then looping around central London back to Edgware Road.",
-    "wikipediaSlug": "Circle_line_(London_Underground)",
-    "image": "Circle_Line_train_at_Monument_station_-_geograph.org.uk_-_8151382.jpg",
-    "imageRepo": "commons",
-    "pageViews": 7710
-  },
-  {
-    "qid": "Q203030",
-    "title": "Victoria line opens",
-    "subtitle": "Rail line in London, United Kingdom",
-    "year": 1968,
-    "fact": "The Victoria line is a London Underground line that runs between Brixton in South London, and Walthamstow Central in the east, via the West End.",
-    "wikipediaSlug": "Victoria_line",
-    "image": "2009_stock_at_Euston.jpg",
-    "imageRepo": "commons",
-    "pageViews": 7573
-  },
-  {
-    "qid": "Q1273068",
-    "title": "Staten Island Railway opens",
-    "subtitle": "Rail line in Staten Island, the United States",
-    "year": 1860,
-    "fact": "The Staten Island Railway (SIR) is a rapid transit line in the New York City borough of Staten Island.",
-    "wikipediaSlug": "Staten_Island_Railway",
-    "image": "Staten_Island_Railway_R211S_at_Jefferson_Av_Station.jpg",
-    "imageRepo": "commons",
-    "pageViews": 7440
-  },
-  {
-    "qid": "Q900665",
-    "title": "Tōhoku Shinkansen opens",
-    "subtitle": "Rail line in Tokyo, Japan",
-    "year": 1982,
-    "fact": "The Tōhoku Shinkansen is a Japanese high-speed rail line and part of the nationwide Shinkansen network.",
-    "wikipediaSlug": "T%C5%8Dhoku_Shinkansen",
-    "image": "Series-E5-U2_Hayabusa-30.jpg",
-    "imageRepo": "commons",
-    "pageViews": 7013
-  },
-  {
-    "qid": "Q817256",
-    "title": "Benguela railway opens",
-    "subtitle": "Rail line in Democratic Republic of the Congo",
-    "year": 1899,
-    "fact": "The Benguela Railway is a Cape gauge railway line that runs through Angola from west to east, being the largest and most important railway line in the country.",
-    "wikipediaSlug": "Benguela_railway",
-    "image": "Locomotiva_do_CFB_em_1973.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6989
-  },
-  {
-    "qid": "Q1190152",
-    "title": "Tōkaidō Main Line opens",
-    "subtitle": "Rail line in Tokyo, Japan",
-    "year": 1872,
-    "fact": "The Tōkaidō Main Line is one of the most important railway corridors in Japan, connecting the major cities of Tokyo and Kobe via Shizuoka, Nagoya, Kyoto and Osaka.",
-    "wikipediaSlug": "T%C5%8Dkaid%C5%8D_Main_Line",
-    "image": "JRE_Series-E233-3000_E-58.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6854
-  },
-  {
-    "qid": "Q1364115",
-    "title": "Hokkaido Shinkansen opens",
-    "subtitle": "Rail line in Aomori Prefecture, Japan",
-    "year": 2016,
-    "fact": "The Hokkaido Shinkansen is a Japanese high-speed Shinkansen rail line operated by the Hokkaido Railway Company that connects with the Tōhoku Shinkansen in northern Aomori Prefecture on Honshu and extends into Hokkaido through the undersea Seikan Tunnel.",
-    "wikipediaSlug": "Hokkaido_Shinkansen",
-    "image": "H5系_H1編成_仙台駅入線.JPG",
-    "imageRepo": "commons",
-    "pageViews": 6826
-  },
-  {
-    "qid": "Q737791",
-    "title": "Haramain high-speed railway opens",
-    "subtitle": "Rail line in Saudi Arabia",
-    "year": 2018,
-    "fact": "The Haramain High Speed Railway, is a passenger railway serving the Mecca and Medina provinces in western Saudi Arabia.",
-    "wikipediaSlug": "Haramain_High_Speed_Railway",
-    "image": "قطار_الحرمين_الشريفين.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6669
-  },
-  {
-    "qid": "Q463874",
-    "title": "Darjeeling Himalayan Railway opens",
-    "subtitle": "Rail line in Darjeeling district, India",
-    "year": 1881,
-    "fact": "The Darjeeling Himalayan Railway, also known as the DHR or the Toy Train, is a 610 mm gauge railway that runs between New Jalpaiguri and Darjeeling in the Indian state of West Bengal.",
-    "wikipediaSlug": "Darjeeling_Himalayan_Railway",
-    "image": "Ministry_of_Railways_India.svg",
-    "imageRepo": "commons",
-    "pageViews": 6663
+    "pageViews": 7887
   },
   {
     "qid": "Q207699",
@@ -316,51 +195,84 @@
     "wikipediaSlug": "Waterloo_%26_City_line",
     "image": "Bank_station_Waterloo_&_City_line_train.JPG",
     "imageRepo": "commons",
-    "pageViews": 6575
+    "pageViews": 7797
   },
   {
-    "qid": "Q802901",
-    "title": "Mauritania Railway opens",
-    "subtitle": "Rail line in Mauritania",
-    "year": 1963,
-    "fact": "The Mauritania Railway is the national railway of Mauritania.",
-    "wikipediaSlug": "Mauritania_Railway",
-    "image": "Map_Mauritania_Railway.png",
+    "qid": "Q203030",
+    "title": "Victoria line opens",
+    "subtitle": "Rail line in London, United Kingdom",
+    "year": 1968,
+    "fact": "The Victoria line is a London Underground line that runs between Brixton in South London, and Walthamstow Central in the east, via the West End.",
+    "wikipediaSlug": "Victoria_line",
+    "image": "2009_stock_at_Euston.jpg",
     "imageRepo": "commons",
-    "pageViews": 6393
+    "pageViews": 7772
   },
   {
-    "qid": "Q1037409",
-    "title": "Hokuriku Shinkansen opens",
-    "subtitle": "Rail line in Fukui Prefecture, Japan",
-    "year": 1997,
-    "fact": "The Hokuriku Shinkansen is a high-speed Shinkansen railway line connecting Tokyo with Tsuruga in the Hokuriku region of Japan.",
-    "wikipediaSlug": "Hokuriku_Shinkansen",
-    "image": "SeriesE7-F19.jpg",
+    "qid": "Q806501",
+    "title": "BTS Skytrain opens",
+    "subtitle": "Rail line in Bangkok, Thailand",
+    "year": 1999,
+    "fact": "The Bangkok Mass Transit System, commonly known as the BTS Skytrain, is an elevated rapid transit system in Bangkok, Thailand.",
+    "wikipediaSlug": "BTS_Skytrain",
+    "image": "Bangkok_BTS_01.jpg",
     "imageRepo": "commons",
-    "pageViews": 6044
+    "pageViews": 7490
   },
   {
-    "qid": "Q639128",
-    "title": "Baghdad Railway opens",
-    "subtitle": "Rail line in Syria",
-    "year": 1903,
-    "fact": "The Baghdad railway, also known as the Berlin–Baghdad railway, was started in 1903 to connect Berlin with the then Ottoman city of Baghdad, from where the Germans wanted to establish a port on the Persian Gulf, with a 1,600-kilometre (1,000 mi) line through modern-day Turkey, Syria, and Iraq.",
-    "wikipediaSlug": "Berlin%E2%80%93Baghdad_railway",
-    "image": "CIOB_map.PNG",
+    "qid": "Q1273068",
+    "title": "Staten Island Railway opens",
+    "subtitle": "Rail line in Staten Island, the United States",
+    "year": 1860,
+    "fact": "The Staten Island Railway (SIR) is a rapid transit line in the New York City borough of Staten Island.",
+    "wikipediaSlug": "Staten_Island_Railway",
+    "image": "Staten_Island_Railway_R211S_at_Jefferson_Av_Station.jpg",
     "imageRepo": "commons",
-    "pageViews": 5680
+    "pageViews": 7431
   },
   {
-    "qid": "Q648932",
-    "title": "Talyllyn Railway opens",
-    "subtitle": "Rail line in Tywyn, United Kingdom",
-    "year": 1866,
-    "fact": "The Talyllyn Railway is a narrow-gauge railway in Wales running for 7+1⁄4 miles (12 km) from Tywyn on the Mid-Wales coast to Nant Gwernol near the village of Abergynolwyn.",
-    "wikipediaSlug": "Talyllyn_Railway",
-    "image": "Talyllyn_Railway_-_geograph.org.uk_-_866546.jpg",
+    "qid": "Q210321",
+    "title": "Circle line opens",
+    "subtitle": "Rail line in London, United Kingdom",
+    "year": 1863,
+    "fact": "The Circle line is a spiral-shaped London Underground line, running from Hammersmith in the west to Edgware Road and then looping around central London back to Edgware Road.",
+    "wikipediaSlug": "Circle_line_(London_Underground)",
+    "image": "Circle_Line_train_at_Monument_station_-_geograph.org.uk_-_8151382.jpg",
     "imageRepo": "commons",
-    "pageViews": 5628
+    "pageViews": 7175
+  },
+  {
+    "qid": "Q1364115",
+    "title": "Hokkaido Shinkansen opens",
+    "subtitle": "Rail line in Aomori Prefecture, Japan",
+    "year": 2016,
+    "fact": "The Hokkaido Shinkansen is a Japanese high-speed Shinkansen rail line operated by the Hokkaido Railway Company that connects with the Tōhoku Shinkansen in northern Aomori Prefecture on Honshu and extends into Hokkaido through the undersea Seikan Tunnel.",
+    "wikipediaSlug": "Hokkaido_Shinkansen",
+    "image": "H5系_H1編成_仙台駅入線.JPG",
+    "imageRepo": "commons",
+    "pageViews": 7127
+  },
+  {
+    "qid": "Q900665",
+    "title": "Tōhoku Shinkansen opens",
+    "subtitle": "Rail line in Tokyo, Japan",
+    "year": 1982,
+    "fact": "The Tōhoku Shinkansen is a Japanese high-speed rail line and part of the nationwide Shinkansen network.",
+    "wikipediaSlug": "T%C5%8Dhoku_Shinkansen",
+    "image": "Series-E5-U2_Hayabusa-30.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7079
+  },
+  {
+    "qid": "Q463874",
+    "title": "Darjeeling Himalayan Railway opens",
+    "subtitle": "Rail line in Darjeeling district, India",
+    "year": 1881,
+    "fact": "The Darjeeling Himalayan Railway, also known as the DHR or the Toy Train, is a 610 mm gauge railway that runs between New Jalpaiguri and Darjeeling in the Indian state of West Bengal.",
+    "wikipediaSlug": "Darjeeling_Himalayan_Railway",
+    "image": "Ministry_of_Railways_India.svg",
+    "imageRepo": "commons",
+    "pageViews": 6833
   },
   {
     "qid": "Q913275",
@@ -371,18 +283,51 @@
     "wikipediaSlug": "Beijing%E2%80%93Shanghai_high-speed_railway",
     "image": "CR400BF-BZ-5209@BJN_(20210627180508).jpg",
     "imageRepo": "commons",
-    "pageViews": 5397
+    "pageViews": 6784
   },
   {
-    "qid": "Q615964",
-    "title": "San'yō Shinkansen opens",
-    "subtitle": "Rail line in Osaka Prefecture, Japan",
-    "year": 1972,
-    "fact": "The San'yō Shinkansen is a line of the Japanese Shinkansen high-speed rail network, connecting Shin-Osaka in Osaka with Hakata Station in Fukuoka, the two largest cities in western Japan.",
-    "wikipediaSlug": "San%27y%C5%8D_Shinkansen",
-    "image": "Kakogawa-Bridge-N700A.jpg",
+    "qid": "Q1190152",
+    "title": "Tōkaidō Main Line opens",
+    "subtitle": "Rail line in Tokyo, Japan",
+    "year": 1872,
+    "fact": "The Tōkaidō Main Line is one of the most important railway corridors in Japan, connecting the major cities of Tokyo and Kobe via Shizuoka, Nagoya, Kyoto and Osaka.",
+    "wikipediaSlug": "T%C5%8Dkaid%C5%8D_Main_Line",
+    "image": "JRE_Series-E233-3000_E-58.jpg",
     "imageRepo": "commons",
-    "pageViews": 5360
+    "pageViews": 6479
+  },
+  {
+    "qid": "Q1037409",
+    "title": "Hokuriku Shinkansen opens",
+    "subtitle": "Rail line in Fukui Prefecture, Japan",
+    "year": 1997,
+    "fact": "The Hokuriku Shinkansen is a high-speed Shinkansen railway line connecting Tokyo with Tsuruga in the Hokuriku region of Japan.",
+    "wikipediaSlug": "Hokuriku_Shinkansen",
+    "image": "SeriesE7-F19.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6299
+  },
+  {
+    "qid": "Q924225",
+    "title": "Hejaz Railway opens",
+    "subtitle": "Rail line in Saudi Arabia",
+    "year": 1908,
+    "fact": "The Hejaz railway was a narrow-gauge railway that ran from Damascus to Medina, through the Hejaz region of modern-day Saudi Arabia, with a branch line to Haifa on the Mediterranean Sea.",
+    "wikipediaSlug": "Hejaz_railway",
+    "image": "Damascus_Hejaz_railway_station_7615.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6042
+  },
+  {
+    "qid": "Q802901",
+    "title": "Mauritania Railway opens",
+    "subtitle": "Rail line in Mauritania",
+    "year": 1963,
+    "fact": "The Mauritania Railway is the national railway of Mauritania.",
+    "wikipediaSlug": "Mauritania_Railway",
+    "image": "Map_Mauritania_Railway.png",
+    "imageRepo": "commons",
+    "pageViews": 5994
   },
   {
     "qid": "Q375044",
@@ -393,29 +338,73 @@
     "wikipediaSlug": "Stockton_and_Darlington_Railway",
     "image": "Tracts_vol_57_p252_1821_Plan_of_intended_Stockton_and_Darlington_Railway.jpg",
     "imageRepo": "commons",
-    "pageViews": 5201
+    "pageViews": 5682
   },
   {
-    "qid": "Q720653",
-    "title": "Asakusa Line opens",
-    "subtitle": "Rail line in Tokyo, Japan",
-    "year": 1960,
-    "fact": "The Toei Asakusa Line is a subway line in Tokyo, Japan, operated by the municipal subway operator Toei Subway.",
-    "wikipediaSlug": "Toei_Asakusa_Line",
-    "image": "Asakusa-Line_Series5500-5503.jpg",
+    "qid": "Q648932",
+    "title": "Talyllyn Railway opens",
+    "subtitle": "Rail line in Tywyn, United Kingdom",
+    "year": 1866,
+    "fact": "The Talyllyn Railway is a narrow-gauge railway in Wales running for 7+1⁄4 miles (12 km) from Tywyn on the Mid-Wales coast to Nant Gwernol near the village of Abergynolwyn.",
+    "wikipediaSlug": "Talyllyn_Railway",
+    "image": "Talyllyn_Railway_-_geograph.org.uk_-_866546.jpg",
     "imageRepo": "commons",
-    "pageViews": 5030
+    "pageViews": 5379
   },
   {
-    "qid": "Q1725116",
-    "title": "North East Line opens",
-    "subtitle": "Rail line in Singapore",
-    "year": 2003,
-    "fact": "The North East Line (NEL) is a high-capacity Mass Rapid Transit (MRT) line in Singapore.",
-    "wikipediaSlug": "North_East_Line",
-    "image": "NE18_Punggol_Coast_MRT_Platform_A_20241213_161223.jpg",
+    "qid": "Q615964",
+    "title": "San'yō Shinkansen opens",
+    "subtitle": "Rail line in Osaka Prefecture, Japan",
+    "year": 1972,
+    "fact": "The San'yō Shinkansen is a line of the Japanese Shinkansen high-speed rail network, connecting Shin-Osaka in Osaka with Hakata Station in Fukuoka, the two largest cities in western Japan.",
+    "wikipediaSlug": "San%27y%C5%8D_Shinkansen",
+    "image": "Kakogawa-Bridge-N700A.jpg",
     "imageRepo": "commons",
-    "pageViews": 4934
+    "pageViews": 5121
+  },
+  {
+    "qid": "Q737791",
+    "title": "Haramain high-speed railway opens",
+    "subtitle": "Rail line in Saudi Arabia",
+    "year": 2018,
+    "fact": "The Haramain High Speed Railway, is a passenger railway serving the Mecca and Medina provinces in western Saudi Arabia.",
+    "wikipediaSlug": "Haramain_High_Speed_Railway",
+    "image": "قطار_الحرمين_الشريفين.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5073
+  },
+  {
+    "qid": "Q463735",
+    "title": "Nilgiri Mountain Railway opens",
+    "subtitle": "Rail line in Tamil Nadu, India",
+    "year": 1908,
+    "fact": "The Nilgiri Mountain Railway (NMR), colloquially called the \"Toy Train\" by locals, is a 1,000 mm metre gauge railway in Nilgiris district, Tamil Nadu, India, built by the British in 1908.",
+    "wikipediaSlug": "Nilgiri_Mountain_Railway",
+    "image": "NMR_train_at_Ketti_05-02-26_75.jpeg",
+    "imageRepo": "commons",
+    "pageViews": 5041
+  },
+  {
+    "qid": "Q639128",
+    "title": "Baghdad Railway opens",
+    "subtitle": "Rail line in Syria",
+    "year": 1903,
+    "fact": "The Baghdad railway, also known as the Berlin–Baghdad railway, was started in 1903 to connect Berlin with the then Ottoman city of Baghdad, from where the Germans wanted to establish a port on the Persian Gulf, with a 1,600-kilometre (1,000 mi) line through modern-day Turkey, Syria, and Iraq.",
+    "wikipediaSlug": "Berlin%E2%80%93Baghdad_railway",
+    "image": "CIOB_map.PNG",
+    "imageRepo": "commons",
+    "pageViews": 4951
+  },
+  {
+    "qid": "Q1398696",
+    "title": "Liverpool and Manchester Railway opens",
+    "subtitle": "Rail line in Lancashire, United Kingdom",
+    "year": 1830,
+    "fact": "The Liverpool and Manchester Railway (L&MR) was the first inter-city railway in the world.",
+    "wikipediaSlug": "Liverpool_and_Manchester_Railway",
+    "image": "Opening_Liverpool_and_Manchester_Railway.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4816
   },
   {
     "qid": "Q211270",
@@ -426,18 +415,18 @@
     "wikipediaSlug": "Hammersmith_%26_City_line",
     "image": "S7_Stock_at_West_Ham,_July_2013.jpg",
     "imageRepo": "commons",
-    "pageViews": 4913
+    "pageViews": 4674
   },
   {
-    "qid": "Q1073046",
-    "title": "Ginza Line opens",
+    "qid": "Q720653",
+    "title": "Asakusa Line opens",
     "subtitle": "Rail line in Tokyo, Japan",
-    "year": 1927,
-    "fact": "The Ginza Line, officially designated as Line 3 Ginza Line, is a subway line in Tokyo, Japan, operated by Tokyo Metro.",
-    "wikipediaSlug": "Ginza_Line",
-    "image": "Ginza-Line-Series1031.jpg",
+    "year": 1960,
+    "fact": "The Toei Asakusa Line is a subway line in Tokyo, Japan, operated by the municipal subway operator Toei Subway.",
+    "wikipediaSlug": "Toei_Asakusa_Line",
+    "image": "Asakusa-Line_Series5500-5503.jpg",
     "imageRepo": "commons",
-    "pageViews": 4672
+    "pageViews": 4667
   },
   {
     "qid": "Q1895425",
@@ -451,6 +440,17 @@
     "pageViews": 4527
   },
   {
+    "qid": "Q1725116",
+    "title": "North East Line opens",
+    "subtitle": "Rail line in Singapore",
+    "year": 2003,
+    "fact": "The North East Line (NEL) is a high-capacity Mass Rapid Transit (MRT) line in Singapore.",
+    "wikipediaSlug": "North_East_Line",
+    "image": "NE18_Punggol_Coast_MRT_Platform_A_20241213_161223.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4349
+  },
+  {
     "qid": "Q20280",
     "title": "Seoul Metropolitan Subway Line 1 opens",
     "subtitle": "Rail line in Seoul, South Korea",
@@ -459,84 +459,18 @@
     "wikipediaSlug": "Seoul_Subway_Line_1",
     "image": "Korail_Class_312000.png",
     "imageRepo": "commons",
-    "pageViews": 4393
+    "pageViews": 4263
   },
   {
-    "qid": "Q463735",
-    "title": "Nilgiri Mountain Railway opens",
-    "subtitle": "Rail line in Tamil Nadu, India",
-    "year": 1908,
-    "fact": "The Nilgiri Mountain Railway (NMR), colloquially called the \"Toy Train\" by locals, is a 1,000 mm metre gauge railway in Nilgiris district, Tamil Nadu, India, built by the British in 1908.",
-    "wikipediaSlug": "Nilgiri_Mountain_Railway",
-    "image": "NMR_train_at_Ketti_05-02-26_75.jpeg",
-    "imageRepo": "commons",
-    "pageViews": 4315
-  },
-  {
-    "qid": "Q1398696",
-    "title": "Liverpool and Manchester Railway opens",
-    "subtitle": "Rail line in Lancashire, United Kingdom",
-    "year": 1830,
-    "fact": "The Liverpool and Manchester Railway (L&MR) was the first inter-city railway in the world.",
-    "wikipediaSlug": "Liverpool_and_Manchester_Railway",
-    "image": "Opening_Liverpool_and_Manchester_Railway.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4284
-  },
-  {
-    "qid": "Q1147028",
-    "title": "Marunouchi Line opens",
+    "qid": "Q1073046",
+    "title": "Ginza Line opens",
     "subtitle": "Rail line in Tokyo, Japan",
-    "year": 1954,
-    "fact": "The Marunouchi Line is a subway line in Tokyo, Japan, operated by Tokyo Metro.",
-    "wikipediaSlug": "Marunouchi_Line",
-    "image": "Tokyo-Metro-Series2000.jpg",
+    "year": 1927,
+    "fact": "The Ginza Line, officially designated as Line 3 Ginza Line, is a subway line in Tokyo, Japan, operated by Tokyo Metro.",
+    "wikipediaSlug": "Ginza_Line",
+    "image": "Ginza-Line-Series1031.jpg",
     "imageRepo": "commons",
-    "pageViews": 4095
-  },
-  {
-    "qid": "Q759229",
-    "title": "North–South Line opens",
-    "subtitle": "Rail line in Singapore",
-    "year": 1987,
-    "fact": "The North–South Line (NSL) is a high-capacity Mass Rapid Transit (MRT) line in Singapore.",
-    "wikipediaSlug": "North%E2%80%93South_Line_(Singapore)",
-    "image": "NS15_Yio_Chu_Kang_Station.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4038
-  },
-  {
-    "qid": "Q50761",
-    "title": "Paris Métro Line 14 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1998,
-    "fact": "Paris Métro Line 14 is one of the sixteen lines currently open on the Paris Métro.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_14",
-    "image": "Gare_de_Lyon_(Paris_métro)_MP14_CA32_par_Cramos.JPG",
-    "imageRepo": "commons",
-    "pageViews": 4004
-  },
-  {
-    "qid": "Q233754",
-    "title": "Qingzang railway opens",
-    "subtitle": "Rail line in China",
-    "year": 1984,
-    "fact": "The Qinghai–Tibet railway or Qingzang railway, is a high-elevation railway line in China between Xining, Qinghai Province, and Lhasa, Tibet.",
-    "wikipediaSlug": "Qinghai%E2%80%93Tibet_railway",
-    "image": "Qingzang_railway_Train_01.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3936
-  },
-  {
-    "qid": "Q831794",
-    "title": "East London Line opens",
-    "subtitle": "Rail line in London Borough of Croydon, United Kingdom",
-    "year": 2010,
-    "fact": "The East London line is a railway line running north to south through the East, Docklands and South areas of London.",
-    "wikipediaSlug": "East_London_line",
-    "image": "Unit_378146_near_Hoxton.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3872
+    "pageViews": 4241
   },
   {
     "qid": "Q50719",
@@ -547,40 +481,29 @@
     "wikipediaSlug": "Amsterdam_Centraal_station",
     "image": "Amsterdam_Centraal_2016-09-13.jpg",
     "imageRepo": "commons",
-    "pageViews": 3760
+    "pageViews": 4213
   },
   {
-    "qid": "Q162835",
-    "title": "Trans-Iranian Railway opens",
-    "subtitle": "Rail line in Qom Province, Iran",
-    "year": 1938,
-    "fact": "The Trans-Iranian Railway was a major railway building project started in Pahlavi Iran in 1927 and completed in 1938, under the direction of the then-Iranian monarch Reza Shah.",
-    "wikipediaSlug": "Trans-Iranian_Railway",
-    "image": "Mazandaran_Sevatcow_Dowab.jpg",
+    "qid": "Q759229",
+    "title": "North–South Line opens",
+    "subtitle": "Rail line in Singapore",
+    "year": 1987,
+    "fact": "The North–South Line (NSL) is a high-capacity Mass Rapid Transit (MRT) line in Singapore.",
+    "wikipediaSlug": "North%E2%80%93South_Line_(Singapore)",
+    "image": "NS15_Yio_Chu_Kang_Station.jpg",
     "imageRepo": "commons",
-    "pageViews": 3747
+    "pageViews": 4024
   },
   {
-    "qid": "Q39158",
-    "title": "Chinese Eastern Railway opens",
-    "subtitle": "Rail line in Heilongjiang, China",
-    "year": 1901,
-    "fact": "The Chinese Eastern Railway or CER, is the historical name for a railway system in Northeast China.",
-    "wikipediaSlug": "Chinese_Eastern_Railway",
-    "image": "Chinese_Eastern_Railway-en.svg",
+    "qid": "Q233754",
+    "title": "Qingzang railway opens",
+    "subtitle": "Rail line in China",
+    "year": 1984,
+    "fact": "The Qinghai–Tibet railway or Qingzang railway, is a high-elevation railway line in China between Xining, Qinghai Province, and Lhasa, Tibet.",
+    "wikipediaSlug": "Qinghai%E2%80%93Tibet_railway",
+    "image": "Qingzang_railway_Train_01.jpg",
     "imageRepo": "commons",
-    "pageViews": 3706
-  },
-  {
-    "qid": "Q1432750",
-    "title": "TAZARA Railway opens",
-    "subtitle": "Rail line in Tanzania",
-    "year": 1976,
-    "fact": "The Tazara Railway, also called the Uhuru Railway or the Tanzam Railway, is a railway in East Africa linking the port of Dar es Salaam in east Tanzania with the town of Kapiri Mposhi in Zambia's Central Province.",
-    "wikipediaSlug": "TAZARA_Railway",
-    "image": "Railways_in_Tanzania.svg",
-    "imageRepo": "commons",
-    "pageViews": 3464
+    "pageViews": 3930
   },
   {
     "qid": "Q497844",
@@ -591,18 +514,18 @@
     "wikipediaSlug": "Marmaray",
     "image": "Marmaray_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 3395
+    "pageViews": 3909
   },
   {
-    "qid": "Q11370254",
-    "title": "Kyushu Shinkansen opens",
-    "subtitle": "Rail line in Kagoshima Prefecture, Japan",
-    "year": 2004,
-    "fact": "The Kyushu Shinkansen is a Japanese high-speed rail line and part of the nationwide Shinkansen network.",
-    "wikipediaSlug": "Kyushu_Shinkansen",
-    "image": "Kyushu_Shinkansen_800_series_Shin-Minamata_20041123.jpg",
+    "qid": "Q39158",
+    "title": "Chinese Eastern Railway opens",
+    "subtitle": "Rail line in Heilongjiang, China",
+    "year": 1901,
+    "fact": "The Chinese Eastern Railway or CER, is the historical name for a railway system in Northeast China.",
+    "wikipediaSlug": "Chinese_Eastern_Railway",
+    "image": "Chinese_Eastern_Railway-en.svg",
     "imageRepo": "commons",
-    "pageViews": 3348
+    "pageViews": 3809
   },
   {
     "qid": "Q17501",
@@ -613,40 +536,18 @@
     "wikipediaSlug": "Seoul_Subway_Line_2",
     "image": "Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg",
     "imageRepo": "commons",
-    "pageViews": 3341
+    "pageViews": 3708
   },
   {
-    "qid": "Q1347825",
-    "title": "RER B opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1977,
-    "fact": "RER B is one of the five lines in the Réseau Express Régional, a hybrid commuter rail and rapid transit system serving Paris, France and its Île-de-France suburbs.",
-    "wikipediaSlug": "RER_B",
-    "image": "RER-B_at_Charles_de_Gaulle.jpg",
+    "qid": "Q831794",
+    "title": "East London Line opens",
+    "subtitle": "Rail line in London Borough of Croydon, United Kingdom",
+    "year": 2010,
+    "fact": "The East London line is a railway line running north to south through the East, Docklands and South areas of London.",
+    "wikipediaSlug": "East_London_line",
+    "image": "Unit_378146_near_Hoxton.jpg",
     "imageRepo": "commons",
-    "pageViews": 3290
-  },
-  {
-    "qid": "Q1196223",
-    "title": "Hibiya Line opens",
-    "subtitle": "Rail line in Tokyo, Japan",
-    "year": 1961,
-    "fact": "The Hibiya Line is a subway line in Tokyo, Japan, owned and operated by Tokyo Metro.",
-    "wikipediaSlug": "Hibiya_Line",
-    "image": "Tokyo-Metro-Series13000.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3270
-  },
-  {
-    "qid": "Q649965",
-    "title": "Panama Canal Railway opens",
-    "subtitle": "Rail line in Panama",
-    "year": 1855,
-    "fact": "The Panama Canal Railway is a railway line linking the Atlantic Ocean to the Pacific Ocean in Central America.",
-    "wikipediaSlug": "Panama_Canal_Railway",
-    "image": "Panama_canal_railway_co_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 3257
+    "pageViews": 3548
   },
   {
     "qid": "Q7171560",
@@ -657,29 +558,62 @@
     "wikipediaSlug": "Kalka%E2%80%93Shimla_Railway",
     "image": "KSR_Steam_special_at_Taradevi_05-02-13_56.jpeg",
     "imageRepo": "commons",
-    "pageViews": 3191
+    "pageViews": 3481
   },
   {
-    "qid": "Q13224",
-    "title": "Paris Métro Line 1 opens",
+    "qid": "Q649965",
+    "title": "Panama Canal Railway opens",
+    "subtitle": "Rail line in Panama",
+    "year": 1855,
+    "fact": "The Panama Canal Railway is a railway line linking the Atlantic Ocean to the Pacific Ocean in Central America.",
+    "wikipediaSlug": "Panama_Canal_Railway",
+    "image": "Panama_canal_railway_co_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 3352
+  },
+  {
+    "qid": "Q1147028",
+    "title": "Marunouchi Line opens",
+    "subtitle": "Rail line in Tokyo, Japan",
+    "year": 1954,
+    "fact": "The Marunouchi Line is a subway line in Tokyo, Japan, operated by Tokyo Metro.",
+    "wikipediaSlug": "Marunouchi_Line",
+    "image": "Tokyo-Metro-Series2000.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3271
+  },
+  {
+    "qid": "Q1432750",
+    "title": "TAZARA Railway opens",
+    "subtitle": "Rail line in Tanzania",
+    "year": 1976,
+    "fact": "The Tazara Railway, also called the Uhuru Railway or the Tanzam Railway, is a railway in East Africa linking the port of Dar es Salaam in east Tanzania with the town of Kapiri Mposhi in Zambia's Central Province.",
+    "wikipediaSlug": "TAZARA_Railway",
+    "image": "Railways_in_Tanzania.svg",
+    "imageRepo": "commons",
+    "pageViews": 3265
+  },
+  {
+    "qid": "Q1347825",
+    "title": "RER B opens",
     "subtitle": "Rail line in Paris, France",
-    "year": 1900,
-    "fact": "Paris Métro Line 1 is one of the sixteen lines of the Paris Métro.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_1",
-    "image": "Rame_MP05,_Ligne_1_du_métro_de_Paris,_2011.jpg",
+    "year": 1977,
+    "fact": "RER B is one of the five lines in the Réseau Express Régional, a hybrid commuter rail and rapid transit system serving Paris, France and its Île-de-France suburbs.",
+    "wikipediaSlug": "RER_B",
+    "image": "RER-B_at_Charles_de_Gaulle.jpg",
     "imageRepo": "commons",
-    "pageViews": 3176
+    "pageViews": 3243
   },
   {
-    "qid": "Q377967",
-    "title": "Baikal-Amur Mainline opens",
-    "subtitle": "Rail line in Irkutsk Oblast, Russia",
-    "year": 1984,
-    "fact": "The Baikal–Amur Mainline is a 1,520 mm broad-gauge railway line in Russia.",
-    "wikipediaSlug": "Baikal%E2%80%93Amur_Mainline",
-    "image": "3TE25K2M-0001_with_train.jpg",
+    "qid": "Q11370254",
+    "title": "Kyushu Shinkansen opens",
+    "subtitle": "Rail line in Kagoshima Prefecture, Japan",
+    "year": 2004,
+    "fact": "The Kyushu Shinkansen is a Japanese high-speed rail line and part of the nationwide Shinkansen network.",
+    "wikipediaSlug": "Kyushu_Shinkansen",
+    "image": "Kyushu_Shinkansen_800_series_Shin-Minamata_20041123.jpg",
     "imageRepo": "commons",
-    "pageViews": 3036
+    "pageViews": 3151
   },
   {
     "qid": "Q741818",
@@ -690,18 +624,18 @@
     "wikipediaSlug": "RER_A",
     "image": "Rame_MI09_du_RER_A_-_DEF_-_IMG_1557.jpg",
     "imageRepo": "commons",
-    "pageViews": 2950
+    "pageViews": 3151
   },
   {
-    "qid": "Q99636",
-    "title": "Ascensor da Glória opens",
-    "subtitle": "Rail line in Santa Maria Maior, Portugal",
-    "year": 1885,
-    "fact": "The Glória Funicular is a hybrid funicular-tram line in the civil parish of Santo António, in Lisbon, Portugal, operated by Carris.",
-    "wikipediaSlug": "Ascensor_da_Gl%C3%B3ria",
-    "image": "Elevador_da_Glória,_Lisszabon_(2,_20250815)_4.jpg",
+    "qid": "Q377967",
+    "title": "Baikal-Amur Mainline opens",
+    "subtitle": "Rail line in Irkutsk Oblast, Russia",
+    "year": 1984,
+    "fact": "The Baikal–Amur Mainline is a 1,520 mm broad-gauge railway line in Russia.",
+    "wikipediaSlug": "Baikal%E2%80%93Amur_Mainline",
+    "image": "3TE25K2M-0001_with_train.jpg",
     "imageRepo": "commons",
-    "pageViews": 2875
+    "pageViews": 3086
   },
   {
     "qid": "Q616970",
@@ -712,62 +646,7 @@
     "wikipediaSlug": "Jungfrau_Railway",
     "image": "JB_BDhe_4-8_Kleine_Scheidegg_-_Eigergletscher.jpg",
     "imageRepo": "commons",
-    "pageViews": 2780
-  },
-  {
-    "qid": "Q139738",
-    "title": "Lima and Callao Subway opens",
-    "subtitle": "Rail line in Lima, Peru",
-    "year": 1990,
-    "fact": "The Lima and Callao Metro is a rapid transit system that serves the cities of Lima and Callao, which make up the Lima metropolitan area.",
-    "wikipediaSlug": "Lima_and_Callao_Metro",
-    "image": "El_gran_metro_de_lima.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2756
-  },
-  {
-    "qid": "Q259313",
-    "title": "Semmering railway opens",
-    "subtitle": "Rail line in Styria, First Republic of Austria",
-    "year": 1854,
-    "fact": "The Semmering railway in Austria, which starts at Gloggnitz and leads over the Semmering to Mürzzuschlag, was the first mountain railway in Europe built with a standard gauge track.",
-    "wikipediaSlug": "Semmering_railway",
-    "image": "Semmering_-_Semmeringbahn,_20-Schilling-Blick.JPG",
-    "imageRepo": "commons",
-    "pageViews": 2678
-  },
-  {
-    "qid": "Q912219",
-    "title": "Jōetsu Shinkansen opens",
-    "subtitle": "Rail line in Gunma Prefecture, Japan",
-    "year": 1982,
-    "fact": "The Jōetsu Shinkansen is a Japanese high-speed rail line and part of the nationwide Shinkansen network.",
-    "wikipediaSlug": "J%C5%8Detsu_Shinkansen",
-    "image": "Series-E7-F21.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2625
-  },
-  {
-    "qid": "Q777060",
-    "title": "Bergen Line opens",
-    "subtitle": "Rail line in Norway",
-    "year": 1909,
-    "fact": "The Bergen Line, or the Bergen Railway, is a 371-kilometre (231 mi) long scenic standard gauge railway line between Bergen and Hønefoss, Norway.",
-    "wikipediaSlug": "Bergen_Line",
-    "image": "NSB_El_18_2245_Tunga.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2604
-  },
-  {
-    "qid": "Q1078111",
-    "title": "Budapest Metro Line 1 opens",
-    "subtitle": "Rail line in Budapest, Hungary",
-    "year": 1896,
-    "fact": "Line 1 is the oldest line of the Budapest Metro, built from 1894 to 1896.",
-    "wikipediaSlug": "Metro_Line_M1_(Budapest_Metro)",
-    "image": "Topografischer_Linienplan_M1_Budapest.png",
-    "imageRepo": "commons",
-    "pageViews": 2580
+    "pageViews": 3067
   },
   {
     "qid": "Q1147054",
@@ -778,18 +657,51 @@
     "wikipediaSlug": "T%C5%8Dzai_Line_(Tokyo_Metro)",
     "image": "Tokyo-Metro_Series15000-15013.jpg",
     "imageRepo": "commons",
-    "pageViews": 2539
+    "pageViews": 2965
   },
   {
-    "qid": "Q50743",
-    "title": "Paris Métro Line 4 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1908,
-    "fact": "Line 4 is one of the sixteen currently opened lines of the Paris Métro, as well as one of its three fully automated lines.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_4",
-    "image": "MP89_CA_03_et_CC52.jpg",
+    "qid": "Q912219",
+    "title": "Jōetsu Shinkansen opens",
+    "subtitle": "Rail line in Gunma Prefecture, Japan",
+    "year": 1982,
+    "fact": "The Jōetsu Shinkansen is a Japanese high-speed rail line and part of the nationwide Shinkansen network.",
+    "wikipediaSlug": "J%C5%8Detsu_Shinkansen",
+    "image": "Series-E7-F21.jpg",
     "imageRepo": "commons",
-    "pageViews": 2506
+    "pageViews": 2902
+  },
+  {
+    "qid": "Q1196223",
+    "title": "Hibiya Line opens",
+    "subtitle": "Rail line in Tokyo, Japan",
+    "year": 1961,
+    "fact": "The Hibiya Line is a subway line in Tokyo, Japan, owned and operated by Tokyo Metro.",
+    "wikipediaSlug": "Hibiya_Line",
+    "image": "Tokyo-Metro-Series13000.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2680
+  },
+  {
+    "qid": "Q1078111",
+    "title": "Budapest Metro Line 1 opens",
+    "subtitle": "Rail line in Budapest, Hungary",
+    "year": 1896,
+    "fact": "Line 1 is the oldest line of the Budapest Metro, built from 1894 to 1896.",
+    "wikipediaSlug": "Metro_Line_M1_(Budapest_Metro)",
+    "image": "Topografischer_Linienplan_M1_Budapest.png",
+    "imageRepo": "commons",
+    "pageViews": 2626
+  },
+  {
+    "qid": "Q777060",
+    "title": "Bergen Line opens",
+    "subtitle": "Rail line in Norway",
+    "year": 1909,
+    "fact": "The Bergen Line, or the Bergen Railway, is a 371-kilometre (231 mi) long scenic standard gauge railway line between Bergen and Hønefoss, Norway.",
+    "wikipediaSlug": "Bergen_Line",
+    "image": "NSB_El_18_2245_Tunga.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2607
   },
   {
     "qid": "Q200906",
@@ -800,7 +712,40 @@
     "wikipediaSlug": "RER_C",
     "image": "Paris_RER_C_crosses_the_Seine_on_Pont_Rouelle.jpg",
     "imageRepo": "commons",
-    "pageViews": 2417
+    "pageViews": 2576
+  },
+  {
+    "qid": "Q856747",
+    "title": "Vatican Railway opens",
+    "subtitle": "Rail line in Vatican City",
+    "year": 1934,
+    "fact": "The Vatican Railway was opened in 1934 to serve Vatican City and its only station, Vatican City.",
+    "wikipediaSlug": "Vatican_Railway",
+    "image": "Bahnhof_Vatikan_Totale.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2570
+  },
+  {
+    "qid": "Q139738",
+    "title": "Lima and Callao Subway opens",
+    "subtitle": "Rail line in Lima, Peru",
+    "year": 1990,
+    "fact": "The Lima and Callao Metro is a rapid transit system that serves the cities of Lima and Callao, which make up the Lima metropolitan area.",
+    "wikipediaSlug": "Lima_and_Callao_Metro",
+    "image": "El_gran_metro_de_lima.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2500
+  },
+  {
+    "qid": "Q99636",
+    "title": "Ascensor da Glória opens",
+    "subtitle": "Rail line in Santa Maria Maior, Portugal",
+    "year": 1885,
+    "fact": "The Glória Funicular is a hybrid funicular-tram line in the civil parish of Santo António, in Lisbon, Portugal, operated by Carris.",
+    "wikipediaSlug": "Ascensor_da_Gl%C3%B3ria",
+    "image": "Elevador_da_Glória,_Lisszabon_(2,_20250815)_4.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2499
   },
   {
     "qid": "Q1332908",
@@ -811,7 +756,40 @@
     "wikipediaSlug": "Fukutoshin_Line",
     "image": "Tokyo-Metro_Series17000-17192_Shibuya-STA.jpg",
     "imageRepo": "commons",
-    "pageViews": 2416
+    "pageViews": 2420
+  },
+  {
+    "qid": "Q387264",
+    "title": "Tünel opens",
+    "subtitle": "Rail line in Beyoğlu, Turkey",
+    "year": 1875,
+    "fact": "The Tünel is a historic underground rubber-tyred funicular line in Istanbul, Turkey.",
+    "wikipediaSlug": "T%C3%BCnel",
+    "image": "Istanbul_asv2020-02_img01_Tünel_Karaköy_station.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2414
+  },
+  {
+    "qid": "Q668655",
+    "title": "RER E opens",
+    "subtitle": "Rail line in Paris, France",
+    "year": 1999,
+    "fact": "RER E is one of the five lines in the Réseau Express Régional, a hybrid commuter rail and rapid transit system serving Paris and its suburbs.",
+    "wikipediaSlug": "RER_E",
+    "image": "Gare_de_Porte_Maillot_RER_E.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2274
+  },
+  {
+    "qid": "Q1075089",
+    "title": "Chiyoda Line opens",
+    "subtitle": "Rail line in Tokyo, Japan",
+    "year": 1969,
+    "fact": "The Chiyoda Line is a subway line owned and operated by Tokyo Metro in Tokyo, Japan.",
+    "wikipediaSlug": "Chiyoda_Line",
+    "image": "東京メトロ16000系16021編成.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2251
   },
   {
     "qid": "Q20982403",
@@ -825,26 +803,26 @@
     "pageViews": 2247
   },
   {
-    "qid": "Q1075089",
-    "title": "Chiyoda Line opens",
-    "subtitle": "Rail line in Tokyo, Japan",
-    "year": 1969,
-    "fact": "The Chiyoda Line is a subway line owned and operated by Tokyo Metro in Tokyo, Japan.",
-    "wikipediaSlug": "Chiyoda_Line",
-    "image": "東京メトロ16000系16021編成.jpg",
+    "qid": "Q277174",
+    "title": "Pilatus railway opens",
+    "subtitle": "Rail line in Alpnach, Switzerland",
+    "year": 1889,
+    "fact": "The Pilatus Railway is a mountain railway in Switzerland and the steepest rack railway in the world, with a maximum gradient of 48% and an average gradient of 35%.",
+    "wikipediaSlug": "Pilatus_Railway",
+    "image": "Pilatus_railway_train.jpg",
     "imageRepo": "commons",
-    "pageViews": 2227
+    "pageViews": 2207
   },
   {
-    "qid": "Q387264",
-    "title": "Tünel opens",
-    "subtitle": "Rail line in Beyoğlu, Turkey",
-    "year": 1875,
-    "fact": "The Tünel is a historic underground rubber-tyred funicular line in Istanbul, Turkey.",
-    "wikipediaSlug": "T%C3%BCnel",
-    "image": "Istanbul_asv2020-02_img01_Tünel_Karaköy_station.jpg",
+    "qid": "Q1510414",
+    "title": "Coast Tram opens",
+    "subtitle": "Rail line in West Flanders, Belgium",
+    "year": 1885,
+    "fact": "The Coast Tram is a light rail service connecting the cities and towns along the Belgian coast between De Panne, near the French border, and Knokke-Heist, near the Dutch border.",
+    "wikipediaSlug": "Coast_Tram",
+    "image": "Route_Belgian_Coast_Tram.png",
     "imageRepo": "commons",
-    "pageViews": 2185
+    "pageViews": 2204
   },
   {
     "qid": "Q559037",
@@ -855,51 +833,7 @@
     "wikipediaSlug": "Trans-Mongolian_Railway",
     "image": "Trans_Mongolian_Train_01.jpg",
     "imageRepo": "commons",
-    "pageViews": 2162
-  },
-  {
-    "qid": "Q856747",
-    "title": "Vatican Railway opens",
-    "subtitle": "Rail line in Vatican City",
-    "year": 1934,
-    "fact": "The Vatican Railway was opened in 1934 to serve Vatican City and its only station, Vatican City.",
-    "wikipediaSlug": "Vatican_Railway",
-    "image": "Bahnhof_Vatikan_Totale.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2117
-  },
-  {
-    "qid": "Q948458",
-    "title": "Salekhard–Igarka Railway opens",
-    "subtitle": "Rail line in Soviet Union",
-    "year": 1949,
-    "fact": "The 1,524 mm broad gauge Salekhard–Igarka Railway is an incomplete railway in northern Siberia.",
-    "wikipediaSlug": "Salekhard%E2%80%93Igarka_Railway",
-    "image": "Karte_der_Stalinbahn,_English.png",
-    "imageRepo": "commons",
-    "pageViews": 2093
-  },
-  {
-    "qid": "Q99711",
-    "title": "U5 opens",
-    "subtitle": "Rail line in Berlin, Germany",
-    "year": 1930,
-    "fact": "U5 is a line on the Berlin U-Bahn.",
-    "wikipediaSlug": "U5_(Berlin_U-Bahn)",
-    "image": "Berlin_U-Bf_Hönow_asv2022-09_img1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2038
-  },
-  {
-    "qid": "Q715213",
-    "title": "Carmelit opens",
-    "subtitle": "Rail line in Haifa, Israel",
-    "year": 1959,
-    "fact": "The Carmelit is an underground funicular railway in Haifa, Israel.",
-    "wikipediaSlug": "Carmelit",
-    "image": "Carmelit.svg",
-    "imageRepo": "commons",
-    "pageViews": 2016
+    "pageViews": 2197
   },
   {
     "qid": "Q787305",
@@ -910,29 +844,40 @@
     "wikipediaSlug": "Y%C5%ABrakuch%C5%8D_Line_(Tokyo_Metro)",
     "image": "Tokyo_Metro_17000_series_17105F.jpg",
     "imageRepo": "commons",
-    "pageViews": 2007
+    "pageViews": 2169
   },
   {
-    "qid": "Q50746",
-    "title": "Paris Métro Line 6 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1909,
-    "fact": "Line 6 is one of the sixteen currently open lines of the Paris Métro rapid transit system.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_6",
-    "image": "Paris_Métro_Ligne_6_crossing_the_Pont_de_Bir-Hakeim_20140410_1.jpg",
+    "qid": "Q948458",
+    "title": "Salekhard–Igarka Railway opens",
+    "subtitle": "Rail line in Soviet Union",
+    "year": 1949,
+    "fact": "The 1,524 mm broad gauge Salekhard–Igarka Railway is an incomplete railway in northern Siberia.",
+    "wikipediaSlug": "Salekhard%E2%80%93Igarka_Railway",
+    "image": "Karte_der_Stalinbahn,_English.png",
     "imageRepo": "commons",
-    "pageViews": 2006
+    "pageViews": 2113
   },
   {
-    "qid": "Q668655",
-    "title": "RER E opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1999,
-    "fact": "RER E is one of the five lines in the Réseau Express Régional, a hybrid commuter rail and rapid transit system serving Paris and its suburbs.",
-    "wikipediaSlug": "RER_E",
-    "image": "Gare_de_Porte_Maillot_RER_E.jpg",
+    "qid": "Q715213",
+    "title": "Carmelit opens",
+    "subtitle": "Rail line in Haifa, Israel",
+    "year": 1959,
+    "fact": "The Carmelit is an underground funicular railway in Haifa, Israel.",
+    "wikipediaSlug": "Carmelit",
+    "image": "Carmelit.svg",
     "imageRepo": "commons",
-    "pageViews": 1969
+    "pageViews": 1913
+  },
+  {
+    "qid": "Q792406",
+    "title": "Belgrade–Bar railway opens",
+    "subtitle": "Rail line in Serbia",
+    "year": 1979,
+    "fact": "The Belgrade–Bar railway is a 476.59 km (296.14 mi) long electrified main line connecting the Serbian capital of Belgrade with the town of Bar, a major seaport in Montenegro.",
+    "wikipediaSlug": "Belgrade%E2%80%93Bar_railway",
+    "image": "ŽCG_461_039_with_IC_Beograd_-_Bar_at_Lutovo.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1912
   },
   {
     "qid": "Q802523",
@@ -946,81 +891,70 @@
     "pageViews": 1902
   },
   {
-    "qid": "Q277174",
-    "title": "Pilatus railway opens",
-    "subtitle": "Rail line in Alpnach, Switzerland",
-    "year": 1889,
-    "fact": "The Pilatus Railway is a mountain railway in Switzerland and the steepest rack railway in the world, with a maximum gradient of 48% and an average gradient of 35%.",
-    "wikipediaSlug": "Pilatus_Railway",
-    "image": "Pilatus_railway_train.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1886
-  },
-  {
-    "qid": "Q1510414",
-    "title": "Coast Tram opens",
-    "subtitle": "Rail line in West Flanders, Belgium",
-    "year": 1885,
-    "fact": "The Coast Tram is a light rail service connecting the cities and towns along the Belgian coast between De Panne, near the French border, and Knokke-Heist, near the Dutch border.",
-    "wikipediaSlug": "Coast_Tram",
-    "image": "Route_Belgian_Coast_Tram.png",
-    "imageRepo": "commons",
-    "pageViews": 1800
-  },
-  {
-    "qid": "Q792406",
-    "title": "Belgrade–Bar railway opens",
-    "subtitle": "Rail line in Serbia",
-    "year": 1979,
-    "fact": "The Belgrade–Bar railway is a 476.59 km (296.14 mi) long electrified main line connecting the Serbian capital of Belgrade with the town of Bar, a major seaport in Montenegro.",
-    "wikipediaSlug": "Belgrade%E2%80%93Bar_railway",
-    "image": "ŽCG_461_039_with_IC_Beograd_-_Bar_at_Lutovo.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1756
-  },
-  {
-    "qid": "Q50756",
-    "title": "Paris Métro Line 11 opens",
+    "qid": "Q1425351",
+    "title": "RER D opens",
     "subtitle": "Rail line in Paris, France",
-    "year": 1935,
-    "fact": "Paris Métro Line 11 is one of the sixteen currently open lines of the Paris Métro.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_11",
-    "image": "Station_Romainville_Carnot_Métro_Paris_Ligne_11_-_Romainville_(FR93)_-_2024-06-13_-_17.jpg",
+    "year": 1987,
+    "fact": "RER D is one of the five lines in the Réseau Express Régional, a hybrid commuter rail and rapid transit system serving Paris and its suburbs.",
+    "wikipediaSlug": "RER_D",
+    "image": "Gare_Malesherbes_Malesherbois_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 1735
+    "pageViews": 1747
   },
   {
-    "qid": "Q1326478",
-    "title": "Line 1 opens",
-    "subtitle": "Rail line in Xuhui District, China",
-    "year": 1993,
-    "fact": "Line 1 is a north–south line of the Shanghai Metro.",
-    "wikipediaSlug": "Line_1_(Shanghai_Metro)",
-    "image": "Shanghai_Metro_Line1_AC06.JPG",
+    "qid": "Q259313",
+    "title": "Semmering railway opens",
+    "subtitle": "Rail line in Styria, First Republic of Austria",
+    "year": 1854,
+    "fact": "The Semmering railway in Austria, which starts at Gloggnitz and leads over the Semmering to Mürzzuschlag, was the first mountain railway in Europe built with a standard gauge track.",
+    "wikipediaSlug": "Semmering_railway",
+    "image": "Semmering_-_Semmeringbahn,_20-Schilling-Blick.JPG",
     "imageRepo": "commons",
-    "pageViews": 1712
+    "pageViews": 1742
   },
   {
-    "qid": "Q50754",
-    "title": "Paris Métro Line 10 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1923,
-    "fact": "Paris Métro Line 10 is one of the sixteen currently open métro lines in Paris, France.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_10",
-    "image": "Mirabeau_L10.jpg",
+    "qid": "Q223656",
+    "title": "Gotthard railway opens",
+    "subtitle": "Rail line in Canton of Zug, Switzerland",
+    "year": 1874,
+    "fact": "The Gotthard railway is the Swiss trans-alpine railway line from northern Switzerland to the canton of Ticino.",
+    "wikipediaSlug": "Gotthard_railway",
+    "image": "LongitudinalProfileGotthardtbahnAndTunnelSwitzerland.jpg",
     "imageRepo": "commons",
-    "pageViews": 1673
+    "pageViews": 1715
   },
   {
-    "qid": "Q50751",
-    "title": "Paris Métro Line 8 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1913,
-    "fact": "Paris Métro Line 8 is one of the sixteen lines of the Paris Métro currently opened.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_8",
-    "image": "Station_métro_Créteil-Pointe-du-Lac_-_20130627_171918.jpg",
+    "qid": "Q162835",
+    "title": "Trans-Iranian Railway opens",
+    "subtitle": "Rail line in Qom Province, Iran",
+    "year": 1938,
+    "fact": "The Trans-Iranian Railway was a major railway building project started in Pahlavi Iran in 1927 and completed in 1938, under the direction of the then-Iranian monarch Reza Shah.",
+    "wikipediaSlug": "Trans-Iranian_Railway",
+    "image": "Mazandaran_Sevatcow_Dowab.jpg",
     "imageRepo": "commons",
-    "pageViews": 1656
+    "pageViews": 1708
+  },
+  {
+    "qid": "Q277177",
+    "title": "Bernina railway line opens",
+    "subtitle": "Rail line in Canton of the Grisons, Italy",
+    "year": 1908,
+    "fact": "The Bernina railway line is a single-track 1,000 mm metre gauge railway line forming part of the Rhaetian Railway (RhB).",
+    "wikipediaSlug": "Bernina_railway_line",
+    "image": "RhB_ABe_4-4_III_mit_Bernina-Express_am_Lago_Bianco.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1694
+  },
+  {
+    "qid": "Q99711",
+    "title": "U5 opens",
+    "subtitle": "Rail line in Berlin, Germany",
+    "year": 1930,
+    "fact": "U5 is a line on the Berlin U-Bahn.",
+    "wikipediaSlug": "U5_(Berlin_U-Bahn)",
+    "image": "Berlin_U-Bf_Hönow_asv2022-09_img1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1671
   },
   {
     "qid": "Q99697",
@@ -1034,72 +968,6 @@
     "pageViews": 1643
   },
   {
-    "qid": "Q1425351",
-    "title": "RER D opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1987,
-    "fact": "RER D is one of the five lines in the Réseau Express Régional, a hybrid commuter rail and rapid transit system serving Paris and its suburbs.",
-    "wikipediaSlug": "RER_D",
-    "image": "Gare_Malesherbes_Malesherbois_2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1627
-  },
-  {
-    "qid": "Q50759",
-    "title": "Paris Métro Line 13 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1911,
-    "fact": "Paris Métro Line 13 is one of the sixteen lines of the Paris Métro that are currently open.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_13",
-    "image": "Saint-François-Xavier_metro_station,_Paris_6_April_2014_001.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1620
-  },
-  {
-    "qid": "Q50757",
-    "title": "Paris Métro Line 12 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1910,
-    "fact": "Paris Métro Line 12 is one of the sixteen lines currently open on the Paris Métro.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_12",
-    "image": "Concorde_metro_stop,_Paris_2007.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1614
-  },
-  {
-    "qid": "Q223656",
-    "title": "Gotthard railway opens",
-    "subtitle": "Rail line in Canton of Zug, Switzerland",
-    "year": 1874,
-    "fact": "The Gotthard railway is the Swiss trans-alpine railway line from northern Switzerland to the canton of Ticino.",
-    "wikipediaSlug": "Gotthard_railway",
-    "image": "LongitudinalProfileGotthardtbahnAndTunnelSwitzerland.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1581
-  },
-  {
-    "qid": "Q50718",
-    "title": "Paris Métro Line 2 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1900,
-    "fact": "Paris Métro Line 2 is one of the sixteen currently open lines of the Paris Métro.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_2",
-    "image": "MF01NationLTR.JPG",
-    "imageRepo": "commons",
-    "pageViews": 1571
-  },
-  {
-    "qid": "Q50748",
-    "title": "Paris Métro Line 7 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1910,
-    "fact": "Paris Métro Line 7 is one of sixteen currently open lines of the Paris Métro system, which links La Courneuve–8 mai 1945 in Seine-Saint-Denis northeast of Paris, with Mairie d'Ivry southeast and Villejuif–Louis Aragon in the south, while passing through important parts of central Paris on a northeast to diagonal to south route.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_7",
-    "image": "MF77_RATP_IDFM_31162.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1551
-  },
-  {
     "qid": "Q525056",
     "title": "Berlin Ringbahn opens",
     "subtitle": "Rail line in Berlin, Germany",
@@ -1111,37 +979,15 @@
     "pageViews": 1515
   },
   {
-    "qid": "Q50753",
-    "title": "Paris Métro Line 9 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1922,
-    "fact": "Paris Métro Line 9 is one of the sixteen lines of the Paris Métro network currently open.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_9",
-    "image": "MF_01_à_Bilancourt_(5).jpg",
+    "qid": "Q1326478",
+    "title": "Line 1 opens",
+    "subtitle": "Rail line in Xuhui District, China",
+    "year": 1993,
+    "fact": "Line 1 is a north–south line of the Shanghai Metro.",
+    "wikipediaSlug": "Line_1_(Shanghai_Metro)",
+    "image": "Shanghai_Metro_Line1_AC06.JPG",
     "imageRepo": "commons",
-    "pageViews": 1485
-  },
-  {
-    "qid": "Q277177",
-    "title": "Bernina railway line opens",
-    "subtitle": "Rail line in Canton of the Grisons, Italy",
-    "year": 1908,
-    "fact": "The Bernina railway line is a single-track 1,000 mm metre gauge railway line forming part of the Rhaetian Railway (RhB).",
-    "wikipediaSlug": "Bernina_railway_line",
-    "image": "RhB_ABe_4-4_III_mit_Bernina-Express_am_Lago_Bianco.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1405
-  },
-  {
-    "qid": "Q617574",
-    "title": "Bolshaya Koltsevaya Line opens",
-    "subtitle": "Rail line in Moscow, Russia",
-    "year": 2018,
-    "fact": "The Bolshaya Koltsevaya line is a rapid transit line of the Moscow Metro system in Moscow, Russia.",
-    "wikipediaSlug": "Bolshaya_Koltsevaya_line",
-    "image": "Line_11_(Moscow).svg",
-    "imageRepo": "commons",
-    "pageViews": 1386
+    "pageViews": 1508
   },
   {
     "qid": "Q667247",
@@ -1152,18 +998,62 @@
     "wikipediaSlug": "Gornergrat_Railway",
     "image": "Gornergrat_railway.JPG",
     "imageRepo": "commons",
-    "pageViews": 1341
+    "pageViews": 1476
   },
   {
-    "qid": "Q1341305",
-    "title": "Yokohama Municipal Subway opens",
-    "subtitle": "Rail line in Yokohama, Japan",
-    "year": 1972,
-    "fact": "Yokohama Municipal Subway is a rapid transit system that serves Yokohama in Kanagawa Prefecture, Japan, and is operated by the Yokohama City Transportation Bureau.",
-    "wikipediaSlug": "Yokohama_Municipal_Subway",
-    "image": "Green=blue.JPG",
+    "qid": "Q617574",
+    "title": "Bolshaya Koltsevaya Line opens",
+    "subtitle": "Rail line in Moscow, Russia",
+    "year": 2018,
+    "fact": "The Bolshaya Koltsevaya line is a rapid transit line of the Moscow Metro system in Moscow, Russia.",
+    "wikipediaSlug": "Bolshaya_Koltsevaya_line",
+    "image": "Line_11_(Moscow).svg",
     "imageRepo": "commons",
-    "pageViews": 1317
+    "pageViews": 1410
+  },
+  {
+    "qid": "Q931127",
+    "title": "Beijing–Tianjin intercity railway opens",
+    "subtitle": "Rail line in Beijing, China",
+    "year": 2015,
+    "fact": "The Beijing–Tianjin intercity railway is a Chinese high-speed railway that runs 117 kilometres (72.7 mi) line between Beijing and Tianjin.",
+    "wikipediaSlug": "Beijing%E2%80%93Tianjin_intercity_railway",
+    "image": "CR400BF-S-5294_at_Yutingqiao_(20241002103637).jpg",
+    "imageRepo": "commons",
+    "pageViews": 1398
+  },
+  {
+    "qid": "Q817256",
+    "title": "Benguela railway opens",
+    "subtitle": "Rail line in Democratic Republic of the Congo",
+    "year": 1899,
+    "fact": "The Benguela Railway is a Cape gauge railway line that runs through Angola from west to east, being the largest and most important railway line in the country.",
+    "wikipediaSlug": "Benguela_railway",
+    "image": "Locomotiva_do_CFB_em_1973.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1371
+  },
+  {
+    "qid": "Q729631",
+    "title": "Sokolnicheskaya line opens",
+    "subtitle": "Rail line in Moscow, Russia",
+    "year": 1935,
+    "fact": "The Sokolnicheskaya line (Russian: Соко́льническая ли́ния, IPA: [sɐˈkolʲnʲitɕɪskəjə ˈlʲinʲɪjə], formerly Kirovsko-Frunzenskaya is a line of the Moscow Metro in Moscow, Russia.",
+    "wikipediaSlug": "Sokolnicheskaya_line",
+    "image": "Line_1_(Moscow).svg",
+    "imageRepo": "commons",
+    "pageViews": 1369
+  },
+  {
+    "qid": "Q4178843",
+    "title": "Moscow-Saint Petersburg Railway opens",
+    "subtitle": "Rail line in Moscow, Russia",
+    "year": 1851,
+    "fact": "The Saint Petersburg to Moscow railway runs for 649.7 kilometers (403.7 mi) through four oblasts: Leningrad, Novgorod, Tver and Moscow.",
+    "wikipediaSlug": "Saint_Petersburg%E2%80%93Moscow_railway",
+    "image": "ЭВС2-02.JPG",
+    "imageRepo": "commons",
+    "pageViews": 1346
   },
   {
     "qid": "Q311661",
@@ -1174,7 +1064,18 @@
     "wikipediaSlug": "Cologne%E2%80%93Frankfurt_high-speed_rail_line",
     "image": "SFS_Koeln-Frankfurt.png",
     "imageRepo": "commons",
-    "pageViews": 1265
+    "pageViews": 1302
+  },
+  {
+    "qid": "Q1341305",
+    "title": "Yokohama Municipal Subway opens",
+    "subtitle": "Rail line in Yokohama, Japan",
+    "year": 1972,
+    "fact": "Yokohama Municipal Subway is a rapid transit system that serves Yokohama in Kanagawa Prefecture, Japan, and is operated by the Yokohama City Transportation Bureau.",
+    "wikipediaSlug": "Yokohama_Municipal_Subway",
+    "image": "Green=blue.JPG",
+    "imageRepo": "commons",
+    "pageViews": 1266
   },
   {
     "qid": "Q99725",
@@ -1196,18 +1097,7 @@
     "wikipediaSlug": "U6_(Berlin_U-Bahn)",
     "image": "U-Bahnhof_Berlin_Friedrichstraße_vom_südlichen_Zwischengeschoss.jpg",
     "imageRepo": "commons",
-    "pageViews": 1254
-  },
-  {
-    "qid": "Q762347",
-    "title": "Karasuma Line opens",
-    "subtitle": "Rail line in Kyoto, Japan",
-    "year": 1981,
-    "fact": "The Karasuma Line is one of the two lines of the Kyoto Municipal Subway operated by Kyoto Municipal Transportation Bureau in Kyoto, Japan.",
-    "wikipediaSlug": "Karasuma_Line",
-    "image": "Kyoto_subway_20_series_unit_31_20220506_Takeda.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1235
+    "pageViews": 1202
   },
   {
     "qid": "Q1853218",
@@ -1218,95 +1108,7 @@
     "wikipediaSlug": "Moscow_Monorail",
     "image": "Line_13_(Moscow).svg",
     "imageRepo": "commons",
-    "pageViews": 1214
-  },
-  {
-    "qid": "Q50745",
-    "title": "Paris Métro Line 5 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1906,
-    "fact": "Paris Métro Line 5 is one of the sixteen currently opened lines of the Paris Métro in Paris, France.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_5",
-    "image": "MF_2000_gare_d'Austerlitz.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1198
-  },
-  {
-    "qid": "Q50741",
-    "title": "Paris Métro Line 3 opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1904,
-    "fact": "Paris Métro Line 3 is one of the sixteen currently open lines of the Paris Métro.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_3",
-    "image": "Station_Métro_Opéra_ligne_3_Paris_7.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1194
-  },
-  {
-    "qid": "Q931127",
-    "title": "Beijing–Tianjin intercity railway opens",
-    "subtitle": "Rail line in Beijing, China",
-    "year": 2015,
-    "fact": "The Beijing–Tianjin intercity railway is a Chinese high-speed railway that runs 117 kilometres (72.7 mi) line between Beijing and Tianjin.",
-    "wikipediaSlug": "Beijing%E2%80%93Tianjin_intercity_railway",
-    "image": "CR400BF-S-5294_at_Yutingqiao_(20241002103637).jpg",
-    "imageRepo": "commons",
-    "pageViews": 1146
-  },
-  {
-    "qid": "Q175271",
-    "title": "Kaluzhsko-Rizhskaya Line opens",
-    "subtitle": "Rail line in Moscow, Russia",
-    "year": 1958,
-    "fact": "The Kaluzhsko-Rizhskaya line is a line of the Moscow Metro, that originally existed as two separate radial lines, Rizhskaya and Kaluzhskaya opened in 1958 and 1962, respectively.",
-    "wikipediaSlug": "Kaluzhsko-Rizhskaya_line",
-    "image": "Line_6_(Moscow).svg",
-    "imageRepo": "commons",
-    "pageViews": 1113
-  },
-  {
-    "qid": "Q50742",
-    "title": "Paris Métro Line 3bis opens",
-    "subtitle": "Rail line in Paris, France",
-    "year": 1971,
-    "fact": "Paris Métro Line 3bis is one of the sixteen currently open lines of the Paris Métro.",
-    "wikipediaSlug": "Paris_M%C3%A9tro_Line_3bis",
-    "image": "Station_Métro_Porte_Lilas_Ligne_3bis_Paris_2.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1112
-  },
-  {
-    "qid": "Q4178843",
-    "title": "Moscow-Saint Petersburg Railway opens",
-    "subtitle": "Rail line in Moscow, Russia",
-    "year": 1851,
-    "fact": "The Saint Petersburg to Moscow railway runs for 649.7 kilometers (403.7 mi) through four oblasts: Leningrad, Novgorod, Tver and Moscow.",
-    "wikipediaSlug": "Saint_Petersburg%E2%80%93Moscow_railway",
-    "image": "ЭВС2-02.JPG",
-    "imageRepo": "commons",
-    "pageViews": 1103
-  },
-  {
-    "qid": "Q729631",
-    "title": "Sokolnicheskaya line opens",
-    "subtitle": "Rail line in Moscow, Russia",
-    "year": 1935,
-    "fact": "The Sokolnicheskaya line (Russian: Соко́льническая ли́ния, IPA: [sɐˈkolʲnʲitɕɪskəjə ˈlʲinʲɪjə], formerly Kirovsko-Frunzenskaya is a line of the Moscow Metro in Moscow, Russia.",
-    "wikipediaSlug": "Sokolnicheskaya_line",
-    "image": "Line_1_(Moscow).svg",
-    "imageRepo": "commons",
-    "pageViews": 1066
-  },
-  {
-    "qid": "Q1348939",
-    "title": "Barcelona Metro line 5 opens",
-    "subtitle": "Rail line in Barcelona, Spain",
-    "year": 1959,
-    "fact": "Line 5, often known as \"Línia Blava\", is a rapid transit line of the Barcelona Metro network, operated by TMB and part of the ATM fare-integrated transport network.",
-    "wikipediaSlug": "Barcelona_Metro_line_5",
-    "image": "Unitat_5000_Badal_2020.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1057
+    "pageViews": 1190
   },
   {
     "qid": "Q99729",
@@ -1317,7 +1119,40 @@
     "wikipediaSlug": "U8_(Berlin_U-Bahn)",
     "image": "UBahnhf-Alexanderpl-U8.JPG",
     "imageRepo": "commons",
-    "pageViews": 1045
+    "pageViews": 1142
+  },
+  {
+    "qid": "Q762347",
+    "title": "Karasuma Line opens",
+    "subtitle": "Rail line in Kyoto, Japan",
+    "year": 1981,
+    "fact": "The Karasuma Line is one of the two lines of the Kyoto Municipal Subway operated by Kyoto Municipal Transportation Bureau in Kyoto, Japan.",
+    "wikipediaSlug": "Karasuma_Line",
+    "image": "Kyoto_subway_20_series_unit_31_20220506_Takeda.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1140
+  },
+  {
+    "qid": "Q509496",
+    "title": "Brenner Railway opens",
+    "subtitle": "Rail line in Trentino-South Tyrol, Austria",
+    "year": 1859,
+    "fact": "The Brenner Railway is a major line connecting the Austrian and Italian railways from Innsbruck to Verona, climbing up the Wipptal, passing over the Brenner Pass, descending down the Eisacktal to Bolzano, then further down the Adige Valley to Trento and Rovereto, and along the section of the Adige Valley, called in Italian the \"Vallagarina\", to Verona.",
+    "wikipediaSlug": "Brenner_Railway",
+    "image": "Eurocity_bei_Matrei_am_Brenner.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1121
+  },
+  {
+    "qid": "Q831673",
+    "title": "Koltsevaya line opens",
+    "subtitle": "Rail line in Moscow, Russia",
+    "year": 1950,
+    "fact": "The Koltsevaya line is a line of the Moscow Metro system in Moscow, Russia.",
+    "wikipediaSlug": "Koltsevaya_line",
+    "image": "Line_5_(Moscow).svg",
+    "imageRepo": "commons",
+    "pageViews": 1113
   },
   {
     "qid": "Q99691",
@@ -1328,6 +1163,17 @@
     "wikipediaSlug": "U1_(Berlin_U-Bahn)",
     "image": "Oberbaumbrücke_mit_U-Bahn.jpg",
     "imageRepo": "commons",
-    "pageViews": 1016
+    "pageViews": 1033
+  },
+  {
+    "qid": "Q1421980",
+    "title": "Turkestan–Siberia Railway opens",
+    "subtitle": "Rail line in Kyrgyzstan",
+    "year": 1929,
+    "fact": "The Turkestan–Siberian Railway is a 1,520 mm broad gauge railway that connects Central Asia with Siberia.",
+    "wikipediaSlug": "Turkestan%E2%80%93Siberia_Railway",
+    "image": "Turk-Sib_railway.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1024
   }
 ]

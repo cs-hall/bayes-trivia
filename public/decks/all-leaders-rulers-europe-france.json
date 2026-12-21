@@ -8,7 +8,7 @@
     "wikipediaSlug": "Louis_XIV",
     "image": "Portrait_of_Louis_XIV_of_France_in_Coronation_Robes_(by_Hyacinthe_Rigaud)_-_Louvre_Museum.jpg",
     "imageRepo": "commons",
-    "pageViews": 199226
+    "pageViews": 179944
   },
   {
     "qid": "Q7732",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Louis_XVI",
     "image": "Antoine-François_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_revêtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg",
     "imageRepo": "commons",
-    "pageViews": 149414
+    "pageViews": 142190
   },
   {
     "qid": "Q7738",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Henry_IV_of_France",
     "image": "Frans_Pourbus_the_Younger_(Antwerp_1569_-_Paris_1622)_-_Henri_IV,_King_of_France_(1553-1610)_-_RCIN_402972_-_Royal_Collection.jpg",
     "imageRepo": "commons",
-    "pageViews": 60370
+    "pageViews": 66046
   },
   {
     "qid": "Q737533",
@@ -52,29 +52,7 @@
     "wikipediaSlug": "Louis_XIII",
     "image": "Luis_XIII,_rey_de_Francia_(Philippe_de_Champaigne).jpg",
     "imageRepo": "commons",
-    "pageViews": 53114
-  },
-  {
-    "qid": "Q49765",
-    "title": "Louis XVII of France becomes King of France and Navarre",
-    "subtitle": null,
-    "year": 1793,
-    "fact": "Louis XVII was the younger son of King Louis XVI of France and Queen Marie Antoinette.",
-    "wikipediaSlug": "Louis_XVII",
-    "image": "Louis_Charles_of_France5.jpg",
-    "imageRepo": "commons",
-    "pageViews": 48718
-  },
-  {
-    "qid": "Q132545",
-    "title": "Henry II of France becomes King of France",
-    "subtitle": null,
-    "year": 1547,
-    "fact": "Henry II was King of France from 1547 until his death in 1559.",
-    "wikipediaSlug": "Henry_II_of_France",
-    "image": "Henry_II_of_France-François_Clouet_(altered).jpg",
-    "imageRepo": "commons",
-    "pageViews": 48093
+    "pageViews": 55132
   },
   {
     "qid": "Q7758",
@@ -85,7 +63,7 @@
     "wikipediaSlug": "Charles_X_of_France",
     "image": "Carlos_X_de_Francia_(François_Gérard).jpg",
     "imageRepo": "commons",
-    "pageViews": 47305
+    "pageViews": 47695
   },
   {
     "qid": "Q129857",
@@ -96,7 +74,29 @@
     "wikipediaSlug": "Francis_I_of_France",
     "image": "François_Ier_Louvre.jpg",
     "imageRepo": "commons",
-    "pageViews": 43581
+    "pageViews": 45441
+  },
+  {
+    "qid": "Q132545",
+    "title": "Henry II of France becomes King of France",
+    "subtitle": null,
+    "year": 1547,
+    "fact": "Henry II was King of France from 1547 until his death in 1559.",
+    "wikipediaSlug": "Henry_II_of_France",
+    "image": "Henry_II_of_France-François_Clouet_(altered).jpg",
+    "imageRepo": "commons",
+    "pageViews": 42820
+  },
+  {
+    "qid": "Q49765",
+    "title": "Louis XVII of France becomes King of France and Navarre",
+    "subtitle": null,
+    "year": 1793,
+    "fact": "Louis XVII was the younger son of King Louis XVI of France and Queen Marie Antoinette.",
+    "wikipediaSlug": "Louis_XVII",
+    "image": "Louis_Charles_of_France5.jpg",
+    "imageRepo": "commons",
+    "pageViews": 42222
   },
   {
     "qid": "Q132548",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Francis_II_of_France",
     "image": "Portrait_du_roi_de_France_François_II.jpg",
     "imageRepo": "commons",
-    "pageViews": 38894
+    "pageViews": 37984
   },
   {
     "qid": "Q160349",
@@ -118,7 +118,7 @@
     "wikipediaSlug": "Charles_VI_of_France",
     "image": "Charles_VI_de_France_-_Dialogues_de_Pierre_Salmon_-_Bib_de_Genève_MsFr165f4.jpg",
     "imageRepo": "commons",
-    "pageViews": 38548
+    "pageViews": 37663
   },
   {
     "qid": "Q53448",
@@ -129,7 +129,7 @@
     "wikipediaSlug": "Henry_III_of_France",
     "image": "Quesnel_Henry_III_of_France_in_Polish_hat.jpg",
     "imageRepo": "commons",
-    "pageViews": 37495
+    "pageViews": 37091
   },
   {
     "qid": "Q346",
@@ -140,7 +140,7 @@
     "wikipediaSlug": "Louis_IX_of_France",
     "image": "Saintlouis_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 36894
+    "pageViews": 35316
   },
   {
     "qid": "Q133372",
@@ -151,7 +151,7 @@
     "wikipediaSlug": "Charles_VII_of_France",
     "image": "KarlVII.jpg",
     "imageRepo": "commons",
-    "pageViews": 36048
+    "pageViews": 29934
   },
   {
     "qid": "Q134309",
@@ -162,7 +162,7 @@
     "wikipediaSlug": "Charles_IX_of_France",
     "image": "Portrait_of_King_Charles_IX_of_France_(1550–1574),_by_After_François_Clouet.jpg",
     "imageRepo": "commons",
-    "pageViews": 30101
+    "pageViews": 28646
   },
   {
     "qid": "Q130969",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "Philip_IV_of_France",
     "image": "Philip_iv_and_family._2_(detail_crop).jpg",
     "imageRepo": "commons",
-    "pageViews": 28754
+    "pageViews": 28508
   },
   {
     "qid": "Q34428",
@@ -184,7 +184,7 @@
     "wikipediaSlug": "Philip_II_of_France",
     "image": "Sceau_de_Philippe_Auguste._-_Archives_Nationales_-_SC-D157.jpg",
     "imageRepo": "commons",
-    "pageViews": 28335
+    "pageViews": 27464
   },
   {
     "qid": "Q58514",
@@ -195,18 +195,7 @@
     "wikipediaSlug": "Louis_XII",
     "image": "Ludwig_XII._von_Frankreich.jpg",
     "imageRepo": "commons",
-    "pageViews": 21991
-  },
-  {
-    "qid": "Q8058",
-    "title": "Louis XI of France becomes King of France",
-    "subtitle": null,
-    "year": 1461,
-    "fact": "Louis XI, called \"Louis the Prudent\", was King of France from 1461 to 1483.",
-    "wikipediaSlug": "Louis_XI",
-    "image": "Louis_XI_(1423-1483).jpg",
-    "imageRepo": "commons",
-    "pageViews": 20613
+    "pageViews": 25180
   },
   {
     "qid": "Q134452",
@@ -217,7 +206,18 @@
     "wikipediaSlug": "Charles_VIII_of_France",
     "image": "Portrait_of_King_Charles_VIII_of_France_(1470–1498),_by_anonymous_artist,_16th_century_(cropped)_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 19181
+    "pageViews": 21664
+  },
+  {
+    "qid": "Q8058",
+    "title": "Louis XI of France becomes King of France",
+    "subtitle": null,
+    "year": 1461,
+    "fact": "Louis XI, called \"Louis the Prudent\", was King of France from 1461 to 1483.",
+    "wikipediaSlug": "Louis_XI",
+    "image": "Louis_XI_(1423-1483).jpg",
+    "imageRepo": "commons",
+    "pageViews": 19972
   },
   {
     "qid": "Q169992",
@@ -239,7 +239,7 @@
     "wikipediaSlug": "Charles_V_of_France",
     "image": "Saint-Denis_(93),_basilique,_gisant_de_Charles_V_sculpté_lorsqu'il_avait_27_ans_2.jpg",
     "imageRepo": "commons",
-    "pageViews": 15575
+    "pageViews": 15588
   },
   {
     "qid": "Q170586",
@@ -250,7 +250,7 @@
     "wikipediaSlug": "Philip_VI_of_France",
     "image": "Phil6france.jpg",
     "imageRepo": "commons",
-    "pageViews": 14694
+    "pageViews": 14823
   },
   {
     "qid": "Q165284",
@@ -261,7 +261,7 @@
     "wikipediaSlug": "Louis_VIII_of_France",
     "image": "Louis8.jpg",
     "imageRepo": "commons",
-    "pageViews": 14559
+    "pageViews": 14785
   },
   {
     "qid": "Q172203",
@@ -272,7 +272,7 @@
     "wikipediaSlug": "Philip_III_of_France",
     "image": "Philip_III_of_France.jpg",
     "imageRepo": "commons",
-    "pageViews": 11088
+    "pageViews": 11362
   },
   {
     "qid": "Q174964",
@@ -283,7 +283,7 @@
     "wikipediaSlug": "Charles_IV_of_France",
     "image": "Charles4_mini.jpg",
     "imageRepo": "commons",
-    "pageViews": 10799
+    "pageViews": 10896
   },
   {
     "qid": "Q8384",
@@ -294,7 +294,7 @@
     "wikipediaSlug": "Louis_X_of_France",
     "image": "Ludvík_X.png",
     "imageRepo": "commons",
-    "pageViews": 10780
+    "pageViews": 10562
   },
   {
     "qid": "Q8404",
@@ -305,7 +305,7 @@
     "wikipediaSlug": "John_I_of_France",
     "image": "JeanIposthume.JPG",
     "imageRepo": "commons",
-    "pageViews": 9157
+    "pageViews": 8928
   },
   {
     "qid": "Q8433",
@@ -316,6 +316,6 @@
     "wikipediaSlug": "Philip_V_of_France",
     "image": "Sacre_Philippe5_France_01_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 8727
+    "pageViews": 8662
   }
 ]

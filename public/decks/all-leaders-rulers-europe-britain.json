@@ -8,18 +8,7 @@
     "wikipediaSlug": "Elizabeth_II",
     "image": "Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg",
     "imageRepo": "commons",
-    "pageViews": 716989
-  },
-  {
-    "qid": "Q9439",
-    "title": "Victoria becomes queen of the United Kingdom of Great Britain and Ireland",
-    "subtitle": null,
-    "year": 1837,
-    "fact": "Victoria was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901.",
-    "wikipediaSlug": "Queen_Victoria",
-    "image": "Queen_Victoria_by_Bassano.jpg",
-    "imageRepo": "commons",
-    "pageViews": 686521
+    "pageViews": 639448
   },
   {
     "qid": "Q43274",
@@ -33,15 +22,15 @@
     "pageViews": 511669
   },
   {
-    "qid": "Q127318",
-    "title": "George III of Great Britain becomes King of Great Britain",
+    "qid": "Q9439",
+    "title": "Victoria becomes queen of the United Kingdom of Great Britain and Ireland",
     "subtitle": null,
-    "year": 1760,
-    "fact": "George III was King of Great Britain and Ireland from 25 October 1760 until his death in 1820.",
-    "wikipediaSlug": "George_III",
-    "image": "Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg",
+    "year": 1837,
+    "fact": "Victoria was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901.",
+    "wikipediaSlug": "Queen_Victoria",
+    "image": "Queen_Victoria_by_Bassano.jpg",
     "imageRepo": "commons",
-    "pageViews": 415099
+    "pageViews": 474715
   },
   {
     "qid": "Q280856",
@@ -52,7 +41,7 @@
     "wikipediaSlug": "George_VI",
     "image": "King_George_VI_LOC_matpc.14736_A_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 353523
+    "pageViews": 345773
   },
   {
     "qid": "Q269412",
@@ -63,7 +52,7 @@
     "wikipediaSlug": "George_V",
     "image": "King_George_1923_LCCN2014715558_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 353284
+    "pageViews": 311939
   },
   {
     "qid": "Q590227",
@@ -74,7 +63,7 @@
     "wikipediaSlug": "Edward_VIII",
     "image": "HRH_The_Prince_of_Wales_No_4_(HS85-10-36416).jpg",
     "imageRepo": "commons",
-    "pageViews": 335647
+    "pageViews": 305717
   },
   {
     "qid": "Q20875",
@@ -85,7 +74,18 @@
     "wikipediaSlug": "Edward_VII",
     "image": "King-Edward-VII_(cropped)_(b).jpg",
     "imageRepo": "commons",
-    "pageViews": 314252
+    "pageViews": 279145
+  },
+  {
+    "qid": "Q127318",
+    "title": "George III of Great Britain becomes King of Great Britain",
+    "subtitle": null,
+    "year": 1760,
+    "fact": "George III was King of Great Britain and Ireland from 25 October 1760 until his death in 1820.",
+    "wikipediaSlug": "George_III",
+    "image": "Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg",
+    "imageRepo": "commons",
+    "pageViews": 243873
   },
   {
     "qid": "Q130822",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "William_IV",
     "image": "William_IV_in_1833_by_Shee_cropped.jpg",
     "imageRepo": "commons",
-    "pageViews": 211529
+    "pageViews": 149940
   },
   {
     "qid": "Q119702",
@@ -107,18 +107,7 @@
     "wikipediaSlug": "Anne,_Queen_of_Great_Britain",
     "image": "Dahl,_Michael_-_Queen_Anne_-_NPG_6187.jpg",
     "imageRepo": "commons",
-    "pageViews": 188700
-  },
-  {
-    "qid": "Q131981",
-    "title": "George II of Great Britain becomes King of Great Britain",
-    "subtitle": null,
-    "year": 1727,
-    "fact": "George II was King of Great Britain and Ireland, Duke of Brunswick-Lüneburg (Hanover) and a prince-elector of the Holy Roman Empire from 11 June 1727 (O.S.) until his death in 1760.",
-    "wikipediaSlug": "George_II_of_Great_Britain",
-    "image": "George_II_by_Thomas_Hudson.jpg",
-    "imageRepo": "commons",
-    "pageViews": 119803
+    "pageViews": 149399
   },
   {
     "qid": "Q130805",
@@ -129,6 +118,17 @@
     "wikipediaSlug": "George_I_of_Great_Britain",
     "image": "King_George_I_by_Sir_Godfrey_Kneller,_Bt_(3).jpg",
     "imageRepo": "commons",
-    "pageViews": 117610
+    "pageViews": 110509
+  },
+  {
+    "qid": "Q131981",
+    "title": "George II of Great Britain becomes King of Great Britain",
+    "subtitle": null,
+    "year": 1727,
+    "fact": "George II was King of Great Britain and Ireland, Duke of Brunswick-Lüneburg (Hanover) and a prince-elector of the Holy Roman Empire from 11 June 1727 (O.S.) until his death in 1760.",
+    "wikipediaSlug": "George_II_of_Great_Britain",
+    "image": "George_II_by_Thomas_Hudson.jpg",
+    "imageRepo": "commons",
+    "pageViews": 108648
   }
 ]

@@ -8,29 +8,7 @@
     "wikipediaSlug": "Hamilton_(musical)",
     "image": "Lin-Manuel_Miranda,_Phillipa_Soo,_Leslie_Odom,_Jr.,_and_Christopher_Jackson,_White_House,_March_2016.jpg",
     "imageRepo": "commons",
-    "pageViews": 140341
-  },
-  {
-    "qid": "Q1064850",
-    "title": "‘The Book of Mormon’ premieres",
-    "subtitle": "Musical by Matt Stone",
-    "year": 2011,
-    "fact": "The Book of Mormon is an American musical comedy with music, lyrics, and book by Trey Parker, Robert Lopez, and Matt Stone.",
-    "wikipediaSlug": "The_Book_of_Mormon_(musical)",
-    "image": "The_Book_of_Mormon_poster.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 120419
-  },
-  {
-    "qid": "Q1024739",
-    "title": "‘Cabaret’ premieres",
-    "subtitle": "Musical by John Kander",
-    "year": 1966,
-    "fact": "Cabaret is an American musical with music by John Kander, lyrics by Fred Ebb, and a book by Joe Masteroff.",
-    "wikipediaSlug": "Cabaret_(musical)",
-    "image": "Cabaret_1966_Musical_Poster.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 89506
+    "pageViews": 129730
   },
   {
     "qid": "Q382353",
@@ -41,18 +19,18 @@
     "wikipediaSlug": "The_Phantom_of_the_Opera_(1986_musical)",
     "image": "The_Phantom_of_the_Opera_(1986_musical).jpg",
     "imageRepo": "enwiki",
-    "pageViews": 87437
+    "pageViews": 93739
   },
   {
-    "qid": "Q242667",
-    "title": "‘Jesus Christ Superstar’ premieres",
-    "subtitle": "Musical by Andrew Lloyd Webber",
-    "year": 1970,
-    "fact": "Jesus Christ Superstar is a sung-through rock opera with music by Andrew Lloyd Webber and lyrics by Tim Rice.",
-    "wikipediaSlug": "Jesus_Christ_Superstar",
-    "image": "Jcs_us_cover.png",
+    "qid": "Q1064850",
+    "title": "‘The Book of Mormon’ premieres",
+    "subtitle": "Musical by Matt Stone",
+    "year": 2011,
+    "fact": "The Book of Mormon is an American musical comedy with music, lyrics, and book by Trey Parker, Robert Lopez, and Matt Stone.",
+    "wikipediaSlug": "The_Book_of_Mormon_(musical)",
+    "image": "The_Book_of_Mormon_poster.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 77263
+    "pageViews": 79381
   },
   {
     "qid": "Q830581",
@@ -66,17 +44,6 @@
     "pageViews": 76749
   },
   {
-    "qid": "Q616439",
-    "title": "‘Wicked’ premieres",
-    "subtitle": "Musical by Stephen Schwartz",
-    "year": 2003,
-    "fact": "Wicked is a musical with music and lyrics by Stephen Schwartz and a book by Winnie Holzman.",
-    "wikipediaSlug": "Wicked_(musical)",
-    "image": "Wicked-poster.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 74576
-  },
-  {
     "qid": "Q20711488",
     "title": "‘Harry Potter and the Cursed Child’ premieres",
     "subtitle": "Musical by Imogen Heap",
@@ -85,73 +52,29 @@
     "wikipediaSlug": "Harry_Potter_and_the_Cursed_Child",
     "image": "Cursed_Child_new_poster.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 72843
+    "pageViews": 68804
   },
   {
-    "qid": "Q656285",
-    "title": "‘Chicago’ premieres",
-    "subtitle": "Musical by John Kander",
-    "year": 1975,
-    "fact": "Chicago is an American musical with music by John Kander, lyrics by Fred Ebb, and book by Ebb and Bob Fosse.",
-    "wikipediaSlug": "Chicago_(musical)",
-    "image": "Chicago_original_poster_art.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 63011
-  },
-  {
-    "qid": "Q669010",
-    "title": "‘West Side Story’ premieres",
-    "subtitle": "Musical by Leonard Bernstein",
-    "year": 1957,
-    "fact": "West Side Story is a musical conceived by Jerome Robbins with music by Leonard Bernstein, lyrics by Stephen Sondheim, and a book by Arthur Laurents.",
-    "wikipediaSlug": "West_Side_Story",
-    "image": "West_Side_001.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 62370
-  },
-  {
-    "qid": "Q843284",
-    "title": "‘Chess’ premieres",
-    "subtitle": "Musical by Björn Ulvaeus",
-    "year": 1984,
-    "fact": "Chess is a musical with music by Benny Andersson and Björn Ulvaeus of the pop group ABBA, lyrics by Ulvaeus and Tim Rice, and book by Rice.",
-    "wikipediaSlug": "Chess_(musical)",
-    "image": "Original_Cast_Recording_-_Chess.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 59163
-  },
-  {
-    "qid": "Q337097",
-    "title": "‘Cats’ premieres",
+    "qid": "Q242667",
+    "title": "‘Jesus Christ Superstar’ premieres",
     "subtitle": "Musical by Andrew Lloyd Webber",
-    "year": 1981,
-    "fact": "Cats is a sung-through musical with music by Andrew Lloyd Webber.",
-    "wikipediaSlug": "Cats_(musical)",
-    "image": "CatsMusicalLogo.jpg",
+    "year": 1970,
+    "fact": "Jesus Christ Superstar is a sung-through rock opera with music by Andrew Lloyd Webber and lyrics by Tim Rice.",
+    "wikipediaSlug": "Jesus_Christ_Superstar",
+    "image": "Jcs_us_cover.png",
     "imageRepo": "enwiki",
-    "pageViews": 54448
+    "pageViews": 65377
   },
   {
-    "qid": "Q653753",
-    "title": "‘Miss Saigon’ premieres",
-    "subtitle": "Musical by Claude-Michel Schönberg",
-    "year": 1989,
-    "fact": "Miss Saigon is a sung-through stage musical by Claude-Michel Schönberg and Alain Boublil, with lyrics by Boublil and Richard Maltby Jr.",
-    "wikipediaSlug": "Miss_Saigon",
-    "image": "MissSaigonPoster.jpg",
+    "qid": "Q1024739",
+    "title": "‘Cabaret’ premieres",
+    "subtitle": "Musical by John Kander",
+    "year": 1966,
+    "fact": "Cabaret is an American musical with music by John Kander, lyrics by Fred Ebb, and a book by Joe Masteroff.",
+    "wikipediaSlug": "Cabaret_(musical)",
+    "image": "Cabaret_1966_Musical_Poster.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 51225
-  },
-  {
-    "qid": "Q20899421",
-    "title": "‘Dear Evan Hansen’ premieres",
-    "subtitle": "Musical by Benj Pasek",
-    "year": 2015,
-    "fact": "Dear Evan Hansen is a stage musical with music and lyrics by Benj Pasek and Justin Paul, and a book by Steven Levenson.",
-    "wikipediaSlug": "Dear_Evan_Hansen",
-    "image": "DearEvanposter.png",
-    "imageRepo": "enwiki",
-    "pageViews": 49619
+    "pageViews": 63663
   },
   {
     "qid": "Q553890",
@@ -162,18 +85,73 @@
     "wikipediaSlug": "Rent_(musical)",
     "image": "Rentpostera.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 48227
+    "pageViews": 56192
   },
   {
-    "qid": "Q1118244",
-    "title": "‘Into the Woods’ premieres",
-    "subtitle": "Musical by Stephen Sondheim",
-    "year": 1986,
-    "fact": "Into the Woods is a 1986 musical with music and lyrics by Stephen Sondheim and book by James Lapine.",
-    "wikipediaSlug": "Into_the_Woods",
-    "image": "Into_the_Woods_poster.jpg",
+    "qid": "Q337097",
+    "title": "‘Cats’ premieres",
+    "subtitle": "Musical by Andrew Lloyd Webber",
+    "year": 1981,
+    "fact": "Cats is a sung-through musical with music by Andrew Lloyd Webber.",
+    "wikipediaSlug": "Cats_(musical)",
+    "image": "CatsMusicalLogo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 48099
+    "pageViews": 55847
+  },
+  {
+    "qid": "Q616439",
+    "title": "‘Wicked’ premieres",
+    "subtitle": "Musical by Stephen Schwartz",
+    "year": 2003,
+    "fact": "Wicked is a musical with music and lyrics by Stephen Schwartz and a book by Winnie Holzman.",
+    "wikipediaSlug": "Wicked_(musical)",
+    "image": "Wicked-poster.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 54325
+  },
+  {
+    "qid": "Q669010",
+    "title": "‘West Side Story’ premieres",
+    "subtitle": "Musical by Leonard Bernstein",
+    "year": 1957,
+    "fact": "West Side Story is a musical conceived by Jerome Robbins with music by Leonard Bernstein, lyrics by Stephen Sondheim, and a book by Arthur Laurents.",
+    "wikipediaSlug": "West_Side_Story",
+    "image": "West_Side_001.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 51336
+  },
+  {
+    "qid": "Q656285",
+    "title": "‘Chicago’ premieres",
+    "subtitle": "Musical by John Kander",
+    "year": 1975,
+    "fact": "Chicago is an American musical with music by John Kander, lyrics by Fred Ebb, and book by Ebb and Bob Fosse.",
+    "wikipediaSlug": "Chicago_(musical)",
+    "image": "Chicago_original_poster_art.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 48995
+  },
+  {
+    "qid": "Q843284",
+    "title": "‘Chess’ premieres",
+    "subtitle": "Musical by Björn Ulvaeus",
+    "year": 1984,
+    "fact": "Chess is a musical with music by Benny Andersson and Björn Ulvaeus of the pop group ABBA, lyrics by Ulvaeus and Tim Rice, and book by Rice.",
+    "wikipediaSlug": "Chess_(musical)",
+    "image": "Original_Cast_Recording_-_Chess.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 48672
+  },
+  {
+    "qid": "Q20899421",
+    "title": "‘Dear Evan Hansen’ premieres",
+    "subtitle": "Musical by Benj Pasek",
+    "year": 2015,
+    "fact": "Dear Evan Hansen is a stage musical with music and lyrics by Benj Pasek and Justin Paul, and a book by Steven Levenson.",
+    "wikipediaSlug": "Dear_Evan_Hansen",
+    "image": "DearEvanposter.png",
+    "imageRepo": "enwiki",
+    "pageViews": 47283
   },
   {
     "qid": "Q487330",
@@ -184,40 +162,18 @@
     "wikipediaSlug": "Fiddler_on_the_Roof",
     "image": "Fiddler_On_The_Roof_Playbill.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 42181
+    "pageViews": 42754
   },
   {
-    "qid": "Q1146264",
-    "title": "‘Joseph and the Amazing Technicolor Dreamcoat’ premieres",
-    "subtitle": "Musical by Andrew Lloyd Webber",
-    "year": 1982,
-    "fact": "Joseph and the Amazing Technicolor Dreamcoat is a sung-through musical with music by Andrew Lloyd Webber and lyrics by Tim Rice, based on the character Joseph from the Bible's Book of Genesis.",
-    "wikipediaSlug": "Joseph_and_the_Amazing_Technicolor_Dreamcoat",
-    "image": "Joseph_and_the_Amazing_Technicolor_Dreamcoat.jpg",
+    "qid": "Q583612",
+    "title": "‘The Rocky Horror Show’ premieres",
+    "subtitle": "Musical by Richard O'Brien",
+    "year": 1973,
+    "fact": "The Rocky Horror Show is a musical with music, lyrics and book by Richard O'Brien.",
+    "wikipediaSlug": "The_Rocky_Horror_Show",
+    "image": "Rhs1974kingsrd.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 40941
-  },
-  {
-    "qid": "Q579927",
-    "title": "‘Spring Awakening’ premieres",
-    "subtitle": "Musical by Duncan Sheik",
-    "year": 2006,
-    "fact": "Spring Awakening is a coming-of-age rock musical with music by Duncan Sheik and a book and lyrics by Steven Sater.",
-    "wikipediaSlug": "Spring_Awakening_(musical)",
-    "image": "Spring_Awakening_2006_album_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 39357
-  },
-  {
-    "qid": "Q1022513",
-    "title": "‘The Sound of Music’ premieres",
-    "subtitle": "Musical by Richard Rodgers",
-    "year": 1959,
-    "fact": "The Sound of Music is a musical with music by Richard Rodgers, lyrics by Oscar Hammerstein II, and a book by Howard Lindsay and Russel Crouse.",
-    "wikipediaSlug": "The_Sound_of_Music",
-    "image": "Musical1959-SoundOfMusic-OriginalPoster.png",
-    "imageRepo": "enwiki",
-    "pageViews": 39159
+    "pageViews": 38468
   },
   {
     "qid": "Q1326940",
@@ -228,7 +184,29 @@
     "wikipediaSlug": "Sweeney_Todd:_The_Demon_Barber_of_Fleet_Street",
     "image": "SweeneyToddLogo.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 37200
+    "pageViews": 38350
+  },
+  {
+    "qid": "Q1022513",
+    "title": "‘The Sound of Music’ premieres",
+    "subtitle": "Musical by Richard Rodgers",
+    "year": 1959,
+    "fact": "The Sound of Music is a musical with music by Richard Rodgers, lyrics by Oscar Hammerstein II, and a book by Howard Lindsay and Russel Crouse.",
+    "wikipediaSlug": "The_Sound_of_Music",
+    "image": "Musical1959-SoundOfMusic-OriginalPoster.png",
+    "imageRepo": "enwiki",
+    "pageViews": 35714
+  },
+  {
+    "qid": "Q1118244",
+    "title": "‘Into the Woods’ premieres",
+    "subtitle": "Musical by Stephen Sondheim",
+    "year": 1986,
+    "fact": "Into the Woods is a 1986 musical with music and lyrics by Stephen Sondheim and book by James Lapine.",
+    "wikipediaSlug": "Into_the_Woods",
+    "image": "Into_the_Woods_poster.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 35224
   },
   {
     "qid": "Q830549",
@@ -242,17 +220,6 @@
     "pageViews": 35200
   },
   {
-    "qid": "Q686861",
-    "title": "‘Mamma Mia!’ premieres",
-    "subtitle": "Musical by Björn Ulvaeus",
-    "year": 1999,
-    "fact": "Mamma Mia!",
-    "wikipediaSlug": "Mamma_Mia!_(musical)",
-    "image": "Mammamiaposter.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 34425
-  },
-  {
     "qid": "Q1165499",
     "title": "‘Hair’ premieres",
     "subtitle": "Musical by Galt MacDermot",
@@ -261,18 +228,18 @@
     "wikipediaSlug": "Hair_(musical)",
     "image": "Hairposter.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 33597
+    "pageViews": 34322
   },
   {
-    "qid": "Q583612",
-    "title": "‘The Rocky Horror Show’ premieres",
-    "subtitle": "Musical by Richard O'Brien",
-    "year": 1973,
-    "fact": "The Rocky Horror Show is a musical with music, lyrics and book by Richard O'Brien.",
-    "wikipediaSlug": "The_Rocky_Horror_Show",
-    "image": "Rhs1974kingsrd.jpg",
+    "qid": "Q653753",
+    "title": "‘Miss Saigon’ premieres",
+    "subtitle": "Musical by Claude-Michel Schönberg",
+    "year": 1989,
+    "fact": "Miss Saigon is a sung-through stage musical by Claude-Michel Schönberg and Alain Boublil, with lyrics by Boublil and Richard Maltby Jr.",
+    "wikipediaSlug": "Miss_Saigon",
+    "image": "MissSaigonPoster.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 33006
+    "pageViews": 33279
   },
   {
     "qid": "Q566892",
@@ -283,18 +250,40 @@
     "wikipediaSlug": "Annie_(musical)",
     "image": "Annie_Musical_Poster.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 31536
+    "pageViews": 31224
   },
   {
-    "qid": "Q790583",
-    "title": "‘Avenue Q’ premieres",
-    "subtitle": "Musical by Jeff Marx",
-    "year": 2003,
-    "fact": "Avenue Q is a musical comedy featuring puppets and human actors with music and lyrics by Robert Lopez and Jeff Marx and a book by Jeff Whitty.",
-    "wikipediaSlug": "Avenue_Q",
-    "image": "Image-AvenueQlogo.png",
+    "qid": "Q1146264",
+    "title": "‘Joseph and the Amazing Technicolor Dreamcoat’ premieres",
+    "subtitle": "Musical by Andrew Lloyd Webber",
+    "year": 1982,
+    "fact": "Joseph and the Amazing Technicolor Dreamcoat is a sung-through musical with music by Andrew Lloyd Webber and lyrics by Tim Rice, based on the character Joseph from the Bible's Book of Genesis.",
+    "wikipediaSlug": "Joseph_and_the_Amazing_Technicolor_Dreamcoat",
+    "image": "Joseph_and_the_Amazing_Technicolor_Dreamcoat.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 30082
+    "pageViews": 30847
+  },
+  {
+    "qid": "Q579927",
+    "title": "‘Spring Awakening’ premieres",
+    "subtitle": "Musical by Duncan Sheik",
+    "year": 2006,
+    "fact": "Spring Awakening is a coming-of-age rock musical with music by Duncan Sheik and a book and lyrics by Steven Sater.",
+    "wikipediaSlug": "Spring_Awakening_(musical)",
+    "image": "Spring_Awakening_2006_album_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 30608
+  },
+  {
+    "qid": "Q686861",
+    "title": "‘Mamma Mia!’ premieres",
+    "subtitle": "Musical by Björn Ulvaeus",
+    "year": 1999,
+    "fact": "Mamma Mia!",
+    "wikipediaSlug": "Mamma_Mia!_(musical)",
+    "image": "Mammamiaposter.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 29378
   },
   {
     "qid": "Q611626",
@@ -305,40 +294,18 @@
     "wikipediaSlug": "Grease_(musical)",
     "image": "GreaseLP.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 25803
+    "pageViews": 24310
   },
   {
-    "qid": "Q1483458",
-    "title": "‘Oliver!’ premieres",
-    "subtitle": "Musical by Lionel Bart",
-    "year": 1960,
-    "fact": "Oliver!",
-    "wikipediaSlug": "Oliver!",
-    "image": "OLIVER111.jpeg",
+    "qid": "Q790583",
+    "title": "‘Avenue Q’ premieres",
+    "subtitle": "Musical by Jeff Marx",
+    "year": 2003,
+    "fact": "Avenue Q is a musical comedy featuring puppets and human actors with music and lyrics by Robert Lopez and Jeff Marx and a book by Jeff Whitty.",
+    "wikipediaSlug": "Avenue_Q",
+    "image": "Image-AvenueQlogo.png",
     "imageRepo": "enwiki",
-    "pageViews": 25309
-  },
-  {
-    "qid": "Q189427",
-    "title": "‘A Chorus Line’ premieres",
-    "subtitle": "Musical by Marvin Hamlisch",
-    "year": 1975,
-    "fact": "A Chorus Line is a 1975 musical conceived by Michael Bennett with music by Marvin Hamlisch, lyrics by Edward Kleban, and a book by James Kirkwood Jr. and Nicholas Dante.",
-    "wikipediaSlug": "A_Chorus_Line",
-    "image": "A_Chorus_Line_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 24123
-  },
-  {
-    "qid": "Q1751433",
-    "title": "‘The Producers’ premieres",
-    "subtitle": "Musical by Mel Brooks",
-    "year": 2001,
-    "fact": "The Producers is a musical comedy with music and lyrics by Mel Brooks and a book by Brooks and Thomas Meehan.",
-    "wikipediaSlug": "The_Producers_(musical)",
-    "image": "Playbill.png",
-    "imageRepo": "enwiki",
-    "pageViews": 21959
+    "pageViews": 24101
   },
   {
     "qid": "Q591943",
@@ -349,7 +316,18 @@
     "wikipediaSlug": "My_Fair_Lady",
     "image": "Myfairlady.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 21823
+    "pageViews": 21114
+  },
+  {
+    "qid": "Q1483458",
+    "title": "‘Oliver!’ premieres",
+    "subtitle": "Musical by Lionel Bart",
+    "year": 1960,
+    "fact": "Oliver!",
+    "wikipediaSlug": "Oliver!",
+    "image": "OLIVER111.jpeg",
+    "imageRepo": "enwiki",
+    "pageViews": 20798
   },
   {
     "qid": "Q1195106",
@@ -360,7 +338,29 @@
     "wikipediaSlug": "The_Lion_King_(musical)",
     "image": "The_Lion_King_Musical.svg",
     "imageRepo": "enwiki",
-    "pageViews": 19345
+    "pageViews": 19557
+  },
+  {
+    "qid": "Q189427",
+    "title": "‘A Chorus Line’ premieres",
+    "subtitle": "Musical by Marvin Hamlisch",
+    "year": 1975,
+    "fact": "A Chorus Line is a 1975 musical conceived by Michael Bennett with music by Marvin Hamlisch, lyrics by Edward Kleban, and a book by James Kirkwood Jr. and Nicholas Dante.",
+    "wikipediaSlug": "A_Chorus_Line",
+    "image": "A_Chorus_Line_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 18372
+  },
+  {
+    "qid": "Q1751433",
+    "title": "‘The Producers’ premieres",
+    "subtitle": "Musical by Mel Brooks",
+    "year": 2001,
+    "fact": "The Producers is a musical comedy with music and lyrics by Mel Brooks and a book by Brooks and Thomas Meehan.",
+    "wikipediaSlug": "The_Producers_(musical)",
+    "image": "Playbill.png",
+    "imageRepo": "enwiki",
+    "pageViews": 18280
   },
   {
     "qid": "Q2771",
@@ -371,7 +371,7 @@
     "wikipediaSlug": "Billy_Elliot_the_Musical",
     "image": "Billyelliot-logo.gif",
     "imageRepo": "enwiki",
-    "pageViews": 13296
+    "pageViews": 12979
   },
   {
     "qid": "Q152715",
@@ -382,18 +382,7 @@
     "wikipediaSlug": "Beauty_and_the_Beast_(musical)",
     "image": "Beauty_and_the_Beast_(cover_art)_–_The_Broadway_Musical.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 10610
-  },
-  {
-    "qid": "Q1146706",
-    "title": "‘Nixon in China’ premieres",
-    "subtitle": "Musical by John Adams",
-    "year": 1987,
-    "fact": "Nixon in China is an opera in three acts by John Adams with a libretto by Alice Goodman.",
-    "wikipediaSlug": "Nixon_in_China",
-    "image": "Nixon_In_China_San_Diego_Opera_Poster_2015.png",
-    "imageRepo": "enwiki",
-    "pageViews": 9097
+    "pageViews": 10812
   },
   {
     "qid": "Q769086",
@@ -404,7 +393,18 @@
     "wikipediaSlug": "Notre-Dame_de_Paris_(musical)",
     "image": "Notre_Dame_de_Paris_-_English_version.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 6274
+    "pageViews": 5310
+  },
+  {
+    "qid": "Q1146706",
+    "title": "‘Nixon in China’ premieres",
+    "subtitle": "Musical by John Adams",
+    "year": 1987,
+    "fact": "Nixon in China is an opera in three acts by John Adams with a libretto by Alice Goodman.",
+    "wikipediaSlug": "Nixon_in_China",
+    "image": "Nixon_In_China_San_Diego_Opera_Poster_2015.png",
+    "imageRepo": "enwiki",
+    "pageViews": 5280
   },
   {
     "qid": "Q1208527",
@@ -415,7 +415,7 @@
     "wikipediaSlug": "Dialogues_of_the_Carmelites",
     "image": "Elin_Rombo_as_Sister_Blanche_in_Dialogues_of_the_Carmelites_2011.jpg",
     "imageRepo": "commons",
-    "pageViews": 5280
+    "pageViews": 3246
   },
   {
     "qid": "Q2016644",
@@ -426,7 +426,7 @@
     "wikipediaSlug": "Spartacus_(ballet)",
     "image": "RR5217-0028R_225-летие_Большого_театра.gif",
     "imageRepo": "commons",
-    "pageViews": 3024
+    "pageViews": 3139
   },
   {
     "qid": "Q539339",

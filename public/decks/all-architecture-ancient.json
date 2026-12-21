@@ -8,18 +8,7 @@
     "wikipediaSlug": "Colosseum",
     "image": "Colosseo_2020.jpg",
     "imageRepo": "commons",
-    "pageViews": 165467
-  },
-  {
-    "qid": "Q187702",
-    "title": "Church of the Holy Sepulchre is built",
-    "subtitle": "Church in Jerusalem, containing the two holiest sites in Christianity",
-    "year": 335,
-    "fact": "The Church of the Holy Sepulchre, also known as the Church of the Resurrection, is a fourth-century church in the Christian Quarter of the Old City of Jerusalem.",
-    "wikipediaSlug": "Church_of_the_Holy_Sepulchre",
-    "image": "Church_of_the_Holy_Sepulchre_by_Gerd_Eichmann_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 156712
+    "pageViews": 123515
   },
   {
     "qid": "Q39671",
@@ -30,7 +19,7 @@
     "wikipediaSlug": "Stonehenge",
     "image": "Stonehenge2007_07_30.jpg",
     "imageRepo": "commons",
-    "pageViews": 115566
+    "pageViews": 105498
   },
   {
     "qid": "Q214944",
@@ -41,7 +30,7 @@
     "wikipediaSlug": "G%C3%B6bekli_Tepe",
     "image": "Göbekli_Tepe,_Urfa.jpg",
     "imageRepo": "commons",
-    "pageViews": 103950
+    "pageViews": 104521
   },
   {
     "qid": "Q43332",
@@ -52,18 +41,7 @@
     "wikipediaSlug": "Pompeii",
     "image": "Theathres_of_Pompeii.jpg",
     "imageRepo": "commons",
-    "pageViews": 103073
-  },
-  {
-    "qid": "Q47672",
-    "title": "Terracotta Army is built",
-    "subtitle": "Collection of ancient Chinese military statues",
-    "year": -247,
-    "fact": "The Terracotta Army is a collection of terracotta sculptures depicting the armies of Qin Shi Huang, the first emperor of China.",
-    "wikipediaSlug": "Terracotta_Army",
-    "image": "51714-Terracota-Army.jpg",
-    "imageRepo": "commons",
-    "pageViews": 102591
+    "pageViews": 97700
   },
   {
     "qid": "Q5788",
@@ -74,29 +52,29 @@
     "wikipediaSlug": "Petra",
     "image": "Al_Deir_Petra.JPG",
     "imageRepo": "commons",
-    "pageViews": 96465
+    "pageViews": 80843
   },
   {
-    "qid": "Q129072",
-    "title": "Persepolis is founded",
-    "subtitle": "Ceremonial capital of the Achaemenid Empire, Iranian national heritage site",
-    "year": -510,
-    "fact": "Persepolis was the ceremonial capital of the Achaemenid Empire.",
-    "wikipediaSlug": "Persepolis",
-    "image": "Gate_of_All_Nations,_Persepolis.jpg",
+    "qid": "Q47672",
+    "title": "Terracotta Army is built",
+    "subtitle": "Collection of ancient Chinese military statues",
+    "year": -247,
+    "fact": "The Terracotta Army is a collection of terracotta sculptures depicting the armies of Qin Shi Huang, the first emperor of China.",
+    "wikipediaSlug": "Terracotta_Army",
+    "image": "51714-Terracota-Army.jpg",
     "imageRepo": "commons",
-    "pageViews": 83742
+    "pageViews": 76806
   },
   {
-    "qid": "Q134821",
-    "title": "Western Wall is built",
-    "subtitle": "Holy site of Judaism in Jerusalem",
-    "year": -18,
-    "fact": "The Western Wall is an ancient retaining wall of the built-up hill known to Jews and Christians as the Temple Mount of Jerusalem.",
-    "wikipediaSlug": "Western_Wall",
-    "image": "Westernwall2.jpg",
+    "qid": "Q187702",
+    "title": "Church of the Holy Sepulchre is built",
+    "subtitle": "Church in Jerusalem, containing the two holiest sites in Christianity",
+    "year": 335,
+    "fact": "The Church of the Holy Sepulchre, also known as the Church of the Resurrection, is a fourth-century church in the Christian Quarter of the Old City of Jerusalem.",
+    "wikipediaSlug": "Church_of_the_Holy_Sepulchre",
+    "image": "Church_of_the_Holy_Sepulchre_by_Gerd_Eichmann_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 81072
+    "pageViews": 59723
   },
   {
     "qid": "Q5859",
@@ -107,18 +85,7 @@
     "wikipediaSlug": "Chichen_Itza",
     "image": "Chichen_Itza_3.jpg",
     "imageRepo": "commons",
-    "pageViews": 65348
-  },
-  {
-    "qid": "Q130958",
-    "title": "The Great Sphinx is built",
-    "subtitle": "Ancient Egyptian monumental sculpture",
-    "year": -2559,
-    "fact": "The Great Sphinx of Giza is a limestone statue of a reclining sphinx, a mythical creature with the head of a human and the body of a lion.",
-    "wikipediaSlug": "Great_Sphinx_of_Giza",
-    "image": "Sphinx_with_the_third_pyramid.jpg",
-    "imageRepo": "commons",
-    "pageViews": 51376
+    "pageViews": 58413
   },
   {
     "qid": "Q5699",
@@ -129,18 +96,40 @@
     "wikipediaSlug": "Ur",
     "image": "Urimki_inscription.jpg",
     "imageRepo": "commons",
-    "pageViews": 46128
+    "pageViews": 44160
   },
   {
-    "qid": "Q208379",
-    "title": "Tel Megiddo is founded",
-    "subtitle": "Site of an ancient city in northern Israel's Jezreel valley",
-    "year": -6999,
-    "fact": "Tel Megiddo, is the site of the ancient city of Megiddo, the remains of which form a tell or archaeological mound, situated in northern Israel at the western edge of the Jezreel Valley.",
-    "wikipediaSlug": "Tel_Megiddo",
-    "image": "תל_מגידו.JPG",
+    "qid": "Q134821",
+    "title": "Western Wall is built",
+    "subtitle": "Holy site of Judaism in Jerusalem",
+    "year": -18,
+    "fact": "The Western Wall is an ancient retaining wall of the built-up hill known to Jews and Christians as the Temple Mount of Jerusalem.",
+    "wikipediaSlug": "Western_Wall",
+    "image": "Westernwall2.jpg",
     "imageRepo": "commons",
-    "pageViews": 36450
+    "pageViews": 42960
+  },
+  {
+    "qid": "Q130958",
+    "title": "The Great Sphinx is built",
+    "subtitle": "Ancient Egyptian monumental sculpture",
+    "year": -2559,
+    "fact": "The Great Sphinx of Giza is a limestone statue of a reclining sphinx, a mythical creature with the head of a human and the body of a lion.",
+    "wikipediaSlug": "Great_Sphinx_of_Giza",
+    "image": "Sphinx_with_the_third_pyramid.jpg",
+    "imageRepo": "commons",
+    "pageViews": 41493
+  },
+  {
+    "qid": "Q129072",
+    "title": "Persepolis is founded",
+    "subtitle": "Ceremonial capital of the Achaemenid Empire, Iranian national heritage site",
+    "year": -510,
+    "fact": "Persepolis was the ceremonial capital of the Achaemenid Empire.",
+    "wikipediaSlug": "Persepolis",
+    "image": "Gate_of_All_Nations,_Persepolis.jpg",
+    "imageRepo": "commons",
+    "pageViews": 37538
   },
   {
     "qid": "Q2620036",
@@ -151,51 +140,7 @@
     "wikipediaSlug": "Nazca_lines",
     "image": "Líneas_de_Nazca,_Nazca,_Perú,_2015-07-29,_DD_49.JPG",
     "imageRepo": "commons",
-    "pageViews": 35763
-  },
-  {
-    "qid": "Q180773",
-    "title": "Susa is founded",
-    "subtitle": "Ancient city in Iran, World Heritage site in Iran",
-    "year": -4394,
-    "fact": "Susa was an ancient city in the lower Zagros Mountains about 250 km (160 mi) east of the Tigris, between the Karkheh and Dez Rivers in Iran.",
-    "wikipediaSlug": "Susa",
-    "image": "History_of_Egypt,_Chaldea,_Syria,_Babylonia_and_Assyria_(1903)_(14584070300).jpg",
-    "imageRepo": "commons",
-    "pageViews": 32809
-  },
-  {
-    "qid": "Q192541",
-    "title": "Ctesiphon is founded",
-    "subtitle": "Capital of the Iranian empire in the Parthian and Sasanian eras in present Iraq",
-    "year": -120,
-    "fact": "Ctesiphon was an ancient city in modern Iraq, on the eastern bank of the Tigris, about 35 kilometres (22 mi) southeast of Baghdad.",
-    "wikipediaSlug": "Ctesiphon",
-    "image": "Ctesiphon_map-en_reformat.svg",
-    "imageRepo": "commons",
-    "pageViews": 29252
-  },
-  {
-    "qid": "Q192522",
-    "title": "Çatalhöyük is founded",
-    "subtitle": "Archaeological site in Konya Province, Turkey",
-    "year": -7499,
-    "fact": "Çatalhöyük is a tell of a very large Neolithic and Chalcolithic proto-city settlement in southern Anatolia, which existed from approximately 7500 BC to 5600 BC and flourished around 7000 BC.",
-    "wikipediaSlug": "%C3%87atalh%C3%B6y%C3%BCk",
-    "image": "Çatalhöyük,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg",
-    "imageRepo": "commons",
-    "pageViews": 26114
-  },
-  {
-    "qid": "Q180212",
-    "title": "Roman Forum is built",
-    "subtitle": "Ancient Roman center of the city, a landmark of Rome, Italy",
-    "year": -800,
-    "fact": "The Roman Forum, also known by its Latin name Forum Romanum, is a rectangular forum (plaza) surrounded by the ruins of several important ancient government buildings at the centre of the city of Rome.",
-    "wikipediaSlug": "Roman_Forum",
-    "image": "Foro_Romano_Musei_Capitolini_Roma.jpg",
-    "imageRepo": "commons",
-    "pageViews": 24581
+    "pageViews": 32876
   },
   {
     "qid": "Q134140",
@@ -206,7 +151,29 @@
     "wikipediaSlug": "Abu_Simbel",
     "image": "Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg",
     "imageRepo": "commons",
-    "pageViews": 23487
+    "pageViews": 24291
+  },
+  {
+    "qid": "Q192522",
+    "title": "Çatalhöyük is founded",
+    "subtitle": "Archaeological site in Konya Province, Turkey",
+    "year": -7499,
+    "fact": "Çatalhöyük is a tell of a very large Neolithic and Chalcolithic proto-city settlement in southern Anatolia, which existed from approximately 7500 BC to 5600 BC and flourished around 7000 BC.",
+    "wikipediaSlug": "%C3%87atalh%C3%B6y%C3%BCk",
+    "image": "Çatalhöyük,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg",
+    "imageRepo": "commons",
+    "pageViews": 22568
+  },
+  {
+    "qid": "Q208379",
+    "title": "Tel Megiddo is founded",
+    "subtitle": "Site of an ancient city in northern Israel's Jezreel valley",
+    "year": -6999,
+    "fact": "Tel Megiddo, is the site of the ancient city of Megiddo, the remains of which form a tell or archaeological mound, situated in northern Israel at the western edge of the Jezreel Valley.",
+    "wikipediaSlug": "Tel_Megiddo",
+    "image": "תל_מגידו.JPG",
+    "imageRepo": "commons",
+    "pageViews": 22175
   },
   {
     "qid": "Q207808",
@@ -217,7 +184,7 @@
     "wikipediaSlug": "Circus_Maximus",
     "image": "CircusMaximusSO.jpg",
     "imageRepo": "commons",
-    "pageViews": 22863
+    "pageViews": 21168
   },
   {
     "qid": "Q101583",
@@ -231,15 +198,15 @@
     "pageViews": 21012
   },
   {
-    "qid": "Q192418",
-    "title": "Pyramid of Djoser is built",
-    "subtitle": "Archeological site in Egypt",
-    "year": -2639,
-    "fact": "The Pyramid of Djoser, sometimes called the Step Pyramid of Djoser or Step Pyramid of Horus Netjerikhet, is an archaeological site in the Saqqara necropolis, Egypt, northwest of the ruins of Memphis.",
-    "wikipediaSlug": "Pyramid_of_Djoser",
-    "image": "Saqqara_pyramid_ver_2.jpg",
+    "qid": "Q180212",
+    "title": "Roman Forum is built",
+    "subtitle": "Ancient Roman center of the city, a landmark of Rome, Italy",
+    "year": -800,
+    "fact": "The Roman Forum, also known by its Latin name Forum Romanum, is a rectangular forum (plaza) surrounded by the ruins of several important ancient government buildings at the centre of the city of Rome.",
+    "wikipediaSlug": "Roman_Forum",
+    "image": "Foro_Romano_Musei_Capitolini_Roma.jpg",
     "imageRepo": "commons",
-    "pageViews": 16592
+    "pageViews": 20975
   },
   {
     "qid": "Q522862",
@@ -250,7 +217,40 @@
     "wikipediaSlug": "Karnak",
     "image": "Temple_de_Louxor_68.jpg",
     "imageRepo": "commons",
-    "pageViews": 16557
+    "pageViews": 18287
+  },
+  {
+    "qid": "Q180773",
+    "title": "Susa is founded",
+    "subtitle": "Ancient city in Iran, World Heritage site in Iran",
+    "year": -4394,
+    "fact": "Susa was an ancient city in the lower Zagros Mountains about 250 km (160 mi) east of the Tigris, between the Karkheh and Dez Rivers in Iran.",
+    "wikipediaSlug": "Susa",
+    "image": "History_of_Egypt,_Chaldea,_Syria,_Babylonia_and_Assyria_(1903)_(14584070300).jpg",
+    "imageRepo": "commons",
+    "pageViews": 18100
+  },
+  {
+    "qid": "Q192418",
+    "title": "Pyramid of Djoser is built",
+    "subtitle": "Archeological site in Egypt",
+    "year": -2639,
+    "fact": "The Pyramid of Djoser, sometimes called the Step Pyramid of Djoser or Step Pyramid of Horus Netjerikhet, is an archaeological site in the Saqqara necropolis, Egypt, northwest of the ruins of Memphis.",
+    "wikipediaSlug": "Pyramid_of_Djoser",
+    "image": "Saqqara_pyramid_ver_2.jpg",
+    "imageRepo": "commons",
+    "pageViews": 18046
+  },
+  {
+    "qid": "Q192541",
+    "title": "Ctesiphon is founded",
+    "subtitle": "Capital of the Iranian empire in the Parthian and Sasanian eras in present Iraq",
+    "year": -120,
+    "fact": "Ctesiphon was an ancient city in modern Iraq, on the eastern bank of the Tigris, about 35 kilometres (22 mi) southeast of Baghdad.",
+    "wikipediaSlug": "Ctesiphon",
+    "image": "Ctesiphon_map-en_reformat.svg",
+    "imageRepo": "commons",
+    "pageViews": 17724
   },
   {
     "qid": "Q723887",
@@ -261,7 +261,7 @@
     "wikipediaSlug": "Arch_of_Titus",
     "image": "Arch_Titus,_Forum_Romanum,_Rome,_Italy.jpg",
     "imageRepo": "commons",
-    "pageViews": 16488
+    "pageViews": 17351
   },
   {
     "qid": "Q816437",
@@ -272,29 +272,7 @@
     "wikipediaSlug": "Skara_Brae",
     "image": "2018_07_12_Schottland_(94).jpg",
     "imageRepo": "commons",
-    "pageViews": 15149
-  },
-  {
-    "qid": "Q44112",
-    "title": "Cyrene is founded",
-    "subtitle": "Ancient Greek and Roman city near present-day Shahhat, Libya",
-    "year": -629,
-    "fact": "Cyrene, also sometimes anglicized as Kyrene, was an ancient Greek colony and Roman city near present-day Shahhat in northeastern Libya in North Africa.",
-    "wikipediaSlug": "Cyrene,_Libya",
-    "image": "Cyrene8.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14232
-  },
-  {
-    "qid": "Q59174",
-    "title": "Capernaum is founded",
-    "subtitle": "Village at Lake Tiberias in the north of historical Judea, associated with Jesus",
-    "year": -200,
-    "fact": "Capernaum was a fishing village established during the time of the Hasmoneans, located on the northern shore of the Sea of Galilee.",
-    "wikipediaSlug": "Capernaum",
-    "image": "Sites_of_Christianity_in_the_Galillee_-_Ruins_of_the_ancient_Great_Synagogue_at_Capernaum_(or_Kfar_Nahum)_on_the_shore_of_the_Lake_of_Galilee,_Northern_Israel.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14144
+    "pageViews": 15971
   },
   {
     "qid": "Q192784",
@@ -305,7 +283,7 @@
     "wikipediaSlug": "Trajan%27s_Column",
     "image": "Trajan's_Column_HD.jpg",
     "imageRepo": "commons",
-    "pageViews": 13959
+    "pageViews": 13656
   },
   {
     "qid": "Q208811",
@@ -330,15 +308,26 @@
     "pageViews": 12907
   },
   {
-    "qid": "Q5786",
-    "title": "Arch of Constantine is completed",
-    "subtitle": "Triumphal arch in Rome",
-    "year": 315,
-    "fact": "The Arch of Constantine is a triumphal arch in Rome dedicated to the emperor Constantine the Great.",
-    "wikipediaSlug": "Arch_of_Constantine",
-    "image": "Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg",
+    "qid": "Q59174",
+    "title": "Capernaum is founded",
+    "subtitle": "Village at Lake Tiberias in the north of historical Judea, associated with Jesus",
+    "year": -200,
+    "fact": "Capernaum was a fishing village established during the time of the Hasmoneans, located on the northern shore of the Sea of Galilee.",
+    "wikipediaSlug": "Capernaum",
+    "image": "Sites_of_Christianity_in_the_Galillee_-_Ruins_of_the_ancient_Great_Synagogue_at_Capernaum_(or_Kfar_Nahum)_on_the_shore_of_the_Lake_of_Galilee,_Northern_Israel.jpg",
     "imageRepo": "commons",
-    "pageViews": 12153
+    "pageViews": 12725
+  },
+  {
+    "qid": "Q44112",
+    "title": "Cyrene is founded",
+    "subtitle": "Ancient Greek and Roman city near present-day Shahhat, Libya",
+    "year": -629,
+    "fact": "Cyrene, also sometimes anglicized as Kyrene, was an ancient Greek colony and Roman city near present-day Shahhat in northeastern Libya in North Africa.",
+    "wikipediaSlug": "Cyrene,_Libya",
+    "image": "Cyrene8.jpg",
+    "imageRepo": "commons",
+    "pageViews": 12426
   },
   {
     "qid": "Q169460",
@@ -349,7 +338,18 @@
     "wikipediaSlug": "Miletus",
     "image": "Miletus_-_Ancient_Greek_theatre_02.jpg",
     "imageRepo": "commons",
-    "pageViews": 11576
+    "pageViews": 11902
+  },
+  {
+    "qid": "Q5786",
+    "title": "Arch of Constantine is completed",
+    "subtitle": "Triumphal arch in Rome",
+    "year": 315,
+    "fact": "The Arch of Constantine is a triumphal arch in Rome dedicated to the emperor Constantine the Great.",
+    "wikipediaSlug": "Arch_of_Constantine",
+    "image": "Arch_of_Constantine_(Rome)_-_South_side,_from_Via_triumphalis.jpg",
+    "imageRepo": "commons",
+    "pageViews": 11709
   },
   {
     "qid": "Q242148",
@@ -360,7 +360,7 @@
     "wikipediaSlug": "Mehrgarh",
     "image": "Mehrgarh_ruins.jpg",
     "imageRepo": "commons",
-    "pageViews": 11508
+    "pageViews": 11167
   },
   {
     "qid": "Q1012797",
@@ -371,40 +371,7 @@
     "wikipediaSlug": "Ostia_Antica",
     "image": "La_place_des_corporations_(Ostia_Antica)_(5900530118).jpg",
     "imageRepo": "commons",
-    "pageViews": 11479
-  },
-  {
-    "qid": "Q502098",
-    "title": "Baths of Caracalla is built",
-    "subtitle": "Public baths in ancient Rome",
-    "year": 216,
-    "fact": "The Baths of Caracalla in Rome, Italy, were the city's second largest Roman public baths, or thermae, after the Baths of Diocletian.",
-    "wikipediaSlug": "Baths_of_Caracalla",
-    "image": "Baths_of_Caracalla,_facing_Caldarium.jpg",
-    "imageRepo": "commons",
-    "pageViews": 11277
-  },
-  {
-    "qid": "Q622438",
-    "title": "Domus Aurea is built",
-    "subtitle": "Domus, palace of Roman emperor Nero, \"Golden house\"",
-    "year": 64,
-    "fact": "The Domus Aurea was a vast landscaped complex built by the Emperor Nero largely on the Oppian Hill in the heart of ancient Rome after the great fire in 64 AD had destroyed a large part of the city.",
-    "wikipediaSlug": "Domus_Aurea",
-    "image": "Domus_Aurea_pianta_generale.png",
-    "imageRepo": "commons",
-    "pageViews": 10962
-  },
-  {
-    "qid": "Q1190403",
-    "title": "Edessa is founded",
-    "subtitle": "Ancient city in upper Mesopotamia, modern day Urfa, Southeast Turkey",
-    "year": -301,
-    "fact": "Edessa was an ancient city (polis) in Upper Mesopotamia, in what is now Urfa or Şanlıurfa, Turkey.",
-    "wikipediaSlug": "Edessa",
-    "image": "N-Mesopotamia_and_Syria.svg",
-    "imageRepo": "commons",
-    "pageViews": 10568
+    "pageViews": 11144
   },
   {
     "qid": "Q133575",
@@ -415,18 +382,51 @@
     "wikipediaSlug": "Cave_of_Altamira",
     "image": "9_Bisonte_Magdaleniense_polícromo.jpg",
     "imageRepo": "commons",
-    "pageViews": 10173
+    "pageViews": 10614
   },
   {
-    "qid": "Q753383",
-    "title": "Megalithic Temples of Malta is built",
-    "subtitle": "Several prehistoric temples on the Maltese Islands",
-    "year": -3599,
-    "fact": "The Megalithic Temples of Malta are several prehistoric temples, some of which are UNESCO World Heritage Sites, built during three distinct periods approximately between 3600 BC and 2500 BC on the island country of Malta.",
-    "wikipediaSlug": "Megalithic_Temples_of_Malta",
-    "image": "Ggantija_Temples,_Xaghra,_Gozo.jpg",
+    "qid": "Q622438",
+    "title": "Domus Aurea is built",
+    "subtitle": "Domus, palace of Roman emperor Nero, \"Golden house\"",
+    "year": 64,
+    "fact": "The Domus Aurea was a vast landscaped complex built by the Emperor Nero largely on the Oppian Hill in the heart of ancient Rome after the great fire in 64 AD had destroyed a large part of the city.",
+    "wikipediaSlug": "Domus_Aurea",
+    "image": "Domus_Aurea_pianta_generale.png",
     "imageRepo": "commons",
-    "pageViews": 9652
+    "pageViews": 10549
+  },
+  {
+    "qid": "Q329967",
+    "title": "Paestum is founded",
+    "subtitle": "Ancient Greek city in present-day village Paestum, Italy",
+    "year": -599,
+    "fact": "Paestum was a major ancient Greek city on the coast of the Tyrrhenian Sea, in Magna Graecia.",
+    "wikipediaSlug": "Paestum",
+    "image": "Veduta_di_Paestum_2010.jpg",
+    "imageRepo": "commons",
+    "pageViews": 10415
+  },
+  {
+    "qid": "Q502098",
+    "title": "Baths of Caracalla is built",
+    "subtitle": "Public baths in ancient Rome",
+    "year": 216,
+    "fact": "The Baths of Caracalla in Rome, Italy, were the city's second largest Roman public baths, or thermae, after the Baths of Diocletian.",
+    "wikipediaSlug": "Baths_of_Caracalla",
+    "image": "Baths_of_Caracalla,_facing_Caldarium.jpg",
+    "imageRepo": "commons",
+    "pageViews": 10247
+  },
+  {
+    "qid": "Q1190403",
+    "title": "Edessa is founded",
+    "subtitle": "Ancient city in upper Mesopotamia, modern day Urfa, Southeast Turkey",
+    "year": -301,
+    "fact": "Edessa was an ancient city (polis) in Upper Mesopotamia, in what is now Urfa or Şanlıurfa, Turkey.",
+    "wikipediaSlug": "Edessa",
+    "image": "N-Mesopotamia_and_Syria.svg",
+    "imageRepo": "commons",
+    "pageViews": 9948
   },
   {
     "qid": "Q242741",
@@ -437,7 +437,18 @@
     "wikipediaSlug": "Erechtheion",
     "image": "Erechtheum_Acropolis_Athens.jpg",
     "imageRepo": "commons",
-    "pageViews": 9440
+    "pageViews": 9549
+  },
+  {
+    "qid": "Q319841",
+    "title": "Luxor Temple is built",
+    "subtitle": "Ancient Egyptian tem",
+    "year": -1399,
+    "fact": "The Luxor Temple is a large Ancient Egyptian temple complex located on the east bank of the Nile River in the city today known as Luxor and was constructed approximately 1400 BCE.",
+    "wikipediaSlug": "Luxor_Temple",
+    "image": "Templo_de_Luxor,_Luxor,_Egipto,_2022-04-01,_DD_01.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9304
   },
   {
     "qid": "Q1294648",
@@ -451,6 +462,28 @@
     "pageViews": 9224
   },
   {
+    "qid": "Q753383",
+    "title": "Megalithic Temples of Malta is built",
+    "subtitle": "Several prehistoric temples on the Maltese Islands",
+    "year": -3599,
+    "fact": "The Megalithic Temples of Malta are several prehistoric temples, some of which are UNESCO World Heritage Sites, built during three distinct periods approximately between 3600 BC and 2500 BC on the island country of Malta.",
+    "wikipediaSlug": "Megalithic_Temples_of_Malta",
+    "image": "Ggantija_Temples,_Xaghra,_Gozo.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9092
+  },
+  {
+    "qid": "Q625149",
+    "title": "Aurelian Walls is built",
+    "subtitle": "Historic line of walls built around the city of Rome, Italy",
+    "year": 271,
+    "fact": "The Aurelian Walls are a line of city walls built between 271 AD and 275 AD in Rome, Italy, during the reign of the Roman Emperor Aurelian.",
+    "wikipediaSlug": "Aurelian_Walls",
+    "image": "Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG",
+    "imageRepo": "commons",
+    "pageViews": 9091
+  },
+  {
     "qid": "Q29317",
     "title": "Bagan is founded",
     "subtitle": "Ancient city in Myanmar",
@@ -459,29 +492,7 @@
     "wikipediaSlug": "Bagan",
     "image": "Bagan,_Burma.jpg",
     "imageRepo": "commons",
-    "pageViews": 9213
-  },
-  {
-    "qid": "Q5843680",
-    "title": "Halicarnassus is founded",
-    "subtitle": "Ancient Greek city in Caria, present day Bodrum in Turkey",
-    "year": -1099,
-    "fact": "Halicarnassus was an ancient Greek city in Caria, in Anatolia.",
-    "wikipediaSlug": "Halicarnassus",
-    "image": "The_ruins_of_the_Mausoleum_at_Halicarnassus.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9157
-  },
-  {
-    "qid": "Q135332",
-    "title": "Red Pyramid is built",
-    "subtitle": "Smooth-sided pyramid",
-    "year": -2589,
-    "fact": "The Red Pyramid, also called the North Pyramid, is the largest of the pyramids located at the Dahshur necropolis in Cairo, Egypt.",
-    "wikipediaSlug": "Red_Pyramid",
-    "image": "Rote_Pyramide_(Dahschur)_04.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8988
+    "pageViews": 9072
   },
   {
     "qid": "Q245151",
@@ -495,59 +506,15 @@
     "pageViews": 8968
   },
   {
-    "qid": "Q625149",
-    "title": "Aurelian Walls is built",
-    "subtitle": "Historic line of walls built around the city of Rome, Italy",
-    "year": 271,
-    "fact": "The Aurelian Walls are a line of city walls built between 271 AD and 275 AD in Rome, Italy, during the reign of the Roman Emperor Aurelian.",
-    "wikipediaSlug": "Aurelian_Walls",
-    "image": "Celio_-_le_mura_tra_porta_san_Sebastiano_e_porta_Ardeatina_1974.JPG",
+    "qid": "Q5843680",
+    "title": "Halicarnassus is founded",
+    "subtitle": "Ancient Greek city in Caria, present day Bodrum in Turkey",
+    "year": -1099,
+    "fact": "Halicarnassus was an ancient Greek city in Caria, in Anatolia.",
+    "wikipediaSlug": "Halicarnassus",
+    "image": "The_ruins_of_the_Mausoleum_at_Halicarnassus.jpg",
     "imageRepo": "commons",
-    "pageViews": 8946
-  },
-  {
-    "qid": "Q329967",
-    "title": "Paestum is founded",
-    "subtitle": "Ancient Greek city in present-day village Paestum, Italy",
-    "year": -599,
-    "fact": "Paestum was a major ancient Greek city on the coast of the Tyrrhenian Sea, in Magna Graecia.",
-    "wikipediaSlug": "Paestum",
-    "image": "Veduta_di_Paestum_2010.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8897
-  },
-  {
-    "qid": "Q223399",
-    "title": "Qumran is founded",
-    "subtitle": "Archaeological site in the Palestinian Authority, West Bank",
-    "year": -103,
-    "fact": "Qumran is an archaeological site in the West Bank managed by Israel's Qumran National Park.",
-    "wikipediaSlug": "Qumran",
-    "image": "Kumeran4.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8842
-  },
-  {
-    "qid": "Q244762",
-    "title": "Mari is founded",
-    "subtitle": "Ancient Sumerian and Amorite city",
-    "year": -2900,
-    "fact": "Mari was an ancient Semitic city-state in modern-day Syria.",
-    "wikipediaSlug": "Mari,_Syria",
-    "image": "MariZiggurat.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8805
-  },
-  {
-    "qid": "Q5736",
-    "title": "Amarna is founded",
-    "subtitle": "Egyptian archaeological site",
-    "year": -1352,
-    "fact": "Amarna is an extensive ancient Egyptian archaeological site containing the ruins of Akhetaten, the capital city during the late Eighteenth Dynasty.",
-    "wikipediaSlug": "Amarna",
-    "image": "Small_aten_temple.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8758
+    "pageViews": 8899
   },
   {
     "qid": "Q191504",
@@ -558,18 +525,40 @@
     "wikipediaSlug": "Leptis_Magna",
     "image": "Leptis_Magna_(29)_(8288918733).jpg",
     "imageRepo": "commons",
-    "pageViews": 8704
+    "pageViews": 8767
   },
   {
-    "qid": "Q319841",
-    "title": "Luxor Temple is built",
-    "subtitle": "Ancient Egyptian tem",
-    "year": -1399,
-    "fact": "The Luxor Temple is a large Ancient Egyptian temple complex located on the east bank of the Nile River in the city today known as Luxor and was constructed approximately 1400 BCE.",
-    "wikipediaSlug": "Luxor_Temple",
-    "image": "Templo_de_Luxor,_Luxor,_Egipto,_2022-04-01,_DD_01.jpg",
+    "qid": "Q5736",
+    "title": "Amarna is founded",
+    "subtitle": "Egyptian archaeological site",
+    "year": -1352,
+    "fact": "Amarna is an extensive ancient Egyptian archaeological site containing the ruins of Akhetaten, the capital city during the late Eighteenth Dynasty.",
+    "wikipediaSlug": "Amarna",
+    "image": "Small_aten_temple.jpg",
     "imageRepo": "commons",
-    "pageViews": 8458
+    "pageViews": 8699
+  },
+  {
+    "qid": "Q244762",
+    "title": "Mari is founded",
+    "subtitle": "Ancient Sumerian and Amorite city",
+    "year": -2900,
+    "fact": "Mari was an ancient Semitic city-state in modern-day Syria.",
+    "wikipediaSlug": "Mari,_Syria",
+    "image": "MariZiggurat.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8591
+  },
+  {
+    "qid": "Q135332",
+    "title": "Red Pyramid is built",
+    "subtitle": "Smooth-sided pyramid",
+    "year": -2589,
+    "fact": "The Red Pyramid, also called the North Pyramid, is the largest of the pyramids located at the Dahshur necropolis in Cairo, Egypt.",
+    "wikipediaSlug": "Red_Pyramid",
+    "image": "Rote_Pyramide_(Dahschur)_04.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8354
   },
   {
     "qid": "Q459608",
@@ -583,15 +572,15 @@
     "pageViews": 8181
   },
   {
-    "qid": "Q238623",
-    "title": "Pyramid of Menkaure is built",
-    "subtitle": "Smallest of the three main Pyramids of Giza, Egypt",
-    "year": -2510,
-    "fact": "The pyramid of Menkaure is the smallest of the three main pyramids of the Giza pyramid complex, located on the Giza Plateau in the southwestern outskirts of Cairo, Egypt.",
-    "wikipediaSlug": "Pyramid_of_Menkaure",
-    "image": "Cairo,_Gizeh,_Pyramid_of_Menkaure,_Egypt,_Oct_2005.jpg",
+    "qid": "Q223399",
+    "title": "Qumran is founded",
+    "subtitle": "Archaeological site in the Palestinian Authority, West Bank",
+    "year": -103,
+    "fact": "Qumran is an archaeological site in the West Bank managed by Israel's Qumran National Park.",
+    "wikipediaSlug": "Qumran",
+    "image": "Kumeran4.jpg",
     "imageRepo": "commons",
-    "pageViews": 7831
+    "pageViews": 8155
   },
   {
     "qid": "Q209349",
@@ -602,7 +591,7 @@
     "wikipediaSlug": "Nicomedia",
     "image": "Grande_rue_de_Nicomédie_-_Texier_Charles_Félix_Marie_-_1882.jpg",
     "imageRepo": "commons",
-    "pageViews": 7545
+    "pageViews": 7220
   },
   {
     "qid": "Q216862",
@@ -616,17 +605,6 @@
     "pageViews": 7209
   },
   {
-    "qid": "Q1136681",
-    "title": "Seleucia is founded",
-    "subtitle": "Capital of the Seleucid Empire",
-    "year": -304,
-    "fact": "Seleucia, also known as Seleucia-on-Tigris or Seleucia on the Tigris or Seleucia ad Tigrim, was a major Mesopotamian city, located on the west bank of the Tigris River within the present-day Baghdad Governorate in Iraq.",
-    "wikipediaSlug": "Seleucia",
-    "image": "Ctesiphon_map-en.svg",
-    "imageRepo": "commons",
-    "pageViews": 7138
-  },
-  {
     "qid": "Q586468",
     "title": "Temple of Jupiter Optimus Maximus is built",
     "subtitle": "The poliadic temple of the ancient city of Rome",
@@ -635,18 +613,18 @@
     "wikipediaSlug": "Temple_of_Jupiter_Optimus_Maximus",
     "image": "TempleofCapitoliumRome.jpg",
     "imageRepo": "commons",
-    "pageViews": 7122
+    "pageViews": 7033
   },
   {
-    "qid": "Q464266",
-    "title": "Dura-Europos is founded",
-    "subtitle": "Ancient Syrian city",
-    "year": -299,
-    "fact": "Dura-Europos was a Hellenistic, Parthian, and Roman border city built on an escarpment 90 metres above the southwestern bank of the Euphrates river.",
-    "wikipediaSlug": "Dura-Europos",
-    "image": "DuraEuropos-TempleOfBel.jpg",
+    "qid": "Q238623",
+    "title": "Pyramid of Menkaure is built",
+    "subtitle": "Smallest of the three main Pyramids of Giza, Egypt",
+    "year": -2510,
+    "fact": "The pyramid of Menkaure is the smallest of the three main pyramids of the Giza pyramid complex, located on the Giza Plateau in the southwestern outskirts of Cairo, Egypt.",
+    "wikipediaSlug": "Pyramid_of_Menkaure",
+    "image": "Cairo,_Gizeh,_Pyramid_of_Menkaure,_Egypt,_Oct_2005.jpg",
     "imageRepo": "commons",
-    "pageViews": 6992
+    "pageViews": 7017
   },
   {
     "qid": "Q9443",
@@ -657,51 +635,7 @@
     "wikipediaSlug": "Lothal",
     "image": "The_drainage_system_at_Lothal_2.JPG",
     "imageRepo": "commons",
-    "pageViews": 6665
-  },
-  {
-    "qid": "Q573881",
-    "title": "Basilica of San Lorenzo is completed",
-    "subtitle": "Church in Florence, Italy",
-    "year": 393,
-    "fact": "The Basilica di San Lorenzo is one of the largest churches of Florence, Italy, situated at the centre of the main market district of the city, and it is the burial place of all the principal members of the Medici family from Cosimo il Vecchio to Cosimo III.",
-    "wikipediaSlug": "Basilica_of_San_Lorenzo,_Florence",
-    "image": "Firenze_Basilica_di_San_Lorenzo_Esterno_Lato_Nord_1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6619
-  },
-  {
-    "qid": "Q569107",
-    "title": "Anshan Persia is founded",
-    "subtitle": "Ancient city of Elam",
-    "year": -3999,
-    "fact": "Anshan modern Tall-e Malyan, also Tall-i Malyan, was an Elamite and ancient Persian city.",
-    "wikipediaSlug": "Anshan_(Persia)",
-    "image": "Keramik_aus_Iran.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6234
-  },
-  {
-    "qid": "Q1133288",
-    "title": "Temple of Caesar is built",
-    "subtitle": "Building in Roman Forum, Italy",
-    "year": -28,
-    "fact": "The Temple of Caesar or Temple of Divus Iulius, also known as Temple of the Deified Julius Caesar, delubrum, heroon or Temple of the Comet Star, was an ancient structure in the Roman Forum of Rome, Italy, located near the Regia and the Temple of Vesta.",
-    "wikipediaSlug": "Temple_of_Caesar",
-    "image": "Temple_of_Caesar_3D.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5947
-  },
-  {
-    "qid": "Q736676",
-    "title": "Hagia Irene is built",
-    "subtitle": "Byzantine church building in Istanbul, Turkey now a hall and museum",
-    "year": 350,
-    "fact": "Hagia Irene or Hagia Eirene, sometimes known also as Saint Irene, is a former Eastern Orthodox church located in the outer courtyard of Topkapı Palace in Istanbul.",
-    "wikipediaSlug": "Hagia_Irene",
-    "image": "Hagia_Irene,_Istanbul_(52112279404)_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 5797
+    "pageViews": 6402
   },
   {
     "qid": "Q684072",
@@ -712,29 +646,51 @@
     "wikipediaSlug": "Garni_Temple",
     "image": "Garni_temple_2021_drone.jpg",
     "imageRepo": "commons",
-    "pageViews": 5553
+    "pageViews": 6332
   },
   {
-    "qid": "Q570515",
-    "title": "Antonia Fortress is built",
-    "subtitle": "Military barracks in Jerusalem",
-    "year": -36,
-    "fact": "The Antonia Fortress was a citadel built by Herod the Great and named for Herod's patron Mark Antony, as a fortress whose chief function was to protect the Second Temple.",
-    "wikipediaSlug": "Antonia_Fortress",
-    "image": "The_Antonia_Fortress.jpg",
+    "qid": "Q1136681",
+    "title": "Seleucia is founded",
+    "subtitle": "Capital of the Seleucid Empire",
+    "year": -304,
+    "fact": "Seleucia, also known as Seleucia-on-Tigris or Seleucia on the Tigris or Seleucia ad Tigrim, was a major Mesopotamian city, located on the west bank of the Tigris River within the present-day Baghdad Governorate in Iraq.",
+    "wikipediaSlug": "Seleucia",
+    "image": "Ctesiphon_map-en.svg",
     "imageRepo": "commons",
-    "pageViews": 5321
+    "pageViews": 6017
   },
   {
-    "qid": "Q29962",
-    "title": "Asyut is founded",
-    "subtitle": "City in Egypt",
-    "year": -3099,
-    "fact": "Asyut is a city in Upper Egypt and the capital of the modern Asyut Governorate in Egypt.",
-    "wikipediaSlug": "Asyut",
-    "image": "AsyutSalamTaggatLibrary.jpg",
+    "qid": "Q736676",
+    "title": "Hagia Irene is built",
+    "subtitle": "Byzantine church building in Istanbul, Turkey now a hall and museum",
+    "year": 350,
+    "fact": "Hagia Irene or Hagia Eirene, sometimes known also as Saint Irene, is a former Eastern Orthodox church located in the outer courtyard of Topkapı Palace in Istanbul.",
+    "wikipediaSlug": "Hagia_Irene",
+    "image": "Hagia_Irene,_Istanbul_(52112279404)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 5223
+    "pageViews": 5555
+  },
+  {
+    "qid": "Q464266",
+    "title": "Dura-Europos is founded",
+    "subtitle": "Ancient Syrian city",
+    "year": -299,
+    "fact": "Dura-Europos was a Hellenistic, Parthian, and Roman border city built on an escarpment 90 metres above the southwestern bank of the Euphrates river.",
+    "wikipediaSlug": "Dura-Europos",
+    "image": "DuraEuropos-TempleOfBel.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5376
+  },
+  {
+    "qid": "Q573881",
+    "title": "Basilica of San Lorenzo is completed",
+    "subtitle": "Church in Florence, Italy",
+    "year": 393,
+    "fact": "The Basilica di San Lorenzo is one of the largest churches of Florence, Italy, situated at the centre of the main market district of the city, and it is the burial place of all the principal members of the Medici family from Cosimo il Vecchio to Cosimo III.",
+    "wikipediaSlug": "Basilica_of_San_Lorenzo,_Florence",
+    "image": "Firenze_Basilica_di_San_Lorenzo_Esterno_Lato_Nord_1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5322
   },
   {
     "qid": "Q1160664",
@@ -745,40 +701,18 @@
     "wikipediaSlug": "Lyceum_(classical)",
     "image": "Sanzio_01_cropped.png",
     "imageRepo": "commons",
-    "pageViews": 4891
+    "pageViews": 4901
   },
   {
-    "qid": "Q1729938",
-    "title": "Palace of Darius in Susa is completed",
-    "subtitle": "Palace in Shush, Iran",
-    "year": -510,
-    "fact": "The Palace of Darius in Susa was a palace complex that was built at the site of Susa, Iran, during the reign of Darius I over the Achaemenid Empire.",
-    "wikipediaSlug": "Palace_of_Darius_in_Susa",
-    "image": "Susa_map.jpg",
+    "qid": "Q29962",
+    "title": "Asyut is founded",
+    "subtitle": "City in Egypt",
+    "year": -3099,
+    "fact": "Asyut is a city in Upper Egypt and the capital of the modern Asyut Governorate in Egypt.",
+    "wikipediaSlug": "Asyut",
+    "image": "AsyutSalamTaggatLibrary.jpg",
     "imageRepo": "commons",
-    "pageViews": 4852
-  },
-  {
-    "qid": "Q542070",
-    "title": "San Pietro in Vincoli is built",
-    "subtitle": "Church in Rome",
-    "year": 401,
-    "fact": "San Pietro in Vincoli is a Roman Catholic titular church and minor basilica in Rome, Italy.",
-    "wikipediaSlug": "San_Pietro_in_Vincoli",
-    "image": "San_Pietro_in_Vincoli_-_esterno.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4773
-  },
-  {
-    "qid": "Q339489",
-    "title": "Brú na Bóinne is built",
-    "subtitle": "Archaeological site",
-    "year": -3499,
-    "fact": "Brú na Bóinne, also called the Boyne Valley tombs, is an ancient monument complex and ritual landscape in County Meath, Ireland, located in a bend of the River Boyne.",
-    "wikipediaSlug": "Br%C3%BA_na_B%C3%B3inne",
-    "image": "Newgrange_-_538040135.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4763
+    "pageViews": 4866
   },
   {
     "qid": "Q283680",
@@ -789,18 +723,40 @@
     "wikipediaSlug": "Carchemish",
     "image": "NeoHittiteStates.gif",
     "imageRepo": "commons",
-    "pageViews": 4410
+    "pageViews": 4743
   },
   {
-    "qid": "Q115253",
-    "title": "Takht-e Soleyman is completed",
-    "subtitle": "Archaeological site in Takab County, Iranian national heritage site",
-    "year": -500,
-    "fact": "Takht-e Soleymān, is an archaeological site in West Azerbaijan, Iran dating back to the Sasanian Empire.",
-    "wikipediaSlug": "Takht-e_Soleym%C4%81n",
-    "image": "Takht-e-soleiman-1.jpg",
+    "qid": "Q339489",
+    "title": "Brú na Bóinne is built",
+    "subtitle": "Archaeological site",
+    "year": -3499,
+    "fact": "Brú na Bóinne, also called the Boyne Valley tombs, is an ancient monument complex and ritual landscape in County Meath, Ireland, located in a bend of the River Boyne.",
+    "wikipediaSlug": "Br%C3%BA_na_B%C3%B3inne",
+    "image": "Newgrange_-_538040135.jpg",
     "imageRepo": "commons",
-    "pageViews": 4029
+    "pageViews": 4731
+  },
+  {
+    "qid": "Q542070",
+    "title": "San Pietro in Vincoli is built",
+    "subtitle": "Church in Rome",
+    "year": 401,
+    "fact": "San Pietro in Vincoli is a Roman Catholic titular church and minor basilica in Rome, Italy.",
+    "wikipediaSlug": "San_Pietro_in_Vincoli",
+    "image": "San_Pietro_in_Vincoli_-_esterno.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4647
+  },
+  {
+    "qid": "Q1133288",
+    "title": "Temple of Caesar is built",
+    "subtitle": "Building in Roman Forum, Italy",
+    "year": -28,
+    "fact": "The Temple of Caesar or Temple of Divus Iulius, also known as Temple of the Deified Julius Caesar, delubrum, heroon or Temple of the Comet Star, was an ancient structure in the Roman Forum of Rome, Italy, located near the Regia and the Temple of Vesta.",
+    "wikipediaSlug": "Temple_of_Caesar",
+    "image": "Temple_of_Caesar_3D.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4488
   },
   {
     "qid": "Q521646",
@@ -811,7 +767,18 @@
     "wikipediaSlug": "Serapeum_of_Alexandria",
     "image": "Alexandria_-_Pompey's_Pillar_-_view_of_ruins.JPG",
     "imageRepo": "commons",
-    "pageViews": 4020
+    "pageViews": 4250
+  },
+  {
+    "qid": "Q569107",
+    "title": "Anshan Persia is founded",
+    "subtitle": "Ancient city of Elam",
+    "year": -3999,
+    "fact": "Anshan modern Tall-e Malyan, also Tall-i Malyan, was an Elamite and ancient Persian city.",
+    "wikipediaSlug": "Anshan_(Persia)",
+    "image": "Keramik_aus_Iran.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4063
   },
   {
     "qid": "Q1479873",
@@ -822,29 +789,18 @@
     "wikipediaSlug": "Santa_Cecilia_in_Trastevere",
     "image": "Roma_-_Basilica_di_Santa_Cecilia_in_Trastevere_-_2023-09-10_22-00-42_001.JPG",
     "imageRepo": "commons",
-    "pageViews": 3555
+    "pageViews": 3261
   },
   {
-    "qid": "Q2363092",
-    "title": "Ka'ba-ye Zartosht is completed",
-    "subtitle": "Stepped structure in the Naqsh-e Rustam compound in Fars, Iran",
-    "year": -500,
-    "fact": "Kaaba-ye Zartosht, also called the Kaaba or Cube of Zarathustra, is a rectangular stepped stone structure in the Naqsh-e Rustam compound beside Zangiabad village in Marvdasht county in Fars, Iran.",
-    "wikipediaSlug": "Ka%27ba-ye_Zartosht",
-    "image": "Naghsh-e_rostam,_Irán,_2016-09-24,_DD_14.jpg",
+    "qid": "Q1729938",
+    "title": "Palace of Darius in Susa is completed",
+    "subtitle": "Palace in Shush, Iran",
+    "year": -510,
+    "fact": "The Palace of Darius in Susa was a palace complex that was built at the site of Susa, Iran, during the reign of Darius I over the Achaemenid Empire.",
+    "wikipediaSlug": "Palace_of_Darius_in_Susa",
+    "image": "Susa_map.jpg",
     "imageRepo": "commons",
-    "pageViews": 3390
-  },
-  {
-    "qid": "Q253208",
-    "title": "Dur-Sharrukin is founded",
-    "subtitle": "Assyrian capital in the time of Sargon II",
-    "year": -705,
-    "fact": "Dur-Sharrukin, present day Khorsabad, was the Assyrian capital in the time of Sargon II of Assyria.",
-    "wikipediaSlug": "Dur-Sharrukin",
-    "image": "Lammasu.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3182
+    "pageViews": 3150
   },
   {
     "qid": "Q420810",
@@ -855,7 +811,29 @@
     "wikipediaSlug": "Acrocorinth",
     "image": "Akrokorinth_nordmauern.jpg",
     "imageRepo": "commons",
-    "pageViews": 2966
+    "pageViews": 3078
+  },
+  {
+    "qid": "Q570515",
+    "title": "Antonia Fortress is built",
+    "subtitle": "Military barracks in Jerusalem",
+    "year": -36,
+    "fact": "The Antonia Fortress was a citadel built by Herod the Great and named for Herod's patron Mark Antony, as a fortress whose chief function was to protect the Second Temple.",
+    "wikipediaSlug": "Antonia_Fortress",
+    "image": "The_Antonia_Fortress.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2964
+  },
+  {
+    "qid": "Q253208",
+    "title": "Dur-Sharrukin is founded",
+    "subtitle": "Assyrian capital in the time of Sargon II",
+    "year": -705,
+    "fact": "Dur-Sharrukin, present day Khorsabad, was the Assyrian capital in the time of Sargon II of Assyria.",
+    "wikipediaSlug": "Dur-Sharrukin",
+    "image": "Lammasu.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2913
   },
   {
     "qid": "Q685414",
@@ -866,18 +844,7 @@
     "wikipediaSlug": "Dahshur",
     "image": "Dahshur_-_Red_Pyramid_-_Tourist_policemen_on_camel.JPG",
     "imageRepo": "commons",
-    "pageViews": 2829
-  },
-  {
-    "qid": "Q617550",
-    "title": "Apamea is founded",
-    "subtitle": "Ancient city in Al-Suqaylabiyah, Syria",
-    "year": -299,
-    "fact": "Apamea, on the right bank of the Orontes River, was an ancient Greek and Roman city.",
-    "wikipediaSlug": "Apamea,_Syria",
-    "image": "Apamea_01.jpg",
-    "imageRepo": "commons",
-    "pageViews": 2411
+    "pageViews": 2604
   },
   {
     "qid": "Q368628",
@@ -888,29 +855,40 @@
     "wikipediaSlug": "Sicyon",
     "image": "Sikyon,_Greece_(23187324446).jpg",
     "imageRepo": "commons",
-    "pageViews": 2272
+    "pageViews": 2372
   },
   {
-    "qid": "Q6564498",
-    "title": "Tachara is completed",
-    "subtitle": "Palace in Persepolis, Iran",
-    "year": -600,
-    "fact": "The Tachara, or the Tachar Château, also referred to as the Palace of Darius the Great, was the exclusive building of Darius I at Persepolis, Iran.",
-    "wikipediaSlug": "Tachara",
-    "image": "Persépolis,_Irán,_2016-09-24,_DD_56.jpg",
+    "qid": "Q115253",
+    "title": "Takht-e Soleyman is completed",
+    "subtitle": "Archaeological site in Takab County, Iranian national heritage site",
+    "year": -500,
+    "fact": "Takht-e Soleymān, is an archaeological site in West Azerbaijan, Iran dating back to the Sasanian Empire.",
+    "wikipediaSlug": "Takht-e_Soleym%C4%81n",
+    "image": "Takht-e-soleiman-1.jpg",
     "imageRepo": "commons",
-    "pageViews": 1945
+    "pageViews": 2358
   },
   {
-    "qid": "Q385086",
-    "title": "Khirokitia is built",
-    "subtitle": "Archaeological site in Cyprus",
-    "year": -7000,
-    "fact": "Khirokitia is an archaeological site on the island of Cyprus dating from the Neolithic age.",
-    "wikipediaSlug": "Khirokitia",
-    "image": "Khirokitia_near_Larnaca_01-2017_img7.jpg",
+    "qid": "Q617550",
+    "title": "Apamea is founded",
+    "subtitle": "Ancient city in Al-Suqaylabiyah, Syria",
+    "year": -299,
+    "fact": "Apamea, on the right bank of the Orontes River, was an ancient Greek and Roman city.",
+    "wikipediaSlug": "Apamea,_Syria",
+    "image": "Apamea_01.jpg",
     "imageRepo": "commons",
-    "pageViews": 1890
+    "pageViews": 2351
+  },
+  {
+    "qid": "Q2363092",
+    "title": "Ka'ba-ye Zartosht is completed",
+    "subtitle": "Stepped structure in the Naqsh-e Rustam compound in Fars, Iran",
+    "year": -500,
+    "fact": "Kaaba-ye Zartosht, also called the Kaaba or Cube of Zarathustra, is a rectangular stepped stone structure in the Naqsh-e Rustam compound beside Zangiabad village in Marvdasht county in Fars, Iran.",
+    "wikipediaSlug": "Ka%27ba-ye_Zartosht",
+    "image": "Naghsh-e_rostam,_Irán,_2016-09-24,_DD_14.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2101
   },
   {
     "qid": "Q1112125",
@@ -924,17 +902,6 @@
     "pageViews": 1819
   },
   {
-    "qid": "Q1456939",
-    "title": "Temple of Peace is built",
-    "subtitle": "Temple dedicated to the goddess Pax in ancient Rome",
-    "year": 71,
-    "fact": "The Temple of Peace, also known as the Forum of Vespasian, was built in Rome in 71 AD under Emperor Vespasian in honour to Pax, the Roman goddess of peace.",
-    "wikipediaSlug": "Temple_of_Peace,_Rome",
-    "image": "Forum_Paix_-_Rome_(IT62)_-_2021-08-25_-_1.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1790
-  },
-  {
     "qid": "Q733610",
     "title": "Erebuni Fortress is built",
     "subtitle": "Fortress",
@@ -943,18 +910,7 @@
     "wikipediaSlug": "Erebuni_Fortress",
     "image": "Erebuni_Fortress,_Yerevan,_Armenia_01.jpg",
     "imageRepo": "commons",
-    "pageViews": 1710
-  },
-  {
-    "qid": "Q810080",
-    "title": "Basilica of San Lorenzo is built",
-    "subtitle": "Church building in Milan, Italy",
-    "year": 372,
-    "fact": "The Basilica of San Lorenzo Maggiore is a Roman Catholic church in Milan, Northern Italy.",
-    "wikipediaSlug": "Basilica_of_San_Lorenzo,_Milan",
-    "image": "Milano_-_Basilica_san_Lorenzo_a_porta_Ticinese.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1640
+    "pageViews": 1744
   },
   {
     "qid": "Q3671440",
@@ -968,6 +924,50 @@
     "pageViews": 1622
   },
   {
+    "qid": "Q1456939",
+    "title": "Temple of Peace is built",
+    "subtitle": "Temple dedicated to the goddess Pax in ancient Rome",
+    "year": 71,
+    "fact": "The Temple of Peace, also known as the Forum of Vespasian, was built in Rome in 71 AD under Emperor Vespasian in honour to Pax, the Roman goddess of peace.",
+    "wikipediaSlug": "Temple_of_Peace,_Rome",
+    "image": "Forum_Paix_-_Rome_(IT62)_-_2021-08-25_-_1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1549
+  },
+  {
+    "qid": "Q385086",
+    "title": "Khirokitia is built",
+    "subtitle": "Archaeological site in Cyprus",
+    "year": -7000,
+    "fact": "Khirokitia is an archaeological site on the island of Cyprus dating from the Neolithic age.",
+    "wikipediaSlug": "Khirokitia",
+    "image": "Khirokitia_near_Larnaca_01-2017_img7.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1542
+  },
+  {
+    "qid": "Q6564498",
+    "title": "Tachara is completed",
+    "subtitle": "Palace in Persepolis, Iran",
+    "year": -600,
+    "fact": "The Tachara, or the Tachar Château, also referred to as the Palace of Darius the Great, was the exclusive building of Darius I at Persepolis, Iran.",
+    "wikipediaSlug": "Tachara",
+    "image": "Persépolis,_Irán,_2016-09-24,_DD_56.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1469
+  },
+  {
+    "qid": "Q810080",
+    "title": "Basilica of San Lorenzo is built",
+    "subtitle": "Church building in Milan, Italy",
+    "year": 372,
+    "fact": "The Basilica of San Lorenzo Maggiore is a Roman Catholic church in Milan, Northern Italy.",
+    "wikipediaSlug": "Basilica_of_San_Lorenzo,_Milan",
+    "image": "Milano_-_Basilica_san_Lorenzo_a_porta_Ticinese.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1435
+  },
+  {
     "qid": "Q2459870",
     "title": "Temple of Venus Genetrix is built",
     "subtitle": "The main temple in the Forum of Julius Caesar at Rome",
@@ -976,18 +976,7 @@
     "wikipediaSlug": "Temple_of_Venus_Genetrix",
     "image": "The_Forum_of_Caesar_(built_near_the_Forum_Romanum_in_Rome_in_46_BC)_and_the_Temple_of_Venus_Genetrix,_Imperial_Forums,_Rome_(21101482544).jpg",
     "imageRepo": "commons",
-    "pageViews": 1501
-  },
-  {
-    "qid": "Q32434",
-    "title": "Palace of Ardashir is completed",
-    "subtitle": "Royal palace of ancient Persia",
-    "year": 224,
-    "fact": "The Palace of Ardashir Bābakān, also known as the Ātashkadeh, is a castle located on the slopes of the mountain on which Qal'eh Dokhtar is situated.",
-    "wikipediaSlug": "Palace_of_Ardashir",
-    "image": "Ardeshir-palace-common.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1247
+    "pageViews": 1398
   },
   {
     "qid": "Q1584774",
@@ -998,7 +987,7 @@
     "wikipediaSlug": "Church_of_the_Acheiropoietos",
     "image": "Thessaloniki,_Panagia_Acheiropoietos_Παναγία_Αχειροποίητος_(5._Jhdt.)_(46896510045).jpg",
     "imageRepo": "commons",
-    "pageViews": 1238
+    "pageViews": 1167
   },
   {
     "qid": "Q1787112",
@@ -1009,7 +998,7 @@
     "wikipediaSlug": "Monastery_of_the_Cross",
     "image": "MonasteryOfTheCrossNov15_2022_03.jpg",
     "imageRepo": "commons",
-    "pageViews": 1126
+    "pageViews": 1085
   },
   {
     "qid": "Q3497343",
@@ -1020,6 +1009,17 @@
     "wikipediaSlug": "Falak-ol-Aflak",
     "image": "Falakolaflak.jpg",
     "imageRepo": "commons",
-    "pageViews": 1108
+    "pageViews": 1079
+  },
+  {
+    "qid": "Q731284",
+    "title": "Temple of Vespasian and Titus is built",
+    "subtitle": "Temple at the Forum Romanum",
+    "year": 79,
+    "fact": "The so-called Temple of Vespasian and Titus is located in Rome at the western end of the Roman Forum between the Temple of Concordia and the Temple of Saturn.",
+    "wikipediaSlug": "Temple_of_Vespasian_and_Titus",
+    "image": "RomaForoRomanoTempioVespasiano.JPG",
+    "imageRepo": "commons",
+    "pageViews": 1066
   }
 ]

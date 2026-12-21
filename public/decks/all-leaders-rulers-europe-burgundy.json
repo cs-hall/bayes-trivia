@@ -8,7 +8,7 @@
     "wikipediaSlug": "Robert_I,_Duke_of_Burgundy",
     "image": "Robert_le_Vieux.jpg",
     "imageRepo": "commons",
-    "pageViews": 3380
+    "pageViews": 2778
   },
   {
     "qid": "Q19254",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Philip_I,_Duke_of_Burgundy",
     "image": "PhilippeRouvre.jpg",
     "imageRepo": "commons",
-    "pageViews": 2139
+    "pageViews": 1999
   },
   {
     "qid": "Q536174",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Hugh_IV,_Duke_of_Burgundy",
     "image": "Hugh_IV,_Duke_of_Burgundy.jpg",
     "imageRepo": "commons",
-    "pageViews": 1309
+    "pageViews": 1194
   },
   {
     "qid": "Q503063",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Robert_II,_Duke_of_Burgundy",
     "image": "Robert_II_of_Burgundy.jpg",
     "imageRepo": "commons",
-    "pageViews": 1256
-  },
-  {
-    "qid": "Q544125",
-    "title": "Odo I, Duke of Burgundy becomes Duke of Burgundy",
-    "subtitle": null,
-    "year": 1079,
-    "fact": "Odo I, also known as Eudes, surnamed Borel and called the Red, was duke of Burgundy between 1079 and 1102.",
-    "wikipediaSlug": "Odo_I,_Duke_of_Burgundy",
-    "image": "Odo_I.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1195
+    "pageViews": 1101
   },
   {
     "qid": "Q464908",
@@ -63,6 +52,17 @@
     "wikipediaSlug": "Hugh_III,_Duke_of_Burgundy",
     "image": "Hugh_III.jpg",
     "imageRepo": "commons",
-    "pageViews": 1110
+    "pageViews": 1068
+  },
+  {
+    "qid": "Q544125",
+    "title": "Odo I, Duke of Burgundy becomes Duke of Burgundy",
+    "subtitle": null,
+    "year": 1079,
+    "fact": "Odo I, also known as Eudes, surnamed Borel and called the Red, was duke of Burgundy between 1079 and 1102.",
+    "wikipediaSlug": "Odo_I,_Duke_of_Burgundy",
+    "image": "Odo_I.jpg",
+    "imageRepo": "commons",
+    "pageViews": 1008
   }
 ]

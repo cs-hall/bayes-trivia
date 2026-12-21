@@ -1,16 +1,5 @@
 [
   {
-    "qid": "Q51056",
-    "title": "Franz Joseph I of Austria becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1848,
-    "fact": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
-    "wikipediaSlug": "Franz_Joseph_I",
-    "image": "Franz_Joseph_I_of_Austria.1910_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 91331
-  },
-  {
     "qid": "Q131706",
     "title": "Maria Theresa of Austria becomes Queen of Bohemia",
     "subtitle": null,
@@ -19,7 +8,18 @@
     "wikipediaSlug": "Maria_Theresa",
     "image": "Kaiserin_Maria_Theresia_(HRR).jpg",
     "imageRepo": "commons",
-    "pageViews": 78167
+    "pageViews": 82622
+  },
+  {
+    "qid": "Q51056",
+    "title": "Franz Joseph I of Austria becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1848,
+    "fact": "Franz Joseph I or Francis Joseph I was Emperor of Austria, King of Hungary, and the ruler of the other states of the Habsburg monarchy from 2 December 1848 until his death in 1916.",
+    "wikipediaSlug": "Franz_Joseph_I",
+    "image": "Franz_Joseph_I_of_Austria.1910_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 79878
   },
   {
     "qid": "Q51068",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Charles_I_of_Austria",
     "image": "Karl_I.,_Kaiser_von_Österreich_(1887-1922).jpg",
     "imageRepo": "commons",
-    "pageViews": 63296
+    "pageViews": 67692
   },
   {
     "qid": "Q130834",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Francis_II,_Holy_Roman_Emperor",
     "image": "Francis_II,_Holy_Roman_Emperor_by_Friedrich_von_Amerling_003.jpg",
     "imageRepo": "commons",
-    "pageViews": 50394
+    "pageViews": 52207
   },
   {
     "qid": "Q57124",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Sigismund,_Holy_Roman_Emperor",
     "image": "Pisanello_024.jpg",
     "imageRepo": "commons",
-    "pageViews": 44895
+    "pageViews": 39824
   },
   {
     "qid": "Q76555",
@@ -63,40 +63,7 @@
     "wikipediaSlug": "Joseph_II,_Holy_Roman_Emperor",
     "image": "Anton_von_Maron_006.png",
     "imageRepo": "commons",
-    "pageViews": 33338
-  },
-  {
-    "qid": "Q150494",
-    "title": "Leopold I, Holy Roman Emperor becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1657,
-    "fact": "Leopold I was Holy Roman Emperor, King of Germany, King of Hungary, Croatia, and Bohemia.",
-    "wikipediaSlug": "Leopold_I,_Holy_Roman_Emperor",
-    "image": "Benjamin_von_Block_001.jpg",
-    "imageRepo": "commons",
-    "pageViews": 29726
-  },
-  {
-    "qid": "Q150611",
-    "title": "Ferdinand I, Holy Roman Emperor becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1526,
-    "fact": "Ferdinand I was Holy Roman Emperor from 1556, King of Bohemia, Hungary, and Croatia from 1526, and Archduke of Austria from 1521 until his death in 1564.",
-    "wikipediaSlug": "Ferdinand_I,_Holy_Roman_Emperor",
-    "image": "Hans_Bocksberger_der_Aeltere_001.jpg",
-    "imageRepo": "commons",
-    "pageViews": 28872
-  },
-  {
-    "qid": "Q151321",
-    "title": "Leopold II, Holy Roman Emperor becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1790,
-    "fact": "Leopold II was the penultimate Holy Roman Emperor, as well as King of Hungary, Croatia and Bohemia, and Archduke of Austria from 1790 to 1792, and Grand Duke of Tuscany from 1765 to 1790.",
-    "wikipediaSlug": "Leopold_II,_Holy_Roman_Emperor",
-    "image": "Anton_Hickel_-_Portrait_of_Emperor_Leopold_II,_formerly_identified_as_Joseph_II.jpg",
-    "imageRepo": "commons",
-    "pageViews": 28112
+    "pageViews": 34415
   },
   {
     "qid": "Q183579",
@@ -107,29 +74,7 @@
     "wikipediaSlug": "Ferdinand_I_of_Austria",
     "image": "Leopold_Kupelwieser_-_Kaiser_Ferdinand_I.jpg",
     "imageRepo": "commons",
-    "pageViews": 27400
-  },
-  {
-    "qid": "Q155669",
-    "title": "Charles IV becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1346,
-    "fact": "Charles IV was Holy Roman Emperor from 1355 until his death in 1378.",
-    "wikipediaSlug": "Charles_IV,_Holy_Roman_Emperor",
-    "image": "Charles_IV-John_Ocko_votive_picture-fragment.jpg",
-    "imageRepo": "commons",
-    "pageViews": 26880
-  },
-  {
-    "qid": "Q152148",
-    "title": "Wenceslaus IV of Bohemia becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1378,
-    "fact": "Wenceslaus IV was King of Bohemia from 1378 until his death and King of Germany from 1376 until he was deposed in 1400.",
-    "wikipediaSlug": "Wenceslaus_IV_of_Bohemia",
-    "image": "Vaclav_of_Bohemia.jpg",
-    "imageRepo": "commons",
-    "pageViews": 26414
+    "pageViews": 28383
   },
   {
     "qid": "Q150665",
@@ -140,7 +85,51 @@
     "wikipediaSlug": "Charles_VI,_Holy_Roman_Emperor",
     "image": "Johann_Gottfried_Auerbach_004.jpg",
     "imageRepo": "commons",
-    "pageViews": 26307
+    "pageViews": 28371
+  },
+  {
+    "qid": "Q151321",
+    "title": "Leopold II, Holy Roman Emperor becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1790,
+    "fact": "Leopold II was the penultimate Holy Roman Emperor, as well as King of Hungary, Croatia and Bohemia, and Archduke of Austria from 1790 to 1792, and Grand Duke of Tuscany from 1765 to 1790.",
+    "wikipediaSlug": "Leopold_II,_Holy_Roman_Emperor",
+    "image": "Anton_Hickel_-_Portrait_of_Emperor_Leopold_II,_formerly_identified_as_Joseph_II.jpg",
+    "imageRepo": "commons",
+    "pageViews": 28142
+  },
+  {
+    "qid": "Q150494",
+    "title": "Leopold I, Holy Roman Emperor becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1657,
+    "fact": "Leopold I was Holy Roman Emperor, King of Germany, King of Hungary, Croatia, and Bohemia.",
+    "wikipediaSlug": "Leopold_I,_Holy_Roman_Emperor",
+    "image": "Benjamin_von_Block_001.jpg",
+    "imageRepo": "commons",
+    "pageViews": 27883
+  },
+  {
+    "qid": "Q150611",
+    "title": "Ferdinand I, Holy Roman Emperor becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1526,
+    "fact": "Ferdinand I was Holy Roman Emperor from 1556, King of Bohemia, Hungary, and Croatia from 1526, and Archduke of Austria from 1521 until his death in 1564.",
+    "wikipediaSlug": "Ferdinand_I,_Holy_Roman_Emperor",
+    "image": "Hans_Bocksberger_der_Aeltere_001.jpg",
+    "imageRepo": "commons",
+    "pageViews": 27412
+  },
+  {
+    "qid": "Q155669",
+    "title": "Charles IV becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1346,
+    "fact": "Charles IV was Holy Roman Emperor from 1355 until his death in 1378.",
+    "wikipediaSlug": "Charles_IV,_Holy_Roman_Emperor",
+    "image": "Charles_IV-John_Ocko_votive_picture-fragment.jpg",
+    "imageRepo": "commons",
+    "pageViews": 25142
   },
   {
     "qid": "Q188634",
@@ -151,7 +140,18 @@
     "wikipediaSlug": "Matthias_Corvinus",
     "image": "Andrea_Mantegna_-_King_Matthias_Corvinus_of_Hungary.jpg",
     "imageRepo": "commons",
-    "pageViews": 26019
+    "pageViews": 20845
+  },
+  {
+    "qid": "Q152148",
+    "title": "Wenceslaus IV of Bohemia becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1378,
+    "fact": "Wenceslaus IV was King of Bohemia from 1378 until his death and King of Germany from 1376 until he was deposed in 1400.",
+    "wikipediaSlug": "Wenceslaus_IV_of_Bohemia",
+    "image": "Vaclav_of_Bohemia.jpg",
+    "imageRepo": "commons",
+    "pageViews": 20622
   },
   {
     "qid": "Q150599",
@@ -162,7 +162,7 @@
     "wikipediaSlug": "Ferdinand_II,_Holy_Roman_Emperor",
     "image": "Portrait_of_Ferdinand_II,_Holy_Roman_Emperor_(Kunsthistorisches_Museum,_Wien).jpg",
     "imageRepo": "commons",
-    "pageViews": 16699
+    "pageViews": 16867
   },
   {
     "qid": "Q150586",
@@ -173,18 +173,7 @@
     "wikipediaSlug": "Rudolf_II,_Holy_Roman_Emperor",
     "image": "AACHEN,_Hans_von_-_Portrait_of_Emperor_Rudolf_II_-_WGA.jpg",
     "imageRepo": "commons",
-    "pageViews": 16503
-  },
-  {
-    "qid": "Q150575",
-    "title": "Ferdinand III, Holy Roman Emperor becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1637,
-    "fact": "Ferdinand III was Archduke of Austria, King of Hungary and Croatia from 1625, King of Bohemia from 1627 and Holy Roman Emperor from 1637 to his death.",
-    "wikipediaSlug": "Ferdinand_III,_Holy_Roman_Emperor",
-    "image": "Jan_van_den_Hoecke_-_Portrait_of_Emperor_Ferdinand_III.jpg",
-    "imageRepo": "commons",
-    "pageViews": 15063
+    "pageViews": 16678
   },
   {
     "qid": "Q150862",
@@ -195,7 +184,18 @@
     "wikipediaSlug": "Maximilian_II,_Holy_Roman_Emperor",
     "image": "Nicolas_Neufchâtel_002.jpg",
     "imageRepo": "commons",
-    "pageViews": 14849
+    "pageViews": 15018
+  },
+  {
+    "qid": "Q150575",
+    "title": "Ferdinand III, Holy Roman Emperor becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1637,
+    "fact": "Ferdinand III was Archduke of Austria, King of Hungary and Croatia from 1625, King of Bohemia from 1627 and Holy Roman Emperor from 1637 to his death.",
+    "wikipediaSlug": "Ferdinand_III,_Holy_Roman_Emperor",
+    "image": "Jan_van_den_Hoecke_-_Portrait_of_Emperor_Ferdinand_III.jpg",
+    "imageRepo": "commons",
+    "pageViews": 14853
   },
   {
     "qid": "Q152480",
@@ -206,7 +206,7 @@
     "wikipediaSlug": "Joseph_I,_Holy_Roman_Emperor",
     "image": "JosephI.1705.JPG",
     "imageRepo": "commons",
-    "pageViews": 12395
+    "pageViews": 13531
   },
   {
     "qid": "Q152157",
@@ -217,7 +217,7 @@
     "wikipediaSlug": "Matthias,_Holy_Roman_Emperor",
     "image": "Lucas_van_Valckenborch_-_Emperor_Matthias_as_Archduke,_with_baton.jpg",
     "imageRepo": "commons",
-    "pageViews": 10337
+    "pageViews": 10712
   },
   {
     "qid": "Q157112",
@@ -228,18 +228,7 @@
     "wikipediaSlug": "Albert_II_of_Germany",
     "image": "Albrecht_II._von_Habsburg.jpg",
     "imageRepo": "commons",
-    "pageViews": 10105
-  },
-  {
-    "qid": "Q116382",
-    "title": "Ladislaus the Posthumous becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1453,
-    "fact": "Ladislaus V, more commonly known as Ladislaus the Posthumous, was Duke of Austria and King of Hungary, Croatia and Bohemia.",
-    "wikipediaSlug": "Ladislaus_the_Posthumous",
-    "image": "Anonymous_-_Ladislaus_the_Postumous.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9086
+    "pageViews": 9726
   },
   {
     "qid": "Q155167",
@@ -250,18 +239,18 @@
     "wikipediaSlug": "John_of_Bohemia",
     "image": "Bust_of_John_the_Blind_(died_1346),_Count_of_Luxembourg,_King_of_Bohemia,_St_Vitus_Cathedral,_Prague.jpg",
     "imageRepo": "commons",
-    "pageViews": 9068
+    "pageViews": 9236
   },
   {
-    "qid": "Q150320",
-    "title": "Ottokar II of Bohemia becomes King of Bohemia",
+    "qid": "Q116382",
+    "title": "Ladislaus the Posthumous becomes King of Bohemia",
     "subtitle": null,
-    "year": 1253,
-    "fact": "Ottokar II, the Iron and Golden King, was a member of the Přemyslid dynasty who reigned as King of Bohemia from 1253 until his death in 1278.",
-    "wikipediaSlug": "Ottokar_II_of_Bohemia",
-    "image": "PecetpoII.jpg",
+    "year": 1453,
+    "fact": "Ladislaus V, more commonly known as Ladislaus the Posthumous, was Duke of Austria and King of Hungary, Croatia and Bohemia.",
+    "wikipediaSlug": "Ladislaus_the_Posthumous",
+    "image": "Anonymous_-_Ladislaus_the_Postumous.jpg",
     "imageRepo": "commons",
-    "pageViews": 6943
+    "pageViews": 9024
   },
   {
     "qid": "Q57195",
@@ -272,7 +261,18 @@
     "wikipediaSlug": "Frederick_V_of_the_Palatinate",
     "image": "Friedrich_V._von_der_Pfalz_bis.jpg",
     "imageRepo": "commons",
-    "pageViews": 6827
+    "pageViews": 7448
+  },
+  {
+    "qid": "Q150320",
+    "title": "Ottokar II of Bohemia becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1253,
+    "fact": "Ottokar II, the Iron and Golden King, was a member of the Přemyslid dynasty who reigned as King of Bohemia from 1253 until his death in 1278.",
+    "wikipediaSlug": "Ottokar_II_of_Bohemia",
+    "image": "PecetpoII.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7444
   },
   {
     "qid": "Q157092",
@@ -283,18 +283,7 @@
     "wikipediaSlug": "Louis_II_of_Hungary",
     "image": "Hans_Krell_-_Portrait_of_King_Louis_II_of_Hungary_(c.1526).jpg",
     "imageRepo": "commons",
-    "pageViews": 6485
-  },
-  {
-    "qid": "Q155599",
-    "title": "Vladislaus II of Bohemia and Hungary becomes King of Bohemia",
-    "subtitle": null,
-    "year": 1471,
-    "fact": "Vladislaus II, also known as Vladislav, Władysław or Wladislas ;, was King of Bohemia from 1471 to 1516 and King of Hungary and King of Croatia from 1490 to 1516.",
-    "wikipediaSlug": "Vladislaus_II_of_Hungary",
-    "image": "Vladislaus_II_of_Bohemia_and_Hungary.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5015
+    "pageViews": 6754
   },
   {
     "qid": "Q54040",
@@ -305,7 +294,18 @@
     "wikipediaSlug": "Wenceslaus_III_of_Bohemia",
     "image": "Vaclav3_pecet.jpg",
     "imageRepo": "commons",
-    "pageViews": 4970
+    "pageViews": 5036
+  },
+  {
+    "qid": "Q155599",
+    "title": "Vladislaus II of Bohemia and Hungary becomes King of Bohemia",
+    "subtitle": null,
+    "year": 1471,
+    "fact": "Vladislaus II, also known as Vladislav, Władysław or Wladislas ;, was King of Bohemia from 1471 to 1516 and King of Hungary and King of Croatia from 1490 to 1516.",
+    "wikipediaSlug": "Vladislaus_II_of_Hungary",
+    "image": "Vladislaus_II_of_Bohemia_and_Hungary.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4950
   },
   {
     "qid": "Q155581",
@@ -316,7 +316,7 @@
     "wikipediaSlug": "Wenceslaus_II_of_Bohemia",
     "image": "Vaclav2_trun.jpg",
     "imageRepo": "commons",
-    "pageViews": 4160
+    "pageViews": 4134
   },
   {
     "qid": "Q159679",
@@ -327,7 +327,7 @@
     "wikipediaSlug": "George_of_Pod%C4%9Bbrady",
     "image": "Georg_of_Podebrady.jpg",
     "imageRepo": "commons",
-    "pageViews": 4154
+    "pageViews": 3638
   },
   {
     "qid": "Q312938",
@@ -338,7 +338,7 @@
     "wikipediaSlug": "Ottokar_I_of_Bohemia",
     "image": "OttocarusPrimus.jpg",
     "imageRepo": "commons",
-    "pageViews": 3037
+    "pageViews": 3004
   },
   {
     "qid": "Q175833",
@@ -349,7 +349,7 @@
     "wikipediaSlug": "Wenceslaus_I_of_Bohemia",
     "image": "PecetprinceVaclavaI.jpg",
     "imageRepo": "commons",
-    "pageViews": 2908
+    "pageViews": 2642
   },
   {
     "qid": "Q275408",
@@ -360,7 +360,7 @@
     "wikipediaSlug": "Henry_of_Bohemia",
     "image": "Henry_VI,_Duke_of_Carinthia.jpg",
     "imageRepo": "commons",
-    "pageViews": 2159
+    "pageViews": 2171
   },
   {
     "qid": "Q347013",
@@ -371,7 +371,7 @@
     "wikipediaSlug": "Vratislaus_II_of_Bohemia",
     "image": "Vratislav_II.PNG",
     "imageRepo": "commons",
-    "pageViews": 2080
+    "pageViews": 2014
   },
   {
     "qid": "Q168254",
@@ -382,6 +382,6 @@
     "wikipediaSlug": "Rudolf_I_of_Bohemia",
     "image": "Kase.jpg",
     "imageRepo": "commons",
-    "pageViews": 1345
+    "pageViews": 1264
   }
 ]

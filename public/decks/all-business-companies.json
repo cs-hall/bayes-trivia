@@ -8,18 +8,7 @@
     "wikipediaSlug": "McDonald%27s",
     "image": "McDonald's_Golden_Arches.svg",
     "imageRepo": "commons",
-    "pageViews": 195236
-  },
-  {
-    "qid": "Q79576",
-    "title": "Google Play is founded",
-    "subtitle": "Digital software distribution platform from Google",
-    "year": 2008,
-    "fact": "Google Play, also known as the Google Play Store or Play Store, and formerly known as the Android Market, is a digital distribution service operated and developed by Google.",
-    "wikipediaSlug": "Google_Play",
-    "image": "Google_Play_screenshot.png",
-    "imageRepo": "enwiki",
-    "pageViews": 153288
+    "pageViews": 139648
   },
   {
     "qid": "Q2813",
@@ -30,29 +19,18 @@
     "wikipediaSlug": "Coca-Cola",
     "image": "Coca_Cola_Flasche_-_Original_Taste.jpg",
     "imageRepo": "commons",
-    "pageViews": 147415
+    "pageViews": 136180
   },
   {
-    "qid": "Q679322",
-    "title": "Saudi Aramco is founded",
-    "subtitle": "Saudi Arabian state-owned petroleum company",
-    "year": 1932,
-    "fact": "Saudi Aramco, officially the Saudi Arabian Oil Company, is a majority state-owned petroleum and natural gas company, it is the national oil company of Saudi Arabia.",
-    "wikipediaSlug": "Saudi_Aramco",
-    "image": "Riyadh_Metro_(2024).jpg",
-    "imageRepo": "commons",
-    "pageViews": 127267
-  },
-  {
-    "qid": "Q36008",
-    "title": "Mercedes-Benz is founded",
-    "subtitle": "German automobile brand owned by Mercedes-Benz AG",
-    "year": 1926,
-    "fact": "Mercedes-Benz, commonly referred to simply as Mercedes and occasionally as Benz, is a German automotive brand that was founded in 1926.",
-    "wikipediaSlug": "Mercedes-Benz",
-    "image": "Mercedes-Benz_Star_(1969-1986,_2025-).svg",
-    "imageRepo": "commons",
-    "pageViews": 111603
+    "qid": "Q79576",
+    "title": "Google Play is founded",
+    "subtitle": "Digital software distribution platform from Google",
+    "year": 2008,
+    "fact": "Google Play, also known as the Google Play Store or Play Store, and formerly known as the Android Market, is a digital distribution service operated and developed by Google.",
+    "wikipediaSlug": "Google_Play",
+    "image": "Google_Play_screenshot.png",
+    "imageRepo": "enwiki",
+    "pageViews": 116130
   },
   {
     "qid": "Q53268",
@@ -63,18 +41,18 @@
     "wikipediaSlug": "Toyota",
     "image": "Headquarter_of_Toyota_Motor_Corporation_3.JPG",
     "imageRepo": "commons",
-    "pageViews": 109436
+    "pageViews": 99235
   },
   {
-    "qid": "Q51482",
-    "title": "Red Bull is founded",
-    "subtitle": "Brand of energy drinks sold by Red Bull GmbH",
-    "year": 1987,
-    "fact": "Red Bull is a brand of energy drinks created and owned by the Austrian company Red Bull GmbH.",
-    "wikipediaSlug": "Red_Bull",
-    "image": "RedBullEnergyDrink.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 109230
+    "qid": "Q36008",
+    "title": "Mercedes-Benz is founded",
+    "subtitle": "German automobile brand owned by Mercedes-Benz AG",
+    "year": 1926,
+    "fact": "Mercedes-Benz, commonly referred to simply as Mercedes and occasionally as Benz, is a German automotive brand that was founded in 1926.",
+    "wikipediaSlug": "Mercedes-Benz",
+    "image": "Mercedes-Benz_Star_(1969-1986,_2025-).svg",
+    "imageRepo": "commons",
+    "pageViews": 98489
   },
   {
     "qid": "Q27423",
@@ -85,29 +63,7 @@
     "wikipediaSlug": "BYD_Auto",
     "image": "BYD_Zhengzhou_All-Terrain_Circuit_entrance.png",
     "imageRepo": "commons",
-    "pageViews": 102582
-  },
-  {
-    "qid": "Q37158",
-    "title": "Starbucks is founded",
-    "subtitle": "American multinational coffee company",
-    "year": 1971,
-    "fact": "Starbucks Corporation is an American multinational chain of coffeehouses and roastery reserves headquartered in Seattle, Washington.",
-    "wikipediaSlug": "Starbucks",
-    "image": "Starbuckscenter.jpg",
-    "imageRepo": "commons",
-    "pageViews": 92105
-  },
-  {
-    "qid": "Q194297",
-    "title": "Guinness is founded",
-    "subtitle": "Irish brand of beer",
-    "year": 1759,
-    "fact": "Guinness is a stout that originated in the brewery of Arthur Guinness at St.",
-    "wikipediaSlug": "Guinness",
-    "image": "Guinness_logo_dark_text.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 89063
+    "pageViews": 95563
   },
   {
     "qid": "Q715583",
@@ -118,18 +74,18 @@
     "wikipediaSlug": "Costco",
     "image": "Costcoheadquarters.jpg",
     "imageRepo": "commons",
-    "pageViews": 87746
+    "pageViews": 89372
   },
   {
-    "qid": "Q131324035",
-    "title": "Labubu is founded",
-    "subtitle": "Brand of collectible plush toys",
-    "year": 2015,
-    "fact": "Labubu is a line of collectible plush toys created by Hong Kong illustrator Kasing Lung.",
-    "wikipediaSlug": "Labubu",
-    "image": "Pop_Mart_Labubu_The_Monsters_Exciting_Macaron.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 84056
+    "qid": "Q37158",
+    "title": "Starbucks is founded",
+    "subtitle": "American multinational coffee company",
+    "year": 1971,
+    "fact": "Starbucks Corporation is an American multinational chain of coffeehouses and roastery reserves headquartered in Seattle, Washington.",
+    "wikipediaSlug": "Starbucks",
+    "image": "Starbuckscenter.jpg",
+    "imageRepo": "commons",
+    "pageViews": 88791
   },
   {
     "qid": "Q170484",
@@ -140,40 +96,18 @@
     "wikipediaSlug": "Lego",
     "image": "LEGO_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 82789
+    "pageViews": 83606
   },
   {
-    "qid": "Q246",
-    "title": "Volkswagen is founded",
-    "subtitle": "German automotive brand; manufacturing subsidiary of Volkswagen Group",
-    "year": 1937,
-    "fact": "Volkswagen is a German automobile manufacturer based in Wolfsburg, Lower Saxony, Germany.",
-    "wikipediaSlug": "Volkswagen",
-    "image": "Volkswagen_logo_2019.svg",
-    "imageRepo": "commons",
-    "pageViews": 77930
-  },
-  {
-    "qid": "Q125054",
-    "title": "Aldi is founded",
-    "subtitle": "Brand name of two global discount supermarket chains",
-    "year": 1946,
-    "fact": "Aldi is the common company brand name of two German multinational family-owned discount supermarket chains operating over 13,500 stores in 18 countries.",
-    "wikipediaSlug": "Aldi",
-    "image": "Exterior_of_an_Aldi_Süd_supermarket_in_Franklin,_North_Carolina,_US_04.jpg",
-    "imageRepo": "commons",
-    "pageViews": 77722
-  },
-  {
-    "qid": "Q524757",
-    "title": "KFC is founded",
-    "subtitle": "American fast food restaurant chain specializing in fried chicken",
-    "year": 1930,
-    "fact": "KFC Corporation, doing business as KFC, is an American multinational fast food restaurant chain specializing in Southern fried chicken and chicken sandwiches.",
-    "wikipediaSlug": "KFC",
-    "image": "KFC_Paraparaumu_154510.jpg",
-    "imageRepo": "commons",
-    "pageViews": 77021
+    "qid": "Q51482",
+    "title": "Red Bull is founded",
+    "subtitle": "Brand of energy drinks sold by Red Bull GmbH",
+    "year": 1987,
+    "fact": "Red Bull is a brand of energy drinks created and owned by the Austrian company Red Bull GmbH.",
+    "wikipediaSlug": "Red_Bull",
+    "image": "RedBullEnergyDrink.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 80710
   },
   {
     "qid": "Q259340",
@@ -184,18 +118,40 @@
     "wikipediaSlug": "7-Eleven",
     "image": "7-Eleven_on_Lem_Turner_Blvd,_Jacksonville,_Florida.jpg",
     "imageRepo": "commons",
-    "pageViews": 75467
+    "pageViews": 74408
   },
   {
-    "qid": "Q54078",
-    "title": "IKEA is founded",
-    "subtitle": "Swedish multinational furniture store chain",
-    "year": 1943,
-    "fact": "IKEA is a multinational conglomerate founded in Sweden that designs and sells ready-to-assemble furniture, household goods, and multiple various other related services.",
-    "wikipediaSlug": "IKEA",
-    "image": "Ikea_Hubhult.jpg",
+    "qid": "Q125054",
+    "title": "Aldi is founded",
+    "subtitle": "Brand name of two global discount supermarket chains",
+    "year": 1946,
+    "fact": "Aldi is the common company brand name of two German multinational family-owned discount supermarket chains operating over 13,500 stores in 18 countries.",
+    "wikipediaSlug": "Aldi",
+    "image": "Exterior_of_an_Aldi_Süd_supermarket_in_Franklin,_North_Carolina,_US_04.jpg",
     "imageRepo": "commons",
-    "pageViews": 69900
+    "pageViews": 73656
+  },
+  {
+    "qid": "Q246",
+    "title": "Volkswagen is founded",
+    "subtitle": "German automotive brand; manufacturing subsidiary of Volkswagen Group",
+    "year": 1937,
+    "fact": "Volkswagen is a German automobile manufacturer based in Wolfsburg, Lower Saxony, Germany.",
+    "wikipediaSlug": "Volkswagen",
+    "image": "Volkswagen_logo_2019.svg",
+    "imageRepo": "commons",
+    "pageViews": 70822
+  },
+  {
+    "qid": "Q524757",
+    "title": "KFC is founded",
+    "subtitle": "American fast food restaurant chain specializing in fried chicken",
+    "year": 1930,
+    "fact": "KFC Corporation, doing business as KFC, is an American multinational fast food restaurant chain specializing in Southern fried chicken and chicken sandwiches.",
+    "wikipediaSlug": "KFC",
+    "image": "KFC_Paraparaumu_154510.jpg",
+    "imageRepo": "commons",
+    "pageViews": 70196
   },
   {
     "qid": "Q661871",
@@ -206,73 +162,7 @@
     "wikipediaSlug": "J%C3%A4germeister",
     "image": "17-03-16-Jägermeister-Miniaturen-RR7_8310.jpg",
     "imageRepo": "commons",
-    "pageViews": 69345
-  },
-  {
-    "qid": "Q623561",
-    "title": "Dr Pepper is founded",
-    "subtitle": "Carbonated soft drink",
-    "year": 1885,
-    "fact": "Dr Pepper is a carbonated soft drink created in the 1880s by American pharmacist Charles Alderton in Waco, Texas.",
-    "wikipediaSlug": "Dr_Pepper",
-    "image": "Dr_Pepper_Dose_2024.jpg",
-    "imageRepo": "commons",
-    "pageViews": 68614
-  },
-  {
-    "qid": "Q156238",
-    "title": "ExxonMobil is founded",
-    "subtitle": "American multinational oil and gas corporation",
-    "year": 1882,
-    "fact": "Exxon Mobil Corporation is an American multinational oil and gas corporation headquartered in Spring, Texas, a suburb of Houston.",
-    "wikipediaSlug": "ExxonMobil",
-    "image": "Cube_xom_mine.png",
-    "imageRepo": "commons",
-    "pageViews": 66532
-  },
-  {
-    "qid": "Q544293",
-    "title": "Monster Energy is founded",
-    "subtitle": "American energy drink",
-    "year": 2002,
-    "fact": "Monster Energy is a brand of energy drinks that was created by Hansen Natural Company in April 2002 and released to the public with its original flavor on April 18, 2002.",
-    "wikipediaSlug": "Monster_Energy",
-    "image": "Monster_Energy_drink_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 65725
-  },
-  {
-    "qid": "Q1068628",
-    "title": "Calvin Klein is founded",
-    "subtitle": "American fashion house",
-    "year": 1968,
-    "fact": "Calvin Klein Inc. is an American designer fashion retail chain marketing its eponymously branded products worldwide.",
-    "wikipediaSlug": "Calvin_Klein_(fashion_house)",
-    "image": "CalvinKleinFairviewMall.JPG",
-    "imageRepo": "commons",
-    "pageViews": 63806
-  },
-  {
-    "qid": "Q167447",
-    "title": "Barbie is founded",
-    "subtitle": "Fashion doll brand and media franchise",
-    "year": 1959,
-    "fact": "Barbie is a fashion doll franchise created by American businesswoman Ruth Handler, manufactured by American toy and entertainment company Mattel and introduced on March 9, 1959.",
-    "wikipediaSlug": "Barbie",
-    "image": "Barbie_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 63644
-  },
-  {
-    "qid": "Q55931",
-    "title": "Hyundai Motor Company is founded",
-    "subtitle": "South Korean multinational automaker",
-    "year": 1967,
-    "fact": "Hyundai Motor Company, often referred to as Hyundai Motors (Korean: 현대자동차) and commonly known as Hyundai, is a South Korean multinational automotive manufacturer headquartered in Seoul, South Korea, which was founded in 1967.",
-    "wikipediaSlug": "Hyundai_Motor_Company",
-    "image": "HyundaiMotorsCompany_KiaMotorsCompany.jpg",
-    "imageRepo": "commons",
-    "pageViews": 62010
+    "pageViews": 65610
   },
   {
     "qid": "Q1046951",
@@ -286,26 +176,15 @@
     "pageViews": 60638
   },
   {
-    "qid": "Q47719",
-    "title": "Pepsi is founded",
-    "subtitle": "Soft drink owned and manufactured by PepsiCo",
-    "year": 1893,
-    "fact": "Pepsi is a carbonated soft drink with a cola flavor, manufactured by PepsiCo which serves as its flagship product.",
-    "wikipediaSlug": "Pepsi",
-    "image": "Pepsi_2023.svg",
+    "qid": "Q54078",
+    "title": "IKEA is founded",
+    "subtitle": "Swedish multinational furniture store chain",
+    "year": 1943,
+    "fact": "IKEA is a multinational conglomerate founded in Sweden that designs and sells ready-to-assemble furniture, household goods, and multiple various other related services.",
+    "wikipediaSlug": "IKEA",
+    "image": "Ikea_Hubhult.jpg",
     "imageRepo": "commons",
-    "pageViews": 60633
-  },
-  {
-    "qid": "Q20165",
-    "title": "Nissan is founded",
-    "subtitle": "Japanese automobile manufacturer",
-    "year": 1933,
-    "fact": "Nissan Motor Co., Ltd. is a Japanese multinational automobile manufacturer headquartered in Yokohama, Kanagawa, Japan.",
-    "wikipediaSlug": "Nissan",
-    "image": "Nissan_Yokohama.jpg",
-    "imageRepo": "commons",
-    "pageViews": 58338
+    "pageViews": 60375
   },
   {
     "qid": "Q864407",
@@ -316,18 +195,62 @@
     "wikipediaSlug": "Home_Depot",
     "image": "TheHomeDepot.svg",
     "imageRepo": "commons",
-    "pageViews": 54898
+    "pageViews": 59241
   },
   {
-    "qid": "Q26070",
-    "title": "Uniqlo is founded",
-    "subtitle": "Japanese casual wear designer, manufacturer and retailer",
-    "year": 1984,
-    "fact": "Uniqlo Co., Ltd. is a Japanese designer and retailer specializing in fast fashion, with a focus on casual wear.",
-    "wikipediaSlug": "Uniqlo",
-    "image": "Uniqlo_Ginza_2018.jpg",
+    "qid": "Q55931",
+    "title": "Hyundai Motor Company is founded",
+    "subtitle": "South Korean multinational automaker",
+    "year": 1967,
+    "fact": "Hyundai Motor Company, often referred to as Hyundai Motors (Korean: 현대자동차) and commonly known as Hyundai, is a South Korean multinational automotive manufacturer headquartered in Seoul, South Korea, which was founded in 1967.",
+    "wikipediaSlug": "Hyundai_Motor_Company",
+    "image": "HyundaiMotorsCompany_KiaMotorsCompany.jpg",
     "imageRepo": "commons",
-    "pageViews": 54582
+    "pageViews": 57159
+  },
+  {
+    "qid": "Q623561",
+    "title": "Dr Pepper is founded",
+    "subtitle": "Carbonated soft drink",
+    "year": 1885,
+    "fact": "Dr Pepper is a carbonated soft drink created in the 1880s by American pharmacist Charles Alderton in Waco, Texas.",
+    "wikipediaSlug": "Dr_Pepper",
+    "image": "Dr_Pepper_Dose_2024.jpg",
+    "imageRepo": "commons",
+    "pageViews": 57108
+  },
+  {
+    "qid": "Q47719",
+    "title": "Pepsi is founded",
+    "subtitle": "Soft drink owned and manufactured by PepsiCo",
+    "year": 1893,
+    "fact": "Pepsi is a carbonated soft drink with a cola flavor, manufactured by PepsiCo which serves as its flagship product.",
+    "wikipediaSlug": "Pepsi",
+    "image": "Pepsi_2023.svg",
+    "imageRepo": "commons",
+    "pageViews": 56335
+  },
+  {
+    "qid": "Q679322",
+    "title": "Saudi Aramco is founded",
+    "subtitle": "Saudi Arabian state-owned petroleum company",
+    "year": 1932,
+    "fact": "Saudi Aramco, officially the Saudi Arabian Oil Company, is a majority state-owned petroleum and natural gas company, it is the national oil company of Saudi Arabia.",
+    "wikipediaSlug": "Saudi_Aramco",
+    "image": "Riyadh_Metro_(2024).jpg",
+    "imageRepo": "commons",
+    "pageViews": 55949
+  },
+  {
+    "qid": "Q20165",
+    "title": "Nissan is founded",
+    "subtitle": "Japanese automobile manufacturer",
+    "year": 1933,
+    "fact": "Nissan Motor Co., Ltd. is a Japanese multinational automobile manufacturer headquartered in Yokohama, Kanagawa, Japan.",
+    "wikipediaSlug": "Nissan",
+    "image": "Nissan_Yokohama.jpg",
+    "imageRepo": "commons",
+    "pageViews": 54328
   },
   {
     "qid": "Q47043",
@@ -338,62 +261,29 @@
     "wikipediaSlug": "Rubik%27s_Cube",
     "image": "Rubiks_cube_solved.jpg",
     "imageRepo": "commons",
-    "pageViews": 53807
+    "pageViews": 53387
   },
   {
-    "qid": "Q29570",
-    "title": "Chevrolet is founded",
-    "subtitle": "American automobile division of GM",
-    "year": 1911,
-    "fact": "Chevrolet is an American automobile division of the manufacturer General Motors (GM).",
-    "wikipediaSlug": "Chevrolet",
-    "image": "Chevy_(14467564735).jpg",
-    "imageRepo": "commons",
-    "pageViews": 51209
+    "qid": "Q194297",
+    "title": "Guinness is founded",
+    "subtitle": "Irish brand of beer",
+    "year": 1759,
+    "fact": "Guinness is a stout that originated in the brewery of Arthur Guinness at St.",
+    "wikipediaSlug": "Guinness",
+    "image": "Guinness_logo_dark_text.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 51659
   },
   {
-    "qid": "Q35996",
-    "title": "Mazda is founded",
-    "subtitle": "Japanese multinational automaker",
-    "year": 1920,
-    "fact": "Mazda Motor Corporation is a Japanese multinational automotive manufacturer headquartered in Fuchū, Hiroshima, Japan.",
-    "wikipediaSlug": "Mazda",
-    "image": "Mazda_logo_2024_(vertical).svg",
+    "qid": "Q544293",
+    "title": "Monster Energy is founded",
+    "subtitle": "American energy drink",
+    "year": 2002,
+    "fact": "Monster Energy is a brand of energy drinks that was created by Hansen Natural Company in April 2002 and released to the public with its original flavor on April 18, 2002.",
+    "wikipediaSlug": "Monster_Energy",
+    "image": "Monster_Energy_drink_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 50832
-  },
-  {
-    "qid": "Q277641",
-    "title": "A&W Restaurants is founded",
-    "subtitle": "American fast food chain",
-    "year": 1919,
-    "fact": "A&W Concentrate Company, doing business as A&W Restaurants, or simply A&W, is an American fast food restaurant chain distinguished by its \"Burger Family\" combos, draft root beer and root beer floats.",
-    "wikipediaSlug": "A%26W_Restaurants",
-    "image": "All_American_Food_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 50261
-  },
-  {
-    "qid": "Q215293",
-    "title": "Volvo Cars is founded",
-    "subtitle": "Automotive brand manufacturing subsidiary of Geely",
-    "year": 1927,
-    "fact": "Volvo Car AB, trading as Volvo Cars, is a Swedish multinational manufacturer of luxury vehicles.",
-    "wikipediaSlug": "Volvo_Cars",
-    "image": "Volvo-Iron-Mark-Black.svg",
-    "imageRepo": "commons",
-    "pageViews": 50032
-  },
-  {
-    "qid": "Q1205312",
-    "title": "In-N-Out Burger is founded",
-    "subtitle": "American chain of fast food restaurants",
-    "year": 1948,
-    "fact": "In-N-Out Burgers, doing business as In-N-Out Burger, is an American regional chain of fast food restaurants with locations primarily in California and to a lesser extent the West Coast and Southwest.",
-    "wikipediaSlug": "In-N-Out_Burger",
-    "image": "InNOut_2021_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 49961
+    "pageViews": 51567
   },
   {
     "qid": "Q35349",
@@ -404,29 +294,73 @@
     "wikipediaSlug": "Kia",
     "image": "Kia_buildings_New_Logo.png",
     "imageRepo": "commons",
-    "pageViews": 49725
+    "pageViews": 50852
   },
   {
-    "qid": "Q367251",
-    "title": "Kit Kat is founded",
-    "subtitle": "Brand of chocolate products",
-    "year": 1935,
-    "fact": "Kit Kat is a chocolate bar created by Rowntree's of York, England.",
-    "wikipediaSlug": "Kit_Kat",
-    "image": "Logo_of_the_KitKat.svg",
+    "qid": "Q215293",
+    "title": "Volvo Cars is founded",
+    "subtitle": "Automotive brand manufacturing subsidiary of Geely",
+    "year": 1927,
+    "fact": "Volvo Car AB, trading as Volvo Cars, is a Swedish multinational manufacturer of luxury vehicles.",
+    "wikipediaSlug": "Volvo_Cars",
+    "image": "Volvo-Iron-Mark-Black.svg",
     "imageRepo": "commons",
-    "pageViews": 49679
+    "pageViews": 49886
   },
   {
-    "qid": "Q260833",
-    "title": "SanDisk is founded",
-    "subtitle": "American semiconductor company - memory and storage technologies",
-    "year": 1988,
-    "fact": "Sandisk Corporation is an American multinational computer semiconductor company based in Milpitas, California.",
-    "wikipediaSlug": "Sandisk",
-    "image": "Sandisk-HQ.png",
+    "qid": "Q167447",
+    "title": "Barbie is founded",
+    "subtitle": "Fashion doll brand and media franchise",
+    "year": 1959,
+    "fact": "Barbie is a fashion doll franchise created by American businesswoman Ruth Handler, manufactured by American toy and entertainment company Mattel and introduced on March 9, 1959.",
+    "wikipediaSlug": "Barbie",
+    "image": "Barbie_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 47025
+    "pageViews": 48926
+  },
+  {
+    "qid": "Q156238",
+    "title": "ExxonMobil is founded",
+    "subtitle": "American multinational oil and gas corporation",
+    "year": 1882,
+    "fact": "Exxon Mobil Corporation is an American multinational oil and gas corporation headquartered in Spring, Texas, a suburb of Houston.",
+    "wikipediaSlug": "ExxonMobil",
+    "image": "Cube_xom_mine.png",
+    "imageRepo": "commons",
+    "pageViews": 48233
+  },
+  {
+    "qid": "Q35996",
+    "title": "Mazda is founded",
+    "subtitle": "Japanese multinational automaker",
+    "year": 1920,
+    "fact": "Mazda Motor Corporation is a Japanese multinational automotive manufacturer headquartered in Fuchū, Hiroshima, Japan.",
+    "wikipediaSlug": "Mazda",
+    "image": "Mazda_logo_2024_(vertical).svg",
+    "imageRepo": "commons",
+    "pageViews": 47719
+  },
+  {
+    "qid": "Q29570",
+    "title": "Chevrolet is founded",
+    "subtitle": "American automobile division of GM",
+    "year": 1911,
+    "fact": "Chevrolet is an American automobile division of the manufacturer General Motors (GM).",
+    "wikipediaSlug": "Chevrolet",
+    "image": "Chevy_(14467564735).jpg",
+    "imageRepo": "commons",
+    "pageViews": 47709
+  },
+  {
+    "qid": "Q131324035",
+    "title": "Labubu is founded",
+    "subtitle": "Brand of collectible plush toys",
+    "year": 2015,
+    "fact": "Labubu is a line of collectible plush toys created by Hong Kong illustrator Kasing Lung.",
+    "wikipediaSlug": "Labubu",
+    "image": "Pop_Mart_Labubu_The_Monsters_Exciting_Macaron.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 47541
   },
   {
     "qid": "Q188326",
@@ -440,6 +374,17 @@
     "pageViews": 46882
   },
   {
+    "qid": "Q1205312",
+    "title": "In-N-Out Burger is founded",
+    "subtitle": "American chain of fast food restaurants",
+    "year": 1948,
+    "fact": "In-N-Out Burgers, doing business as In-N-Out Burger, is an American regional chain of fast food restaurants with locations primarily in California and to a lesser extent the West Coast and Southwest.",
+    "wikipediaSlug": "In-N-Out_Burger",
+    "image": "InNOut_2021_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 46170
+  },
+  {
     "qid": "Q38903",
     "title": "Universal Music Group is founded",
     "subtitle": "Dutch–American music corporation",
@@ -449,28 +394,6 @@
     "image": "Umgheadquarters.jpg",
     "imageRepo": "commons",
     "pageViews": 45901
-  },
-  {
-    "qid": "Q1071312",
-    "title": "My Little Pony is founded",
-    "subtitle": "Entertainment franchise developed by Hasbro",
-    "year": 1983,
-    "fact": "My Little Pony (MLP) is a toyline and media franchise developed by American toy company Hasbro.",
-    "wikipediaSlug": "My_Little_Pony",
-    "image": "My_little_pony_logo22.svg",
-    "imageRepo": "commons",
-    "pageViews": 45810
-  },
-  {
-    "qid": "Q30113",
-    "title": "Jeep is founded",
-    "subtitle": "US automotive company",
-    "year": 1941,
-    "fact": "Jeep is an American automobile brand, now owned by multi-national corporation Stellantis.",
-    "wikipediaSlug": "Jeep",
-    "image": "Kelly_Jeep_Chrysler_Dealership.jpg",
-    "imageRepo": "commons",
-    "pageViews": 45472
   },
   {
     "qid": "Q183387",
@@ -484,26 +407,15 @@
     "pageViews": 45148
   },
   {
-    "qid": "Q35989",
-    "title": "Maybach is founded",
-    "subtitle": "Automobile brand of Germany",
-    "year": 1909,
-    "fact": "Maybach is a German luxury car brand owned by Mercedes-Benz.",
-    "wikipediaSlug": "Maybach",
-    "image": "Maybach-Limousine.jpg",
+    "qid": "Q30113",
+    "title": "Jeep is founded",
+    "subtitle": "US automotive company",
+    "year": 1941,
+    "fact": "Jeep is an American automobile brand, now owned by multi-national corporation Stellantis.",
+    "wikipediaSlug": "Jeep",
+    "image": "Kelly_Jeep_Chrysler_Dealership.jpg",
     "imageRepo": "commons",
-    "pageViews": 43906
-  },
-  {
-    "qid": "Q1141173",
-    "title": "Marriott International is founded",
-    "subtitle": "International hospitality company in Bethesda, Maryland, United States",
-    "year": 1993,
-    "fact": "Marriott International, Inc. is an American multinational company that operates, franchises, and licenses lodging brands that include hotel, residential, and timeshare properties.",
-    "wikipediaSlug": "Marriott_International",
-    "image": "Marriott_International_Headquarters_01.jpg",
-    "imageRepo": "commons",
-    "pageViews": 43740
+    "pageViews": 43757
   },
   {
     "qid": "Q332477",
@@ -517,17 +429,6 @@
     "pageViews": 43565
   },
   {
-    "qid": "Q483238",
-    "title": "JYP Entertainment is founded",
-    "subtitle": "Music label in South Korea",
-    "year": 1996,
-    "fact": "JYP Entertainment Corporation is a South Korean multinational entertainment and record label conglomerate founded in 1997 by J.Y.",
-    "wikipediaSlug": "JYP_Entertainment",
-    "image": "JYP_Entertainment_building_in_the_Gangdong_District.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 43417
-  },
-  {
     "qid": "Q15075",
     "title": "Marlboro is founded",
     "subtitle": "Cigarette brand",
@@ -536,18 +437,40 @@
     "wikipediaSlug": "Marlboro",
     "image": "Marlboro_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 43330
+    "pageViews": 43179
   },
   {
-    "qid": "Q550258",
-    "title": "Wendy's is founded",
-    "subtitle": "American international fast food chain restaurant",
-    "year": 1969,
-    "fact": "Wendy's International, LLC, is an American international fast food restaurant chain founded by Dave Thomas on November 15, 1969, in Columbus, Ohio.",
-    "wikipediaSlug": "Wendy%27s",
-    "image": "Wendy's_flagship_restaurant_(Dublin,_Ohio).jpg",
+    "qid": "Q175106",
+    "title": "Tim Hortons is founded",
+    "subtitle": "Canadian multinational quick-service restaurant chain",
+    "year": 1964,
+    "fact": "Tim Hortons Inc., known colloquially as Tim's, Timmies or Timmy's, is a Canadian multinational coffeehouse and restaurant chain with headquarters in Toronto; it serves coffee, donuts, sandwiches, breakfast egg muffins and other fast-food items.",
+    "wikipediaSlug": "Tim_Hortons",
+    "image": "Tim_Hortons_(30341105726).jpg",
     "imageRepo": "commons",
-    "pageViews": 43308
+    "pageViews": 42878
+  },
+  {
+    "qid": "Q35989",
+    "title": "Maybach is founded",
+    "subtitle": "Automobile brand of Germany",
+    "year": 1909,
+    "fact": "Maybach is a German luxury car brand owned by Mercedes-Benz.",
+    "wikipediaSlug": "Maybach",
+    "image": "Maybach-Limousine.jpg",
+    "imageRepo": "commons",
+    "pageViews": 42774
+  },
+  {
+    "qid": "Q1071312",
+    "title": "My Little Pony is founded",
+    "subtitle": "Entertainment franchise developed by Hasbro",
+    "year": 1983,
+    "fact": "My Little Pony (MLP) is a toyline and media franchise developed by American toy company Hasbro.",
+    "wikipediaSlug": "My_Little_Pony",
+    "image": "My_little_pony_logo22.svg",
+    "imageRepo": "commons",
+    "pageViews": 42579
   },
   {
     "qid": "Q752941",
@@ -558,18 +481,40 @@
     "wikipediaSlug": "Taco_Bell",
     "image": "Tacobellheadquartersirvine.jpg",
     "imageRepo": "commons",
-    "pageViews": 42912
+    "pageViews": 42012
   },
   {
-    "qid": "Q841470",
-    "title": "Vegemite is founded",
-    "subtitle": "Savoury food spread",
-    "year": 1922,
-    "fact": "Vegemite is a brand of a thick, dark brown Australian food spread made from leftover brewers' yeast extract with various vegetable and spice additives.",
-    "wikipediaSlug": "Vegemite",
-    "image": "Vegemite_brand_logo.png",
+    "qid": "Q1141173",
+    "title": "Marriott International is founded",
+    "subtitle": "International hospitality company in Bethesda, Maryland, United States",
+    "year": 1993,
+    "fact": "Marriott International, Inc. is an American multinational company that operates, franchises, and licenses lodging brands that include hotel, residential, and timeshare properties.",
+    "wikipediaSlug": "Marriott_International",
+    "image": "Marriott_International_Headquarters_01.jpg",
     "imageRepo": "commons",
-    "pageViews": 42435
+    "pageViews": 41948
+  },
+  {
+    "qid": "Q26070",
+    "title": "Uniqlo is founded",
+    "subtitle": "Japanese casual wear designer, manufacturer and retailer",
+    "year": 1984,
+    "fact": "Uniqlo Co., Ltd. is a Japanese designer and retailer specializing in fast fashion, with a focus on casual wear.",
+    "wikipediaSlug": "Uniqlo",
+    "image": "Uniqlo_Ginza_2018.jpg",
+    "imageRepo": "commons",
+    "pageViews": 41565
+  },
+  {
+    "qid": "Q202440",
+    "title": "Atlantic Records is founded",
+    "subtitle": "American record label",
+    "year": 1947,
+    "fact": "Atlantic Recording Corporation is an American record label founded in October 1947 by Ahmet Ertegun and Herb Abramson.",
+    "wikipediaSlug": "Atlantic_Records",
+    "image": "Atlantic_Records_new_2025_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 41312
   },
   {
     "qid": "Q9935",
@@ -580,18 +525,7 @@
     "wikipediaSlug": "Fanta",
     "image": "Fanta_2023.svg",
     "imageRepo": "commons",
-    "pageViews": 42320
-  },
-  {
-    "qid": "Q154008",
-    "title": "Vogue is founded",
-    "subtitle": "American fashion and lifestyle magazine",
-    "year": 1892,
-    "fact": "Vogue, also known as American Vogue, is a monthly fashion magazine that covers style news, including haute couture, beauty, fashion, culture, living, and runway.",
-    "wikipediaSlug": "Vogue_(magazine)",
-    "image": "Vogue_Spring_2026_cover.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 41670
+    "pageViews": 41158
   },
   {
     "qid": "Q151954",
@@ -602,7 +536,7 @@
     "wikipediaSlug": "Lidl",
     "image": "Lidl-Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 40411
+    "pageViews": 40424
   },
   {
     "qid": "Q739550",
@@ -616,37 +550,37 @@
     "pageViews": 40403
   },
   {
-    "qid": "Q175106",
-    "title": "Tim Hortons is founded",
-    "subtitle": "Canadian multinational quick-service restaurant chain",
-    "year": 1964,
-    "fact": "Tim Hortons Inc., known colloquially as Tim's, Timmies or Timmy's, is a Canadian multinational coffeehouse and restaurant chain with headquarters in Toronto; it serves coffee, donuts, sandwiches, breakfast egg muffins and other fast-food items.",
-    "wikipediaSlug": "Tim_Hortons",
-    "image": "Tim_Hortons_(30341105726).jpg",
+    "qid": "Q191615",
+    "title": "Pizza Hut is founded",
+    "subtitle": "American restaurant chain and international franchise",
+    "year": 1958,
+    "fact": "Pizza Hut, LLC is an American multinational pizza restaurant chain and international franchise founded in 1958 in Wichita, Kansas, by brothers Dan and Frank Carney.",
+    "wikipediaSlug": "Pizza_Hut",
+    "image": "Pizza_Hut_2025.svg",
     "imageRepo": "commons",
-    "pageViews": 40027
+    "pageViews": 39799
   },
   {
-    "qid": "Q202440",
-    "title": "Atlantic Records is founded",
-    "subtitle": "American record label",
-    "year": 1947,
-    "fact": "Atlantic Recording Corporation is an American record label founded in October 1947 by Ahmet Ertegun and Herb Abramson.",
-    "wikipediaSlug": "Atlantic_Records",
-    "image": "Atlantic_Records_new_2025_logo.svg",
+    "qid": "Q550258",
+    "title": "Wendy's is founded",
+    "subtitle": "American international fast food chain restaurant",
+    "year": 1969,
+    "fact": "Wendy's International, LLC, is an American international fast food restaurant chain founded by Dave Thomas on November 15, 1969, in Columbus, Ohio.",
+    "wikipediaSlug": "Wendy%27s",
+    "image": "Wendy's_flagship_restaurant_(Dublin,_Ohio).jpg",
     "imageRepo": "commons",
-    "pageViews": 39913
+    "pageViews": 38995
   },
   {
-    "qid": "Q147662",
-    "title": "Zara is founded",
-    "subtitle": "Retailer for clothing, headquartered in Spain",
-    "year": 1975,
-    "fact": "Zara is a Spanish fast fashion retail subsidiary of the Spanish multinational fashion design, manufacturing, and retailing group Inditex.",
-    "wikipediaSlug": "Zara_(retailer)",
-    "image": "Zara_Storefront_(48155639387).jpg",
+    "qid": "Q841470",
+    "title": "Vegemite is founded",
+    "subtitle": "Savoury food spread",
+    "year": 1922,
+    "fact": "Vegemite is a brand of a thick, dark brown Australian food spread made from leftover brewers' yeast extract with various vegetable and spice additives.",
+    "wikipediaSlug": "Vegemite",
+    "image": "Vegemite_brand_logo.png",
     "imageRepo": "commons",
-    "pageViews": 38819
+    "pageViews": 37995
   },
   {
     "qid": "Q35935",
@@ -657,29 +591,18 @@
     "wikipediaSlug": "Lotus_Cars",
     "image": "Lotus_Cars_logo.svg",
     "imageRepo": "enwiki",
-    "pageViews": 38463
+    "pageViews": 37925
   },
   {
-    "qid": "Q50595",
-    "title": "YG Entertainment is founded",
-    "subtitle": "South Korean entertainment company",
-    "year": 1995,
-    "fact": "YG Entertainment is a South Korean multinational entertainment agency established in 1996 by Yang Hyun-suk.",
-    "wikipediaSlug": "YG_Entertainment",
-    "image": "YG_Entertainment_Logo.svg",
+    "qid": "Q37614",
+    "title": "Jollibee is founded",
+    "subtitle": "Filipino multinational chain of fast food restaurants",
+    "year": 1975,
+    "fact": "Jollibee is a Filipino chain of fast-food restaurants owned by Jollibee Foods Corporation (JFC) and serves as the company's flagship brand.",
+    "wikipediaSlug": "Jollibee",
+    "image": "Jollibee_restaurants_(Rizal,_Nueva_Ecija)_02.jpg",
     "imageRepo": "commons",
-    "pageViews": 38272
-  },
-  {
-    "qid": "Q191615",
-    "title": "Pizza Hut is founded",
-    "subtitle": "American restaurant chain and international franchise",
-    "year": 1958,
-    "fact": "Pizza Hut, LLC is an American multinational pizza restaurant chain and international franchise founded in 1958 in Wichita, Kansas, by brothers Dan and Frank Carney.",
-    "wikipediaSlug": "Pizza_Hut",
-    "image": "Pizza_Hut_2025.svg",
-    "imageRepo": "commons",
-    "pageViews": 36526
+    "pageViews": 37750
   },
   {
     "qid": "Q847743",
@@ -693,6 +616,17 @@
     "pageViews": 35862
   },
   {
+    "qid": "Q483238",
+    "title": "JYP Entertainment is founded",
+    "subtitle": "Music label in South Korea",
+    "year": 1996,
+    "fact": "JYP Entertainment Corporation is a South Korean multinational entertainment and record label conglomerate founded in 1997 by J.Y.",
+    "wikipediaSlug": "JYP_Entertainment",
+    "image": "JYP_Entertainment_building_in_the_Gangdong_District.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 35553
+  },
+  {
     "qid": "Q483938",
     "title": "SM Entertainment is founded",
     "subtitle": "South Korean entertainment company",
@@ -702,17 +636,6 @@
     "image": "SM_Entertainment_Logo.svg",
     "imageRepo": "commons",
     "pageViews": 35211
-  },
-  {
-    "qid": "Q37614",
-    "title": "Jollibee is founded",
-    "subtitle": "Filipino multinational chain of fast food restaurants",
-    "year": 1975,
-    "fact": "Jollibee is a Filipino chain of fast-food restaurants owned by Jollibee Foods Corporation (JFC) and serves as the company's flagship brand.",
-    "wikipediaSlug": "Jollibee",
-    "image": "Jollibee_restaurants_(Rizal,_Nueva_Ecija)_02.jpg",
-    "imageRepo": "commons",
-    "pageViews": 35087
   },
   {
     "qid": "Q207786",
@@ -726,15 +649,15 @@
     "pageViews": 34983
   },
   {
-    "qid": "Q1131810",
-    "title": "Five Guys is founded",
-    "subtitle": "Burger and fries chain, based in the United States",
-    "year": 1986,
-    "fact": "Five Guys Enterprises, LLC is an American multinational fast food chain focused on hamburgers, hot dogs, and french fries.",
-    "wikipediaSlug": "Five_Guys",
-    "image": "Five_Guys,_Merritt_Island.JPG",
+    "qid": "Q654283",
+    "title": "Def Jam Recordings is founded",
+    "subtitle": "American record label",
+    "year": 1984,
+    "fact": "Def Jam Recordings is an American multinational record label owned by Universal Music Group.",
+    "wikipediaSlug": "Def_Jam_Recordings",
+    "image": "Def_Jam_Recordings.svg",
     "imageRepo": "commons",
-    "pageViews": 34881
+    "pageViews": 34532
   },
   {
     "qid": "Q40966",
@@ -748,6 +671,17 @@
     "pageViews": 34381
   },
   {
+    "qid": "Q533415",
+    "title": "Best Buy is founded",
+    "subtitle": "American multinational consumer electronics retailer",
+    "year": 1966,
+    "fact": "Best Buy Co., Inc. is an American multinational consumer electronics retailer headquartered in Richfield, Minnesota.",
+    "wikipediaSlug": "Best_Buy",
+    "image": "Best_Buy_logo_2018.svg",
+    "imageRepo": "commons",
+    "pageViews": 34024
+  },
+  {
     "qid": "Q896",
     "title": "Mountain Dew is founded",
     "subtitle": "Carbonated soft drink brand",
@@ -756,7 +690,18 @@
     "wikipediaSlug": "Mountain_Dew",
     "image": "Mountain_Dew_2025_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 34367
+    "pageViews": 34008
+  },
+  {
+    "qid": "Q154008",
+    "title": "Vogue is founded",
+    "subtitle": "American fashion and lifestyle magazine",
+    "year": 1892,
+    "fact": "Vogue, also known as American Vogue, is a monthly fashion magazine that covers style news, including haute couture, beauty, fashion, culture, living, and runway.",
+    "wikipediaSlug": "Vogue_(magazine)",
+    "image": "Vogue_Spring_2026_cover.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 33967
   },
   {
     "qid": "Q244457",
@@ -767,29 +712,18 @@
     "wikipediaSlug": "Subway_(restaurant)",
     "image": "A_Subway_restaurant_in_a_strip_mall_in_Franklin,_North_Carolina,_United_States.jpg",
     "imageRepo": "commons",
-    "pageViews": 34260
+    "pageViews": 33946
   },
   {
-    "qid": "Q918151",
-    "title": "Hard Rock Cafe is founded",
-    "subtitle": "American chain of restaurants",
-    "year": 1971,
-    "fact": "Hard Rock Cafe, Inc. is a chain of theme bar-restaurants, memorabilia shops, casinos, hotels and museums founded in 1971 by Isaac Tigrett and Peter Morton in London.",
-    "wikipediaSlug": "Hard_Rock_Cafe",
-    "image": "Hard_Rock_Cafe_Logo.svg",
+    "qid": "Q50595",
+    "title": "YG Entertainment is founded",
+    "subtitle": "South Korean entertainment company",
+    "year": 1995,
+    "fact": "YG Entertainment is a South Korean multinational entertainment agency established in 1996 by Yang Hyun-suk.",
+    "wikipediaSlug": "YG_Entertainment",
+    "image": "YG_Entertainment_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 33415
-  },
-  {
-    "qid": "Q526516",
-    "title": "Ferrero Rocher is founded",
-    "subtitle": "Italian confectionery",
-    "year": 1982,
-    "fact": "Ferrero Rocher is a brand of chocolate and hazelnut confection manufactured by the Italian company Ferrero.",
-    "wikipediaSlug": "Ferrero_Rocher",
-    "image": "Ferrerorocher_brand_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 33107
+    "pageViews": 33753
   },
   {
     "qid": "Q231694",
@@ -800,40 +734,18 @@
     "wikipediaSlug": "Interscope_Records",
     "image": "Interscope_Records.svg",
     "imageRepo": "commons",
-    "pageViews": 33070
+    "pageViews": 33633
   },
   {
-    "qid": "Q654283",
-    "title": "Def Jam Recordings is founded",
-    "subtitle": "American record label",
-    "year": 1984,
-    "fact": "Def Jam Recordings is an American multinational record label owned by Universal Music Group.",
-    "wikipediaSlug": "Def_Jam_Recordings",
-    "image": "Def_Jam_Recordings.svg",
+    "qid": "Q839466",
+    "title": "Domino's Pizza is founded",
+    "subtitle": "American pizza restaurant chain",
+    "year": 1960,
+    "fact": "Domino's IP Holder LLC, trading as Domino's is an American multinational pizza restaurant chain founded in 1960.",
+    "wikipediaSlug": "Domino%27s",
+    "image": "Domino's_Pizza_Lobby_Entrance_Domino's_Farms_Ann_Arbor_Township_Michigan.JPG",
     "imageRepo": "commons",
-    "pageViews": 32980
-  },
-  {
-    "qid": "Q212193",
-    "title": "Nutella is founded",
-    "subtitle": "Chocolate hazelnut spread manufactured by Ferrero",
-    "year": 1964,
-    "fact": "Nutella is a brand of sweetened hazelnut cocoa spread.",
-    "wikipediaSlug": "Nutella",
-    "image": "Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg",
-    "imageRepo": "commons",
-    "pageViews": 32649
-  },
-  {
-    "qid": "Q1330910",
-    "title": "Popeyes is founded",
-    "subtitle": "American multinational chain of fried chicken fast food restaurants",
-    "year": 1972,
-    "fact": "Popeyes Louisiana Kitchen, Inc. is an American multinational chain of Southern fried chicken restaurants founded in 1972 in New Orleans and headquartered in Miami.",
-    "wikipediaSlug": "Popeyes",
-    "image": "Popeyes_Louisiana_Kitchen_(51195358373).jpg",
-    "imageRepo": "commons",
-    "pageViews": 32580
+    "pageViews": 32710
   },
   {
     "qid": "Q21077",
@@ -847,28 +759,6 @@
     "pageViews": 32396
   },
   {
-    "qid": "Q1331998",
-    "title": "Marmite is founded",
-    "subtitle": "Brand of condiment made from yeast extract",
-    "year": 1902,
-    "fact": "Marmite ( MAR-myte) is a British savoury spread based on yeast extract invented by the Marmite Food Company in 1902.",
-    "wikipediaSlug": "Marmite",
-    "image": "Marmite_brand_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 32395
-  },
-  {
-    "qid": "Q215657",
-    "title": "KTM is founded",
-    "subtitle": "Austrian motorcycle and sports car brand",
-    "year": 1934,
-    "fact": "KTM AG is an Austrian motorcycle, bicycle and motorsports brand.",
-    "wikipediaSlug": "KTM",
-    "image": "KTM_Main_Building.jpg",
-    "imageRepo": "commons",
-    "pageViews": 31566
-  },
-  {
     "qid": "Q6746",
     "title": "Citroën is founded",
     "subtitle": "French automotive manufacturer",
@@ -877,7 +767,7 @@
     "wikipediaSlug": "Citro%C3%ABn",
     "image": "Citroen_2022.svg",
     "imageRepo": "commons",
-    "pageViews": 31548
+    "pageViews": 32097
   },
   {
     "qid": "Q1143333",
@@ -891,37 +781,15 @@
     "pageViews": 31517
   },
   {
-    "qid": "Q270059",
-    "title": "7 Up is founded",
-    "subtitle": "American sweet carbonated drink",
-    "year": 1929,
-    "fact": "7 Up or Seven Up, is an American brand of lemon-lime–flavored non-caffeinated soft drink.",
-    "wikipediaSlug": "7_Up",
-    "image": "7up_1.jpg",
+    "qid": "Q270285",
+    "title": "Apple TV is founded",
+    "subtitle": "Home media receiver device made by Apple",
+    "year": 2007,
+    "fact": "Apple TV is a digital media player and microconsole made by Apple.",
+    "wikipediaSlug": "Apple_TV_(device)",
+    "image": "Apple_TV_4K_(3rd_Generation,_2022)_with_Siri_Remote_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 31424
-  },
-  {
-    "qid": "Q27415",
-    "title": "Buick is founded",
-    "subtitle": "Luxury car brand of General Motors",
-    "year": 1899,
-    "fact": "Buick is a division of the American automobile manufacturer, General Motors (GM).",
-    "wikipediaSlug": "Buick",
-    "image": "Springfield_Motors_Buick_(Springfield,_Oregon).jpg",
-    "imageRepo": "commons",
-    "pageViews": 31316
-  },
-  {
-    "qid": "Q839466",
-    "title": "Domino's Pizza is founded",
-    "subtitle": "American pizza restaurant chain",
-    "year": 1960,
-    "fact": "Domino's IP Holder LLC, trading as Domino's is an American multinational pizza restaurant chain founded in 1960.",
-    "wikipediaSlug": "Domino%27s",
-    "image": "Domino's_Pizza_Lobby_Entrance_Domino's_Farms_Ann_Arbor_Township_Michigan.JPG",
-    "imageRepo": "commons",
-    "pageViews": 31138
+    "pageViews": 31256
   },
   {
     "qid": "Q714491",
@@ -932,40 +800,95 @@
     "wikipediaSlug": "Marks_%26_Spencer",
     "image": "M&S_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 30749
+    "pageViews": 30961
   },
   {
-    "qid": "Q861126",
-    "title": "ThinkPad is founded",
-    "subtitle": "Business computers and tablets series by Lenovo",
-    "year": 1992,
-    "fact": "ThinkPad is a line of business-oriented laptop and tablet computers produced since 1992.",
-    "wikipediaSlug": "ThinkPad",
-    "image": "Lenovo_ThinkPad_X1_Ultrabook_(Nov_16,_2012).png",
+    "qid": "Q1330910",
+    "title": "Popeyes is founded",
+    "subtitle": "American multinational chain of fried chicken fast food restaurants",
+    "year": 1972,
+    "fact": "Popeyes Louisiana Kitchen, Inc. is an American multinational chain of Southern fried chicken restaurants founded in 1972 in New Orleans and headquartered in Miami.",
+    "wikipediaSlug": "Popeyes",
+    "image": "Popeyes_Louisiana_Kitchen_(51195358373).jpg",
     "imageRepo": "commons",
-    "pageViews": 30463
+    "pageViews": 30813
   },
   {
-    "qid": "Q206978",
-    "title": "Sprite is founded",
-    "subtitle": "Soft carbonated drink by The Coca-Cola Company",
-    "year": 1961,
-    "fact": "Sprite is a clear, lemon-lime flavored soft drink created by the Coca-Cola Company.",
-    "wikipediaSlug": "Sprite_(drink)",
-    "image": "Sprite_lemon_lime_1.jpg",
+    "qid": "Q277641",
+    "title": "A&W Restaurants is founded",
+    "subtitle": "American fast food chain",
+    "year": 1919,
+    "fact": "A&W Concentrate Company, doing business as A&W Restaurants, or simply A&W, is an American fast food restaurant chain distinguished by its \"Burger Family\" combos, draft root beer and root beer floats.",
+    "wikipediaSlug": "A%26W_Restaurants",
+    "image": "All_American_Food_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 29513
+    "pageViews": 30707
   },
   {
-    "qid": "Q7667850",
-    "title": "T-Series is founded",
-    "subtitle": "Indian music record label and film production company",
-    "year": 1983,
-    "fact": "Super Cassettes Industries Private Limited, doing business as T-Series, is an Indian record label and film studio founded by Gulshan Kumar on 11 July 1983.",
-    "wikipediaSlug": "T-Series_(company)",
-    "image": "T-series-logo.svg",
+    "qid": "Q816412",
+    "title": "Ben & Jerry's is founded",
+    "subtitle": "American ice cream company",
+    "year": 1978,
+    "fact": "Ben & Jerry's Homemade Holdings Inc. is an American company that manufactures ice cream, frozen yogurt, and sorbet.",
+    "wikipediaSlug": "Ben_%26_Jerry%27s",
+    "image": "Ben_&_Jerry's_factory.jpg",
     "imageRepo": "commons",
-    "pageViews": 29346
+    "pageViews": 30658
+  },
+  {
+    "qid": "Q27415",
+    "title": "Buick is founded",
+    "subtitle": "Luxury car brand of General Motors",
+    "year": 1899,
+    "fact": "Buick is a division of the American automobile manufacturer, General Motors (GM).",
+    "wikipediaSlug": "Buick",
+    "image": "Springfield_Motors_Buick_(Springfield,_Oregon).jpg",
+    "imageRepo": "commons",
+    "pageViews": 30407
+  },
+  {
+    "qid": "Q918151",
+    "title": "Hard Rock Cafe is founded",
+    "subtitle": "American chain of restaurants",
+    "year": 1971,
+    "fact": "Hard Rock Cafe, Inc. is a chain of theme bar-restaurants, memorabilia shops, casinos, hotels and museums founded in 1971 by Isaac Tigrett and Peter Morton in London.",
+    "wikipediaSlug": "Hard_Rock_Cafe",
+    "image": "Hard_Rock_Cafe_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 30277
+  },
+  {
+    "qid": "Q147662",
+    "title": "Zara is founded",
+    "subtitle": "Retailer for clothing, headquartered in Spain",
+    "year": 1975,
+    "fact": "Zara is a Spanish fast fashion retail subsidiary of the Spanish multinational fashion design, manufacturing, and retailing group Inditex.",
+    "wikipediaSlug": "Zara_(retailer)",
+    "image": "Zara_Storefront_(48155639387).jpg",
+    "imageRepo": "commons",
+    "pageViews": 30031
+  },
+  {
+    "qid": "Q1331998",
+    "title": "Marmite is founded",
+    "subtitle": "Brand of condiment made from yeast extract",
+    "year": 1902,
+    "fact": "Marmite ( MAR-myte) is a British savoury spread based on yeast extract invented by the Marmite Food Company in 1902.",
+    "wikipediaSlug": "Marmite",
+    "image": "Marmite_brand_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 29893
+  },
+  {
+    "qid": "Q152864",
+    "title": "ASUS is founded",
+    "subtitle": "Taiwanese computers and electronics company",
+    "year": 1989,
+    "fact": "ASUSTeK Computer Inc., doing business as Asus, is a Taiwanese multinational computer, phone hardware and electronics manufacturer headquartered in Beitou District, Taipei, Taiwan.",
+    "wikipediaSlug": "Asus",
+    "image": "ASUSTeK_Computer_headquarters_20150711.jpg",
+    "imageRepo": "commons",
+    "pageViews": 29426
   },
   {
     "qid": "Q183275",
@@ -979,15 +902,15 @@
     "pageViews": 29183
   },
   {
-    "qid": "Q319344",
-    "title": "Abercrombie & Fitch is founded",
-    "subtitle": "American fashion retailer",
-    "year": 1892,
-    "fact": "Abercrombie & Fitch Co.",
-    "wikipediaSlug": "Abercrombie_%26_Fitch",
-    "image": "Abercrombie_&_Fitch_store_in_New_York_City.jpg",
+    "qid": "Q629269",
+    "title": "Macy's is founded",
+    "subtitle": "Department store chain in the United States",
+    "year": 1858,
+    "fact": "Macy's IP Holdings, LLC doing business as Macy's, is an American department store chain founded in 1858 by Rowland Hussey Macy.",
+    "wikipediaSlug": "Macy%27s",
+    "image": "HeraldSquare-Oct14-1_(30618130907).jpg",
     "imageRepo": "commons",
-    "pageViews": 29170
+    "pageViews": 28734
   },
   {
     "qid": "Q528187",
@@ -998,40 +921,7 @@
     "wikipediaSlug": "Pringles",
     "image": "Pringles_2021.svg",
     "imageRepo": "enwiki",
-    "pageViews": 29076
-  },
-  {
-    "qid": "Q1141226",
-    "title": "Dairy Queen is founded",
-    "subtitle": "American multinational fast food chain from Illinois",
-    "year": 1940,
-    "fact": "International Dairy Queen, Inc.",
-    "wikipediaSlug": "Dairy_Queen",
-    "image": "Dairy_Queen_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 28926
-  },
-  {
-    "qid": "Q189021",
-    "title": "TED is founded",
-    "subtitle": "Global set of conferences",
-    "year": 1984,
-    "fact": "TED Conferences, LLC is an American-Canadian nonprofit media organization that posts international talks online for free distribution under the slogan \"Ideas Change Everything\".",
-    "wikipediaSlug": "TED_(conference)",
-    "image": "Chris_Anderson_2007.jpg",
-    "imageRepo": "commons",
-    "pageViews": 28591
-  },
-  {
-    "qid": "Q4413456",
-    "title": "Republic Records is founded",
-    "subtitle": "American record label, division of Universal Music Group",
-    "year": 1995,
-    "fact": "Republic Records is an American record label owned by Universal Music Group.",
-    "wikipediaSlug": "Republic_Records",
-    "image": "Republic_Records_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 28562
+    "pageViews": 28197
   },
   {
     "qid": "Q127962",
@@ -1045,70 +935,26 @@
     "pageViews": 28165
   },
   {
-    "qid": "Q533415",
-    "title": "Best Buy is founded",
-    "subtitle": "American multinational consumer electronics retailer",
-    "year": 1966,
-    "fact": "Best Buy Co., Inc. is an American multinational consumer electronics retailer headquartered in Richfield, Minnesota.",
-    "wikipediaSlug": "Best_Buy",
-    "image": "Best_Buy_logo_2018.svg",
+    "qid": "Q1141226",
+    "title": "Dairy Queen is founded",
+    "subtitle": "American multinational fast food chain from Illinois",
+    "year": 1940,
+    "fact": "International Dairy Queen, Inc.",
+    "wikipediaSlug": "Dairy_Queen",
+    "image": "Dairy_Queen_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 28113
+    "pageViews": 28129
   },
   {
-    "qid": "Q152864",
-    "title": "ASUS is founded",
-    "subtitle": "Taiwanese computers and electronics company",
-    "year": 1989,
-    "fact": "ASUSTeK Computer Inc., doing business as Asus, is a Taiwanese multinational computer, phone hardware and electronics manufacturer headquartered in Beitou District, Taipei, Taiwan.",
-    "wikipediaSlug": "Asus",
-    "image": "ASUSTeK_Computer_headquarters_20150711.jpg",
+    "qid": "Q189021",
+    "title": "TED is founded",
+    "subtitle": "Global set of conferences",
+    "year": 1984,
+    "fact": "TED Conferences, LLC is an American-Canadian nonprofit media organization that posts international talks online for free distribution under the slogan \"Ideas Change Everything\".",
+    "wikipediaSlug": "TED_(conference)",
+    "image": "Chris_Anderson_2007.jpg",
     "imageRepo": "commons",
-    "pageViews": 27988
-  },
-  {
-    "qid": "Q207922",
-    "title": "Atari is founded",
-    "subtitle": "Brand name owned by Atari Interactive",
-    "year": 1972,
-    "fact": "Atari is a brand name that has been owned by several entities since its inception in 1972.",
-    "wikipediaSlug": "Atari",
-    "image": "Atari_Official_2012_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 27429
-  },
-  {
-    "qid": "Q816412",
-    "title": "Ben & Jerry's is founded",
-    "subtitle": "American ice cream company",
-    "year": 1978,
-    "fact": "Ben & Jerry's Homemade Holdings Inc. is an American company that manufactures ice cream, frozen yogurt, and sorbet.",
-    "wikipediaSlug": "Ben_%26_Jerry%27s",
-    "image": "Ben_&_Jerry's_factory.jpg",
-    "imageRepo": "commons",
-    "pageViews": 26906
-  },
-  {
-    "qid": "Q53097",
-    "title": "Acura is founded",
-    "subtitle": "Car brand and luxury vehicle division of Japanese automaker Honda Motor Company",
-    "year": 1986,
-    "fact": "Acura is the luxury and performance division of Japanese automaker Honda, based primarily in North America.",
-    "wikipediaSlug": "Acura",
-    "image": "Acura_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 26874
-  },
-  {
-    "qid": "Q688424",
-    "title": "Maggi is founded",
-    "subtitle": "International food brand",
-    "year": 1886,
-    "fact": "Maggi is an international brand of seasonings, instant soups, and noodles that originated in Switzerland in the late 19th century.",
-    "wikipediaSlug": "Maggi",
-    "image": "Maggi_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 26809
+    "pageViews": 28095
   },
   {
     "qid": "Q59187",
@@ -1119,29 +965,117 @@
     "wikipediaSlug": "Vauxhall_Motors",
     "image": "Vauxhall_logo_2026.svg",
     "imageRepo": "commons",
-    "pageViews": 26740
+    "pageViews": 27667
   },
   {
-    "qid": "Q629269",
-    "title": "Macy's is founded",
-    "subtitle": "Department store chain in the United States",
-    "year": 1858,
-    "fact": "Macy's IP Holdings, LLC doing business as Macy's, is an American department store chain founded in 1858 by Rowland Hussey Macy.",
-    "wikipediaSlug": "Macy%27s",
-    "image": "HeraldSquare-Oct14-1_(30618130907).jpg",
+    "qid": "Q861126",
+    "title": "ThinkPad is founded",
+    "subtitle": "Business computers and tablets series by Lenovo",
+    "year": 1992,
+    "fact": "ThinkPad is a line of business-oriented laptop and tablet computers produced since 1992.",
+    "wikipediaSlug": "ThinkPad",
+    "image": "Lenovo_ThinkPad_X1_Ultrabook_(Nov_16,_2012).png",
     "imageRepo": "commons",
-    "pageViews": 26597
+    "pageViews": 27178
   },
   {
-    "qid": "Q29803",
-    "title": "Isuzu is founded",
-    "subtitle": "Japanese company manufacturing motor vehicles",
+    "qid": "Q215657",
+    "title": "KTM is founded",
+    "subtitle": "Austrian motorcycle and sports car brand",
     "year": 1934,
-    "fact": "Isuzu Motors Ltd. is a Japanese multinational automobile manufacturer headquartered in Yokohama, Kanagawa Prefecture.",
-    "wikipediaSlug": "Isuzu",
-    "image": "YokohamaGateTower.jpg",
+    "fact": "KTM AG is an Austrian motorcycle, bicycle and motorsports brand.",
+    "wikipediaSlug": "KTM",
+    "image": "KTM_Main_Building.jpg",
     "imageRepo": "commons",
-    "pageViews": 26012
+    "pageViews": 27162
+  },
+  {
+    "qid": "Q270059",
+    "title": "7 Up is founded",
+    "subtitle": "American sweet carbonated drink",
+    "year": 1929,
+    "fact": "7 Up or Seven Up, is an American brand of lemon-lime–flavored non-caffeinated soft drink.",
+    "wikipediaSlug": "7_Up",
+    "image": "7up_1.jpg",
+    "imageRepo": "commons",
+    "pageViews": 27133
+  },
+  {
+    "qid": "Q7667850",
+    "title": "T-Series is founded",
+    "subtitle": "Indian music record label and film production company",
+    "year": 1983,
+    "fact": "Super Cassettes Industries Private Limited, doing business as T-Series, is an Indian record label and film studio founded by Gulshan Kumar on 11 July 1983.",
+    "wikipediaSlug": "T-Series_(company)",
+    "image": "T-series-logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 26905
+  },
+  {
+    "qid": "Q4413456",
+    "title": "Republic Records is founded",
+    "subtitle": "American record label, division of Universal Music Group",
+    "year": 1995,
+    "fact": "Republic Records is an American record label owned by Universal Music Group.",
+    "wikipediaSlug": "Republic_Records",
+    "image": "Republic_Records_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 26828
+  },
+  {
+    "qid": "Q212193",
+    "title": "Nutella is founded",
+    "subtitle": "Chocolate hazelnut spread manufactured by Ferrero",
+    "year": 1964,
+    "fact": "Nutella is a brand of sweetened hazelnut cocoa spread.",
+    "wikipediaSlug": "Nutella",
+    "image": "Nutella_for_breakfast_-_Flickr_-_love.jsc.jpg",
+    "imageRepo": "commons",
+    "pageViews": 26802
+  },
+  {
+    "qid": "Q207922",
+    "title": "Atari is founded",
+    "subtitle": "Brand name owned by Atari Interactive",
+    "year": 1972,
+    "fact": "Atari is a brand name that has been owned by several entities since its inception in 1972.",
+    "wikipediaSlug": "Atari",
+    "image": "Atari_Official_2012_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 26647
+  },
+  {
+    "qid": "Q653941",
+    "title": "Ray-Ban is founded",
+    "subtitle": "Brand of luxury sunglasses and eyeglasses",
+    "year": 1937,
+    "fact": "Ray-Ban is an Italian-owned brand of luxury sunglasses and eyeglasses created in 1936 by Bausch & Lomb.",
+    "wikipediaSlug": "Ray-Ban",
+    "image": "Ray-Ban_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 26574
+  },
+  {
+    "qid": "Q1131810",
+    "title": "Five Guys is founded",
+    "subtitle": "Burger and fries chain, based in the United States",
+    "year": 1986,
+    "fact": "Five Guys Enterprises, LLC is an American multinational fast food chain focused on hamburgers, hot dogs, and french fries.",
+    "wikipediaSlug": "Five_Guys",
+    "image": "Five_Guys,_Merritt_Island.JPG",
+    "imageRepo": "commons",
+    "pageViews": 25798
+  },
+  {
+    "qid": "Q526516",
+    "title": "Ferrero Rocher is founded",
+    "subtitle": "Italian confectionery",
+    "year": 1982,
+    "fact": "Ferrero Rocher is a brand of chocolate and hazelnut confection manufactured by the Italian company Ferrero.",
+    "wikipediaSlug": "Ferrero_Rocher",
+    "image": "Ferrerorocher_brand_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 25724
   },
   {
     "qid": "Q40990",
@@ -1152,7 +1086,29 @@
     "wikipediaSlug": "Pontiac_(automobile)",
     "image": "Pontiac_logo_and_wordmark_1981.svg",
     "imageRepo": "commons",
-    "pageViews": 25630
+    "pageViews": 25583
+  },
+  {
+    "qid": "Q688424",
+    "title": "Maggi is founded",
+    "subtitle": "International food brand",
+    "year": 1886,
+    "fact": "Maggi is an international brand of seasonings, instant soups, and noodles that originated in Switzerland in the late 19th century.",
+    "wikipediaSlug": "Maggi",
+    "image": "Maggi_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 25529
+  },
+  {
+    "qid": "Q938806",
+    "title": "Irn-Bru is founded",
+    "subtitle": "Scottish carbonated soft drink",
+    "year": 1901,
+    "fact": "Irn-Bru is a Scottish carbonated soft drink, often described as \"Scotland's other national drink\" after Scotch whisky.",
+    "wikipediaSlug": "Irn-Bru",
+    "image": "Barr_IRN-BRU_Sugar_Free_(3_of_3).jpg",
+    "imageRepo": "commons",
+    "pageViews": 25347
   },
   {
     "qid": "Q137023",
@@ -1166,37 +1122,26 @@
     "pageViews": 25344
   },
   {
-    "qid": "Q938806",
-    "title": "Irn-Bru is founded",
-    "subtitle": "Scottish carbonated soft drink",
-    "year": 1901,
-    "fact": "Irn-Bru is a Scottish carbonated soft drink, often described as \"Scotland's other national drink\" after Scotch whisky.",
-    "wikipediaSlug": "Irn-Bru",
-    "image": "Barr_IRN-BRU_Sugar_Free_(3_of_3).jpg",
+    "qid": "Q56760250",
+    "title": "Sony Music is founded",
+    "subtitle": "American multinational music recording company",
+    "year": 2009,
+    "fact": "Sony Music Entertainment (SME), commonly known as Sony Music, is an American multinational music company owned by Sony Group Corporation.",
+    "wikipediaSlug": "Sony_Music",
+    "image": "Sony_Music_Entertainment_Logo_2023.svg",
     "imageRepo": "commons",
-    "pageViews": 25280
+    "pageViews": 24532
   },
   {
-    "qid": "Q106296918",
-    "title": "Big Hit Music is founded",
-    "subtitle": "South Korean entertainment company",
-    "year": 2021,
-    "fact": "Big Hit Music, formerly Big Hit Entertainment, is a South Korean record label established in 2005 by Bang Si-hyuk.",
-    "wikipediaSlug": "Big_Hit_Music",
-    "image": "Big_Hit_Music_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 24963
-  },
-  {
-    "qid": "Q936111",
-    "title": "CBeebies is founded",
-    "subtitle": "Brand used by the BBC; children's TV channel",
-    "year": 2002,
-    "fact": "CBeebies is a British free-to-air public broadcast children's television channel owned and operated by the BBC.",
-    "wikipediaSlug": "CBeebies",
-    "image": "CBeebies_logo_with_outline.svg",
-    "imageRepo": "commons",
-    "pageViews": 24524
+    "qid": "Q217599",
+    "title": "Carrefour is founded",
+    "subtitle": "French hypermarket brand of the Carrefour Group",
+    "year": 1959,
+    "fact": "Carrefour Group, S.A., is a French multinational retail and wholesaling corporation headquartered in Massy, France.",
+    "wikipediaSlug": "Carrefour",
+    "image": "Carrefour_Groupe.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 24452
   },
   {
     "qid": "Q864987",
@@ -1210,6 +1155,72 @@
     "pageViews": 24237
   },
   {
+    "qid": "Q29803",
+    "title": "Isuzu is founded",
+    "subtitle": "Japanese company manufacturing motor vehicles",
+    "year": 1934,
+    "fact": "Isuzu Motors Ltd. is a Japanese multinational automobile manufacturer headquartered in Yokohama, Kanagawa Prefecture.",
+    "wikipediaSlug": "Isuzu",
+    "image": "YokohamaGateTower.jpg",
+    "imageRepo": "commons",
+    "pageViews": 24218
+  },
+  {
+    "qid": "Q319344",
+    "title": "Abercrombie & Fitch is founded",
+    "subtitle": "American fashion retailer",
+    "year": 1892,
+    "fact": "Abercrombie & Fitch Co.",
+    "wikipediaSlug": "Abercrombie_%26_Fitch",
+    "image": "Abercrombie_&_Fitch_store_in_New_York_City.jpg",
+    "imageRepo": "commons",
+    "pageViews": 24137
+  },
+  {
+    "qid": "Q215707",
+    "title": "Toblerone is founded",
+    "subtitle": "Brand of chocolate confection",
+    "year": 1908,
+    "fact": "Toblerone is a Swiss chocolate brand owned by Mondelez International.",
+    "wikipediaSlug": "Toblerone",
+    "image": "Toblerone_3362.jpg",
+    "imageRepo": "commons",
+    "pageViews": 23880
+  },
+  {
+    "qid": "Q193023",
+    "title": "Capitol Records is founded",
+    "subtitle": "American record label",
+    "year": 1942,
+    "fact": "Capitol Records, LLC, and simply known as Capitol, is an American record label owned by Universal Music Group through its Capitol Music Group imprint.",
+    "wikipediaSlug": "Capitol_Records",
+    "image": "Capitol-Records-Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 23711
+  },
+  {
+    "qid": "Q936111",
+    "title": "CBeebies is founded",
+    "subtitle": "Brand used by the BBC; children's TV channel",
+    "year": 2002,
+    "fact": "CBeebies is a British free-to-air public broadcast children's television channel owned and operated by the BBC.",
+    "wikipediaSlug": "CBeebies",
+    "image": "CBeebies_logo_with_outline.svg",
+    "imageRepo": "commons",
+    "pageViews": 23633
+  },
+  {
+    "qid": "Q35676",
+    "title": "Lada is founded",
+    "subtitle": "Russian automobile brand",
+    "year": 1966,
+    "fact": "Lada is a brand of small cars manufactured by AvtoVAZ, a state-owned company in Russia.",
+    "wikipediaSlug": "Lada",
+    "image": "Lada_company_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 23467
+  },
+  {
     "qid": "Q9401",
     "title": "BASF is founded",
     "subtitle": "German chemical company with worldwide reach",
@@ -1218,73 +1229,18 @@
     "wikipediaSlug": "BASF",
     "image": "BASF-Logo_bw.svg",
     "imageRepo": "commons",
-    "pageViews": 24124
+    "pageViews": 23451
   },
   {
-    "qid": "Q44504",
-    "title": "Inditex is founded",
-    "subtitle": "Spanish multinational clothing company",
-    "year": 1985,
-    "fact": "Industria de Diseño Textil, S.A. is a Spanish multinational clothing company headquartered in Arteixo, Galicia, Spain.",
-    "wikipediaSlug": "Inditex",
-    "image": "Sede_de_inditex_arteixo.jpg",
+    "qid": "Q53097",
+    "title": "Acura is founded",
+    "subtitle": "Car brand and luxury vehicle division of Japanese automaker Honda Motor Company",
+    "year": 1986,
+    "fact": "Acura is the luxury and performance division of Japanese automaker Honda, based primarily in North America.",
+    "wikipediaSlug": "Acura",
+    "image": "Acura_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 24052
-  },
-  {
-    "qid": "Q217599",
-    "title": "Carrefour is founded",
-    "subtitle": "French hypermarket brand of the Carrefour Group",
-    "year": 1959,
-    "fact": "Carrefour Group, S.A., is a French multinational retail and wholesaling corporation headquartered in Massy, France.",
-    "wikipediaSlug": "Carrefour",
-    "image": "Carrefour_Groupe.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 23918
-  },
-  {
-    "qid": "Q216796",
-    "title": "Lincoln Motor Company is founded",
-    "subtitle": "Luxury division of Ford Motor Company",
-    "year": 1917,
-    "fact": "Lincoln Motor Company, or simply Lincoln, is the luxury vehicle division of American automobile manufacturer Ford Motor Company.",
-    "wikipediaSlug": "Lincoln_Motor_Company",
-    "image": "Logo_Lincoln.svg",
-    "imageRepo": "commons",
-    "pageViews": 23714
-  },
-  {
-    "qid": "Q653941",
-    "title": "Ray-Ban is founded",
-    "subtitle": "Brand of luxury sunglasses and eyeglasses",
-    "year": 1937,
-    "fact": "Ray-Ban is an Italian-owned brand of luxury sunglasses and eyeglasses created in 1936 by Bausch & Lomb.",
-    "wikipediaSlug": "Ray-Ban",
-    "image": "Ray-Ban_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 23660
-  },
-  {
-    "qid": "Q270285",
-    "title": "Apple TV is founded",
-    "subtitle": "Home media receiver device made by Apple",
-    "year": 2007,
-    "fact": "Apple TV is a digital media player and microconsole made by Apple.",
-    "wikipediaSlug": "Apple_TV_(device)",
-    "image": "Apple_TV_4K_(3rd_Generation,_2022)_with_Siri_Remote_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 23562
-  },
-  {
-    "qid": "Q376627",
-    "title": "Whataburger is founded",
-    "subtitle": "Fast food burger chain",
-    "year": 1950,
-    "fact": "Whataburger is an American regional fast food restaurant chain, headquartered and based in San Antonio, Texas, that specializes in hamburgers.",
-    "wikipediaSlug": "Whataburger",
-    "image": "Whataburger_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 23353
+    "pageViews": 23349
   },
   {
     "qid": "Q204327",
@@ -1295,7 +1251,7 @@
     "wikipediaSlug": "Oldsmobile",
     "image": "36._Oldsmobile_Headquarters_Facility.JPG",
     "imageRepo": "commons",
-    "pageViews": 23302
+    "pageViews": 23252
   },
   {
     "qid": "Q49125",
@@ -1309,48 +1265,15 @@
     "pageViews": 23227
   },
   {
-    "qid": "Q285480",
-    "title": "Baileys Irish Cream is founded",
-    "subtitle": "Trademark",
-    "year": 1974,
-    "fact": "Baileys Irish Cream is a liqueur made of cream, cocoa and Irish whiskey emulsified together with vegetable oil.",
-    "wikipediaSlug": "Baileys_Irish_Cream",
-    "image": "Glass_of_Baileys.jpg",
+    "qid": "Q44504",
+    "title": "Inditex is founded",
+    "subtitle": "Spanish multinational clothing company",
+    "year": 1985,
+    "fact": "Industria de Diseño Textil, S.A. is a Spanish multinational clothing company headquartered in Arteixo, Galicia, Spain.",
+    "wikipediaSlug": "Inditex",
+    "image": "Sede_de_inditex_arteixo.jpg",
     "imageRepo": "commons",
-    "pageViews": 23225
-  },
-  {
-    "qid": "Q56760250",
-    "title": "Sony Music is founded",
-    "subtitle": "American multinational music recording company",
-    "year": 2009,
-    "fact": "Sony Music Entertainment (SME), commonly known as Sony Music, is an American multinational music company owned by Sony Group Corporation.",
-    "wikipediaSlug": "Sony_Music",
-    "image": "Sony_Music_Entertainment_Logo_2023.svg",
-    "imageRepo": "commons",
-    "pageViews": 23155
-  },
-  {
-    "qid": "Q215707",
-    "title": "Toblerone is founded",
-    "subtitle": "Brand of chocolate confection",
-    "year": 1908,
-    "fact": "Toblerone is a Swiss chocolate brand owned by Mondelez International.",
-    "wikipediaSlug": "Toblerone",
-    "image": "Toblerone_3362.jpg",
-    "imageRepo": "commons",
-    "pageViews": 23124
-  },
-  {
-    "qid": "Q1542317",
-    "title": "J.C. Bamford Excavators is founded",
-    "subtitle": "British equipment manufacturer",
-    "year": 1945,
-    "fact": "J.C.",
-    "wikipediaSlug": "JCB_(heavy_equipment_manufacturer)",
-    "image": "JCB_(J.C._Bamford_Excavators_Limited)_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 22984
+    "pageViews": 22942
   },
   {
     "qid": "Q116232",
@@ -1364,59 +1287,15 @@
     "pageViews": 22882
   },
   {
-    "qid": "Q1066858",
-    "title": "Tiffany & Co. is founded",
-    "subtitle": "American multinational luxury jewelry and specialty retailer",
-    "year": 1837,
-    "fact": "Tiffany & Co. is an American luxury jewelry and specialty design house owned by the French conglomerate LVMH Moët Hennessy Louis Vuitton, and headquartered on Fifth Avenue in Manhattan.",
-    "wikipediaSlug": "Tiffany_%26_Co.",
-    "image": "Tiffany_&_Co._flagship_store_(53872772975).jpg",
-    "imageRepo": "commons",
-    "pageViews": 22874
-  },
-  {
-    "qid": "Q193023",
-    "title": "Capitol Records is founded",
+    "qid": "Q216364",
+    "title": "Epic Records is founded",
     "subtitle": "American record label",
-    "year": 1942,
-    "fact": "Capitol Records, LLC, and simply known as Capitol, is an American record label owned by Universal Music Group through its Capitol Music Group imprint.",
-    "wikipediaSlug": "Capitol_Records",
-    "image": "Capitol-Records-Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 22760
-  },
-  {
-    "qid": "Q714179",
-    "title": "Snickers is founded",
-    "subtitle": "Brand name chocolate bar made by Mars, Incorporated",
-    "year": 1930,
-    "fact": "Snickers is a chocolate bar consisting of nougat topped with caramel and peanuts, all encased in milk chocolate.",
-    "wikipediaSlug": "Snickers",
-    "image": "Snickers-broken.png",
-    "imageRepo": "commons",
-    "pageViews": 22721
-  },
-  {
-    "qid": "Q1192805",
-    "title": "Krispy Kreme is founded",
-    "subtitle": "American global doughnut company and coffeehouse chain",
-    "year": 1937,
-    "fact": "Krispy Kreme, Inc. is an American multinational doughnut company and coffeehouse chain.",
-    "wikipediaSlug": "Krispy_Kreme",
-    "image": "Krispy_Kreme_Cannington,_April_2022.jpg",
-    "imageRepo": "commons",
-    "pageViews": 22460
-  },
-  {
-    "qid": "Q565594",
-    "title": "Eni is founded",
-    "subtitle": "Multinational oil and gas company based in Italy",
     "year": 1953,
-    "fact": "Eni S.p.A. is an Italian multinational energy company.",
-    "wikipediaSlug": "Eni",
-    "image": "Torre_Eni.jpg",
+    "fact": "Epic Records is an American record label owned by Sony Music Entertainment, a subsidiary of Japanese conglomerate Sony.",
+    "wikipediaSlug": "Epic_Records",
+    "image": "Epic_Records.svg",
     "imageRepo": "commons",
-    "pageViews": 22411
+    "pageViews": 22680
   },
   {
     "qid": "Q28993",
@@ -1427,29 +1306,7 @@
     "wikipediaSlug": "GMC_(automobile)",
     "image": "GMC_Car_Dealership_in_Spearfish_-_South_Dakota_(52204052745).jpg",
     "imageRepo": "commons",
-    "pageViews": 22177
-  },
-  {
-    "qid": "Q35676",
-    "title": "Lada is founded",
-    "subtitle": "Russian automobile brand",
-    "year": 1966,
-    "fact": "Lada is a brand of small cars manufactured by AvtoVAZ, a state-owned company in Russia.",
-    "wikipediaSlug": "Lada",
-    "image": "Lada_company_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 22161
-  },
-  {
-    "qid": "Q190585",
-    "title": "Island Records is founded",
-    "subtitle": "British-Jamaican record label",
-    "year": 1959,
-    "fact": "Island Records is a multinational record label owned by Universal Music Group.",
-    "wikipediaSlug": "Island_Records",
-    "image": "Island_Records_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 22132
+    "pageViews": 22675
   },
   {
     "qid": "Q156490",
@@ -1460,62 +1317,84 @@
     "wikipediaSlug": "Smart_(marque)",
     "image": "Smart_2022.svg",
     "imageRepo": "commons",
-    "pageViews": 21976
+    "pageViews": 22613
   },
   {
-    "qid": "Q183412",
-    "title": "EMI is founded",
-    "subtitle": "Defunct British music recording and publishing company",
-    "year": 1928,
-    "fact": "EMI Group Limited was a British transnational conglomerate founded in March 1931 in London.",
-    "wikipediaSlug": "EMI",
-    "image": "EMI_logo.svg",
+    "qid": "Q216796",
+    "title": "Lincoln Motor Company is founded",
+    "subtitle": "Luxury division of Ford Motor Company",
+    "year": 1917,
+    "fact": "Lincoln Motor Company, or simply Lincoln, is the luxury vehicle division of American automobile manufacturer Ford Motor Company.",
+    "wikipediaSlug": "Lincoln_Motor_Company",
+    "image": "Logo_Lincoln.svg",
     "imageRepo": "commons",
-    "pageViews": 21969
+    "pageViews": 22410
   },
   {
-    "qid": "Q29714",
-    "title": "Infiniti is founded",
-    "subtitle": "Japanese luxury vehicle brand owned by Nissan",
-    "year": 1989,
-    "fact": "Infiniti is the luxury car division of the Japanese automaker Nissan.",
-    "wikipediaSlug": "Infiniti",
-    "image": "Infiniti_logo_2023.svg",
+    "qid": "Q1192805",
+    "title": "Krispy Kreme is founded",
+    "subtitle": "American global doughnut company and coffeehouse chain",
+    "year": 1937,
+    "fact": "Krispy Kreme, Inc. is an American multinational doughnut company and coffeehouse chain.",
+    "wikipediaSlug": "Krispy_Kreme",
+    "image": "Krispy_Kreme_Cannington,_April_2022.jpg",
     "imageRepo": "commons",
-    "pageViews": 21812
+    "pageViews": 22030
   },
   {
-    "qid": "Q420822",
-    "title": "Gap Inc. is founded",
-    "subtitle": "American multinational clothing and accessories retailer",
-    "year": 1969,
-    "fact": "The Gap, Inc., commonly known as Gap Inc., is an American multinational clothing and accessories retailer.",
-    "wikipediaSlug": "Gap_Inc.",
-    "image": "Gap_Inc._logo_2024.svg",
+    "qid": "Q260833",
+    "title": "SanDisk is founded",
+    "subtitle": "American semiconductor company - memory and storage technologies",
+    "year": 1988,
+    "fact": "Sandisk Corporation is an American multinational computer semiconductor company based in Milpitas, California.",
+    "wikipediaSlug": "Sandisk",
+    "image": "Sandisk-HQ.png",
     "imageRepo": "commons",
-    "pageViews": 21663
+    "pageViews": 21669
   },
   {
-    "qid": "Q221692",
-    "title": "Petronas is founded",
-    "subtitle": "Malaysian state-owned oil and gas company",
+    "qid": "Q190585",
+    "title": "Island Records is founded",
+    "subtitle": "British-Jamaican record label",
+    "year": 1959,
+    "fact": "Island Records is a multinational record label owned by Universal Music Group.",
+    "wikipediaSlug": "Island_Records",
+    "image": "Island_Records_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 21604
+  },
+  {
+    "qid": "Q285480",
+    "title": "Baileys Irish Cream is founded",
+    "subtitle": "Trademark",
     "year": 1974,
-    "fact": "Petroliam Nasional Berhad, commonly known as PETRONAS, is a Malaysian multinational oil and gas company headquartered in Kuala Lumpur.",
-    "wikipediaSlug": "Petronas",
-    "image": "PETRONAS_Logo_(2013).png",
+    "fact": "Baileys Irish Cream is a liqueur made of cream, cocoa and Irish whiskey emulsified together with vegetable oil.",
+    "wikipediaSlug": "Baileys_Irish_Cream",
+    "image": "Glass_of_Baileys.jpg",
     "imageRepo": "commons",
-    "pageViews": 21654
+    "pageViews": 21595
   },
   {
-    "qid": "Q584601",
-    "title": "Baskin-Robbins is founded",
-    "subtitle": "American multinational ice cream parlor chain",
-    "year": 1945,
-    "fact": "Baskin-Robbins, Inc. is an American multinational chain of ice cream and cake specialty shops owned by Inspire Brands.",
-    "wikipediaSlug": "Baskin-Robbins",
-    "image": "Baskin-Robbins_logo_2022.svg",
+    "qid": "Q1066858",
+    "title": "Tiffany & Co. is founded",
+    "subtitle": "American multinational luxury jewelry and specialty retailer",
+    "year": 1837,
+    "fact": "Tiffany & Co. is an American luxury jewelry and specialty design house owned by the French conglomerate LVMH Moët Hennessy Louis Vuitton, and headquartered on Fifth Avenue in Manhattan.",
+    "wikipediaSlug": "Tiffany_%26_Co.",
+    "image": "Tiffany_&_Co._flagship_store_(53872772975).jpg",
     "imageRepo": "commons",
-    "pageViews": 21506
+    "pageViews": 21587
+  },
+  {
+    "qid": "Q714179",
+    "title": "Snickers is founded",
+    "subtitle": "Brand name chocolate bar made by Mars, Incorporated",
+    "year": 1930,
+    "fact": "Snickers is a chocolate bar consisting of nougat topped with caramel and peanuts, all encased in milk chocolate.",
+    "wikipediaSlug": "Snickers",
+    "image": "Snickers-broken.png",
+    "imageRepo": "commons",
+    "pageViews": 21412
   },
   {
     "qid": "Q1538507",
@@ -1529,17 +1408,6 @@
     "pageViews": 21402
   },
   {
-    "qid": "Q1204628",
-    "title": "Milo is founded",
-    "subtitle": "Australian brand of chocolate-based products",
-    "year": 1934,
-    "fact": "Milo is a chocolate-flavoured malted powder product produced by Nestlé, typically mixed with milk, hot water, or both, to produce a beverage.",
-    "wikipediaSlug": "Milo_(drink)",
-    "image": "Australian_milo.jpg",
-    "imageRepo": "commons",
-    "pageViews": 21244
-  },
-  {
     "qid": "Q188217",
     "title": "SEAT is founded",
     "subtitle": "Spanish automotive company based in Martorell, subsidiary of Volkswagen Group",
@@ -1548,29 +1416,29 @@
     "wikipediaSlug": "SEAT",
     "image": "SEAT_S.A._logo.svg",
     "imageRepo": "commons",
-    "pageViews": 21200
+    "pageViews": 21346
   },
   {
-    "qid": "Q208909",
-    "title": "Parlophone is founded",
-    "subtitle": "German–British record label",
-    "year": 1896,
-    "fact": "Parlophone Records Limited is a German-British record label founded in Germany in 1896 by the Carl Lindström Company as Parlophon.",
-    "wikipediaSlug": "Parlophone",
-    "image": "Parlophone_logo.svg",
+    "qid": "Q929276",
+    "title": "Stella Artois is founded",
+    "subtitle": "Trademark",
+    "year": 1926,
+    "fact": "Stella Artois is a pilsner beer, first brewed in 1926 by Brouwerij Artois in Leuven, Belgium.",
+    "wikipediaSlug": "Stella_Artois",
+    "image": "Stella_Artois_chalice_filled.jpg",
     "imageRepo": "commons",
-    "pageViews": 20918
+    "pageViews": 21036
   },
   {
-    "qid": "Q216364",
-    "title": "Epic Records is founded",
-    "subtitle": "American record label",
-    "year": 1953,
-    "fact": "Epic Records is an American record label owned by Sony Music Entertainment, a subsidiary of Japanese conglomerate Sony.",
-    "wikipediaSlug": "Epic_Records",
-    "image": "Epic_Records.svg",
+    "qid": "Q29714",
+    "title": "Infiniti is founded",
+    "subtitle": "Japanese luxury vehicle brand owned by Nissan",
+    "year": 1989,
+    "fact": "Infiniti is the luxury car division of the Japanese automaker Nissan.",
+    "wikipediaSlug": "Infiniti",
+    "image": "Infiniti_logo_2023.svg",
     "imageRepo": "commons",
-    "pageViews": 20873
+    "pageViews": 20661
   },
   {
     "qid": "Q685395",
@@ -1581,84 +1449,29 @@
     "wikipediaSlug": "Bacardi",
     "image": "Bacardi_Rum.jpg",
     "imageRepo": "commons",
-    "pageViews": 20776
+    "pageViews": 20522
   },
   {
-    "qid": "Q217673",
-    "title": "Vespa is founded",
-    "subtitle": "Italian scooter",
-    "year": 1946,
-    "fact": "Vespa is an Italian brand of scooters and mopeds manufactured by Piaggio.",
-    "wikipediaSlug": "Vespa",
-    "image": "PerthVespa.jpg",
+    "qid": "Q183412",
+    "title": "EMI is founded",
+    "subtitle": "Defunct British music recording and publishing company",
+    "year": 1928,
+    "fact": "EMI Group Limited was a British transnational conglomerate founded in March 1931 in London.",
+    "wikipediaSlug": "EMI",
+    "image": "EMI_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 19840
+    "pageViews": 20460
   },
   {
-    "qid": "Q213487",
-    "title": "Hummer is founded",
-    "subtitle": "American car brand",
-    "year": 1992,
-    "fact": "Hummer is an American brand of pickups and SUVs launched in 1992 when AM General began selling a civilian version of the M998 Humvee.",
-    "wikipediaSlug": "Hummer",
-    "image": "2024_GMC_Hummer_EV3X_SUV,_front_left,_10-29-2023.jpg",
+    "qid": "Q206978",
+    "title": "Sprite is founded",
+    "subtitle": "Soft carbonated drink by The Coca-Cola Company",
+    "year": 1961,
+    "fact": "Sprite is a clear, lemon-lime flavored soft drink created by the Coca-Cola Company.",
+    "wikipediaSlug": "Sprite_(drink)",
+    "image": "Sprite_lemon_lime_1.jpg",
     "imageRepo": "commons",
-    "pageViews": 19715
-  },
-  {
-    "qid": "Q26944",
-    "title": "Alpine is founded",
-    "subtitle": "French car manufacturer",
-    "year": 1955,
-    "fact": "Société des Automobiles Alpine SAS, commonly known as Alpine, is a French manufacturer of sports cars and racing cars established in 1955.",
-    "wikipediaSlug": "Automobiles_Alpine",
-    "image": "Alpine_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 19639
-  },
-  {
-    "qid": "Q795454",
-    "title": "Barnes & Noble is founded",
-    "subtitle": "American book retailer",
-    "year": 1873,
-    "fact": "Barnes & Noble Booksellers is an American bookseller with the largest number of retail outlets in the United States.",
-    "wikipediaSlug": "Barnes_%26_Noble",
-    "image": "Barnes_&_Noble_Union_Square_NYC_May_2025.jpg",
-    "imageRepo": "commons",
-    "pageViews": 19558
-  },
-  {
-    "qid": "Q27543",
-    "title": "Datsun is founded",
-    "subtitle": "Automobile brand of Nissan",
-    "year": 1931,
-    "fact": "Datsun was a Japanese automobile manufacturer brand owned by Nissan.",
-    "wikipediaSlug": "Datsun",
-    "image": "Datsun_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 19506
-  },
-  {
-    "qid": "Q757388",
-    "title": "Milka is founded",
-    "subtitle": "Chocolate brand",
-    "year": 1943,
-    "fact": "Milka is a European brand of chocolate confectionery.",
-    "wikipediaSlug": "Milka",
-    "image": "Milka_purple_logo18.svg",
-    "imageRepo": "commons",
-    "pageViews": 19263
-  },
-  {
-    "qid": "Q878241",
-    "title": "Camel is founded",
-    "subtitle": "Cigarette brand",
-    "year": 1913,
-    "fact": "Camel is an American brand of cigarettes, currently owned and manufactured by the R.",
-    "wikipediaSlug": "Camel_(cigarette)",
-    "image": "Camel_cigarettes_logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 19237
+    "pageViews": 20280
   },
   {
     "qid": "Q538587",
@@ -1669,7 +1482,62 @@
     "wikipediaSlug": "Cartier_(jeweler)",
     "image": "Cartier_Building_-_NYC_(51395758693).jpg",
     "imageRepo": "commons",
-    "pageViews": 19104
+    "pageViews": 20039
+  },
+  {
+    "qid": "Q795454",
+    "title": "Barnes & Noble is founded",
+    "subtitle": "American book retailer",
+    "year": 1873,
+    "fact": "Barnes & Noble Booksellers is an American bookseller with the largest number of retail outlets in the United States.",
+    "wikipediaSlug": "Barnes_%26_Noble",
+    "image": "Barnes_&_Noble_Union_Square_NYC_May_2025.jpg",
+    "imageRepo": "commons",
+    "pageViews": 19904
+  },
+  {
+    "qid": "Q221692",
+    "title": "Petronas is founded",
+    "subtitle": "Malaysian state-owned oil and gas company",
+    "year": 1974,
+    "fact": "Petroliam Nasional Berhad, commonly known as PETRONAS, is a Malaysian multinational oil and gas company headquartered in Kuala Lumpur.",
+    "wikipediaSlug": "Petronas",
+    "image": "PETRONAS_Logo_(2013).png",
+    "imageRepo": "commons",
+    "pageViews": 19897
+  },
+  {
+    "qid": "Q420822",
+    "title": "Gap Inc. is founded",
+    "subtitle": "American multinational clothing and accessories retailer",
+    "year": 1969,
+    "fact": "The Gap, Inc., commonly known as Gap Inc., is an American multinational clothing and accessories retailer.",
+    "wikipediaSlug": "Gap_Inc.",
+    "image": "Gap_Inc._logo_2024.svg",
+    "imageRepo": "commons",
+    "pageViews": 19886
+  },
+  {
+    "qid": "Q217673",
+    "title": "Vespa is founded",
+    "subtitle": "Italian scooter",
+    "year": 1946,
+    "fact": "Vespa is an Italian brand of scooters and mopeds manufactured by Piaggio.",
+    "wikipediaSlug": "Vespa",
+    "image": "PerthVespa.jpg",
+    "imageRepo": "commons",
+    "pageViews": 19817
+  },
+  {
+    "qid": "Q1204628",
+    "title": "Milo is founded",
+    "subtitle": "Australian brand of chocolate-based products",
+    "year": 1934,
+    "fact": "Milo is a chocolate-flavoured malted powder product produced by Nestlé, typically mixed with milk, hot water, or both, to produce a beverage.",
+    "wikipediaSlug": "Milo_(drink)",
+    "image": "Australian_milo.jpg",
+    "imageRepo": "commons",
+    "pageViews": 19632
   },
   {
     "qid": "Q753556",
@@ -1680,18 +1548,18 @@
     "wikipediaSlug": "Lucky_Strike",
     "image": "Lucky-strike-login-page-logo-v2.png",
     "imageRepo": "commons",
-    "pageViews": 18788
+    "pageViews": 19591
   },
   {
-    "qid": "Q2282172",
-    "title": "Yves Saint Laurent is founded",
-    "subtitle": "French luxury fashion house",
-    "year": 1961,
-    "fact": "Yves Saint Laurent SAS, also known as Saint Laurent and YSL, is a French luxury fashion house founded in 1961 by Yves Saint Laurent and his partner, Pierre Bergé.",
-    "wikipediaSlug": "Yves_Saint_Laurent_(fashion_house)",
-    "image": "Saint_Laurent_Paris_-_Store_(51395501701).jpg",
+    "qid": "Q584601",
+    "title": "Baskin-Robbins is founded",
+    "subtitle": "American multinational ice cream parlor chain",
+    "year": 1945,
+    "fact": "Baskin-Robbins, Inc. is an American multinational chain of ice cream and cake specialty shops owned by Inspire Brands.",
+    "wikipediaSlug": "Baskin-Robbins",
+    "image": "Baskin-Robbins_logo_2022.svg",
     "imageRepo": "commons",
-    "pageViews": 18733
+    "pageViews": 19315
   },
   {
     "qid": "Q309031",
@@ -1705,70 +1573,26 @@
     "pageViews": 18731
   },
   {
-    "qid": "Q929276",
-    "title": "Stella Artois is founded",
-    "subtitle": "Trademark",
-    "year": 1926,
-    "fact": "Stella Artois is a pilsner beer, first brewed in 1926 by Brouwerij Artois in Leuven, Belgium.",
-    "wikipediaSlug": "Stella_Artois",
-    "image": "Stella_Artois_chalice_filled.jpg",
+    "qid": "Q598884",
+    "title": "Hilton Hotels & Resorts is founded",
+    "subtitle": "Hotel brand by Hilton Worldwide",
+    "year": 1919,
+    "fact": "Hilton Hotels & Resorts is a global brand of full-service hotels and resorts and the flagship brand of American multinational hospitality company Hilton Worldwide.",
+    "wikipediaSlug": "Hilton_Hotels_%26_Resorts",
+    "image": "HiltonHotelsLogo.svg",
     "imageRepo": "commons",
-    "pageViews": 18412
+    "pageViews": 18644
   },
   {
-    "qid": "Q838651",
-    "title": "Schweppes is founded",
-    "subtitle": "Brand of beverages: carbonated waters and ginger ales",
-    "year": 1792,
-    "fact": "Schweppes is a soft drink brand founded in Geneva in 1783 by the German watchmaker and amateur scientist Johann Jacob Schweppe; it is now made, bottled, and distributed worldwide by multiple international conglomerates, depending on licensing and region, that manufacture and sell soft drinks.",
-    "wikipediaSlug": "Schweppes",
-    "image": "Schweppes_wordmark.svg",
+    "qid": "Q376627",
+    "title": "Whataburger is founded",
+    "subtitle": "Fast food burger chain",
+    "year": 1950,
+    "fact": "Whataburger is an American regional fast food restaurant chain, headquartered and based in San Antonio, Texas, that specializes in hamburgers.",
+    "wikipediaSlug": "Whataburger",
+    "image": "Whataburger_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 18402
-  },
-  {
-    "qid": "Q319515",
-    "title": "Converse is founded",
-    "subtitle": "American shoe company and brand",
-    "year": 1910,
-    "fact": "Converse is an American lifestyle brand that markets, distributes, and licenses footwear, apparel, and accessories.",
-    "wikipediaSlug": "Converse_(brand)",
-    "image": "Converse_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 18365
-  },
-  {
-    "qid": "Q223127",
-    "title": "Logitech is founded",
-    "subtitle": "Swiss global provider of peripherals",
-    "year": 1981,
-    "fact": "Logitech International S.A. is a Swiss multinational manufacturer of computer peripherals and software.",
-    "wikipediaSlug": "Logitech",
-    "image": "Logitech_building_in_Lausanne_-_20200721_144917.jpg",
-    "imageRepo": "commons",
-    "pageViews": 18314
-  },
-  {
-    "qid": "Q203059",
-    "title": "Virgin Records is founded",
-    "subtitle": "British record label",
-    "year": 1972,
-    "fact": "Virgin Records is a British record label owned by Universal Music Group.",
-    "wikipediaSlug": "Virgin_Records",
-    "image": "Virgin-logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 17887
-  },
-  {
-    "qid": "Q16040593",
-    "title": "DS Automobiles is founded",
-    "subtitle": "French premium car marque of Stellantis",
-    "year": 2009,
-    "fact": "DS Automobiles is a French luxury-premium marque created in 2009.",
-    "wikipediaSlug": "DS_Automobiles",
-    "image": "DS_Automobiles_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 17838
+    "pageViews": 18319
   },
   {
     "qid": "Q1126126",
@@ -1779,7 +1603,117 @@
     "wikipediaSlug": "Dr._Martens",
     "image": "Dr._Martens_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 17737
+    "pageViews": 18268
+  },
+  {
+    "qid": "Q213487",
+    "title": "Hummer is founded",
+    "subtitle": "American car brand",
+    "year": 1992,
+    "fact": "Hummer is an American brand of pickups and SUVs launched in 1992 when AM General began selling a civilian version of the M998 Humvee.",
+    "wikipediaSlug": "Hummer",
+    "image": "2024_GMC_Hummer_EV3X_SUV,_front_left,_10-29-2023.jpg",
+    "imageRepo": "commons",
+    "pageViews": 18182
+  },
+  {
+    "qid": "Q319515",
+    "title": "Converse is founded",
+    "subtitle": "American shoe company and brand",
+    "year": 1910,
+    "fact": "Converse is an American lifestyle brand that markets, distributes, and licenses footwear, apparel, and accessories.",
+    "wikipediaSlug": "Converse_(brand)",
+    "image": "Converse_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 18015
+  },
+  {
+    "qid": "Q27543",
+    "title": "Datsun is founded",
+    "subtitle": "Automobile brand of Nissan",
+    "year": 1931,
+    "fact": "Datsun was a Japanese automobile manufacturer brand owned by Nissan.",
+    "wikipediaSlug": "Datsun",
+    "image": "Datsun_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 17967
+  },
+  {
+    "qid": "Q720479",
+    "title": "Asahi Breweries is founded",
+    "subtitle": "Japanese food and beverage company",
+    "year": 1889,
+    "fact": "The Asahi Group Holdings, Ltd. is a Japanese beverage holding company headquartered in Sumida, Tokyo.",
+    "wikipediaSlug": "Asahi_Breweries",
+    "image": "Asahi_Breweries_Headquarters_(derivative_image).jpg",
+    "imageRepo": "commons",
+    "pageViews": 17904
+  },
+  {
+    "qid": "Q565594",
+    "title": "Eni is founded",
+    "subtitle": "Multinational oil and gas company based in Italy",
+    "year": 1953,
+    "fact": "Eni S.p.A. is an Italian multinational energy company.",
+    "wikipediaSlug": "Eni",
+    "image": "Torre_Eni.jpg",
+    "imageRepo": "commons",
+    "pageViews": 17865
+  },
+  {
+    "qid": "Q878241",
+    "title": "Camel is founded",
+    "subtitle": "Cigarette brand",
+    "year": 1913,
+    "fact": "Camel is an American brand of cigarettes, currently owned and manufactured by the R.",
+    "wikipediaSlug": "Camel_(cigarette)",
+    "image": "Camel_cigarettes_logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 17795
+  },
+  {
+    "qid": "Q1542317",
+    "title": "J.C. Bamford Excavators is founded",
+    "subtitle": "British equipment manufacturer",
+    "year": 1945,
+    "fact": "J.C.",
+    "wikipediaSlug": "JCB_(heavy_equipment_manufacturer)",
+    "image": "JCB_(J.C._Bamford_Excavators_Limited)_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 17786
+  },
+  {
+    "qid": "Q26944",
+    "title": "Alpine is founded",
+    "subtitle": "French car manufacturer",
+    "year": 1955,
+    "fact": "Société des Automobiles Alpine SAS, commonly known as Alpine, is a French manufacturer of sports cars and racing cars established in 1955.",
+    "wikipediaSlug": "Automobiles_Alpine",
+    "image": "Alpine_logo.png",
+    "imageRepo": "commons",
+    "pageViews": 17523
+  },
+  {
+    "qid": "Q203059",
+    "title": "Virgin Records is founded",
+    "subtitle": "British record label",
+    "year": 1972,
+    "fact": "Virgin Records is a British record label owned by Universal Music Group.",
+    "wikipediaSlug": "Virgin_Records",
+    "image": "Virgin-logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 17521
+  },
+  {
+    "qid": "Q223127",
+    "title": "Logitech is founded",
+    "subtitle": "Swiss global provider of peripherals",
+    "year": 1981,
+    "fact": "Logitech International S.A. is a Swiss multinational manufacturer of computer peripherals and software.",
+    "wikipediaSlug": "Logitech",
+    "image": "Logitech_building_in_Lausanne_-_20200721_144917.jpg",
+    "imageRepo": "commons",
+    "pageViews": 17515
   },
   {
     "qid": "Q335016",
@@ -1793,6 +1727,17 @@
     "pageViews": 17319
   },
   {
+    "qid": "Q838651",
+    "title": "Schweppes is founded",
+    "subtitle": "Brand of beverages: carbonated waters and ginger ales",
+    "year": 1792,
+    "fact": "Schweppes is a soft drink brand founded in Geneva in 1783 by the German watchmaker and amateur scientist Johann Jacob Schweppe; it is now made, bottled, and distributed worldwide by multiple international conglomerates, depending on licensing and region, that manufacture and sell soft drinks.",
+    "wikipediaSlug": "Schweppes",
+    "image": "Schweppes_wordmark.svg",
+    "imageRepo": "commons",
+    "pageViews": 17256
+  },
+  {
     "qid": "Q777721",
     "title": "Smirnoff is founded",
     "subtitle": "Vodka brand founded in Russia",
@@ -1804,26 +1749,15 @@
     "pageViews": 17130
   },
   {
-    "qid": "Q720479",
-    "title": "Asahi Breweries is founded",
-    "subtitle": "Japanese food and beverage company",
-    "year": 1889,
-    "fact": "The Asahi Group Holdings, Ltd. is a Japanese beverage holding company headquartered in Sumida, Tokyo.",
-    "wikipediaSlug": "Asahi_Breweries",
-    "image": "Asahi_Breweries_Headquarters_(derivative_image).jpg",
+    "qid": "Q579509",
+    "title": "Massey Ferguson is founded",
+    "subtitle": "Agricultural machinery manufacturing company",
+    "year": 1953,
+    "fact": "Massey Ferguson is an agricultural machinery manufacturer, established in 1953 through the merger of farm equipment makers Massey-Harris of Canada and the Ferguson Company of Ireland.",
+    "wikipediaSlug": "Massey_Ferguson",
+    "image": "MF_Logo_2022.png",
     "imageRepo": "commons",
-    "pageViews": 16958
-  },
-  {
-    "qid": "Q598884",
-    "title": "Hilton Hotels & Resorts is founded",
-    "subtitle": "Hotel brand by Hilton Worldwide",
-    "year": 1919,
-    "fact": "Hilton Hotels & Resorts is a global brand of full-service hotels and resorts and the flagship brand of American multinational hospitality company Hilton Worldwide.",
-    "wikipediaSlug": "Hilton_Hotels_%26_Resorts",
-    "image": "HiltonHotelsLogo.svg",
-    "imageRepo": "commons",
-    "pageViews": 16942
+    "pageViews": 16506
   },
   {
     "qid": "Q27511",
@@ -1834,73 +1768,18 @@
     "wikipediaSlug": "Daihatsu",
     "image": "Headquarter_of_Daihatsu_Motor_Co.,_Ltd..jpg",
     "imageRepo": "commons",
-    "pageViews": 16781
+    "pageViews": 16499
   },
   {
-    "qid": "Q1345267",
-    "title": "Suntory is founded",
-    "subtitle": "Japanese beverage company",
-    "year": 1899,
-    "fact": "Suntory Holdings Limited is a Japanese multinational brewing and distilling company.",
-    "wikipediaSlug": "Suntory",
-    "image": "Suntory_headquarters01s3200.jpg",
+    "qid": "Q2282172",
+    "title": "Yves Saint Laurent is founded",
+    "subtitle": "French luxury fashion house",
+    "year": 1961,
+    "fact": "Yves Saint Laurent SAS, also known as Saint Laurent and YSL, is a French luxury fashion house founded in 1961 by Yves Saint Laurent and his partner, Pierre Bergé.",
+    "wikipediaSlug": "Yves_Saint_Laurent_(fashion_house)",
+    "image": "Saint_Laurent_Paris_-_Store_(51395501701).jpg",
     "imageRepo": "commons",
-    "pageViews": 15720
-  },
-  {
-    "qid": "Q579509",
-    "title": "Massey Ferguson is founded",
-    "subtitle": "Agricultural machinery manufacturing company",
-    "year": 1953,
-    "fact": "Massey Ferguson is an agricultural machinery manufacturer, established in 1953 through the merger of farm equipment makers Massey-Harris of Canada and the Ferguson Company of Ireland.",
-    "wikipediaSlug": "Massey_Ferguson",
-    "image": "MF_Logo_2022.png",
-    "imageRepo": "commons",
-    "pageViews": 15667
-  },
-  {
-    "qid": "Q421253",
-    "title": "Apple Store is founded",
-    "subtitle": "Retail store chain for Apple products",
-    "year": 2001,
-    "fact": "The Apple Store is a chain of retail stores owned and operated by Apple Inc.",
-    "wikipediaSlug": "Apple_Store",
-    "image": "Apple_Store_locations.png",
-    "imageRepo": "commons",
-    "pageViews": 15639
-  },
-  {
-    "qid": "Q659200",
-    "title": "Tetra Pak is founded",
-    "subtitle": "Multinational food packaging and processing company",
-    "year": 1943,
-    "fact": "Tetra Pak is a Swedish multinational food packaging and processing company headquartered in Switzerland.",
-    "wikipediaSlug": "Tetra_Pak",
-    "image": "Tetra_Pak_engl_201x_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 15310
-  },
-  {
-    "qid": "Q817139",
-    "title": "Benetton Group is founded",
-    "subtitle": "Italian multinational clothing retailer",
-    "year": 1965,
-    "fact": "Benetton Group S.r.l. is a global fashion brand based in Ponzano Veneto, Italy, founded in 1965.",
-    "wikipediaSlug": "Benetton_Group",
-    "image": "04_United_Colors_of_Benetton_shop,_Parma,_Italy_-_ベネトン.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14855
-  },
-  {
-    "qid": "Q229680",
-    "title": "Zumba is founded",
-    "subtitle": "Dance fitness workout method",
-    "year": 2001,
-    "fact": "Zumba is an aerobic fitness workout method created in Cali, Colombia that combines cardio and Latin-inspired dance.",
-    "wikipediaSlug": "Zumba",
-    "image": "Zumba_(8158431916).jpg",
-    "imageRepo": "commons",
-    "pageViews": 14698
+    "pageViews": 16213
   },
   {
     "qid": "Q1043486",
@@ -1911,7 +1790,95 @@
     "wikipediaSlug": "Carl%27s_Jr.",
     "image": "Carls_Jr_Rancho_Cordova.jpg",
     "imageRepo": "commons",
-    "pageViews": 14612
+    "pageViews": 16188
+  },
+  {
+    "qid": "Q1068628",
+    "title": "Calvin Klein is founded",
+    "subtitle": "American fashion house",
+    "year": 1968,
+    "fact": "Calvin Klein Inc. is an American designer fashion retail chain marketing its eponymously branded products worldwide.",
+    "wikipediaSlug": "Calvin_Klein_(fashion_house)",
+    "image": "CalvinKleinFairviewMall.JPG",
+    "imageRepo": "commons",
+    "pageViews": 16033
+  },
+  {
+    "qid": "Q106296918",
+    "title": "Big Hit Music is founded",
+    "subtitle": "South Korean entertainment company",
+    "year": 2021,
+    "fact": "Big Hit Music, formerly Big Hit Entertainment, is a South Korean record label established in 2005 by Bang Si-hyuk.",
+    "wikipediaSlug": "Big_Hit_Music",
+    "image": "Big_Hit_Music_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 15375
+  },
+  {
+    "qid": "Q1345267",
+    "title": "Suntory is founded",
+    "subtitle": "Japanese beverage company",
+    "year": 1899,
+    "fact": "Suntory Holdings Limited is a Japanese multinational brewing and distilling company.",
+    "wikipediaSlug": "Suntory",
+    "image": "Suntory_headquarters01s3200.jpg",
+    "imageRepo": "commons",
+    "pageViews": 15292
+  },
+  {
+    "qid": "Q421253",
+    "title": "Apple Store is founded",
+    "subtitle": "Retail store chain for Apple products",
+    "year": 2001,
+    "fact": "The Apple Store is a chain of retail stores owned and operated by Apple Inc.",
+    "wikipediaSlug": "Apple_Store",
+    "image": "Apple_Store_locations.png",
+    "imageRepo": "commons",
+    "pageViews": 15264
+  },
+  {
+    "qid": "Q757388",
+    "title": "Milka is founded",
+    "subtitle": "Chocolate brand",
+    "year": 1943,
+    "fact": "Milka is a European brand of chocolate confectionery.",
+    "wikipediaSlug": "Milka",
+    "image": "Milka_purple_logo18.svg",
+    "imageRepo": "commons",
+    "pageViews": 15100
+  },
+  {
+    "qid": "Q16040593",
+    "title": "DS Automobiles is founded",
+    "subtitle": "French premium car marque of Stellantis",
+    "year": 2009,
+    "fact": "DS Automobiles is a French luxury-premium marque created in 2009.",
+    "wikipediaSlug": "DS_Automobiles",
+    "image": "DS_Automobiles_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 14645
+  },
+  {
+    "qid": "Q31305",
+    "title": "Mars is founded",
+    "subtitle": "Chocolate bar brand",
+    "year": 1932,
+    "fact": "Mars, commonly known as a Mars bar, is a chocolate bar produced by Mars Inc., consisting of caramel and nougat coated with milk chocolate.",
+    "wikipediaSlug": "Mars_bar",
+    "image": "MBar_700.jpg",
+    "imageRepo": "commons",
+    "pageViews": 14590
+  },
+  {
+    "qid": "Q503487",
+    "title": "Scion is founded",
+    "subtitle": "Discontinued marque of Toyota",
+    "year": 2003,
+    "fact": "Scion was a marque of Toyota that debuted in 2003 and was available only in the United States and Canada.",
+    "wikipediaSlug": "Scion_(automobile)",
+    "image": "Scion_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 14323
   },
   {
     "qid": "Q827306",
@@ -1922,7 +1889,7 @@
     "wikipediaSlug": "Proton_Holdings",
     "image": "PROTON_Holdings_logo_(2019–present).svg",
     "imageRepo": "enwiki",
-    "pageViews": 14120
+    "pageViews": 14227
   },
   {
     "qid": "Q726251",
@@ -1933,7 +1900,18 @@
     "wikipediaSlug": "Elektra_Records",
     "image": "Elektra_Records_EE_logo_2022_(modified).svg",
     "imageRepo": "commons",
-    "pageViews": 13846
+    "pageViews": 14041
+  },
+  {
+    "qid": "Q1544011",
+    "title": "Pathé is founded",
+    "subtitle": "French media production and theater businesses",
+    "year": 1896,
+    "fact": "Pathé SAS is a French major film production and distribution company, owning a number of cinema chains through its subsidiary Pathé Cinémas and television networks across Europe.",
+    "wikipediaSlug": "Path%C3%A9",
+    "image": "Pathe_logo.svg",
+    "imageRepo": "enwiki",
+    "pageViews": 13925
   },
   {
     "qid": "Q389284",
@@ -1947,28 +1925,6 @@
     "pageViews": 13808
   },
   {
-    "qid": "Q31305",
-    "title": "Mars is founded",
-    "subtitle": "Chocolate bar brand",
-    "year": 1932,
-    "fact": "Mars, commonly known as a Mars bar, is a chocolate bar produced by Mars Inc., consisting of caramel and nougat coated with milk chocolate.",
-    "wikipediaSlug": "Mars_bar",
-    "image": "MBar_700.jpg",
-    "imageRepo": "commons",
-    "pageViews": 13778
-  },
-  {
-    "qid": "Q503487",
-    "title": "Scion is founded",
-    "subtitle": "Discontinued marque of Toyota",
-    "year": 2003,
-    "fact": "Scion was a marque of Toyota that debuted in 2003 and was available only in the United States and Canada.",
-    "wikipediaSlug": "Scion_(automobile)",
-    "image": "Scion_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 13675
-  },
-  {
     "qid": "Q155152",
     "title": "Polydor Records is founded",
     "subtitle": "German-British record label",
@@ -1980,17 +1936,6 @@
     "pageViews": 13452
   },
   {
-    "qid": "Q1544011",
-    "title": "Pathé is founded",
-    "subtitle": "French media production and theater businesses",
-    "year": 1896,
-    "fact": "Pathé SAS is a French major film production and distribution company, owning a number of cinema chains through its subsidiary Pathé Cinémas and television networks across Europe.",
-    "wikipediaSlug": "Path%C3%A9",
-    "image": "Pathe_logo.svg",
-    "imageRepo": "enwiki",
-    "pageViews": 13357
-  },
-  {
     "qid": "Q557632",
     "title": "Decca is founded",
     "subtitle": "British record label",
@@ -1999,29 +1944,7 @@
     "wikipediaSlug": "Decca_Records",
     "image": "Decca_Records.svg",
     "imageRepo": "commons",
-    "pageViews": 13193
-  },
-  {
-    "qid": "Q2717882",
-    "title": "Holiday Inn is founded",
-    "subtitle": "Upper-midscale hotel chain run by IHG",
-    "year": 1952,
-    "fact": "Holiday Inn by IHG is an American chain of hotels based in Atlanta, Georgia and a brand of IHG Hotels & Resorts.",
-    "wikipediaSlug": "Holiday_Inn",
-    "image": "Holiday_Inn_by_IHG_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 13182
-  },
-  {
-    "qid": "Q869733",
-    "title": "Twix is founded",
-    "subtitle": "Chocolate-coated cookie candy bar",
-    "year": 1967,
-    "fact": "Twix is a chocolate bar made by Mars Inc., consisting of a biscuit applied with other confectionery toppings and coatings.",
-    "wikipediaSlug": "Twix",
-    "image": "Twix_brand_logo.png",
-    "imageRepo": "commons",
-    "pageViews": 13177
+    "pageViews": 13425
   },
   {
     "qid": "Q277626",
@@ -2032,29 +1955,18 @@
     "wikipediaSlug": "A%26M_Records",
     "image": "A&M_Records.svg",
     "imageRepo": "commons",
-    "pageViews": 13072
+    "pageViews": 13318
   },
   {
-    "qid": "Q825762",
-    "title": "GeForce is founded",
-    "subtitle": "Brand of graphics processing units by NVIDIA",
-    "year": 1999,
-    "fact": "GeForce is a brand of graphics processing units (GPUs) designed by Nvidia and marketed for the performance market.",
-    "wikipediaSlug": "GeForce",
-    "image": "RTX_5090_-_duża_wydajność_dużym_kosztem_(2160p_30fps_VP9_LQ-96kbit_AAC)-00.00.04.100.png",
+    "qid": "Q817139",
+    "title": "Benetton Group is founded",
+    "subtitle": "Italian multinational clothing retailer",
+    "year": 1965,
+    "fact": "Benetton Group S.r.l. is a global fashion brand based in Ponzano Veneto, Italy, founded in 1965.",
+    "wikipediaSlug": "Benetton_Group",
+    "image": "04_United_Colors_of_Benetton_shop,_Parma,_Italy_-_ベネトン.jpg",
     "imageRepo": "commons",
-    "pageViews": 12888
-  },
-  {
-    "qid": "Q26823",
-    "title": "Abarth is founded",
-    "subtitle": "Italian automotive company",
-    "year": 1949,
-    "fact": "Abarth & C.",
-    "wikipediaSlug": "Abarth",
-    "image": "New_Fiat_Abarth_Logo.png",
-    "imageRepo": "enwiki",
-    "pageViews": 12775
+    "pageViews": 13236
   },
   {
     "qid": "Q301301",
@@ -2065,29 +1977,29 @@
     "wikipediaSlug": "Nespresso",
     "image": "Nespresso_logo_(monogram_+_wordmark).svg",
     "imageRepo": "commons",
-    "pageViews": 12155
+    "pageViews": 13022
   },
   {
-    "qid": "Q165745",
-    "title": "Mercury Records is founded",
-    "subtitle": "American record label",
-    "year": 1945,
-    "fact": "Mercury Records is an American record label owned by Universal Music Group.",
-    "wikipediaSlug": "Mercury_Records",
-    "image": "Mercury_Records_logo_(2022).png",
-    "imageRepo": "commons",
-    "pageViews": 12023
+    "qid": "Q26823",
+    "title": "Abarth is founded",
+    "subtitle": "Italian automotive company",
+    "year": 1949,
+    "fact": "Abarth & C.",
+    "wikipediaSlug": "Abarth",
+    "image": "New_Fiat_Abarth_Logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 12653
   },
   {
-    "qid": "Q214314",
-    "title": "Pentium is founded",
-    "subtitle": "Brand of Intel microprocessors",
-    "year": 1993,
-    "fact": "The Pentium is a discontinued series of x86 architecture-compatible microprocessors produced by Intel from 1993 to 2023.",
-    "wikipediaSlug": "Pentium",
-    "image": "Intel_Pentium_2020_logo.svg",
+    "qid": "Q869733",
+    "title": "Twix is founded",
+    "subtitle": "Chocolate-coated cookie candy bar",
+    "year": 1967,
+    "fact": "Twix is a chocolate bar made by Mars Inc., consisting of a biscuit applied with other confectionery toppings and coatings.",
+    "wikipediaSlug": "Twix",
+    "image": "Twix_brand_logo.png",
     "imageRepo": "commons",
-    "pageViews": 11896
+    "pageViews": 12548
   },
   {
     "qid": "Q15954223",
@@ -2098,40 +2010,51 @@
     "wikipediaSlug": "Redmi",
     "image": "Redmi_katrina.jpg",
     "imageRepo": "commons",
-    "pageViews": 11811
+    "pageViews": 12390
   },
   {
-    "qid": "Q337408",
-    "title": "Nivea is founded",
-    "subtitle": "German personal care brand that specializes in skin and body care",
-    "year": 1911,
-    "fact": "Nivea is a German personal care brand that specializes in skin and body care.",
-    "wikipediaSlug": "Nivea",
-    "image": "NIVEA_logo_2021.svg",
+    "qid": "Q2717882",
+    "title": "Holiday Inn is founded",
+    "subtitle": "Upper-midscale hotel chain run by IHG",
+    "year": 1952,
+    "fact": "Holiday Inn by IHG is an American chain of hotels based in Atlanta, Georgia and a brand of IHG Hotels & Resorts.",
+    "wikipediaSlug": "Holiday_Inn",
+    "image": "Holiday_Inn_by_IHG_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 11767
+    "pageViews": 12378
   },
   {
-    "qid": "Q634831",
-    "title": "Sheraton Hotels and Resorts is founded",
-    "subtitle": "International hotel chain",
-    "year": 1937,
-    "fact": "Sheraton Hotels and Resorts is an American international hotel chain owned by Marriott International.",
-    "wikipediaSlug": "Sheraton_Hotels_and_Resorts",
-    "image": "Sheraton_(1).svg",
+    "qid": "Q825762",
+    "title": "GeForce is founded",
+    "subtitle": "Brand of graphics processing units by NVIDIA",
+    "year": 1999,
+    "fact": "GeForce is a brand of graphics processing units (GPUs) designed by Nvidia and marketed for the performance market.",
+    "wikipediaSlug": "GeForce",
+    "image": "RTX_5090_-_duża_wydajność_dużym_kosztem_(2160p_30fps_VP9_LQ-96kbit_AAC)-00.00.04.100.png",
     "imageRepo": "commons",
-    "pageViews": 11359
+    "pageViews": 12235
   },
   {
-    "qid": "Q210047",
-    "title": "Petrobras is founded",
-    "subtitle": "Brazilian multinational oil and gas corporation",
-    "year": 1953,
-    "fact": "Petróleo Brasileiro S.A., better known by and trading as the portmanteau Petrobras, is a Brazilian majority state-owned multinational corporation in the petroleum industry, which is headquartered in Rio de Janeiro.",
-    "wikipediaSlug": "Petrobras",
-    "image": "Sede_Petrobras_en_Río_de_Janeiro.jpg",
+    "qid": "Q208909",
+    "title": "Parlophone is founded",
+    "subtitle": "German–British record label",
+    "year": 1896,
+    "fact": "Parlophone Records Limited is a German-British record label founded in Germany in 1896 by the Carl Lindström Company as Parlophon.",
+    "wikipediaSlug": "Parlophone",
+    "image": "Parlophone_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 11308
+    "pageViews": 11977
+  },
+  {
+    "qid": "Q659200",
+    "title": "Tetra Pak is founded",
+    "subtitle": "Multinational food packaging and processing company",
+    "year": 1943,
+    "fact": "Tetra Pak is a Swedish multinational food packaging and processing company headquartered in Switzerland.",
+    "wikipediaSlug": "Tetra_Pak",
+    "image": "Tetra_Pak_engl_201x_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 11869
   },
   {
     "qid": "Q778673",
@@ -2142,62 +2065,7 @@
     "wikipediaSlug": "Sub_Pop",
     "image": "Sub_Pop.svg",
     "imageRepo": "commons",
-    "pageViews": 11178
-  },
-  {
-    "qid": "Q837851",
-    "title": "The Body Shop is founded",
-    "subtitle": "International cosmetics company",
-    "year": 1976,
-    "fact": "The Body Shop International Limited, trading as the Body Shop, is a British cosmetics, skin care, and perfume company founded in 1976 by Anita Roddick, who opened her first store in Brighton, England.",
-    "wikipediaSlug": "The_Body_Shop",
-    "image": "The_Body_Shop,_Oxford_Street,_London,_March_2016_01.jpg",
-    "imageRepo": "commons",
-    "pageViews": 11173
-  },
-  {
-    "qid": "Q168241",
-    "title": "Dunlop Tyres is founded",
-    "subtitle": "International tyre brand",
-    "year": 1985,
-    "fact": "Dunlop is a brand of tyres, currently owned and produced by the Japanese company Sumitomo Rubber Industries.",
-    "wikipediaSlug": "Dunlop_Tyres",
-    "image": "Dunlop_Grandtrek_Tire_on_a_New_Lexus_GX,_in_Cape_Town.jpg",
-    "imageRepo": "commons",
-    "pageViews": 11015
-  },
-  {
-    "qid": "Q324679",
-    "title": "Wienerschnitzel is founded",
-    "subtitle": "American fast food restaurant chain",
-    "year": 1961,
-    "fact": "Wienerschnitzel is an American fast food chain that specializes in hot dogs and other food products.",
-    "wikipediaSlug": "Wienerschnitzel",
-    "image": "Wienerschnitzel_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 11011
-  },
-  {
-    "qid": "Q29921278",
-    "title": "Nio Inc. is founded",
-    "subtitle": "Chinese car company",
-    "year": 2014,
-    "fact": "Nio Inc. is a Chinese electric vehicle manufacturer headquartered in Shanghai.",
-    "wikipediaSlug": "Nio_Inc.",
-    "image": "NIO_House.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10956
-  },
-  {
-    "qid": "Q329347",
-    "title": "Lukoil is founded",
-    "subtitle": "Russian oil company",
-    "year": 1991,
-    "fact": "PJSC Lukoil Oil Company is a Russian multinational energy corporation headquartered in Moscow, specializing in the business of extraction, production, transport, and sale of petroleum, natural gas, petroleum products, and electricity.",
-    "wikipediaSlug": "Lukoil",
-    "image": "Building_of_Lukoil_headquarters_in_Moscow_(31059350636).jpg",
-    "imageRepo": "commons",
-    "pageViews": 10872
+    "pageViews": 11714
   },
   {
     "qid": "Q568246",
@@ -2208,18 +2076,40 @@
     "wikipediaSlug": "Shady_Records",
     "image": "Shady_Records_logo.png",
     "imageRepo": "commons",
-    "pageViews": 10863
+    "pageViews": 11708
   },
   {
-    "qid": "Q160719",
-    "title": "Playmobil is founded",
-    "subtitle": "Toy line by Brandstätter Group",
-    "year": 1974,
-    "fact": "Playmobil is a German line of toys produced by the Brandstätter Group, headquartered in Zirndorf, Germany.",
-    "wikipediaSlug": "Playmobil",
-    "image": "Playmobil_logo.svg",
+    "qid": "Q165745",
+    "title": "Mercury Records is founded",
+    "subtitle": "American record label",
+    "year": 1945,
+    "fact": "Mercury Records is an American record label owned by Universal Music Group.",
+    "wikipediaSlug": "Mercury_Records",
+    "image": "Mercury_Records_logo_(2022).png",
     "imageRepo": "commons",
-    "pageViews": 10771
+    "pageViews": 11514
+  },
+  {
+    "qid": "Q214314",
+    "title": "Pentium is founded",
+    "subtitle": "Brand of Intel microprocessors",
+    "year": 1993,
+    "fact": "The Pentium is a discontinued series of x86 architecture-compatible microprocessors produced by Intel from 1993 to 2023.",
+    "wikipediaSlug": "Pentium",
+    "image": "Intel_Pentium_2020_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 10984
+  },
+  {
+    "qid": "Q229680",
+    "title": "Zumba is founded",
+    "subtitle": "Dance fitness workout method",
+    "year": 2001,
+    "fact": "Zumba is an aerobic fitness workout method created in Cali, Colombia that combines cardio and Latin-inspired dance.",
+    "wikipediaSlug": "Zumba",
+    "image": "Zumba_(8158431916).jpg",
+    "imageRepo": "commons",
+    "pageViews": 10759
   },
   {
     "qid": "Q751281",
@@ -2233,28 +2123,6 @@
     "pageViews": 10712
   },
   {
-    "qid": "Q718194",
-    "title": "PDVSA is founded",
-    "subtitle": "Venezuelan government-owned oil company",
-    "year": 1975,
-    "fact": "Petróleos de Venezuela, S.A. is the state-owned oil and gas company of Venezuela.",
-    "wikipediaSlug": "PDVSA",
-    "image": "Edificio_PDVSA_5_de_Julio.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10453
-  },
-  {
-    "qid": "Q831445",
-    "title": "Sinopec is founded",
-    "subtitle": "Chinese oil and gas company",
-    "year": 2000,
-    "fact": "China Petroleum and Chemical Corporation, or Sinopec Group, is a Chinese oil and gas enterprise based in Chaoyang District, Beijing.",
-    "wikipediaSlug": "Sinopec",
-    "image": "SinopecHQChaoyang.JPG",
-    "imageRepo": "commons",
-    "pageViews": 10428
-  },
-  {
     "qid": "Q645889",
     "title": "Reprise Records is founded",
     "subtitle": "American record label",
@@ -2263,18 +2131,7 @@
     "wikipediaSlug": "Reprise_Records",
     "image": "Reprise_Records_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 10320
-  },
-  {
-    "qid": "Q332378",
-    "title": "Absolut Vodka is founded",
-    "subtitle": "Swedish brand of vodka",
-    "year": 1879,
-    "fact": "Absolut Vodka is a brand of vodka, produced near Åhus, in southern Sweden.",
-    "wikipediaSlug": "Absolut_Vodka",
-    "image": "Absolut_Vodka_Logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 10308
+    "pageViews": 10513
   },
   {
     "qid": "Q29068",
@@ -2288,17 +2145,6 @@
     "pageViews": 10286
   },
   {
-    "qid": "Q871308",
-    "title": "Pemex is founded",
-    "subtitle": "Mexican state-owned petroleum corporation",
-    "year": 1938,
-    "fact": "Pemex is the Mexican state-owned petroleum corporation managed and operated by the Mexican government.",
-    "wikipediaSlug": "Pemex",
-    "image": "Logo_Petróleos_Mexicanos.svg",
-    "imageRepo": "commons",
-    "pageViews": 10147
-  },
-  {
     "qid": "Q327634",
     "title": "T-Mobile is founded",
     "subtitle": "International telecommunications company",
@@ -2307,7 +2153,51 @@
     "wikipediaSlug": "T-Mobile_(brand)",
     "image": "Deutsche_Telekom_2022.svg",
     "imageRepo": "commons",
-    "pageViews": 10124
+    "pageViews": 10143
+  },
+  {
+    "qid": "Q29921278",
+    "title": "Nio Inc. is founded",
+    "subtitle": "Chinese car company",
+    "year": 2014,
+    "fact": "Nio Inc. is a Chinese electric vehicle manufacturer headquartered in Shanghai.",
+    "wikipediaSlug": "Nio_Inc.",
+    "image": "NIO_House.jpg",
+    "imageRepo": "commons",
+    "pageViews": 10127
+  },
+  {
+    "qid": "Q329347",
+    "title": "Lukoil is founded",
+    "subtitle": "Russian oil company",
+    "year": 1991,
+    "fact": "PJSC Lukoil Oil Company is a Russian multinational energy corporation headquartered in Moscow, specializing in the business of extraction, production, transport, and sale of petroleum, natural gas, petroleum products, and electricity.",
+    "wikipediaSlug": "Lukoil",
+    "image": "Building_of_Lukoil_headquarters_in_Moscow_(31059350636).jpg",
+    "imageRepo": "commons",
+    "pageViews": 10070
+  },
+  {
+    "qid": "Q337408",
+    "title": "Nivea is founded",
+    "subtitle": "German personal care brand that specializes in skin and body care",
+    "year": 1911,
+    "fact": "Nivea is a German personal care brand that specializes in skin and body care.",
+    "wikipediaSlug": "Nivea",
+    "image": "NIVEA_logo_2021.svg",
+    "imageRepo": "commons",
+    "pageViews": 9968
+  },
+  {
+    "qid": "Q634831",
+    "title": "Sheraton Hotels and Resorts is founded",
+    "subtitle": "International hotel chain",
+    "year": 1937,
+    "fact": "Sheraton Hotels and Resorts is an American international hotel chain owned by Marriott International.",
+    "wikipediaSlug": "Sheraton_Hotels_and_Resorts",
+    "image": "Sheraton_(1).svg",
+    "imageRepo": "commons",
+    "pageViews": 9940
   },
   {
     "qid": "Q493556",
@@ -2318,7 +2208,7 @@
     "wikipediaSlug": "Alipay",
     "image": "Alipay_logo_(2024).svg",
     "imageRepo": "enwiki",
-    "pageViews": 9516
+    "pageViews": 9932
   },
   {
     "qid": "Q788231",
@@ -2329,29 +2219,29 @@
     "wikipediaSlug": "Massimo_Dutti",
     "image": "Passeig_de_Gràcia_96_portal.jpg",
     "imageRepo": "commons",
-    "pageViews": 9327
+    "pageViews": 9918
   },
   {
-    "qid": "Q503191",
-    "title": "Nescafé is founded",
-    "subtitle": "Instant coffee brand",
-    "year": 1938,
-    "fact": "Nescafé is a brand of instant coffee sold by the multinational food and drink corporation Nestlé.",
-    "wikipediaSlug": "Nescaf%C3%A9",
-    "image": "Nescafè_instant_coffee,_2019-(01).jpg",
+    "qid": "Q168241",
+    "title": "Dunlop Tyres is founded",
+    "subtitle": "International tyre brand",
+    "year": 1985,
+    "fact": "Dunlop is a brand of tyres, currently owned and produced by the Japanese company Sumitomo Rubber Industries.",
+    "wikipediaSlug": "Dunlop_Tyres",
+    "image": "Dunlop_Grandtrek_Tire_on_a_New_Lexus_GX,_in_Cape_Town.jpg",
     "imageRepo": "commons",
-    "pageViews": 9197
+    "pageViews": 9721
   },
   {
-    "qid": "Q568384",
-    "title": "Mirinda is founded",
-    "subtitle": "Brand of soft drink",
-    "year": 1960,
-    "fact": "Mirinda is a brand of soft drink that was created in Spain in 1959 and has been distributed globally by PepsiCo since 1970.",
-    "wikipediaSlug": "Mirinda",
-    "image": "Mirinda_logo_2023.svg",
+    "qid": "Q837851",
+    "title": "The Body Shop is founded",
+    "subtitle": "International cosmetics company",
+    "year": 1976,
+    "fact": "The Body Shop International Limited, trading as the Body Shop, is a British cosmetics, skin care, and perfume company founded in 1976 by Anita Roddick, who opened her first store in Brighton, England.",
+    "wikipediaSlug": "The_Body_Shop",
+    "image": "The_Body_Shop,_Oxford_Street,_London,_March_2016_01.jpg",
     "imageRepo": "commons",
-    "pageViews": 9001
+    "pageViews": 9699
   },
   {
     "qid": "Q631220",
@@ -2362,7 +2252,18 @@
     "wikipediaSlug": "Braun_(company)",
     "image": "002_2020_04_21_Uhren_fuer_den_Innenbereich.jpg",
     "imageRepo": "commons",
-    "pageViews": 8894
+    "pageViews": 9420
+  },
+  {
+    "qid": "Q503191",
+    "title": "Nescafé is founded",
+    "subtitle": "Instant coffee brand",
+    "year": 1938,
+    "fact": "Nescafé is a brand of instant coffee sold by the multinational food and drink corporation Nestlé.",
+    "wikipediaSlug": "Nescaf%C3%A9",
+    "image": "Nescafè_instant_coffee,_2019-(01).jpg",
+    "imageRepo": "commons",
+    "pageViews": 9219
   },
   {
     "qid": "Q1123947",
@@ -2373,29 +2274,40 @@
     "wikipediaSlug": "XL_Recordings",
     "image": "XL_Recordings_Logo.svg",
     "imageRepo": "commons",
-    "pageViews": 8853
+    "pageViews": 9058
   },
   {
-    "qid": "Q467731",
-    "title": "CATIA is founded",
-    "subtitle": "Advanced 3D design and engineering software, brand of Dassault Systèmes",
-    "year": 1977,
-    "fact": "CATIA is a multi-platform software suite for computer-aided design (CAD), computer-aided manufacturing (CAM), computer-aided engineering (CAE), 3D modeling and product lifecycle management (PLM), developed by the French company Dassault Systèmes.",
-    "wikipediaSlug": "CATIA",
-    "image": "CATIA_cre.jpg",
+    "qid": "Q324679",
+    "title": "Wienerschnitzel is founded",
+    "subtitle": "American fast food restaurant chain",
+    "year": 1961,
+    "fact": "Wienerschnitzel is an American fast food chain that specializes in hot dogs and other food products.",
+    "wikipediaSlug": "Wienerschnitzel",
+    "image": "Wienerschnitzel_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 8841
+    "pageViews": 8918
   },
   {
-    "qid": "Q13882231",
-    "title": "Alexander McQueen is founded",
-    "subtitle": "British luxury fashion house",
-    "year": 1992,
-    "fact": "Alexander McQueen is a British luxury fashion house founded by the designer Alexander McQueen in 1992.",
-    "wikipediaSlug": "Alexander_McQueen_(fashion_house)",
-    "image": "Alexander_McQueen,_27_Old_Bond_Street,_Mayfair,_April_2024.jpg",
+    "qid": "Q210047",
+    "title": "Petrobras is founded",
+    "subtitle": "Brazilian multinational oil and gas corporation",
+    "year": 1953,
+    "fact": "Petróleo Brasileiro S.A., better known by and trading as the portmanteau Petrobras, is a Brazilian majority state-owned multinational corporation in the petroleum industry, which is headquartered in Rio de Janeiro.",
+    "wikipediaSlug": "Petrobras",
+    "image": "Sede_Petrobras_en_Río_de_Janeiro.jpg",
     "imageRepo": "commons",
-    "pageViews": 8641
+    "pageViews": 8898
+  },
+  {
+    "qid": "Q332378",
+    "title": "Absolut Vodka is founded",
+    "subtitle": "Swedish brand of vodka",
+    "year": 1879,
+    "fact": "Absolut Vodka is a brand of vodka, produced near Åhus, in southern Sweden.",
+    "wikipediaSlug": "Absolut_Vodka",
+    "image": "Absolut_Vodka_Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 8735
   },
   {
     "qid": "Q895167",
@@ -2406,29 +2318,18 @@
     "wikipediaSlug": "Bounty_(chocolate_bar)",
     "image": "Bounty-Split.jpg",
     "imageRepo": "commons",
-    "pageViews": 8614
+    "pageViews": 8717
   },
   {
-    "qid": "Q174747",
-    "title": "Repsol is founded",
-    "subtitle": "Spanish multinational energy and petrochemical company",
-    "year": 1986,
-    "fact": "Repsol S.A. is a Spanish multinational energy and petrochemical company based in Madrid.",
-    "wikipediaSlug": "Repsol",
-    "image": "Repsol_headquarters_(Madrid)_01.jpg",
+    "qid": "Q831445",
+    "title": "Sinopec is founded",
+    "subtitle": "Chinese oil and gas company",
+    "year": 2000,
+    "fact": "China Petroleum and Chemical Corporation, or Sinopec Group, is a Chinese oil and gas enterprise based in Chaoyang District, Beijing.",
+    "wikipediaSlug": "Sinopec",
+    "image": "SinopecHQChaoyang.JPG",
     "imageRepo": "commons",
-    "pageViews": 8485
-  },
-  {
-    "qid": "Q588786",
-    "title": "China National Petroleum Corporation is founded",
-    "subtitle": "Chinese state-owned oil and gas corporation",
-    "year": 1988,
-    "fact": "The China National Petroleum Corporation is a major national oil and gas corporation of China and one of the largest integrated energy groups in the world.",
-    "wikipediaSlug": "China_National_Petroleum_Corporation",
-    "image": "中石油大楼远景.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8482
+    "pageViews": 8539
   },
   {
     "qid": "Q858702",
@@ -2439,18 +2340,62 @@
     "wikipediaSlug": "Duracell",
     "image": "Duracell_9_Volt_0849.jpg",
     "imageRepo": "commons",
-    "pageViews": 8463
+    "pageViews": 8386
   },
   {
-    "qid": "Q555900",
-    "title": "Head & Shoulders is founded",
-    "subtitle": "Brand of anti-dandruff shampoo produced by Procter & Gamble",
-    "year": 1946,
-    "fact": "Head & Shoulders (H&S) is an American brand of anti-dandruff and non-dandruff shampoo produced by parent company Procter & Gamble.",
-    "wikipediaSlug": "Head_%26_Shoulders",
-    "image": "Head&shoulders-Logo.svg",
+    "qid": "Q160719",
+    "title": "Playmobil is founded",
+    "subtitle": "Toy line by Brandstätter Group",
+    "year": 1974,
+    "fact": "Playmobil is a German line of toys produced by the Brandstätter Group, headquartered in Zirndorf, Germany.",
+    "wikipediaSlug": "Playmobil",
+    "image": "Playmobil_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 8144
+    "pageViews": 8318
+  },
+  {
+    "qid": "Q331630",
+    "title": "Pilsner Urquell is founded",
+    "subtitle": "Beer trademark",
+    "year": 1842,
+    "fact": "Pilsner Urquell is a lager beer brewed at Asahi Breweries' Pilsner Urquell Brewery in Plzeň, Czech Republic.",
+    "wikipediaSlug": "Pilsner_Urquell",
+    "image": "Pilsner_Urquell_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 8190
+  },
+  {
+    "qid": "Q568384",
+    "title": "Mirinda is founded",
+    "subtitle": "Brand of soft drink",
+    "year": 1960,
+    "fact": "Mirinda is a brand of soft drink that was created in Spain in 1959 and has been distributed globally by PepsiCo since 1970.",
+    "wikipediaSlug": "Mirinda",
+    "image": "Mirinda_logo_2023.svg",
+    "imageRepo": "commons",
+    "pageViews": 8146
+  },
+  {
+    "qid": "Q467731",
+    "title": "CATIA is founded",
+    "subtitle": "Advanced 3D design and engineering software, brand of Dassault Systèmes",
+    "year": 1977,
+    "fact": "CATIA is a multi-platform software suite for computer-aided design (CAD), computer-aided manufacturing (CAM), computer-aided engineering (CAE), 3D modeling and product lifecycle management (PLM), developed by the French company Dassault Systèmes.",
+    "wikipediaSlug": "CATIA",
+    "image": "CATIA_cre.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7785
+  },
+  {
+    "qid": "Q718194",
+    "title": "PDVSA is founded",
+    "subtitle": "Venezuelan government-owned oil company",
+    "year": 1975,
+    "fact": "Petróleos de Venezuela, S.A. is the state-owned oil and gas company of Venezuela.",
+    "wikipediaSlug": "PDVSA",
+    "image": "Edificio_PDVSA_5_de_Julio.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7672
   },
   {
     "qid": "Q17180",
@@ -2464,6 +2409,50 @@
     "pageViews": 7509
   },
   {
+    "qid": "Q13882231",
+    "title": "Alexander McQueen is founded",
+    "subtitle": "British luxury fashion house",
+    "year": 1992,
+    "fact": "Alexander McQueen is a British luxury fashion house founded by the designer Alexander McQueen in 1992.",
+    "wikipediaSlug": "Alexander_McQueen_(fashion_house)",
+    "image": "Alexander_McQueen,_27_Old_Bond_Street,_Mayfair,_April_2024.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7282
+  },
+  {
+    "qid": "Q174747",
+    "title": "Repsol is founded",
+    "subtitle": "Spanish multinational energy and petrochemical company",
+    "year": 1986,
+    "fact": "Repsol S.A. is a Spanish multinational energy and petrochemical company based in Madrid.",
+    "wikipediaSlug": "Repsol",
+    "image": "Repsol_headquarters_(Madrid)_01.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6969
+  },
+  {
+    "qid": "Q588786",
+    "title": "China National Petroleum Corporation is founded",
+    "subtitle": "Chinese state-owned oil and gas corporation",
+    "year": 1988,
+    "fact": "The China National Petroleum Corporation is a major national oil and gas corporation of China and one of the largest integrated energy groups in the world.",
+    "wikipediaSlug": "China_National_Petroleum_Corporation",
+    "image": "中石油大楼远景.jpg",
+    "imageRepo": "commons",
+    "pageViews": 6746
+  },
+  {
+    "qid": "Q871308",
+    "title": "Pemex is founded",
+    "subtitle": "Mexican state-owned petroleum corporation",
+    "year": 1938,
+    "fact": "Pemex is the Mexican state-owned petroleum corporation managed and operated by the Mexican government.",
+    "wikipediaSlug": "Pemex",
+    "image": "Logo_Petróleos_Mexicanos.svg",
+    "imageRepo": "commons",
+    "pageViews": 6692
+  },
+  {
     "qid": "Q503182",
     "title": "PetroChina Company Limited is founded",
     "subtitle": "Chinese oil and gas company",
@@ -2472,40 +2461,7 @@
     "wikipediaSlug": "PetroChina",
     "image": "中石油大楼远景.jpg",
     "imageRepo": "commons",
-    "pageViews": 7475
-  },
-  {
-    "qid": "Q331630",
-    "title": "Pilsner Urquell is founded",
-    "subtitle": "Beer trademark",
-    "year": 1842,
-    "fact": "Pilsner Urquell is a lager beer brewed at Asahi Breweries' Pilsner Urquell Brewery in Plzeň, Czech Republic.",
-    "wikipediaSlug": "Pilsner_Urquell",
-    "image": "Pilsner_Urquell_logo.svg",
-    "imageRepo": "commons",
-    "pageViews": 7390
-  },
-  {
-    "qid": "Q138913",
-    "title": "Jysk is founded",
-    "subtitle": "Danish multinational furniture company",
-    "year": 1989,
-    "fact": "Jysk A/S is a Danish retail chain specializing in household goods, including mattresses, furniture, and interior décor.",
-    "wikipediaSlug": "Jysk",
-    "image": "JYSK_-_hovedkontor.jpg",
-    "imageRepo": "commons",
-    "pageViews": 6185
-  },
-  {
-    "qid": "Q701755",
-    "title": "Edeka is founded",
-    "subtitle": "German supermarket chain",
-    "year": 1907,
-    "fact": "The Edeka Group is the largest German supermarket corporation as of 2017, holding a market share of 25.3%.",
-    "wikipediaSlug": "Edeka",
-    "image": "Edeka_Logo_Aktuell.svg",
-    "imageRepo": "commons",
-    "pageViews": 6077
+    "pageViews": 6463
   },
   {
     "qid": "Q691029",
@@ -2516,7 +2472,51 @@
     "wikipediaSlug": "Pull%26Bear",
     "image": "Pull&Bear_Locations.png",
     "imageRepo": "commons",
-    "pageViews": 5844
+    "pageViews": 6094
+  },
+  {
+    "qid": "Q19806",
+    "title": "Bubble wrap is founded",
+    "subtitle": "Pliable transparent plastic material",
+    "year": 1960,
+    "fact": "Bubble wrap is a pliable transparent plastic material commonly used for protecting fragile items during shipping.",
+    "wikipediaSlug": "Bubble_wrap",
+    "image": "Bubble_Wrap.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5991
+  },
+  {
+    "qid": "Q213097",
+    "title": "JTBC is founded",
+    "subtitle": "South Korean nationwide general cable TV network and broadcasting company",
+    "year": 2011,
+    "fact": "JTBC is a South Korean nationwide pay television network.",
+    "wikipediaSlug": "JTBC",
+    "image": "JTBC_logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5926
+  },
+  {
+    "qid": "Q138913",
+    "title": "Jysk is founded",
+    "subtitle": "Danish multinational furniture company",
+    "year": 1989,
+    "fact": "Jysk A/S is a Danish retail chain specializing in household goods, including mattresses, furniture, and interior décor.",
+    "wikipediaSlug": "Jysk",
+    "image": "JYSK_-_hovedkontor.jpg",
+    "imageRepo": "commons",
+    "pageViews": 5802
+  },
+  {
+    "qid": "Q701755",
+    "title": "Edeka is founded",
+    "subtitle": "German supermarket chain",
+    "year": 1907,
+    "fact": "The Edeka Group is the largest German supermarket corporation as of 2017, holding a market share of 25.3%.",
+    "wikipediaSlug": "Edeka",
+    "image": "Edeka_Logo_Aktuell.svg",
+    "imageRepo": "commons",
+    "pageViews": 5746
   },
   {
     "qid": "Q165711",
@@ -2530,6 +2530,17 @@
     "pageViews": 5460
   },
   {
+    "qid": "Q555900",
+    "title": "Head & Shoulders is founded",
+    "subtitle": "Brand of anti-dandruff shampoo produced by Procter & Gamble",
+    "year": 1946,
+    "fact": "Head & Shoulders (H&S) is an American brand of anti-dandruff and non-dandruff shampoo produced by parent company Procter & Gamble.",
+    "wikipediaSlug": "Head_%26_Shoulders",
+    "image": "Head&shoulders-Logo.svg",
+    "imageRepo": "commons",
+    "pageViews": 5378
+  },
+  {
     "qid": "Q168407",
     "title": "Deutsche Grammophon is founded",
     "subtitle": "German classical music record label",
@@ -2541,48 +2552,15 @@
     "pageViews": 5308
   },
   {
-    "qid": "Q213097",
-    "title": "JTBC is founded",
-    "subtitle": "South Korean nationwide general cable TV network and broadcasting company",
-    "year": 2011,
-    "fact": "JTBC is a South Korean nationwide pay television network.",
-    "wikipediaSlug": "JTBC",
-    "image": "JTBC_logo.svg",
+    "qid": "Q367251",
+    "title": "Kit Kat is founded",
+    "subtitle": "Brand of chocolate products",
+    "year": 1935,
+    "fact": "Kit Kat is a chocolate bar created by Rowntree's of York, England.",
+    "wikipediaSlug": "Kit_Kat",
+    "image": "Logo_of_the_KitKat.svg",
     "imageRepo": "commons",
-    "pageViews": 5258
-  },
-  {
-    "qid": "Q19806",
-    "title": "Bubble wrap is founded",
-    "subtitle": "Pliable transparent plastic material",
-    "year": 1960,
-    "fact": "Bubble wrap is a pliable transparent plastic material commonly used for protecting fragile items during shipping.",
-    "wikipediaSlug": "Bubble_wrap",
-    "image": "Bubble_Wrap.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5209
-  },
-  {
-    "qid": "Q693194",
-    "title": "Napalm Records is founded",
-    "subtitle": "Austrian record label",
-    "year": 1992,
-    "fact": "Napalm Records is an Austrian independent record label focused on heavy metal, hard rock and folk/folk rock/folk metal.",
-    "wikipediaSlug": "Napalm_Records",
-    "image": "Napalm-Records.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 5100
-  },
-  {
-    "qid": "Q17061332",
-    "title": "Smashburger is founded",
-    "subtitle": "American fast-food chain",
-    "year": 2007,
-    "fact": "Smashburger IP Holder LLC, doing business as Smashburger, is an American multinational fast-casual hamburger restaurant chain founded in Denver, Colorado.",
-    "wikipediaSlug": "Smashburger_(restaurant_chain)",
-    "image": "Smashburgerlogo.jpg",
-    "imageRepo": "commons",
-    "pageViews": 5022
+    "pageViews": 5301
   },
   {
     "qid": "Q234707",
@@ -2593,7 +2571,18 @@
     "wikipediaSlug": "Sofia_Metro",
     "image": "Krasno_Selo_metrostation.jpg",
     "imageRepo": "commons",
-    "pageViews": 4575
+    "pageViews": 5243
+  },
+  {
+    "qid": "Q17061332",
+    "title": "Smashburger is founded",
+    "subtitle": "American fast-food chain",
+    "year": 2007,
+    "fact": "Smashburger IP Holder LLC, doing business as Smashburger, is an American multinational fast-casual hamburger restaurant chain founded in Denver, Colorado.",
+    "wikipediaSlug": "Smashburger_(restaurant_chain)",
+    "image": "Smashburgerlogo.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4726
   },
   {
     "qid": "Q1124849",
@@ -2604,29 +2593,29 @@
     "wikipediaSlug": "Verve_Records",
     "image": "Verve_(logo).svg",
     "imageRepo": "commons",
-    "pageViews": 4532
+    "pageViews": 4630
   },
   {
-    "qid": "Q4923294",
-    "title": "GMM Grammy is founded",
-    "subtitle": "Entertainment media group company in Thailand",
-    "year": 1983,
-    "fact": "GMM Grammy Public Company Limited is the largest media conglomerate entertainment company in Thailand.",
-    "wikipediaSlug": "GMM_Grammy",
-    "image": "Buildinggmm.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4496
-  },
-  {
-    "qid": "Q158886",
-    "title": "Nuclear Blast is founded",
-    "subtitle": "German independent record label, specialised in metal and related music styles",
-    "year": 1987,
-    "fact": "Nuclear Blast Records is a German record label with subsidiaries in Germany, the United States and Brazil.",
-    "wikipediaSlug": "Nuclear_Blast_Records",
-    "image": "Nuclear_Blast_Records_Logo.png",
+    "qid": "Q693194",
+    "title": "Napalm Records is founded",
+    "subtitle": "Austrian record label",
+    "year": 1992,
+    "fact": "Napalm Records is an Austrian independent record label focused on heavy metal, hard rock and folk/folk rock/folk metal.",
+    "wikipediaSlug": "Napalm_Records",
+    "image": "Napalm-Records.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 4421
+    "pageViews": 4576
+  },
+  {
+    "qid": "Q704756",
+    "title": "Claas is founded",
+    "subtitle": "International agricultural machinery company from Harsewinkel, Germany",
+    "year": 1913,
+    "fact": "CLAAS is an agricultural machinery manufacturer based in Harsewinkel, Germany, in the federal state of North Rhine Westphalia.",
+    "wikipediaSlug": "Claas",
+    "image": "CLAAS_Dominator_96_Västerby_03b.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4401
   },
   {
     "qid": "Q1993628",
@@ -2637,7 +2626,7 @@
     "wikipediaSlug": "Nestea",
     "image": "Nestea_bottle.jpg",
     "imageRepo": "commons",
-    "pageViews": 4245
+    "pageViews": 4229
   },
   {
     "qid": "Q756320",
@@ -2651,17 +2640,6 @@
     "pageViews": 4180
   },
   {
-    "qid": "Q704756",
-    "title": "Claas is founded",
-    "subtitle": "International agricultural machinery company from Harsewinkel, Germany",
-    "year": 1913,
-    "fact": "CLAAS is an agricultural machinery manufacturer based in Harsewinkel, Germany, in the federal state of North Rhine Westphalia.",
-    "wikipediaSlug": "Claas",
-    "image": "CLAAS_Dominator_96_Västerby_03b.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4104
-  },
-  {
     "qid": "Q466985",
     "title": "Thalys is founded",
     "subtitle": "High-speed train service connecting the Netherlands, Belgium, Germany and France",
@@ -2670,7 +2648,29 @@
     "wikipediaSlug": "Thalys",
     "image": "Hoofddorp_Thalys_TGV-PBA_4534_trein_9340_Paris-Nord_-_Flickr_-_Rob_Dammers.jpg",
     "imageRepo": "commons",
-    "pageViews": 3947
+    "pageViews": 4062
+  },
+  {
+    "qid": "Q158886",
+    "title": "Nuclear Blast is founded",
+    "subtitle": "German independent record label, specialised in metal and related music styles",
+    "year": 1987,
+    "fact": "Nuclear Blast Records is a German record label with subsidiaries in Germany, the United States and Brazil.",
+    "wikipediaSlug": "Nuclear_Blast_Records",
+    "image": "Nuclear_Blast_Records_Logo.png",
+    "imageRepo": "enwiki",
+    "pageViews": 3791
+  },
+  {
+    "qid": "Q4923294",
+    "title": "GMM Grammy is founded",
+    "subtitle": "Entertainment media group company in Thailand",
+    "year": 1983,
+    "fact": "GMM Grammy Public Company Limited is the largest media conglomerate entertainment company in Thailand.",
+    "wikipediaSlug": "GMM_Grammy",
+    "image": "Buildinggmm.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3617
   },
   {
     "qid": "Q326013",
@@ -2681,7 +2681,7 @@
     "wikipediaSlug": "Neoplan",
     "image": "Co_Bus_airport_bus_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 3500
+    "pageViews": 3581
   },
   {
     "qid": "Q1251215",
@@ -2695,17 +2695,6 @@
     "pageViews": 3319
   },
   {
-    "qid": "Q158867",
-    "title": "Century Media Records is founded",
-    "subtitle": "German record label",
-    "year": 1988,
-    "fact": "Century Media Records is a German heavy metal record label with offices in Germany, the United States and the United Kingdom.",
-    "wikipediaSlug": "Century_Media_Records",
-    "image": "Logo_in_use.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3009
-  },
-  {
     "qid": "Q2310883",
     "title": "Spinnin' Records is founded",
     "subtitle": "Dutch record label based in Hilversum",
@@ -2714,7 +2703,18 @@
     "wikipediaSlug": "Spinnin%27_Records",
     "image": "Spinnin'_Records_logo.svg",
     "imageRepo": "commons",
-    "pageViews": 2860
+    "pageViews": 3109
+  },
+  {
+    "qid": "Q158867",
+    "title": "Century Media Records is founded",
+    "subtitle": "German record label",
+    "year": 1988,
+    "fact": "Century Media Records is a German heavy metal record label with offices in Germany, the United States and the United Kingdom.",
+    "wikipediaSlug": "Century_Media_Records",
+    "image": "Logo_in_use.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3100
   },
   {
     "qid": "Q27207017",
@@ -2725,7 +2725,7 @@
     "wikipediaSlug": "Nestl%C3%A9_Bear_Brand",
     "image": "Nestlé_Bear_Brand_logo.png",
     "imageRepo": "enwiki",
-    "pageViews": 2732
+    "pageViews": 2257
   },
   {
     "qid": "Q867072",
@@ -2736,6 +2736,6 @@
     "wikipediaSlug": "Fundaci%C3%B3_Joan_Mir%C3%B3",
     "image": "Joan_Miró_i_l'Objecte_2016.jpg",
     "imageRepo": "commons",
-    "pageViews": 1244
+    "pageViews": 1406
   }
 ]

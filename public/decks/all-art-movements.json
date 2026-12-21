@@ -8,18 +8,7 @@
     "wikipediaSlug": "Renaissance",
     "image": "El_nacimiento_de_Venus,_por_Sandro_Botticelli.jpg",
     "imageRepo": "commons",
-    "pageViews": 117676
-  },
-  {
-    "qid": "Q131221",
-    "title": "Futurism movement begins",
-    "subtitle": "Art movement",
-    "year": 1909,
-    "fact": "Futurism was an artistic and social movement that originated in Italy, and to a lesser extent in other countries, in the early 20th century.",
-    "wikipediaSlug": "Futurism",
-    "image": "Gino_Severini,_1912,_Dynamic_Hieroglyphic_of_the_Bal_Tabarin,_oil_on_canvas_with_sequins,_161.6_x_156.2_cm_(63.6_x_61.5_in.),_Museum_of_Modern_Art,_New_York.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 96686
+    "pageViews": 112477
   },
   {
     "qid": "Q37068",
@@ -30,7 +19,7 @@
     "wikipediaSlug": "Romanticism",
     "image": "Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg",
     "imageRepo": "commons",
-    "pageViews": 75672
+    "pageViews": 70886
   },
   {
     "qid": "Q173782",
@@ -41,7 +30,7 @@
     "wikipediaSlug": "Art_Deco",
     "image": "Chrysler_Building_1_(4684845155).jpg",
     "imageRepo": "commons",
-    "pageViews": 68725
+    "pageViews": 63264
   },
   {
     "qid": "Q34636",
@@ -52,7 +41,29 @@
     "wikipediaSlug": "Art_Nouveau",
     "image": "Tassel_House_stairway.JPG",
     "imageRepo": "commons",
-    "pageViews": 55897
+    "pageViews": 55000
+  },
+  {
+    "qid": "Q6034",
+    "title": "Dada movement begins",
+    "subtitle": "Art movement",
+    "year": 1910,
+    "fact": "Dada or Dadaism was an international art movement that developed in the context of the Great War and Futurism first established in Zürich, Switzerland, and later quickly spread to Berlin, Paris, New York City and a variety of artistic centers in Europe and Asia.",
+    "wikipediaSlug": "Dada",
+    "image": "Grand_opening_of_the_first_Dada_exhibition,_Berlin,_5_June_1920.jpg",
+    "imageRepo": "commons",
+    "pageViews": 51350
+  },
+  {
+    "qid": "Q39427",
+    "title": "Surrealism movement begins",
+    "subtitle": "Art movement",
+    "year": 1920,
+    "fact": "Surrealism is an art and cultural movement that developed in Europe in the aftermath of World War I in which artists aimed to allow the unconscious mind to express itself, often resulting in the depiction of illogical or dreamlike scenes and ideas.",
+    "wikipediaSlug": "Surrealism",
+    "image": "MagrittePipe.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 49658
   },
   {
     "qid": "Q40415",
@@ -66,15 +77,15 @@
     "pageViews": 49547
   },
   {
-    "qid": "Q39427",
-    "title": "Surrealism movement begins",
+    "qid": "Q124354",
+    "title": "Bauhaus movement begins",
     "subtitle": "Art movement",
-    "year": 1920,
-    "fact": "Surrealism is an art and cultural movement that developed in Europe in the aftermath of World War I in which artists aimed to allow the unconscious mind to express itself, often resulting in the depiction of illogical or dreamlike scenes and ideas.",
-    "wikipediaSlug": "Surrealism",
-    "image": "MagrittePipe.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 48998
+    "year": 1919,
+    "fact": "The Staatliches Bauhaus, commonly known as the Bauhaus, was a German art school operational from 1919 to 1933 that combined crafts and the fine arts.",
+    "wikipediaSlug": "Bauhaus",
+    "image": "6265_Dessau.JPG",
+    "imageRepo": "commons",
+    "pageViews": 49498
   },
   {
     "qid": "Q37853",
@@ -85,29 +96,7 @@
     "wikipediaSlug": "Baroque",
     "image": "WLA_metmuseum_Venus_and_Adonis_by_Peter_Paul_Rubens.jpg",
     "imageRepo": "commons",
-    "pageViews": 47630
-  },
-  {
-    "qid": "Q124354",
-    "title": "Bauhaus movement begins",
-    "subtitle": "Art movement",
-    "year": 1919,
-    "fact": "The Staatliches Bauhaus, commonly known as the Bauhaus, was a German art school operational from 1919 to 1933 that combined crafts and the fine arts.",
-    "wikipediaSlug": "Bauhaus",
-    "image": "6265_Dessau.JPG",
-    "imageRepo": "commons",
-    "pageViews": 47188
-  },
-  {
-    "qid": "Q6034",
-    "title": "Dada movement begins",
-    "subtitle": "Art movement",
-    "year": 1910,
-    "fact": "Dada or Dadaism was an international art movement that developed in the context of the Great War and Futurism first established in Zürich, Switzerland, and later quickly spread to Berlin, Paris, New York City and a variety of artistic centers in Europe and Asia.",
-    "wikipediaSlug": "Dada",
-    "image": "Grand_opening_of_the_first_Dada_exhibition,_Berlin,_5_June_1920.jpg",
-    "imageRepo": "commons",
-    "pageViews": 46344
+    "pageViews": 47506
   },
   {
     "qid": "Q47783",
@@ -118,7 +107,7 @@
     "wikipediaSlug": "Postmodernism",
     "image": "London_-_Vauxhall_Bridge_Road_-_South_Bank_-_Jubilee_Walkway_-_View_East_on_SIS_(MI6_-_Secret_Intelligence_Services)_Building_1989-94_by_Terry_Farrell.jpg",
     "imageRepo": "commons",
-    "pageViews": 39876
+    "pageViews": 38194
   },
   {
     "qid": "Q6010",
@@ -129,7 +118,7 @@
     "wikipediaSlug": "Rapping",
     "image": "50_cent_en_concierto.jpg",
     "imageRepo": "commons",
-    "pageViews": 35534
+    "pageViews": 34360
   },
   {
     "qid": "Q878985",
@@ -140,18 +129,7 @@
     "wikipediaSlug": "Modernism",
     "image": "Les_Demoiselles_d'Avignon.jpg",
     "imageRepo": "enwiki",
-    "pageViews": 33976
-  },
-  {
-    "qid": "Q185905",
-    "title": "Ukiyo-e movement begins",
-    "subtitle": "Art movement",
-    "year": 1700,
-    "fact": "Ukiyo-e (浮世絵) is a genre of Japanese art that flourished from the 17th through 19th centuries.",
-    "wikipediaSlug": "Ukiyo-e",
-    "image": "Shibai_Ukie_by_Masanobu_Okumura.jpg",
-    "imageRepo": "commons",
-    "pageViews": 31849
+    "pageViews": 32446
   },
   {
     "qid": "Q42934",
@@ -162,7 +140,29 @@
     "wikipediaSlug": "Cubism",
     "image": "Pablo_Picasso,_1910,_Girl_with_a_Mandolin_(Fanny_Tellier),_oil_on_canvas,_100.3_x_73.6_cm,_Museum_of_Modern_Art_New_York..jpg",
     "imageRepo": "enwiki",
-    "pageViews": 29886
+    "pageViews": 31394
+  },
+  {
+    "qid": "Q185905",
+    "title": "Ukiyo-e movement begins",
+    "subtitle": "Art movement",
+    "year": 1700,
+    "fact": "Ukiyo-e (浮世絵) is a genre of Japanese art that flourished from the 17th through 19th centuries.",
+    "wikipediaSlug": "Ukiyo-e",
+    "image": "Shibai_Ukie_by_Masanobu_Okumura.jpg",
+    "imageRepo": "commons",
+    "pageViews": 31365
+  },
+  {
+    "qid": "Q131221",
+    "title": "Futurism movement begins",
+    "subtitle": "Art movement",
+    "year": 1909,
+    "fact": "Futurism was an artistic and social movement that originated in Italy, and to a lesser extent in other countries, in the early 20th century.",
+    "wikipediaSlug": "Futurism",
+    "image": "Gino_Severini,_1912,_Dynamic_Hieroglyphic_of_the_Bal_Tabarin,_oil_on_canvas_with_sequins,_161.6_x_156.2_cm_(63.6_x_61.5_in.),_Museum_of_Modern_Art,_New_York.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 28596
   },
   {
     "qid": "Q184814",
@@ -173,29 +173,7 @@
     "wikipediaSlug": "Pre-Raphaelite_Brotherhood",
     "image": "Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project.jpg",
     "imageRepo": "commons",
-    "pageViews": 27788
-  },
-  {
-    "qid": "Q134147",
-    "title": "Pop art movement begins",
-    "subtitle": "Art movement",
-    "year": 1950,
-    "fact": "Pop art is an art movement that emerged in the United Kingdom and the United States during the mid-to late 1950s.",
-    "wikipediaSlug": "Pop_art",
-    "image": "I_was_a_Rich_Man's_Plaything_1947.jpg",
-    "imageRepo": "enwiki",
-    "pageViews": 24403
-  },
-  {
-    "qid": "Q330369",
-    "title": "Arts and Crafts movement movement begins",
-    "subtitle": "Art movement",
-    "year": 1880,
-    "fact": "The Arts and Crafts movement was an international trend in the decorative and fine arts that developed earliest and most fully in the British Isles and subsequently spread across the British Empire and to the rest of Europe and North America.",
-    "wikipediaSlug": "Arts_and_Crafts_movement",
-    "image": "William_Morris_design_for_Trellis_wallpaper_1862.jpg",
-    "imageRepo": "commons",
-    "pageViews": 23314
+    "pageViews": 27508
   },
   {
     "qid": "Q80113",
@@ -206,7 +184,29 @@
     "wikipediaSlug": "Expressionism",
     "image": "Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg",
     "imageRepo": "commons",
-    "pageViews": 22866
+    "pageViews": 24985
+  },
+  {
+    "qid": "Q134147",
+    "title": "Pop art movement begins",
+    "subtitle": "Art movement",
+    "year": 1950,
+    "fact": "Pop art is an art movement that emerged in the United Kingdom and the United States during the mid-to late 1950s.",
+    "wikipediaSlug": "Pop_art",
+    "image": "I_was_a_Rich_Man's_Plaything_1947.jpg",
+    "imageRepo": "enwiki",
+    "pageViews": 24099
+  },
+  {
+    "qid": "Q330369",
+    "title": "Arts and Crafts movement movement begins",
+    "subtitle": "Art movement",
+    "year": 1880,
+    "fact": "The Arts and Crafts movement was an international trend in the decorative and fine arts that developed earliest and most fully in the British Isles and subsequently spread across the British Empire and to the rest of Europe and North America.",
+    "wikipediaSlug": "Arts_and_Crafts_movement",
+    "image": "William_Morris_design_for_Trellis_wallpaper_1862.jpg",
+    "imageRepo": "commons",
+    "pageViews": 22590
   },
   {
     "qid": "Q14378",
@@ -217,7 +217,7 @@
     "wikipediaSlug": "Neoclassicism",
     "image": "Psyche_revived_by_cupid's_kiss,_Paris_2_October_2011_002.jpg",
     "imageRepo": "commons",
-    "pageViews": 22294
+    "pageViews": 21829
   },
   {
     "qid": "Q166593",
@@ -228,7 +228,7 @@
     "wikipediaSlug": "Fauvism",
     "image": "Matisse-Woman-with-a-Hat.jpg",
     "imageRepo": "commons",
-    "pageViews": 21077
+    "pageViews": 20713
   },
   {
     "qid": "Q131808",
@@ -239,51 +239,7 @@
     "wikipediaSlug": "Mannerism",
     "image": "Parmigianino_-_Madonna_dal_collo_lungo_-_Google_Art_Project.jpg",
     "imageRepo": "commons",
-    "pageViews": 20076
-  },
-  {
-    "qid": "Q108908",
-    "title": "Fluxus movement begins",
-    "subtitle": "Art movement",
-    "year": 1960,
-    "fact": "Fluxus was an international, interdisciplinary community of artists, composers, designers, and poets during the 1960s and 1970s who, inspired by John Cage, engaged in experimental art performances which emphasized the artistic tradition of chance-based process over the finished product.",
-    "wikipediaSlug": "Fluxus",
-    "image": "Festum_Fluxorum_Fluxus.png",
-    "imageRepo": "commons",
-    "pageViews": 16430
-  },
-  {
-    "qid": "Q38166",
-    "title": "Modern art movement begins",
-    "subtitle": "Art movement",
-    "year": 1860,
-    "fact": "Modern art includes artistic work produced during the period extending roughly from the 1860s to the 1970s, and denotes the styles and philosophies of the art produced during that era.",
-    "wikipediaSlug": "Modern_art",
-    "image": "Vincent_van_Gogh_-_Road_with_Cypress_and_Star_-_c._12-15_May_1890.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14930
-  },
-  {
-    "qid": "Q180902",
-    "title": "Socialist realism movement begins",
-    "subtitle": "Art movement",
-    "year": 1932,
-    "fact": "Socialist realism, also known as socrealism, is a style of idealized realistic art that was developed in the Soviet Union and was the official cultural doctrine in that country between 1932 and 1988, as well as in other socialist countries after World War II.",
-    "wikipediaSlug": "Socialist_realism",
-    "image": "Isaak_Brodsky_stalin02.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14588
-  },
-  {
-    "qid": "Q203209",
-    "title": "Conceptual art movement begins",
-    "subtitle": "Art movement",
-    "year": 1960,
-    "fact": "Conceptual art, also referred to as conceptualism, is art in which the concept(s) or idea(s) involved in the work are prioritized equally to or more than traditional aesthetic, technical, and material concerns.",
-    "wikipediaSlug": "Conceptual_art",
-    "image": "Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg",
-    "imageRepo": "commons",
-    "pageViews": 14403
+    "pageViews": 18071
   },
   {
     "qid": "Q166713",
@@ -294,7 +250,40 @@
     "wikipediaSlug": "Post-Impressionism",
     "image": "Henri_Rousseau_(French)_-_A_Centennial_of_Independence_-_Google_Art_Project.jpg",
     "imageRepo": "commons",
-    "pageViews": 13761
+    "pageViews": 15258
+  },
+  {
+    "qid": "Q38166",
+    "title": "Modern art movement begins",
+    "subtitle": "Art movement",
+    "year": 1860,
+    "fact": "Modern art includes artistic work produced during the period extending roughly from the 1860s to the 1970s, and denotes the styles and philosophies of the art produced during that era.",
+    "wikipediaSlug": "Modern_art",
+    "image": "Vincent_van_Gogh_-_Road_with_Cypress_and_Star_-_c._12-15_May_1890.jpg",
+    "imageRepo": "commons",
+    "pageViews": 14610
+  },
+  {
+    "qid": "Q180902",
+    "title": "Socialist realism movement begins",
+    "subtitle": "Art movement",
+    "year": 1932,
+    "fact": "Socialist realism, also known as socrealism, is a style of idealized realistic art that was developed in the Soviet Union and was the official cultural doctrine in that country between 1932 and 1988, as well as in other socialist countries after World War II.",
+    "wikipediaSlug": "Socialist_realism",
+    "image": "Isaak_Brodsky_stalin02.jpg",
+    "imageRepo": "commons",
+    "pageViews": 14479
+  },
+  {
+    "qid": "Q108908",
+    "title": "Fluxus movement begins",
+    "subtitle": "Art movement",
+    "year": 1960,
+    "fact": "Fluxus was an international, interdisciplinary community of artists, composers, designers, and poets during the 1960s and 1970s who, inspired by John Cage, engaged in experimental art performances which emphasized the artistic tradition of chance-based process over the finished product.",
+    "wikipediaSlug": "Fluxus",
+    "image": "Festum_Fluxorum_Fluxus.png",
+    "imageRepo": "commons",
+    "pageViews": 14435
   },
   {
     "qid": "Q164800",
@@ -305,7 +294,7 @@
     "wikipediaSlug": "Symbolism_(movement)",
     "image": "The_Death_of_the_Grave_Digger.jpg",
     "imageRepo": "commons",
-    "pageViews": 13512
+    "pageViews": 12650
   },
   {
     "qid": "Q207103",
@@ -316,7 +305,7 @@
     "wikipediaSlug": "Constructivism_(art)",
     "image": "Klinom_Krasnym_Bej_Belych.JPG",
     "imageRepo": "commons",
-    "pageViews": 12430
+    "pageViews": 11481
   },
   {
     "qid": "Q207445",
@@ -327,29 +316,7 @@
     "wikipediaSlug": "De_Stijl",
     "image": "Theo_van_Doesburg_Composition_VII_(the_three_graces).jpg",
     "imageRepo": "commons",
-    "pageViews": 11318
-  },
-  {
-    "qid": "Q208208",
-    "title": "Vienna Secession movement begins",
-    "subtitle": "Art movement",
-    "year": 1897,
-    "fact": "The Vienna Secession is an art movement, adjacent to Art Nouveau, and that was formed in 1897 by a group of formidably talented Austrian painters, graphic artists, sculptors and architects, including Josef Hoffman, Koloman Moser, Otto Wagner and Gustav Klimt.",
-    "wikipediaSlug": "Vienna_Secession",
-    "image": "Secession_2016,_Vienna.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10676
-  },
-  {
-    "qid": "Q170292",
-    "title": "Classicism movement begins",
-    "subtitle": "Art movement",
-    "year": 1660,
-    "fact": "Classicism, in the arts, refers generally to a high regard for a classical period, classical antiquity in the Western tradition, as setting standards for taste which the classicists seek to emulate.",
-    "wikipediaSlug": "Classicism",
-    "image": "David-Oath_of_the_Horatii-1784.jpg",
-    "imageRepo": "commons",
-    "pageViews": 10281
+    "pageViews": 10411
   },
   {
     "qid": "Q46825",
@@ -360,7 +327,40 @@
     "wikipediaSlug": "Gothic_art",
     "image": "Cenral_tympanum_Chartres.jpg",
     "imageRepo": "commons",
-    "pageViews": 10073
+    "pageViews": 9852
+  },
+  {
+    "qid": "Q208208",
+    "title": "Vienna Secession movement begins",
+    "subtitle": "Art movement",
+    "year": 1897,
+    "fact": "The Vienna Secession is an art movement, adjacent to Art Nouveau, and that was formed in 1897 by a group of formidably talented Austrian painters, graphic artists, sculptors and architects, including Josef Hoffman, Koloman Moser, Otto Wagner and Gustav Klimt.",
+    "wikipediaSlug": "Vienna_Secession",
+    "image": "Secession_2016,_Vienna.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9741
+  },
+  {
+    "qid": "Q203209",
+    "title": "Conceptual art movement begins",
+    "subtitle": "Art movement",
+    "year": 1960,
+    "fact": "Conceptual art, also referred to as conceptualism, is art in which the concept(s) or idea(s) involved in the work are prioritized equally to or more than traditional aesthetic, technical, and material concerns.",
+    "wikipediaSlug": "Conceptual_art",
+    "image": "Marcel_Duchamp,_1917,_Fountain,_photograph_by_Alfred_Stieglitz.jpg",
+    "imageRepo": "commons",
+    "pageViews": 9239
+  },
+  {
+    "qid": "Q170292",
+    "title": "Classicism movement begins",
+    "subtitle": "Art movement",
+    "year": 1660,
+    "fact": "Classicism, in the arts, refers generally to a high regard for a classical period, classical antiquity in the Western tradition, as setting standards for taste which the classicists seek to emulate.",
+    "wikipediaSlug": "Classicism",
+    "image": "David-Oath_of_the_Horatii-1784.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8416
   },
   {
     "qid": "Q1132127",
@@ -371,18 +371,7 @@
     "wikipediaSlug": "Hip-hop_culture",
     "image": "Dj_Grandmaster_Flash-01-mika.jpg",
     "imageRepo": "commons",
-    "pageViews": 9088
-  },
-  {
-    "qid": "Q751880",
-    "title": "Japonisme movement begins",
-    "subtitle": "Art movement",
-    "year": 1858,
-    "fact": "Japonisme is a French term that refers to the popularity and influence of Japanese art and design among a number of Western European artists in the nineteenth century following the forced reopening of foreign trade with Japan in 1858.",
-    "wikipediaSlug": "Japonisme",
-    "image": "James_Tissot_-_Young_Ladies_Looking_at_Japanese_Objects.jpg",
-    "imageRepo": "commons",
-    "pageViews": 8549
+    "pageViews": 8132
   },
   {
     "qid": "Q191970",
@@ -393,7 +382,18 @@
     "wikipediaSlug": "Suprematism",
     "image": "Supremus_55_(Malevich,_1916).jpg",
     "imageRepo": "commons",
-    "pageViews": 8459
+    "pageViews": 8128
+  },
+  {
+    "qid": "Q751880",
+    "title": "Japonisme movement begins",
+    "subtitle": "Art movement",
+    "year": 1858,
+    "fact": "Japonisme is a French term that refers to the popularity and influence of Japanese art and design among a number of Western European artists in the nineteenth century following the forced reopening of foreign trade with Japan in 1858.",
+    "wikipediaSlug": "Japonisme",
+    "image": "James_Tissot_-_Young_Ladies_Looking_at_Japanese_Objects.jpg",
+    "imageRepo": "commons",
+    "pageViews": 7526
   },
   {
     "qid": "Q182331",
@@ -404,7 +404,7 @@
     "wikipediaSlug": "Op_art",
     "image": "Dizingoff_Square.JPG",
     "imageRepo": "commons",
-    "pageViews": 7441
+    "pageViews": 7248
   },
   {
     "qid": "Q157123",
@@ -415,7 +415,7 @@
     "wikipediaSlug": "Carolingian_Renaissance",
     "image": "Minuscule_caroline.jpg",
     "imageRepo": "commons",
-    "pageViews": 6274
+    "pageViews": 6175
   },
   {
     "qid": "Q46805",
@@ -437,7 +437,7 @@
     "wikipediaSlug": "Die_Br%C3%BCcke",
     "image": "Programm_der_Brücke.jpg",
     "imageRepo": "commons",
-    "pageViews": 4638
+    "pageViews": 3949
   },
   {
     "qid": "Q503708",
@@ -448,6 +448,6 @@
     "wikipediaSlug": "Nabis_(art)",
     "image": "Serusier_-_the_talisman.JPG",
     "imageRepo": "commons",
-    "pageViews": 3653
+    "pageViews": 3085
   }
 ]

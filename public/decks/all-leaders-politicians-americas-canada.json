@@ -8,7 +8,7 @@
     "wikipediaSlug": "Mark_Carney",
     "image": "2025-11-14_InaugurationREM_Deux-Montagnes_Mark_Carney.jpg",
     "imageRepo": "commons",
-    "pageViews": 257543
+    "pageViews": 202731
   },
   {
     "qid": "Q3099714",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Justin_Trudeau",
     "image": "Prime_Minister_Trudeau's_message_on_Christmas_2023_(0m29s)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 170480
+    "pageViews": 175878
   },
   {
     "qid": "Q8619",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Pierre_Trudeau",
     "image": "Prime_Minister_Pierre_Trudeau_1975_(UPI_press_photo)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 59356
+    "pageViews": 58391
   },
   {
     "qid": "Q206",
@@ -41,7 +41,7 @@
     "wikipediaSlug": "Stephen_Harper",
     "image": "Stephen_Harper_by_Remy_Steinegger_Infobox.jpg",
     "imageRepo": "commons",
-    "pageViews": 32598
+    "pageViews": 31459
   },
   {
     "qid": "Q128543",
@@ -52,7 +52,7 @@
     "wikipediaSlug": "Jean_Chr%C3%A9tien",
     "image": "Jean_Chrétien_1993.jpg",
     "imageRepo": "commons",
-    "pageViews": 25294
+    "pageViews": 25809
   },
   {
     "qid": "Q128563",
@@ -63,7 +63,7 @@
     "wikipediaSlug": "Brian_Mulroney",
     "image": "Brian_Mulroney_1984_(cropped)(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 22850
+    "pageViews": 23877
   },
   {
     "qid": "Q128633",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "William_Lyon_Mackenzie_King",
     "image": "William_Lyon_Mackenzie_King_1942_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 22434
+    "pageViews": 22629
   },
   {
     "qid": "Q128702",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "John_A._Macdonald",
     "image": "John_A_Macdonald_(ca._1875).jpg",
     "imageRepo": "commons",
-    "pageViews": 21005
+    "pageViews": 22098
   },
   {
     "qid": "Q128553",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Kim_Campbell",
     "image": "Kim_Campbell.jpg",
     "imageRepo": "commons",
-    "pageViews": 18482
+    "pageViews": 16879
   },
   {
     "qid": "Q128604",
@@ -107,7 +107,7 @@
     "wikipediaSlug": "Lester_B._Pearson",
     "image": "Lester_B._Pearson_(1963_ABC_press_photo).jpg",
     "imageRepo": "commons",
-    "pageViews": 14955
+    "pageViews": 14653
   },
   {
     "qid": "Q128529",
@@ -118,18 +118,7 @@
     "wikipediaSlug": "Paul_Martin",
     "image": "Paul_Martin_in_2011_crop.jpg",
     "imageRepo": "commons",
-    "pageViews": 14523
-  },
-  {
-    "qid": "Q128574",
-    "title": "Joe Clark becomes prime minister of Canada",
-    "subtitle": null,
-    "year": 1979,
-    "fact": "Charles Joseph Clark is a Canadian businessman, writer, and retired politician who served as the 16th prime minister of Canada from 1979 to 1980.",
-    "wikipediaSlug": "Joe_Clark",
-    "image": "Joe_Clark_being_interviewed_1979_crop.jpg",
-    "imageRepo": "commons",
-    "pageViews": 13547
+    "pageViews": 14200
   },
   {
     "qid": "Q128614",
@@ -140,7 +129,7 @@
     "wikipediaSlug": "John_Diefenbaker",
     "image": "John_G._Diefenbaker.jpg",
     "imageRepo": "commons",
-    "pageViews": 11849
+    "pageViews": 11816
   },
   {
     "qid": "Q128664",
@@ -154,6 +143,17 @@
     "pageViews": 11089
   },
   {
+    "qid": "Q128574",
+    "title": "Joe Clark becomes prime minister of Canada",
+    "subtitle": null,
+    "year": 1979,
+    "fact": "Charles Joseph Clark is a Canadian businessman, writer, and retired politician who served as the 16th prime minister of Canada from 1979 to 1980.",
+    "wikipediaSlug": "Joe_Clark",
+    "image": "Joe_Clark_being_interviewed_1979_crop.jpg",
+    "imageRepo": "commons",
+    "pageViews": 10563
+  },
+  {
     "qid": "Q128568",
     "title": "John Turner becomes prime minister of Canada",
     "subtitle": null,
@@ -162,7 +162,7 @@
     "wikipediaSlug": "John_Turner",
     "image": "Finance_Minister_John_Turner_speaks_to_reporters_1975_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 9019
+    "pageViews": 9193
   },
   {
     "qid": "Q128655",
@@ -173,7 +173,7 @@
     "wikipediaSlug": "Robert_Borden",
     "image": "Sir_Robert_Borden,_in_the_1910’s_Sir_Robert_Borden,_dans_les_années_1910_(7196134714).jpg",
     "imageRepo": "commons",
-    "pageViews": 8546
+    "pageViews": 7918
   },
   {
     "qid": "Q128626",
@@ -184,7 +184,7 @@
     "wikipediaSlug": "Louis_St._Laurent",
     "image": "Louis_St._Laurent_portrait.jpg",
     "imageRepo": "commons",
-    "pageViews": 5892
+    "pageViews": 5935
   },
   {
     "qid": "Q128696",
@@ -195,7 +195,7 @@
     "wikipediaSlug": "John_Abbott",
     "image": "SirJohnAbbott1.jpg",
     "imageRepo": "commons",
-    "pageViews": 5036
+    "pageViews": 4740
   },
   {
     "qid": "Q128641",
@@ -209,17 +209,6 @@
     "pageViews": 4629
   },
   {
-    "qid": "Q128708",
-    "title": "Alexander Mackenzie becomes prime minister of Canada",
-    "subtitle": null,
-    "year": 1873,
-    "fact": "Alexander Mackenzie was a Scottish-Canadian stonemason and politician who served as the second prime minister of Canada from 1873 to 1878.",
-    "wikipediaSlug": "Alexander_Mackenzie_(politician)",
-    "image": "Alexander_MacKenzie_-_portrait.jpg",
-    "imageRepo": "commons",
-    "pageViews": 4445
-  },
-  {
     "qid": "Q128672",
     "title": "Charles Tupper becomes prime minister of Canada",
     "subtitle": null,
@@ -228,7 +217,18 @@
     "wikipediaSlug": "Charles_Tupper",
     "image": "Sir_charles_tupper_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 4360
+    "pageViews": 4590
+  },
+  {
+    "qid": "Q128708",
+    "title": "Alexander Mackenzie becomes prime minister of Canada",
+    "subtitle": null,
+    "year": 1873,
+    "fact": "Alexander Mackenzie was a Scottish-Canadian stonemason and politician who served as the second prime minister of Canada from 1873 to 1878.",
+    "wikipediaSlug": "Alexander_Mackenzie_(politician)",
+    "image": "Alexander_MacKenzie_-_portrait.jpg",
+    "imageRepo": "commons",
+    "pageViews": 4391
   },
   {
     "qid": "Q128645",
@@ -239,7 +239,7 @@
     "wikipediaSlug": "Arthur_Meighen",
     "image": "Former_PM_Arthur_Meighen.jpg",
     "imageRepo": "commons",
-    "pageViews": 4151
+    "pageViews": 4111
   },
   {
     "qid": "Q128686",
@@ -250,7 +250,7 @@
     "wikipediaSlug": "John_Sparrow_David_Thompson",
     "image": "Sir_John_SD_Thompson.jpg",
     "imageRepo": "commons",
-    "pageViews": 3141
+    "pageViews": 3009
   },
   {
     "qid": "Q128677",
@@ -261,6 +261,6 @@
     "wikipediaSlug": "Mackenzie_Bowell",
     "image": "SirMackenzieBowell.jpg",
     "imageRepo": "commons",
-    "pageViews": 2472
+    "pageViews": 2538
   }
 ]

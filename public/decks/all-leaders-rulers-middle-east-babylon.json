@@ -8,7 +8,7 @@
     "wikipediaSlug": "Nebuchadnezzar_II",
     "image": "Nebuchadnezzar_II_crop.png",
     "imageRepo": "commons",
-    "pageViews": 88714
+    "pageViews": 65475
   },
   {
     "qid": "Q36359",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Hammurabi",
     "image": "F0182_Louvre_Code_Hammourabi_Bas-relief_Sb8_rwk.jpg",
     "imageRepo": "commons",
-    "pageViews": 26321
+    "pageViews": 26172
   },
   {
     "qid": "Q171191",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Ashurbanipal",
     "image": "AshurbanipalKingOfAssyria.jpg",
     "imageRepo": "commons",
-    "pageViews": 23457
+    "pageViews": 20133
   },
   {
     "qid": "Q207140",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Sennacherib",
     "image": "Sanherib-tr-4271.jpg",
     "imageRepo": "commons",
-    "pageViews": 14885
-  },
-  {
-    "qid": "Q208336",
-    "title": "Sargon II becomes King of Babylon",
-    "subtitle": null,
-    "year": -709,
-    "fact": "Sargon II was the king of the Neo-Assyrian Empire from 722 BC to his death in battle in 705.",
-    "wikipediaSlug": "Sargon_II",
-    "image": "Sargon_II,_Iraq_Museum_in_Baghdad.jpg",
-    "imageRepo": "commons",
-    "pageViews": 9464
+    "pageViews": 14658
   },
   {
     "qid": "Q239414",
@@ -63,7 +52,18 @@
     "wikipediaSlug": "Nabonidus",
     "image": "Detail,_stele_of_Nabonidus._Nabonidus_wears_the_traditional_dress_of_a_Babylonian_king,_holding_objects_symbolizing_justice_and_power.jpg",
     "imageRepo": "commons",
-    "pageViews": 9312
+    "pageViews": 9874
+  },
+  {
+    "qid": "Q208336",
+    "title": "Sargon II becomes King of Babylon",
+    "subtitle": null,
+    "year": -709,
+    "fact": "Sargon II was the king of the Neo-Assyrian Empire from 722 BC to his death in battle in 705.",
+    "wikipediaSlug": "Sargon_II",
+    "image": "Sargon_II,_Iraq_Museum_in_Baghdad.jpg",
+    "imageRepo": "commons",
+    "pageViews": 8372
   },
   {
     "qid": "Q210074",
@@ -74,7 +74,7 @@
     "wikipediaSlug": "Tiglath-Pileser_III",
     "image": "Tilglath_pileser_iii.jpg",
     "imageRepo": "commons",
-    "pageViews": 7382
+    "pageViews": 6800
   },
   {
     "qid": "Q310640",
@@ -85,7 +85,7 @@
     "wikipediaSlug": "Shalmaneser_V",
     "image": "Shalmaneser_V_crown_prince.png",
     "imageRepo": "commons",
-    "pageViews": 3366
+    "pageViews": 3010
   },
   {
     "qid": "Q315465",
@@ -96,18 +96,7 @@
     "wikipediaSlug": "Shamshi-Adad_V",
     "image": "Shamshi-Adad_V-1.jpg",
     "imageRepo": "commons",
-    "pageViews": 1769
-  },
-  {
-    "qid": "Q391038",
-    "title": "Shamash-shum-ukin becomes King of Babylon",
-    "subtitle": null,
-    "year": -667,
-    "fact": "Šamaš-šuma-ukin, was king of Babylon as a vassal of the Neo-Assyrian Empire from 668 BC to his death in 648.",
-    "wikipediaSlug": "%C5%A0ama%C5%A1-%C5%A1uma-ukin",
-    "image": "Seal_of_Shamash-shum-ukin_BM_77611.jpg",
-    "imageRepo": "commons",
-    "pageViews": 1673
+    "pageViews": 1602
   },
   {
     "qid": "Q325917",
@@ -118,7 +107,7 @@
     "wikipediaSlug": "Samsu-iluna",
     "image": "Record_of_the_sale_of_land_in_the_reign_of_Samsu-Iluna.jpg",
     "imageRepo": "commons",
-    "pageViews": 1363
+    "pageViews": 1528
   },
   {
     "qid": "Q356505",
@@ -129,6 +118,6 @@
     "wikipediaSlug": "Marduk-apla-iddina_II",
     "image": "Vorderasiatisches_Museum_Berlin_027.jpg",
     "imageRepo": "commons",
-    "pageViews": 1361
+    "pageViews": 1229
   }
 ]

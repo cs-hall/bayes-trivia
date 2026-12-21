@@ -8,7 +8,7 @@
     "wikipediaSlug": "Mary,_Queen_of_Scots",
     "image": "François_Clouet_-_Mary,_Queen_of_Scots_(1542-87)_-_Google_Art_Project.jpg",
     "imageRepo": "commons",
-    "pageViews": 242280
+    "pageViews": 205427
   },
   {
     "qid": "Q79972",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "James_VI_and_I",
     "image": "JamesIEngland.jpg",
     "imageRepo": "commons",
-    "pageViews": 207784
+    "pageViews": 200267
   },
   {
     "qid": "Q81506",
@@ -30,18 +30,7 @@
     "wikipediaSlug": "Charles_I_of_England",
     "image": "King_Charles_I_after_original_by_van_Dyck.jpg",
     "imageRepo": "commons",
-    "pageViews": 189010
-  },
-  {
-    "qid": "Q119702",
-    "title": "Anne of Great Britain becomes queen of Scotland",
-    "subtitle": null,
-    "year": 1702,
-    "fact": "Anne was Queen of England, Scotland, and Ireland from 8 March 1702, and Queen of Great Britain and Ireland following the ratification of the Acts of Union 1707 merging the kingdoms of England and Scotland, until her death in 1714.",
-    "wikipediaSlug": "Anne,_Queen_of_Great_Britain",
-    "image": "Dahl,_Michael_-_Queen_Anne_-_NPG_6187.jpg",
-    "imageRepo": "commons",
-    "pageViews": 188700
+    "pageViews": 168681
   },
   {
     "qid": "Q122553",
@@ -52,7 +41,18 @@
     "wikipediaSlug": "Charles_II_of_England",
     "image": "King_Charles_II_by_John_Michael_Wright_or_studio.jpg",
     "imageRepo": "commons",
-    "pageViews": 188599
+    "pageViews": 163372
+  },
+  {
+    "qid": "Q119702",
+    "title": "Anne of Great Britain becomes queen of Scotland",
+    "subtitle": null,
+    "year": 1702,
+    "fact": "Anne was Queen of England, Scotland, and Ireland from 8 March 1702, and Queen of Great Britain and Ireland following the ratification of the Acts of Union 1707 merging the kingdoms of England and Scotland, until her death in 1714.",
+    "wikipediaSlug": "Anne,_Queen_of_Great_Britain",
+    "image": "Dahl,_Michael_-_Queen_Anne_-_NPG_6187.jpg",
+    "imageRepo": "commons",
+    "pageViews": 149399
   },
   {
     "qid": "Q126188",
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Mary_II",
     "image": "Mary_II_-_Kneller_1690.jpg",
     "imageRepo": "commons",
-    "pageViews": 55256
+    "pageViews": 55259
   },
   {
     "qid": "Q137814",
@@ -107,18 +107,7 @@
     "wikipediaSlug": "James_V",
     "image": "Portrait_of_James_V_of_Scotland_(1512_-_1542).jpg",
     "imageRepo": "commons",
-    "pageViews": 38274
-  },
-  {
-    "qid": "Q137906",
-    "title": "James IV of Scotland becomes king of Scotland",
-    "subtitle": null,
-    "year": 1488,
-    "fact": "James IV was King of Scotland from 11 June 1488 until his death at the Battle of Flodden in 1513.",
-    "wikipediaSlug": "James_IV_of_Scotland",
-    "image": "James_IV_of_Scotland_(2).jpg",
-    "imageRepo": "commons",
-    "pageViews": 26469
+    "pageViews": 43168
   },
   {
     "qid": "Q312592",
@@ -129,7 +118,7 @@
     "wikipediaSlug": "Robert_II_of_Scotland",
     "image": "Robert_II,_King_of_Scotland_seal.png",
     "imageRepo": "commons",
-    "pageViews": 22158
+    "pageViews": 21508
   },
   {
     "qid": "Q272864",
@@ -140,18 +129,7 @@
     "wikipediaSlug": "James_II_of_Scotland",
     "image": "James_II_of_Scotland_(by_von_Ehingen).jpg",
     "imageRepo": "commons",
-    "pageViews": 21561
-  },
-  {
-    "qid": "Q222616",
-    "title": "James III of Scotland becomes king of Scotland",
-    "subtitle": null,
-    "year": 1460,
-    "fact": "James III was King of Scots from 1460 until his death at the Battle of Sauchieburn in 1488.",
-    "wikipediaSlug": "James_III_of_Scotland",
-    "image": "Hugo_van_der_Goes_-_The_Trinity_Altarpiece_-_James_III_of_Scotland_accompanied_by_his_son_James,_presented_by_St_Andrew_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 20792
+    "pageViews": 21186
   },
   {
     "qid": "Q235234",
@@ -162,7 +140,29 @@
     "wikipediaSlug": "James_I_of_Scotland",
     "image": "King_James_I_of_Scotland.jpg",
     "imageRepo": "commons",
-    "pageViews": 20767
+    "pageViews": 20550
+  },
+  {
+    "qid": "Q222616",
+    "title": "James III of Scotland becomes king of Scotland",
+    "subtitle": null,
+    "year": 1460,
+    "fact": "James III was King of Scots from 1460 until his death at the Battle of Sauchieburn in 1488.",
+    "wikipediaSlug": "James_III_of_Scotland",
+    "image": "Hugo_van_der_Goes_-_The_Trinity_Altarpiece_-_James_III_of_Scotland_accompanied_by_his_son_James,_presented_by_St_Andrew_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 19332
+  },
+  {
+    "qid": "Q137906",
+    "title": "James IV of Scotland becomes king of Scotland",
+    "subtitle": null,
+    "year": 1488,
+    "fact": "James IV was King of Scotland from 11 June 1488 until his death at the Battle of Flodden in 1513.",
+    "wikipediaSlug": "James_IV_of_Scotland",
+    "image": "James_IV_of_Scotland_(2).jpg",
+    "imageRepo": "commons",
+    "pageViews": 17407
   },
   {
     "qid": "Q239486",
@@ -173,29 +173,7 @@
     "wikipediaSlug": "David_II_of_Scotland",
     "image": "Scotland_penny_802002_(obverse).jpg",
     "imageRepo": "commons",
-    "pageViews": 18237
-  },
-  {
-    "qid": "Q294671",
-    "title": "Robert III of Scotland becomes king of Scotland",
-    "subtitle": null,
-    "year": 1390,
-    "fact": "Robert III, born John Stewart, was King of Scots from 1390 to his death in 1406.",
-    "wikipediaSlug": "Robert_III_of_Scotland",
-    "image": "Robert_III_Scotland_groat_1390_701268.jpg",
-    "imageRepo": "commons",
-    "pageViews": 15600
-  },
-  {
-    "qid": "Q310065",
-    "title": "John of Scotland becomes king of Scotland",
-    "subtitle": null,
-    "year": 1292,
-    "fact": "John Balliol or John de Balliol, known derisively as Toom Tabard, was King of Scots from 1292 to 1296.",
-    "wikipediaSlug": "John_Balliol",
-    "image": "John,_King_of_Scotland_(seal).png",
-    "imageRepo": "commons",
-    "pageViews": 15313
+    "pageViews": 17405
   },
   {
     "qid": "Q216787",
@@ -206,7 +184,29 @@
     "wikipediaSlug": "David_I_of_Scotland",
     "image": "Malcolm_IV,_King_of_Scotland,_charter_to_Kelso_Abbey,_1159,_initial_(crop_David_I).jpg",
     "imageRepo": "commons",
-    "pageViews": 14918
+    "pageViews": 15975
+  },
+  {
+    "qid": "Q294671",
+    "title": "Robert III of Scotland becomes king of Scotland",
+    "subtitle": null,
+    "year": 1390,
+    "fact": "Robert III, born John Stewart, was King of Scots from 1390 to his death in 1406.",
+    "wikipediaSlug": "Robert_III_of_Scotland",
+    "image": "Robert_III_Scotland_groat_1390_701268.jpg",
+    "imageRepo": "commons",
+    "pageViews": 15569
+  },
+  {
+    "qid": "Q310065",
+    "title": "John of Scotland becomes king of Scotland",
+    "subtitle": null,
+    "year": 1292,
+    "fact": "John Balliol or John de Balliol, known derisively as Toom Tabard, was King of Scots from 1292 to 1296.",
+    "wikipediaSlug": "John_Balliol",
+    "image": "John,_King_of_Scotland_(seal).png",
+    "imageRepo": "commons",
+    "pageViews": 15219
   },
   {
     "qid": "Q211109",
@@ -217,18 +217,7 @@
     "wikipediaSlug": "Alexander_III_of_Scotland",
     "image": "Alexander_III_and_Ollamh_Rígh.JPG",
     "imageRepo": "commons",
-    "pageViews": 14078
-  },
-  {
-    "qid": "Q237889",
-    "title": "Alexander II of Scotland becomes king of Scotland",
-    "subtitle": null,
-    "year": 1214,
-    "fact": "Alexander II (1198–1249) was King of Scotland from 1214 until his death.",
-    "wikipediaSlug": "Alexander_II_of_Scotland",
-    "image": "Alexander_II_(Alba)_i.JPG",
-    "imageRepo": "commons",
-    "pageViews": 11032
+    "pageViews": 13336
   },
   {
     "qid": "Q312594",
@@ -239,7 +228,7 @@
     "wikipediaSlug": "William_the_Lion",
     "image": "William_I,_King_of_Scots_(seal_01).png",
     "imageRepo": "commons",
-    "pageViews": 10499
+    "pageViews": 10508
   },
   {
     "qid": "Q68508",
@@ -253,6 +242,17 @@
     "pageViews": 10187
   },
   {
+    "qid": "Q237889",
+    "title": "Alexander II of Scotland becomes king of Scotland",
+    "subtitle": null,
+    "year": 1214,
+    "fact": "Alexander II (1198–1249) was King of Scotland from 1214 until his death.",
+    "wikipediaSlug": "Alexander_II_of_Scotland",
+    "image": "Alexander_II_(Alba)_i.JPG",
+    "imageRepo": "commons",
+    "pageViews": 9340
+  },
+  {
     "qid": "Q60843",
     "title": "Alexander I of Scotland becomes king of Scotland",
     "subtitle": null,
@@ -261,7 +261,7 @@
     "wikipediaSlug": "Alexander_I_of_Scotland",
     "image": "Alexander_I_(Alba)_ii.JPG",
     "imageRepo": "commons",
-    "pageViews": 6400
+    "pageViews": 5873
   },
   {
     "qid": "Q332140",
@@ -272,40 +272,7 @@
     "wikipediaSlug": "Edgar,_King_of_Scotland",
     "image": "Edgar_Skot.jpg",
     "imageRepo": "commons",
-    "pageViews": 5479
-  },
-  {
-    "qid": "Q363154",
-    "title": "Dub becomes king of Scotland",
-    "subtitle": null,
-    "year": 962,
-    "fact": "Dub mac Maíl Coluim, called Dén and \"the Black\", was the king of Alba from 962.",
-    "wikipediaSlug": "Dub,_King_of_Scotland",
-    "image": "Dub_Scotland_George_Jamesone.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3955
-  },
-  {
-    "qid": "Q139139",
-    "title": "Giric becomes king of Scotland",
-    "subtitle": null,
-    "year": 878,
-    "fact": "Giric mac Dúngail, in modern English his name is Gregory or Greg MacDougal and nicknamed Mac Rath, was a king of the Picts or the king of Alba.",
-    "wikipediaSlug": "Giric",
-    "image": "Gregorius_the_Great_or_Giric_of_Scotland.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3714
-  },
-  {
-    "qid": "Q363132",
-    "title": "Indulf becomes king of Scotland",
-    "subtitle": null,
-    "year": 954,
-    "fact": "Ildulb mac Causantín, anglicised as Indulf or Indulph, nicknamed An Ionsaighthigh, \"the Aggressor\" was king of Alba from 954 to 962.",
-    "wikipediaSlug": "Indulf",
-    "image": "IndulfofScotland.jpg",
-    "imageRepo": "commons",
-    "pageViews": 3590
+    "pageViews": 5267
   },
   {
     "qid": "Q471796",
@@ -316,18 +283,40 @@
     "wikipediaSlug": "Edward_Balliol",
     "image": "Edward_Balliol,_King_of_Scotland_seal.png",
     "imageRepo": "commons",
-    "pageViews": 3352
+    "pageViews": 3618
   },
   {
-    "qid": "Q378081",
-    "title": "Donald II of Scotland becomes king of Scotland",
+    "qid": "Q363154",
+    "title": "Dub becomes king of Scotland",
     "subtitle": null,
-    "year": 889,
-    "fact": "Domnall mac Causantín, anglicised as Donald II, was King of the Picts or King of Alba in the late 9th century.",
-    "wikipediaSlug": "Donald_II_of_Scotland",
-    "image": "Jacob_Jacobsz_de_Wet_II_(Haarlem_1641-2_-_Amsterdam_1697)_-_Donald_VI,_King_of_Scotland_(904-15)_-_RCIN_403304_-_Royal_Collection.jpg",
+    "year": 962,
+    "fact": "Dub mac Maíl Coluim, called Dén and \"the Black\", was the king of Alba from 962.",
+    "wikipediaSlug": "Dub,_King_of_Scotland",
+    "image": "Dub_Scotland_George_Jamesone.jpg",
     "imageRepo": "commons",
-    "pageViews": 2426
+    "pageViews": 3596
+  },
+  {
+    "qid": "Q139139",
+    "title": "Giric becomes king of Scotland",
+    "subtitle": null,
+    "year": 878,
+    "fact": "Giric mac Dúngail, in modern English his name is Gregory or Greg MacDougal and nicknamed Mac Rath, was a king of the Picts or the king of Alba.",
+    "wikipediaSlug": "Giric",
+    "image": "Gregorius_the_Great_or_Giric_of_Scotland.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3276
+  },
+  {
+    "qid": "Q363132",
+    "title": "Indulf becomes king of Scotland",
+    "subtitle": null,
+    "year": 954,
+    "fact": "Ildulb mac Causantín, anglicised as Indulf or Indulph, nicknamed An Ionsaighthigh, \"the Aggressor\" was king of Alba from 954 to 962.",
+    "wikipediaSlug": "Indulf",
+    "image": "IndulfofScotland.jpg",
+    "imageRepo": "commons",
+    "pageViews": 3171
   },
   {
     "qid": "Q122479",
@@ -338,7 +327,18 @@
     "wikipediaSlug": "Malcolm_IV_of_Scotland",
     "image": "Malcolm_IV,_King_of_Scotland,_charter_to_Kelso_Abbey,_1159,_initial_(crop_Malcolm_IV).jpg",
     "imageRepo": "commons",
-    "pageViews": 2361
+    "pageViews": 2425
+  },
+  {
+    "qid": "Q378081",
+    "title": "Donald II of Scotland becomes king of Scotland",
+    "subtitle": null,
+    "year": 889,
+    "fact": "Domnall mac Causantín, anglicised as Donald II, was King of the Picts or King of Alba in the late 9th century.",
+    "wikipediaSlug": "Donald_II_of_Scotland",
+    "image": "Jacob_Jacobsz_de_Wet_II_(Haarlem_1641-2_-_Amsterdam_1697)_-_Donald_VI,_King_of_Scotland_(904-15)_-_RCIN_403304_-_Royal_Collection.jpg",
+    "imageRepo": "commons",
+    "pageViews": 2391
   },
   {
     "qid": "Q333730",
@@ -349,7 +349,7 @@
     "wikipediaSlug": "Malcolm_I_of_Scotland",
     "image": "Malcolm_I,_King_of_Scotland.jpg",
     "imageRepo": "commons",
-    "pageViews": 2292
+    "pageViews": 2029
   },
   {
     "qid": "Q305341",
@@ -360,7 +360,7 @@
     "wikipediaSlug": "%C3%81ed_mac_Cin%C3%A1eda",
     "image": "Aed_or_Aedh,_king_of_Scots.jpg",
     "imageRepo": "commons",
-    "pageViews": 1618
+    "pageViews": 1648
   },
   {
     "qid": "Q366745",
@@ -371,7 +371,7 @@
     "wikipediaSlug": "Duncan_II_of_Scotland",
     "image": "Duncan2.jpg",
     "imageRepo": "commons",
-    "pageViews": 1510
+    "pageViews": 1468
   },
   {
     "qid": "Q312589",
@@ -382,6 +382,6 @@
     "wikipediaSlug": "Domnall_mac_Ailp%C3%ADn",
     "image": "Jacob_Jacobsz_de_Wet_II_(Haarlem_1641-2_-_Amsterdam_1697)_-_Donald_V,_King_of_Scotland_(863-8)_-_RCIN_403290_-_Royal_Collection.jpg",
     "imageRepo": "commons",
-    "pageViews": 1202
+    "pageViews": 1186
   }
 ]

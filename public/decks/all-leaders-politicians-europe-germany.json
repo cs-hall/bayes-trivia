@@ -8,7 +8,7 @@
     "wikipediaSlug": "Adolf_Hitler",
     "image": "Hitler_portrait_crop_(cropped)(2).jpg",
     "imageRepo": "commons",
-    "pageViews": 776974
+    "pageViews": 583528
   },
   {
     "qid": "Q41749",
@@ -19,7 +19,7 @@
     "wikipediaSlug": "Joseph_Goebbels",
     "image": "Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels_(cropped)(b).jpg",
     "imageRepo": "commons",
-    "pageViews": 182567
+    "pageViews": 152247
   },
   {
     "qid": "Q566257",
@@ -30,7 +30,7 @@
     "wikipediaSlug": "Friedrich_Merz",
     "image": "2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 128092
+    "pageViews": 90558
   },
   {
     "qid": "Q567",
@@ -41,18 +41,7 @@
     "wikipediaSlug": "Angela_Merkel",
     "image": "Angela_Merkel_2019_cropped.jpg",
     "imageRepo": "commons",
-    "pageViews": 89900
-  },
-  {
-    "qid": "Q61053",
-    "title": "Olaf Scholz becomes chancellor of Germany",
-    "subtitle": null,
-    "year": 2021,
-    "fact": "Olaf Scholz is a German politician who served as the chancellor of Germany from 2021 to 2025.",
-    "wikipediaSlug": "Olaf_Scholz",
-    "image": "Olaf_Scholz_September_2024.jpg",
-    "imageRepo": "commons",
-    "pageViews": 41539
+    "pageViews": 72790
   },
   {
     "qid": "Q2492",
@@ -63,18 +52,18 @@
     "wikipediaSlug": "Konrad_Adenauer",
     "image": "Adenauer_Bouserath3.jpg",
     "imageRepo": "commons",
-    "pageViews": 36278
+    "pageViews": 34322
   },
   {
-    "qid": "Q2518",
-    "title": "Helmut Kohl becomes chancellor of Germany",
+    "qid": "Q61053",
+    "title": "Olaf Scholz becomes chancellor of Germany",
     "subtitle": null,
-    "year": 1982,
-    "fact": "Helmut Josef Michael Kohl was a German politician who served as chancellor of Germany and governed the Federal Republic from 1982 to 1998.",
-    "wikipediaSlug": "Helmut_Kohl",
-    "image": "Helmut_Kohl_1989.jpg",
+    "year": 2021,
+    "fact": "Olaf Scholz is a German politician who served as the chancellor of Germany from 2021 to 2025.",
+    "wikipediaSlug": "Olaf_Scholz",
+    "image": "Olaf_Scholz_September_2024.jpg",
     "imageRepo": "commons",
-    "pageViews": 26944
+    "pageViews": 31042
   },
   {
     "qid": "Q2514",
@@ -88,6 +77,17 @@
     "pageViews": 26894
   },
   {
+    "qid": "Q2518",
+    "title": "Helmut Kohl becomes chancellor of Germany",
+    "subtitle": null,
+    "year": 1982,
+    "fact": "Helmut Josef Michael Kohl was a German politician who served as chancellor of Germany and governed the Federal Republic from 1982 to 1998.",
+    "wikipediaSlug": "Helmut_Kohl",
+    "image": "Helmut_Kohl_1989.jpg",
+    "imageRepo": "commons",
+    "pageViews": 26764
+  },
+  {
     "qid": "Q2530",
     "title": "Gerhard Schröder becomes chancellor of Germany",
     "subtitle": null,
@@ -96,7 +96,7 @@
     "wikipediaSlug": "Gerhard_Schr%C3%B6der",
     "image": "Герхард_Шредер_(05-12-2019)_(cropped).jpg",
     "imageRepo": "commons",
-    "pageViews": 22842
+    "pageViews": 21525
   },
   {
     "qid": "Q2516",
@@ -107,18 +107,7 @@
     "wikipediaSlug": "Helmut_Schmidt",
     "image": "Bundeskanzler_Helmut_Schmidt.jpg",
     "imageRepo": "commons",
-    "pageViews": 18196
-  },
-  {
-    "qid": "Q2512",
-    "title": "Kurt Georg Kiesinger becomes chancellor of Germany",
-    "subtitle": null,
-    "year": 1966,
-    "fact": "Kurt Georg Kiesinger was a German politician and lawyer who served as the chancellor of West Germany from 1 December 1966 to 21 October 1969.",
-    "wikipediaSlug": "Kurt_Georg_Kiesinger",
-    "image": "Bundesarchiv_B_145_Bild-F029561-0008,_Essen,_CDU-Bundestagswahlkongress_(cropped).jpg",
-    "imageRepo": "commons",
-    "pageViews": 9236
+    "pageViews": 16538
   },
   {
     "qid": "Q2496",
@@ -132,6 +121,17 @@
     "pageViews": 8899
   },
   {
+    "qid": "Q2512",
+    "title": "Kurt Georg Kiesinger becomes chancellor of Germany",
+    "subtitle": null,
+    "year": 1966,
+    "fact": "Kurt Georg Kiesinger was a German politician and lawyer who served as the chancellor of West Germany from 1 December 1966 to 21 October 1969.",
+    "wikipediaSlug": "Kurt_Georg_Kiesinger",
+    "image": "Bundesarchiv_B_145_Bild-F029561-0008,_Essen,_CDU-Bundestagswahlkongress_(cropped).jpg",
+    "imageRepo": "commons",
+    "pageViews": 7946
+  },
+  {
     "qid": "Q2571",
     "title": "Walter Scheel becomes chancellor of Germany",
     "subtitle": null,
@@ -140,6 +140,6 @@
     "wikipediaSlug": "Walter_Scheel",
     "image": "Bundesarchiv_Bild_146-1989-047-20,_Walter_Scheel.jpg",
     "imageRepo": "commons",
-    "pageViews": 5393
+    "pageViews": 3743
   }
 ]
