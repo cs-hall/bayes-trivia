@@ -119,7 +119,7 @@ export const REFERENCE_FLOOR_YEARS = 5;
  * Median monthly page views of the daily cards: a card this well known gets
  * the plain ±; better known cards a narrower one, less known a wider one.
  */
-export const REFERENCE_VIEWS = 57_500;
+export const REFERENCE_VIEWS = 52_500;
 /** How strongly views narrow or widen the ± (a power of the views ratio). */
 export const VIEWS_EXPONENT = 0.2;
 
@@ -196,10 +196,10 @@ export function rateDailyCards(cards: RatedCard[]): ReferenceResult {
 
 /**
  * Par Prior bits at the boundaries between levels: the quintiles of par over
- * 100 days (Dec 2026 – Mar 2027; par ranged 75–113), so about a fifth of
+ * 100 days (Dec 2026 – Mar 2027; par ranged 71–107), so about a fifth of
  * days fall in each level. Lower par = harder.
  */
-export const LEVEL_CUTS = [85, 91, 95, 100];
+export const LEVEL_CUTS = [85, 91, 94, 98];
 export const LEVEL_NAMES = ["Easy", "Fair", "Medium", "Hard", "Very hard"];
 
 /** 1 (easiest) to 5 (hardest). */

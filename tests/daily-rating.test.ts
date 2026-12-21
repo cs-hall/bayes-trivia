@@ -16,9 +16,9 @@ const rateDailyYears = (ys: number[]) => rateDailyCards(years(ys));
 
 test("difficulty levels: lower par is harder", () => {
   assert.equal(difficultyLevel(120), 1);
-  assert.equal(difficultyLevel(100), 1);
-  assert.equal(difficultyLevel(99.9), 2);
-  assert.equal(difficultyLevel(93), 3);
+  assert.equal(difficultyLevel(98), 1);
+  assert.equal(difficultyLevel(97.9), 2);
+  assert.equal(difficultyLevel(92), 3);
   assert.equal(difficultyLevel(88), 4);
   assert.equal(difficultyLevel(80), 5);
 });
