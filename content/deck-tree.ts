@@ -768,6 +768,7 @@ const rootDeckDefinition: DeckDefinition = {
                   slug: "mamluks",
                   title: "Mamluks",
                   frequency: 0.03,
+                  hidden: true,
                   sources: [mamlukSultansTakingOffice],
                 },
                 {
