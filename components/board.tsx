@@ -1240,7 +1240,7 @@ export default function Board(props: Props) {
         className={classNames(styles.wrapper, {
           [styles.wrapperWithOdds]: gapOddsExpanded,
           // The board scrolls at the end, and during play while a card's
-          // panel is open under the row.
+          // panel is open above the row.
           [styles.wrapperRevealed]:
             (revealed && showGameOverSummary) || rowPanelOpen,
         })}
@@ -1439,6 +1439,15 @@ export default function Board(props: Props) {
             yearText={priorYearText}
           />
         ) : null}
+        {/* A placed card's panel: between the timeline chart and the row. */}
+        {rowTarget ? (
+          <ReviewPanel
+            card={rowTarget.card}
+            detail={rowTarget.detail}
+            onClose={() => setFocusedId(null)}
+            placement="between"
+          />
+        ) : null}
         {traceCard?.played.placedBetween ? (
           <MoveTrace
             cardId={traceCard.id}
@@ -1454,7 +1463,9 @@ export default function Board(props: Props) {
           layoutScroll={timelineLayoutAnimationsEnabled}
           className={classNames(styles.bottom, {
             [styles.bottomWithOdds]: gapOddsExpanded,
-            [styles.bottomRevealed]: revealed && showGameOverSummary,
+            // The row keeps its full height when the board scrolls.
+            [styles.bottomRevealed]:
+              (revealed && showGameOverSummary) || rowPanelOpen,
           })}
         >
           <PlayedItemList
@@ -1467,15 +1478,6 @@ export default function Board(props: Props) {
             previewIndex={previewIndex}
           />
         </motion.div>
-        {rowTarget ? (
-          <ReviewPanel
-            card={rowTarget.card}
-            detail={rowTarget.detail}
-            hanging={!revealed}
-            onClose={() => setFocusedId(null)}
-            placement="below"
-          />
-        ) : null}
         {traceCard?.played.placedBetween ? (
           <MoveTrace
             cardId={traceCard.id}

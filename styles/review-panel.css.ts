@@ -20,29 +20,6 @@ export const panel = style({
   width: `calc(100% - 2 * ${vars.space.xl})`,
 });
 
-/** Final screen: in the page, up close under the card row. */
-export const below = style({
-  // Close under the row, below the cards' sticky notes.
-  margin: `-1rem auto ${vars.space.xl}`,
-  position: "relative",
-  zIndex: 6,
-});
-
-/**
- * During play, a placed card's panel: hangs below the card row (the bottom
- * of the board), outside the fixed layout, and the board scrolls to it.
- */
-export const hanging = style({
-  boxShadow: "0 0.75rem 2.5rem rgba(0, 0, 0, 0.18)",
-  left: 0,
-  marginLeft: "auto",
-  marginRight: "auto",
-  position: "absolute",
-  right: 0,
-  top: "calc(100% + 0.5rem)",
-  zIndex: 20,
-});
-
 /**
  * The next card's panel: over the deck (as if the card had turned over),
  * short enough to leave the prior inputs below it uncovered.
@@ -56,6 +33,17 @@ export const deck = style({
   right: 0,
   top: "0.25rem",
   zIndex: 20,
+});
+
+/**
+ * A placed card's panel: in its own space between the timeline chart and the
+ * card row (the row moves down), with a gap above it so the lines from the
+ * timeline to the cards stay visible.
+ */
+export const between = style({
+  margin: "2.5rem auto 0.75rem",
+  position: "relative",
+  zIndex: 6,
 });
 
 /** Anchors the next card's panel at the top of the deck area. */
