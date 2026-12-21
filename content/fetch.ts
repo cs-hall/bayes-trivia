@@ -77,18 +77,21 @@ function extractErrorCode(error: unknown): string | undefined {
     return "ETIMEDOUT";
   }
 
-  if (error instanceof TypeError) {
-    return "ERR_NETWORK";
-  }
-
   if (error && typeof error === "object") {
+    // Bun's fetch throws a TypeError that carries the system code (e.g.
+    // ENOTFOUND when the connection drops); keep it so the error is retried.
     if ("code" in error && typeof error.code === "string") {
       return error.code;
     }
 
-    if ("cause" in error) {
-      return extractErrorCode(error.cause);
+    if ("cause" in error && error.cause) {
+      const code = extractErrorCode(error.cause);
+      if (code) return code;
     }
+  }
+
+  if (error instanceof TypeError) {
+    return "ERR_NETWORK";
   }
 
   return undefined;
