@@ -15,7 +15,7 @@ export interface DailyRating extends ReferenceResult {
 }
 
 /** Bump when the reference player or the cut points change. */
-const RATING_VERSION = 3;
+const RATING_VERSION = 4;
 const storageKey = (dateKey: string) =>
   `bayes-trivia:daily-rating:v${RATING_VERSION}:${dateKey}`;
 
